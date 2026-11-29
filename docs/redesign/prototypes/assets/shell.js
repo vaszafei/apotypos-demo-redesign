@@ -35,13 +35,13 @@
     '/methodology': 'methodology.html'
   }
 
-  // The sidebar has 4 items: Αρχική, Μέσα, Πρόσωπα and Αναλύσεις (APO-161: Media and Ownership are one item). The sub-pages of an item are tabs inside the page (shell-spec.md, "Navigation").
+  // The sidebar has 3 items: Αρχική, Μέσα and Αναλύσεις (APO-161: Media and Ownership are one item). The sub-pages of an item are tabs inside the page (shell-spec.md, "Navigation").
   // The item "world" is Αναλύσεις. Πολεμική ρητορική is Αναλύσεις › Ελληνοτουρκικά (/war, it left Πολιτική) and Παράθυρο is Μέσα › Μετατοπίσεις.
   // A tab can have sub-tabs (a third item of the tab). Its first sub-tab is its page. Ομιλίες ΟΗΕ holds the Israel–Palestine part of the speeches,
   // Παλαιστίνη–Ισραήλ holds the Gaza and Israel pages.
   // Αναλύσεις & Ιδιοκτησία (/analyze) is not there: ownership is only Μέσα › Ιδιοκτησία, so /analyze opens that tab.
   // ΜΜΕ & πρόσωπα (/media) is not there: its content is Μέσα › Επισκόπηση. Θέματα (/trends) is a tab of Μέσα, not an item of its own.
-  // Πρόσωπα is an item: its overview (/fingerprints) and Στάση. The person page (/person/<slug>, the file of a person that left Αναλύσεις) is a detail page of the overview.
+  // Πρόσωπα is hidden for now: it is not an item, and the people are left out of the search.
   // Ιστορίες is a tab of Μέσα, under Θέματα, with no sub-tabs (Επισκόπηση and Ανά μέσο are gone). It was an item of the top bar. Μοτίβα διάδοσης is gone, and Υποθέσεις (/cases) is Αναλύσεις › Ρουβίκωνας.
   // #62: each tab answers one question (question.<item>.<tab>), listed in the table of pages. A new tab is a view of the file of its section (?tab=), so every old route opens the same file.
   // Θέματα is one page with no sub-tabs (Ένα θέμα, Ατζέντα μέσων and Μετατοπίσεις are gone; Μετατοπίσεις is a card of it). Εκλογές (the old item Πολιτική, now the last tab of Αναλύσεις) splits the elections page into 5 sub-tabs.
@@ -52,7 +52,6 @@
       ['topics', '/trends'],
       ['stories', '/stories'],
       ['writing', '/media/writing']], details: [['/outlet', '/media'], ['/group', '/groups'], ['/topic', '/trends'], ['/story', '/stories']] },
-    { key: 'people', tabs: [['overview', '/fingerprints'], ['spread', '/fingerprints/spread']], details: [['/person', '/fingerprints']] },
     { key: 'world', tabs: [['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
       ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
       ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
@@ -478,7 +477,7 @@
     const topics = index.kinds.topics
     const where = (x) => [placeOf(x.r), x.s && t(`shell.search.set.${x.s}`)].filter(Boolean).join(' · ')
     const out = {}
-    for (const kind of KINDS.slice(1)) out[kind] = (index.kinds[kind] || []).map((x) => ({ kind, n: name(x), d: x.d, h: x.h, where: where(x), alt: [x.n, x.en, ...(x.a || [])] }))
+    for (const kind of KINDS.slice(1)) out[kind] = (kind === 'people' ? [] : index.kinds[kind] || []).map((x) => ({ kind, n: name(x), d: x.d, h: x.h, where: where(x), alt: [x.n, x.en, ...(x.a || [])] }))
     const storyWhere = placeOf('/stories')
     out.stories.unshift(...index.storyRows.map(([id, el, issue, outlets, en]) =>
       ({ kind: 'stories', n: (window.App.locale === 'en' && en) || el, d: topics[issue] && name(topics[issue]), h: `story-v2.html?id=${id}`, where: storyWhere, alt: [el, en], outlets })))
