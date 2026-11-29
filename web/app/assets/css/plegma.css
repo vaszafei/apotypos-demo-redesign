@@ -55,9 +55,9 @@
 }
 /* A story with no left column: the map takes its room. */
 .plegma-orbit.is-story.no-left { grid-template-areas: "title title title" "map map right" "under under under"; }
-/* The theme has no left column: the map takes its room, the two cards of the right keep their columns. */
-.plegma-orbit.is-theme.no-left { grid-template-areas: "title title title" "map map right" "under under under"; }
-@media (min-width: 1280px) { .plegma-orbit.is-theme.no-left { grid-template-areas: "title title title title" "map map one two" "under under under ."; } }
+/* The theme has no left column and no days card (the band of the days is under the web): the map takes their room, the two cards of the right keep their columns. */
+.plegma-orbit.is-theme.no-left { grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "title title title" "map map right"; }
+@media (min-width: 1280px) { .plegma-orbit.is-theme.no-left { grid-template-areas: "title title title title" "map map one two"; } }
 /* The stance card is 40% narrower than a column of the right (1.8 of 3 parts); the map takes the rest. */
 /* A story with no profile (October): the other stories alone on the right, as wide as in a story with one (3 of 12 parts); the map takes the rest. */
 .plegma-orbit.is-story.no-left:not(.has-strip) { grid-template-columns: minmax(0, 2fr) minmax(0, 7fr) minmax(0, 3fr); }

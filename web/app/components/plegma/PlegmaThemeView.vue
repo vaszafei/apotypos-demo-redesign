@@ -1,10 +1,7 @@
 <script setup lang="ts">
-import { useWindowSize } from '@vueuse/core'
 import { PLEGMA_THEME_OUTLETS, PLEGMA_THEME_STORIES } from '~/utils/plegma/plegma-theme'
-import { themeSlots } from '~/utils/plegma/plegma-world'
 
-// The theme view: the theme on the Plegma (a web with the theme at the center, its largest stories around it and the outlets that wrote each story around the story, and under
-// it the articles of the theme for each day: the stage draws both in the free cell) with the cards of the topic page beside the map: the outlets and groups that write it more or
+// The theme view: the theme on the Plegma (a web with the theme at the center, its largest stories around it and the outlets that wrote each story around the story in the free cell) with the cards of the topic page beside the map: the outlets and groups that write it more or
 // less than usual (or the stance) and its stories.
 const props = defineProps<{ index: number }>()
 const { t } = useI18n()
@@ -76,20 +73,6 @@ onBeforeUnmount(() => { plegma.setHoverStory(null); plegma.setThemeStories(null)
 const orbit = ref<HTMLElement>()
 const map = ref<HTMLElement>()
 usePlegmaRegion(orbit, map, { side: 440, top: -32, bottom: 28, lean: 0.62, names: true, clear: true, ringPerSide: 0.45 })
-
-// The stories of the theme over time: a line for each story the web shows (the theme itself has no line).
-const { height: windowHeight } = useWindowSize()
-const tall = computed(() => Math.round(Math.min(300, Math.max(110, windowHeight.value * 0.2))))
-const timeLines = computed(() => {
-  const m = model.value
-  if (!m) return null
-  const slot = themeSlots(m.hd).get(props.index) ?? 0
-  const to = m.last + 1
-  const others = [1, 2, 3, 4, 5, 6, 7, 8].filter(c => c !== slot)
-  const stories = listed.value.map((s, i) => ({ key: `s${s.id}`, name: storyName(s), color: `var(--cat-${others[i % others.length]})`, values: s.values.slice(0, to) }))
-  return { dates: m.hd.dates.slice(0, to), series: stories }
-})
-const lineHref = (key: string) => storyHref(Number(key.slice(1)))
 </script>
 
 <template>
@@ -158,14 +141,6 @@ const lineHref = (key: string) => storyHref(Number(key.slice(1)))
           </PlegmaCard>
         </div>
       </div>
-    </div>
-
-    <div class="orbit-col orbit-under">
-      <PlegmaCard :at="4" :order="2" class="card-days">
-        <DashCard :title="t('topic2.time.title')" :info="t('topic2.time.info')">
-          <LinesChart v-if="timeLines" :lit="plegma.hoverStory !== null ? `s${plegma.hoverStory}` : null" :dates="timeLines.dates" :series="timeLines.series" plain sparse :opacity="0.9" :tall="tall" :caption="t('topic2.time.title')" :href-of="s => lineHref(s.key)" />
-        </DashCard>
-      </PlegmaCard>
     </div>
   </div>
   <p v-if="problem && problem !== 'loading'" class="proto-note">{{ t('proto.states') }}</p>
