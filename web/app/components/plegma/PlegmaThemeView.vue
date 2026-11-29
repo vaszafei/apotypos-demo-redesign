@@ -4,8 +4,8 @@ import { PLEGMA_THEME_OUTLETS, PLEGMA_THEME_STORIES } from '~/utils/plegma/plegm
 import { themeSlots } from '~/utils/plegma/plegma-world'
 
 // The theme view: the theme on the Plegma (a web with the theme at the center, its largest stories around it and the outlets that wrote each story around the story, and under
-// it the articles of the theme for each day: the stage draws both in the free cell) with the cards of the topic page around the map: its stories, the stance, the outlets and
-// groups that write it more or less than usual, how it is written, the themes like it.
+// it the articles of the theme for each day: the stage draws both in the free cell) with the cards of the topic page beside the map: the outlets and groups that write it more or
+// less than usual (or the stance) and its stories.
 const props = defineProps<{ index: number }>()
 const { t } = useI18n()
 const plegma = usePlegmaStore()
@@ -103,7 +103,7 @@ const lineHref = (key: string) => storyHref(Number(key.slice(1)))
     <section class="dcard c-12"><div class="empty-state" data-state="empty"><AppIcon name="inbox" /><p style="margin: 0">{{ t('topics2.empty') }}</p></div></section>
   </div>
   <ErrorPage v-else-if="!model" :status="404" />
-  <div v-else ref="orbit" class="plegma-orbit is-theme" :class="{ 'is-in': plegma.landed, 'is-leaving': plegma.leaving }">
+  <div v-else ref="orbit" class="plegma-orbit is-theme no-left" :class="{ 'is-in': plegma.landed, 'is-leaving': plegma.leaving }">
     <div class="plegma-title entity-grid">
       <EntityTitle :kind="t('hero.kind.topic')" :title="topicName(model.issue)">
         <EntityFact :label="t('entity.fact.articles')" :value="fmtInt(model.total)" />
@@ -111,15 +111,6 @@ const lineHref = (key: string) => storyHref(Number(key.slice(1)))
       </EntityTitle>
     </div>
     <SegmentedControl v-model="ring" class="orbit-ring-tabs" :label="t('story.ring.label')" :options="[{ value: 'outlets', label: t('story.ring.outlets') }, { value: 'groups', label: t('story.groups.title') }, ...(model.stanceN >= STANCE_MIN ? [{ value: 'stance', label: t('story.ring.stance') }] : [])]" />
-
-    <div class="orbit-col orbit-left">
-      <PlegmaCard :at="2" :order="3" class="card-stories">
-        <DashCard :title="t('topic2.stories.title')" :info="t('topic2.stories.info')">
-          <StoryRows v-if="listed.length" :rows="listedRows" @hover="plegma.setHoverStory($event)" />
-          <p v-else class="dcard-empty">{{ t('topic2.stories.empty') }}</p>
-        </DashCard>
-      </PlegmaCard>
-    </div>
 
     <div ref="map" class="orbit-map">
       <p class="plegma-nodes-note">{{ t('topic.map.note') }}</p>
@@ -159,14 +150,10 @@ const lineHref = (key: string) => storyHref(Number(key.slice(1)))
           </PlegmaCard>
         </div>
         <div class="orbit-sub">
-          <PlegmaCard :at="0" :order="3" class="card-how">
-            <DashCard :title="t('topic2.how.title')" :info="t('topic2.how.info')">
-              <div class="how-grid how-grid-2">
-                <div class="how-panel">
-                  <h3 class="rows-caption">{{ t('story.how.frame') }}</h3>
-                  <DiffList v-if="model.frames.length" :rows="model.frames" :scale="model.howScale" tip-key="topic2.how.tip" />
-                </div>
-              </div>
+          <PlegmaCard :at="1" :order="3" class="card-stories">
+            <DashCard :title="t('topic2.stories.title')" :info="t('topic2.stories.info')">
+              <StoryRows v-if="listed.length" :rows="listedRows" @hover="plegma.setHoverStory($event)" />
+              <p v-else class="dcard-empty">{{ t('topic2.stories.empty') }}</p>
             </DashCard>
           </PlegmaCard>
         </div>
