@@ -62,3 +62,29 @@ export const useStoryTimes = (id: MaybeRefOrGetter<number>, from: MaybeRefOrGett
   }, { immediate: true })
   return { times, links, copies, pending }
 }
+
+// The copies in a set of stories (a theme), by the outlet that published the copy: outlet index (as in storyDetail.json) to copies. Loads the shards of those stories only, in the browser.
+export const useThemeCopies = (ids: MaybeRefOrGetter<number[]>) => {
+  const copiers = ref(new Map<number, number>())
+  watch(() => toValue(ids), async (list) => {
+    copiers.value = new Map()
+    if (!import.meta.client || !list.length) return
+    const keys = [...new Set(list.map(id => id % STORY_TIME_SHARDS))]
+    const loaded = await Promise.all(keys.map(k => Promise.all([shardOf<number>('story-times', k), shardOf<number>('story-copies', k)])))
+    if (toValue(ids) !== list) return
+    const shard = new Map(keys.map((k, i) => [k, loaded[i]!]))
+    const count = new Map<number, number>()
+    for (const id of list) {
+      const [times, copied] = shard.get(id % STORY_TIME_SHARDS)!
+      const row = times[String(id)]
+      const flat = copied[String(id)] ?? []
+      if (!row) continue
+      for (let i = 0; i + 1 < flat.length; i += 2) {
+        const o = row[1 + flat[i]! * 2]
+        if (o !== undefined) count.set(o, (count.get(o) ?? 0) + 1)
+      }
+    }
+    copiers.value = count
+  }, { immediate: true })
+  return { copiers }
+}

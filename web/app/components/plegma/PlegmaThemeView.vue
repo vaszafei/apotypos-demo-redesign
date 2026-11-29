@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { PLEGMA_THEME_OUTLETS, PLEGMA_THEME_STORIES } from '~/utils/plegma/plegma-theme'
+import PlegmaThemeViews from './PlegmaThemeViews.vue'
 
-// The theme view: the theme on the Plegma (a web with the theme at the center, its largest stories around it and the outlets that wrote each story around the story in the free cell) with the cards of the topic page beside the map: the outlets and groups that write it more or
-// less than usual (or the stance) and its stories.
+// The theme view: the theme on the Plegma (a web with the theme at the center, its largest stories around it and the outlets that wrote each story around the story in the free cell) with, beside the map, the rings of its outlets, groups and copies (as on the story page) and
+// its largest stories under them.
 const props = defineProps<{ index: number }>()
 const { t } = useI18n()
 const plegma = usePlegmaStore()
@@ -16,6 +17,8 @@ useHead({ title: () => (named.value ? `${named.value} · ${t('site.name')}` : un
 
 // The stories the web shows are the largest of the theme: the card lists the same ones, so a row is the name of a sector of the web.
 const listed = computed(() => (model.value ? model.value.mine.slice(0, PLEGMA_THEME_STORIES) : []))
+// All the stories of the theme, for its rings.
+const themeIds = computed(() => (model.value ? model.value.mine.map(s => s.id) : []))
 const listedRows = computed(() => listed.value.map(s => ({ id: s.id, name: storyName(s), value: fmtInt(s.articles) })))
 // For the map: each of those stories with the outlets that wrote it most and the articles of each (storyDetail.json has them for each outlet and day).
 const themeStories = computed(() => {
@@ -102,38 +105,8 @@ usePlegmaRegion(orbit, map, { side: 440, top: -32, bottom: 28, lean: 0.62, names
     <div class="orbit-col orbit-right">
       <div class="orbit-subs">
         <div class="orbit-sub">
-          <!-- One card for the ring: the outlets, the groups or the stance, as the tab says (the tabs beside the title). -->
-          <PlegmaCard :at="0" :order="1" :class="[`card-ring is-${ring}`, { 'is-gone': ring === 'groups' }]" :aria-hidden="ring === 'groups' ? 'true' : undefined" :inert="ring === 'groups'">
-            <StanceCard
-              v-if="ring === 'stance'"
-              :rows="[{ label: t('entity.stance.topic'), color: 'var(--series-news)', counts: model.det.s.slice(1) }, { label: t('entity.stance.all'), color: NO_GROUP, counts: model.dd.base.s.slice(1) }]"
-              :foot="model.stanceN ? t('topic2.how.stance.n', { n: fmtInt(model.stanceN) }) : null"
-            />
-            <DashCard v-else-if="ring === 'outlets'" :title="t('topic2.outlets.title')" :info="t('topic2.outlets.info')">
-              <template v-if="model.outlets.rows.length">
-                <div class="how-grid how-grid-2">
-                  <div v-for="side in ['more', 'less'] as const" :key="side" class="how-panel">
-                    <h3 class="rows-caption">{{ t(`topic2.outlets.${side}`) }}</h3>
-                    <DiffList :rows="model.outlets[side]" :scale="model.outletScale" tip-key="topic2.how.tip">
-                      <template #label="{ row }"><EntityLink type="outlet" :to="outletHref(row.o.slug)">{{ row.label }}</EntityLink></template>
-                    </DiffList>
-                  </div>
-                </div>
-                <div class="theme-foot"><p class="dcard-sub">{{ t('topic2.outlets.n', { n: fmtInt(model.rowsTopic), total: fmtInt(model.rowsAll) }) }}</p></div>
-              </template>
-              <p v-else class="dcard-empty">{{ t('topic2.empty') }}</p>
-            </DashCard>
-            <DashCard v-else :title="t('topic2.groups.title')" :info="t('topic2.groups.info')">
-              <div class="how-panel">
-                <DiffList :rows="model.groups" :scale="model.outletScale" tip-key="topic2.how.tip">
-                  <template #label="{ row }"><span class="group-cell"><span class="dot" :style="`--dot:${colorOfGroup.get(row.label)}`" /><span class="group-name">{{ row.label }}</span></span></template>
-                </DiffList>
-              </div>
-            </DashCard>
-          </PlegmaCard>
-        </div>
-        <div class="orbit-sub">
-          <PlegmaCard :at="1" :order="3" class="card-stories">
+          <PlegmaThemeViews :ids="themeIds" :rows="model.dd.stories" :outlets="model.dd.outlets" :color-of-group="colorOfGroup" />
+          <PlegmaCard :at="0" :order="1" class="card-stories">
             <DashCard :title="t('topic2.stories.title')" :info="t('topic2.stories.info')">
               <StoryRows v-if="listed.length" :rows="listedRows" @hover="plegma.setHoverStory($event)" />
               <p v-else class="dcard-empty">{{ t('topic2.stories.empty') }}</p>
