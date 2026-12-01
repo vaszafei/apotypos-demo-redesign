@@ -4,12 +4,11 @@
 // Points are in px of the region at the framing zoom, from the middle of the region (as the layout of Κλαδιά): `view` is where a point is drawn,
 // `web` is the point of the layout; view = (web - cam) * z.
 
-export const ZOOM_LEVELS = [1, 2.4, 5] as const
-const DEEPEST = ZOOM_LEVELS[ZOOM_LEVELS.length - 1]!
+export const ZOOM_LEVELS: readonly number[] = [1, 2.4, 5]
 // How long a trackpad must rest before the zoom settles on a level, and the reach of a smooth zoom past the levels while the fingers move.
 const SETTLE_MS = 240
 const Z_MIN = 0.9
-const Z_MAX = DEEPEST * 1.15
+const Z_REACH = 1.15
 // A wheel step this large is a mouse notch; a trackpad or a pinch sends many small ones.
 const NOTCH = 50
 // The time constants (ms) of the ease toward the zoom asked: a smooth zoom follows the fingers closely, a level is reached more slowly.
@@ -18,6 +17,8 @@ const TAU_LEVEL = 110
 
 export interface ZoomPoint { x: number, y: number }
 export interface WebZoom {
+  // The levels a notch goes to and a trackpad settles on (ZOOM_LEVELS unless a web asks for others).
+  levels: readonly number[]
   z: number
   // The zoom it eases toward.
   zt: number
@@ -36,8 +37,8 @@ export interface WebZoom {
   drag: { x: number, y: number, t: number, moved: number } | null
 }
 
-export const createWebZoom = (): WebZoom => ({ z: 1, zt: 1, tau: TAU_SMOOTH, cam: { x: 0, y: 0 }, anchor: { x: 0, y: 0 }, anchorW: { x: 0, y: 0 }, glide: null, snapAt: 0, startZ: 1, vel: { x: 0, y: 0 }, drag: null })
-export const resetWebZoom = (zs: WebZoom) => Object.assign(zs, createWebZoom())
+export const createWebZoom = (levels: readonly number[] = ZOOM_LEVELS): WebZoom => ({ levels, z: 1, zt: 1, tau: TAU_SMOOTH, cam: { x: 0, y: 0 }, anchor: { x: 0, y: 0 }, anchorW: { x: 0, y: 0 }, glide: null, snapAt: 0, startZ: 1, vel: { x: 0, y: 0 }, drag: null })
+export const resetWebZoom = (zs: WebZoom) => Object.assign(zs, createWebZoom(zs.levels))
 // Whether the web is (or is going) away from its whole view.
 export const isZoomed = (zs: WebZoom) => zs.z > 1.001 || zs.zt > 1.001 || !!zs.glide || Math.abs(zs.cam.x) > 0.01 || Math.abs(zs.cam.y) > 0.01
 // Whether a frame would still change the zoom.
@@ -47,12 +48,12 @@ const webAt = (zs: WebZoom, v: ZoomPoint) => ({ x: v.x / zs.z + zs.cam.x, y: v.y
 const setAnchor = (zs: WebZoom, v: ZoomPoint) => { zs.anchorW = webAt(zs, v); zs.anchor = { ...v } }
 
 // The next level deeper (dir 1) or farther (dir -1) than a zoom; undefined past the last.
-export const nextLevel = (from: number, dir: 1 | -1) => (dir > 0 ? ZOOM_LEVELS.find(l => l > from * 1.05) : [...ZOOM_LEVELS].reverse().find(l => l < from / 1.05))
+export const nextLevel = (from: number, dir: 1 | -1, levels = ZOOM_LEVELS) => (dir > 0 ? levels.find(l => l > from * 1.05) : [...levels].reverse().find(l => l < from / 1.05))
 // The level a smooth zoom settles on: the nearest to where it started when it hardly moved, else the next level the way it went.
-export const settleLevel = (startZ: number, zt: number) => {
+export const settleLevel = (startZ: number, zt: number, levels = ZOOM_LEVELS) => {
   const moved = Math.log(zt / startZ)
-  if (Math.abs(moved) < 0.1) return ZOOM_LEVELS.reduce((a, l) => (Math.abs(Math.log(l / startZ)) < Math.abs(Math.log(a / startZ)) ? l : a), ZOOM_LEVELS[0])
-  return moved > 0 ? (ZOOM_LEVELS.find(l => l >= zt * 0.92 && l > startZ * 1.05) ?? DEEPEST) : ([...ZOOM_LEVELS].reverse().find(l => l <= zt / 0.92 && l < startZ / 1.05) ?? ZOOM_LEVELS[0])
+  if (Math.abs(moved) < 0.1) return levels.reduce((a, l) => (Math.abs(Math.log(l / startZ)) < Math.abs(Math.log(a / startZ)) ? l : a), levels[0]!)
+  return moved > 0 ? (levels.find(l => l >= zt * 0.92 && l > startZ * 1.05) ?? levels.at(-1)!) : ([...levels].reverse().find(l => l <= zt / 0.92 && l < startZ / 1.05) ?? levels[0]!)
 }
 
 // A wheel event at a point of the view: `dy` in px (lines already turned to px), `ctrl` for a pinch (the browser sends a pinch as a wheel with Ctrl).
@@ -60,13 +61,13 @@ export const zoomWheel = (zs: WebZoom, e: { dy: number, ctrl: boolean, at: ZoomP
   setAnchor(zs, e.at)
   zs.glide = null
   if (!e.ctrl && Math.abs(e.dy) >= NOTCH) {
-    const next = nextLevel(zs.snapAt ? zs.z : zs.zt, e.dy < 0 ? 1 : -1)
+    const next = nextLevel(zs.snapAt ? zs.z : zs.zt, e.dy < 0 ? 1 : -1, zs.levels)
     zs.snapAt = 0
     if (next) { zs.zt = next; zs.tau = TAU_LEVEL }
     return
   }
   if (!zs.snapAt) zs.startZ = zs.zt
-  zs.zt = Math.min(Z_MAX, Math.max(Z_MIN, zs.zt * Math.exp(-e.dy * (e.ctrl ? 1 / 60 : 1 / 110))))
+  zs.zt = Math.min(zs.levels.at(-1)! * Z_REACH, Math.max(Z_MIN, zs.zt * Math.exp(-e.dy * (e.ctrl ? 1 / 60 : 1 / 110))))
   zs.snapAt = now + SETTLE_MS
   zs.tau = TAU_SMOOTH
 }
@@ -110,7 +111,7 @@ const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 
 export const stepZoom = (zs: WebZoom, now: number, dt: number, box: { w: number, h: number }, still = false) => {
   if (zs.snapAt && (still || now > zs.snapAt) && !zs.drag) {
     zs.snapAt = 0
-    zs.zt = settleLevel(zs.startZ, zs.zt)
+    zs.zt = settleLevel(zs.startZ, zs.zt, zs.levels)
     zs.tau = TAU_LEVEL
   }
   const g = zs.glide
