@@ -215,7 +215,8 @@ export const articleRadius = (n: number, max: number) => max * Math.min(1, Math.
 // The group, or the outlet of a group, that the pointer is on in a card: the articles of it come forward on the map. A group of null is the articles with no group.
 // Or a stretch of time picked on the chart of the story (#219): the articles published from `from` to `to` (minutes since 1970 UTC).
 // `picks`: the articles of the story about a related story (their places in its list), lit while its row of «Σχετικές ιστορίες» is pointed at.
-export type PlegmaHighlight = { group: string | null, outlet?: string } | { from: number, to: number } | { story: number, picks: Set<number> }
+// `copy`: only the copies of the outlet (the ring Αντίγραφα of a theme).
+export type PlegmaHighlight = { group: string | null, outlet?: string, copy?: boolean } | { from: number, to: number } | { story: number, picks: Set<number> }
 export const matchesHighlight = (a: { group: string | null, outlet: string, time?: number }, h: PlegmaHighlight, k = -1) => ('picks' in h
   ? h.picks.has(k)
   : 'from' in h

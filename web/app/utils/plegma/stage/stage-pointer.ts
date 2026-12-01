@@ -8,6 +8,7 @@ import type { StageCore, StageDeps } from './stage-core'
 import type { StageArticles } from './stage-articles'
 import type { StageTheme } from './stage-theme'
 import type { StageLanes } from './stage-lanes'
+import type { LaneStory } from '../plegma-lanes'
 import type { StageHero } from './stage-hero'
 import type { TipAnchor } from '~/stores/tooltip'
 
@@ -114,7 +115,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
   const leave = () => {
     st.lantern.on = false
     dropLink()
-    if (st.hoverLane >= 0) { st.hoverLane = -1; document.documentElement.style.cursor = '' }
+    if (st.hoverLane >= 0) dropLane()
     if (!tipOn && !st.hover && st.hoverArticle < 0 && st.hoverNode < 0 && !st.hoverRing && st.hoverBand < 0) return
     st.hover = null
     st.hoverArticle = -1
@@ -147,6 +148,48 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       field: true,
       action: { label: t('story.article.open'), icon: 'eye', run: () => plegma.read(i) }
     }
+  }
+  // A lane of a theme pointed at (stage-lanes.ts): the story is lit there and in the rings (stores/plegma.ts hoverStory).
+  const dropLane = () => {
+    const s = lanes.laneStory(st.hoverLane)
+    st.hoverLane = -1
+    tipKey = ''
+    document.documentElement.style.cursor = ''
+    if (s && plegma.hoverStory === s.id) plegma.setHoverStory(null)
+  }
+  // An article on a lane: its title (data/story-titles, loaded for its story when it is first pointed at), outlet, group, time and how long after the story's first article it came,
+  // held beside its node.
+  const titles = new Map<number, string[] | null>()
+  let tipKey = ''
+  const laneArticle = (s: LaneStory, lane: number, j: number, e: PointerEvent) => {
+    const key = `${s.id}|${j}`
+    const tip = () => {
+      const o = plegma.themeLanes!.outlets[s.o[j]!]!
+      const title = titles.get(s.id)?.[j] || ''
+      return {
+        title: title || o.name,
+        rows: [
+          ...(title ? [{ label: o.name, value: '' }] : []),
+          { label: o.group ?? t('story.nogroup'), value: `${fmtDate(athensDate(s.t[j]!))}, ${athensClock(s.t[j]!)}`, color: `var(--cat-${s.slot[j]})` },
+          j === 0 ? { label: t('story.branches.first'), value: '' } : { label: t('story.branches.after'), value: lagText(s.t[j]! - s.t[0]!) }
+        ],
+        field: true
+      }
+    }
+    const at = () => {
+      const n = lanes.articlePoint(lane, j)
+      const box = canvas.value!.getBoundingClientRect()
+      return n ? { x: box.left + n.x, y: box.top + n.y, r: n.r + 3 } : undefined
+    }
+    if (tipKey === key && titles.get(s.id) !== null) return
+    tipKey = key
+    show(tip(), e, at())
+    if (titles.has(s.id)) return
+    titles.set(s.id, null)
+    storyTitles(s.id).then((list) => {
+      titles.set(s.id, list)
+      if (tipKey === key) show(tip(), e, at())
+    }).catch(() => titles.delete(s.id))
   }
   const onMove = (e: PointerEvent) => {
     if (!plegma.active || !st.world || e.pointerType === 'touch' || !pointerFine.value || phone.value) return
@@ -271,17 +314,19 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       return
     }
     dropLink()
-    // On a theme the pointer finds a lane: its title, its line or its count.
+    // On a theme the pointer finds an article on a lane, or a lane (its title, its line or its count); the rings follow the story pointed at.
     if (core.focusIssue() !== null) {
-      const i = lanes.laneAt(p.x, p.y)
-      const s = i >= 0 ? lanes.laneStory(i) : null
-      if (s) {
-        if (st.hoverLane !== i) { st.hoverLane = i; document.documentElement.style.cursor = 'pointer'; if (reduced.value) kick() }
+      const hit = lanes.laneAt(p.x, p.y)
+      const s = hit ? lanes.laneStory(hit.story) : null
+      if (hit && s) {
+        if (st.hoverLane !== hit.story) { st.hoverLane = hit.story; plegma.setHoverStory(s.id); if (reduced.value) kick() }
+        document.documentElement.style.cursor = 'pointer'
         st.hover = null
-        show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
+        if (hit.article >= 0) laneArticle(s, hit.story, hit.article, e)
+        else { tipKey = ''; show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e) }
         return
       }
-      if (st.hoverLane >= 0) { st.hoverLane = -1; document.documentElement.style.cursor = ''; hide(); if (reduced.value) kick() }
+      if (st.hoverLane >= 0) { dropLane(); hide(); if (reduced.value) kick() }
     }
     // On the web of a group the pointer finds an outlet.
     if (webFocus()) {

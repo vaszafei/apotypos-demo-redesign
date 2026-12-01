@@ -43,7 +43,7 @@ const hero = createStageHero(st, { reduced, tooltip, fogged, kick: () => kick() 
 const draw = createStageDraw(st, { ...deps, canvas, canvasFocus }, core, articles, theme, hero, lanes).draw
 const pointer = createStagePointer(st, { ...deps, pointerFine, phone, canvas, tooltip, t, kick: () => kick() }, core, articles, theme, hero, lanes)
 const { leave } = pointer
-const zoom = createStageZoom(st, { ...deps, pointerFine, canvas, kick: () => kick() }, core, articles)
+const zoom = createStageZoom(st, { ...deps, pointerFine, canvas, kick: () => kick() }, core, articles, lanes)
 
 const stories = useFixtureLazy<PlegmaStoriesFile>('stories', { required: ['dates', 'issues', 'stories'] })
 const home = useFixtureLazy<PlegmaHomeFile>('home', { required: ['issues', 'issueDaily'] })
@@ -125,9 +125,12 @@ const frame = (now: number) => {
   }
   walkAt = now
   const zooming = articles.stepWebZoom(now) && zoomMoving(st.zoom)
-  if (!zooming) articles.publishWindow()
+  // Each zoom says what is in view on its own page: a story's web, or a theme's lanes.
+  if (!zooming && plegma.focus?.kind !== 'theme') articles.publishWindow()
+  const lanesZooming = lanes.stepLanesZoom(now)
+  if (!lanesZooming) lanes.publishLanesWindow()
   draw(now)
-  if (!reduced.value || st.flight || st.walk || zooming) raf = requestAnimationFrame(frame)
+  if (!reduced.value || st.flight || st.walk || zooming || lanesZooming) raf = requestAnimationFrame(frame)
 }
 function kick () { if (!raf && running()) raf = requestAnimationFrame(frame) }
 const halt = () => { if (raf) cancelAnimationFrame(raf); raf = 0 }

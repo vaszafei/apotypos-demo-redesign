@@ -3,7 +3,7 @@ import { computed, ref, shallowRef } from 'vue'
 import type { PlegmaRegion } from '../utils/plegma/plegma-camera.ts'
 import type { PlegmaArticle, PlegmaHighlight } from '../utils/plegma/plegma-articles.ts'
 import type { PlegmaThemeStory } from '../utils/plegma/plegma-theme.ts'
-import type { LaneStory } from '../utils/plegma/plegma-lanes.ts'
+import type { ThemeLaneData } from '../utils/plegma/plegma-lanes.ts'
 import { plegmaFocusOf, samePlegmaFocus } from '../utils/plegma/plegma-route.ts'
 import type { PlegmaFocus } from '../utils/plegma/plegma-route.ts'
 
@@ -64,7 +64,7 @@ export const usePlegmaStore = defineStore('plegma', () => {
   // The outlets of the focused group (GroupDetail.vue), the nodes of its web (utils/plegma/plegma-theme.ts); null until the view has them.
   const themeStories = ref<PlegmaThemeStory[] | null>(null)
   // All the stories of the focused theme with the times of their articles, for its lanes (utils/plegma/plegma-lanes.ts); null until the theme view has them.
-  const themeLanes = shallowRef<LaneStory[] | null>(null)
+  const themeLanes = shallowRef<ThemeLaneData | null>(null)
   // The arcs of the ring of a group's web, with their articles; null until the view has them.
   const themeGroups = ref<{ name: string, slot: number, n: number }[] | null>(null)
   // The dot picked on the web of a day (Home, Ιστορίες) that dives into a page: the page (`s<story>` or `t<theme>`), the dot's place on the stage (px), its radius and fill (null: a ring of gray).
@@ -130,7 +130,7 @@ export const usePlegmaStore = defineStore('plegma', () => {
   const setThemeGroups = (value: { name: string, slot: number, n: number }[] | null) => { themeGroups.value = value }
   const setOutletSlot = (value: number) => { outletSlot.value = value }
   const setThemeStories = (value: PlegmaThemeStory[] | null) => { themeStories.value = value }
-  const setThemeLanes = (value: LaneStory[] | null) => { themeLanes.value = value }
+  const setThemeLanes = (value: ThemeLaneData | null) => { themeLanes.value = value }
   const setHomeDay = (value: number | null) => { homeDay.value = value }
   const pickHome = (id: number | null) => { homePick.value = id }
   const setHomeDim = (value: boolean) => { homeDim.value = value }

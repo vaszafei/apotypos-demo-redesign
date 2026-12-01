@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { PLEGMA_THEME_STORIES } from '~/utils/plegma/plegma-theme'
+import type { ThemeLaneData } from '~/utils/plegma/plegma-lanes'
 import PlegmaThemeViews from './PlegmaThemeViews.vue'
 
 // The theme view: the theme on the Plegma (its stories as lanes over its days, in the free cell) with, beside the map, the rings of its outlets, groups and copies (as on the story page) and
@@ -17,25 +18,31 @@ useHead({ title: () => (named.value ? `${named.value} · ${t('site.name')}` : un
 
 // The largest stories of the theme, for the card under the rings.
 const listed = computed(() => (model.value ? model.value.mine.slice(0, PLEGMA_THEME_STORIES) : []))
-// All the stories of the theme, for its rings.
+// All the stories of the theme.
 const themeIds = computed(() => (model.value ? model.value.mine.map(s => s.id) : []))
 const listedRows = computed(() => listed.value.map(s => ({ id: s.id, name: storyName(s), value: fmtInt(s.articles) })))
-// For the map: every story of the theme with the time and the group of each of its articles (data/story-times), for its lanes (utils/plegma/plegma-lanes.ts).
-const { rows: timeRows } = useThemeTimes(themeIds)
-const lanes = computed(() => {
+// For the map and the rings: every story of the theme with the time, the outlet, the group and whether it is a copy of each of its articles (data/story-times, data/story-copies),
+// for its lanes (utils/plegma/plegma-lanes.ts).
+const { rows: timeRows, copies: copyRows } = useThemeTimes(themeIds)
+const lanes = computed<ThemeLaneData | null>(() => {
   const m = model.value
   const rows = timeRows.value
   if (!m || !rows.size) return null
-  const slotOf = (o: number) => { const group = m.dd.outlets[o]?.group; return slotOfColor((group && colorOfGroup.value.get(group)) || NO_GROUP) }
-  return m.mine.flatMap((s) => {
+  const slots = m.dd.outlets.map(o => slotOfColor((o.group && colorOfGroup.value.get(o.group)) || NO_GROUP))
+  const stories = m.mine.flatMap((s) => {
     const row = rows.get(s.id)
     if (!row) return []
     const k = (row.length - 1) / 2
     const t = new Float64Array(k)
+    const o = new Uint16Array(k)
     const slot = new Uint8Array(k)
-    for (let i = 0; i < k; i++) { t[i] = row[0]! + row[2 + i * 2]!; slot[i] = slotOf(row[1 + i * 2]!) }
-    return [{ id: s.id, name: storyName(s), n: s.articles, t, slot }]
+    const copy = new Uint8Array(k)
+    for (let i = 0; i < k; i++) { t[i] = row[0]! + row[2 + i * 2]!; o[i] = row[1 + i * 2]!; slot[i] = slots[o[i]!] ?? 0 }
+    const flat = copyRows.value.get(s.id) ?? []
+    for (let i = 0; i + 1 < flat.length; i += 2) if (flat[i]! < k) copy[flat[i]!] = 1
+    return [{ id: s.id, name: storyName(s), n: s.articles, t, o, slot, copy }]
   })
+  return { stories, outlets: m.dd.outlets.map(o => ({ name: o.name, group: o.group ?? null })) }
 })
 watch(lanes, list => plegma.setThemeLanes(list), { immediate: true })
 onBeforeUnmount(() => { plegma.setHoverStory(null); plegma.setThemeLanes(null) })
@@ -72,7 +79,7 @@ usePlegmaRegion(orbit, map, { fill: () => true })
     <div class="orbit-col orbit-right">
       <div class="orbit-subs">
         <div class="orbit-sub">
-          <PlegmaThemeViews :ids="themeIds" :rows="model.dd.stories" :outlets="model.dd.outlets" :color-of-group="colorOfGroup" />
+          <PlegmaThemeViews :lanes="lanes" :color-of-group="colorOfGroup" />
           <PlegmaCard :at="0" :order="1" class="card-stories">
             <DashCard :title="t('topic2.stories.title')" :info="t('topic2.stories.info')">
               <StoryRows v-if="listed.length" :rows="listedRows" @hover="plegma.setHoverStory($event)" />
