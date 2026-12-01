@@ -98,6 +98,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // The names on the lanes as last placed, and for what view.
   const names = { key: '', list: [] as BranchName[] }
   let litMix = 0
+  // The place of each story of the theme in the list, by its id.
+  const byId = { list: null as LaneStory[] | null, map: new Map<number, number>() }
   let since = 0
   // The zoom of the time, its own (a story's web has st.zoom); it starts over for each theme.
   const zs: WebZoom = createWebZoom(LANE_LEVELS)
@@ -318,6 +320,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     litMix += ((now >= 0 ? 1 : 0) - litMix) * Math.min(1, dt * 10)
     const mix = reduced.value ? (now >= 0 ? 1 : 0) : litMix
     const back = 1 - 0.65 * mix
+    // The stories related to it (their places in the list) stay lit with it; `starts` gets the first article of each lane drawn, for the links between them.
+    if (byId.list !== list) Object.assign(byId, { list, map: new Map(list.map((x, i) => [x.id, i])) })
+    const near = new Set(mix > 0.01 && lit >= 0 ? (list[lit]?.related ?? []).map(id => byId.map.get(id) ?? -1).filter(i => i >= 0) : [])
+    const starts = new Map<number, { x: number, y: number }>()
     // The part of a ring pointed at: its articles stay, the others fade.
     const h = st.hlLast && !('from' in st.hlLast) && !('picks' in st.hlLast) ? st.hlLast : null
     const hl = h ? st.hlMix : 0
@@ -469,7 +475,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       const reach = sx + (ex - sx) * span
       let hits = 0
       if (h) for (let j = 0; j < s.t.length; j++) if (match(s, j)) hits++
-      const strong = (on ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1)
+      const strong = (on || near.has(lane.story) ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1)
       const fade = Math.min(1, span * 3)
       const xs = Float32Array.from(s.t, m => X(m))
       const ys = Float32Array.from(offs[li]!, o => ly + o)
@@ -481,11 +487,13 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       // A lane that starts before the view comes in from its left edge, so it reaches the title held there.
       const pts: number[] = []
       let before = -1
+      // The line goes on to the first article past the right of the view too, so it runs out of the view rather than stopping at the last article in it.
       for (let j = 0; j < s.t.length; j++) {
         if (xs[j]! > reach + 0.5) break
         if (xs[j]! < B.X0 - 60) { before = j; continue }
         if (before >= 0 && !pts.length) pts.push(xs[before]!, ly + B.wave[li]![before]! * room * WAVE_SHARE)
-        if (xs[j]! <= B.X1 + 60) pts.push(xs[j]!, ly + B.wave[li]![j]! * room * WAVE_SHARE)
+        pts.push(xs[j]!, ly + B.wave[li]![j]! * room * WAVE_SHARE)
+        if (xs[j]! > B.X1 + 60) break
       }
       if (sx < B.X0 && pts.length === 2) pts.unshift(Math.max(sx, B.X0 - 60), ly)
       if (pts.length >= 4) {
@@ -566,7 +574,26 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         g.fillStyle = st.mute
         g.fillText(fmtInt(s.n), ex + 8 + r0, ly)
       }
+      starts.set(lane.story, { x: Math.max(sx, B.X0), y: ly })
     })
+    // The stories related to the one pointed at (data/story-related): a dashed bow from its first article to theirs, as the links of a story.
+    const from = near.size ? starts.get(lit) : undefined
+    if (from) {
+      g.setLineDash([3, 4])
+      g.lineWidth = 1.2
+      g.strokeStyle = st.ink
+      g.globalAlpha = 0.55 * mix * leave
+      for (const i of near) {
+        const to = starts.get(i)
+        if (!to) continue
+        const bow = 40 + Math.abs(to.y - from.y) * 0.25
+        g.beginPath()
+        g.moveTo(from.x, from.y)
+        g.bezierCurveTo(from.x + bow, from.y, to.x + bow, to.y, to.x, to.y)
+        g.stroke()
+      }
+      g.setLineDash([])
+    }
     // The names: the titles hold their places (they are not drawn again), then the first articles and the first of each outlet, then every other article in view.
     if (named > 0) {
       const key = `${zs.z.toFixed(2)}|${zs.cam.x.toFixed(0)}|${pan.y.toFixed(0)}|${laneH.toFixed(0)}|${allNamed > 0}|${firsts.length}|${rest.length}`

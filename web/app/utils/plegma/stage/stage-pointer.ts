@@ -329,7 +329,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
           const span = plegma.viewSpan
           let seen = 0
           if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen++
-          show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, ...(span ? [{ label: t('topic.lanes.inView'), value: fmtInt(seen) }] : []), { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
+          show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, ...(span ? [{ label: t('topic.lanes.inView'), value: fmtInt(seen) }] : []), ...(s.related.length ? [{ label: t('story.related.title'), value: fmtInt(s.related.length) }] : []), { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
         }
         return
       }

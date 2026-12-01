@@ -23,7 +23,7 @@ const themeIds = computed(() => (model.value ? model.value.mine.map(s => s.id) :
 const listedRows = computed(() => listed.value.map(s => ({ id: s.id, name: storyName(s), value: fmtInt(s.articles) })))
 // For the map and the rings: every story of the theme with the time, the outlet, the group and whether it is a copy of each of its articles (data/story-times, data/story-copies),
 // for its lanes (utils/plegma/plegma-lanes.ts).
-const { rows: timeRows, copies: copyRows } = useThemeTimes(themeIds)
+const { rows: timeRows, copies: copyRows, related: relatedRows } = useThemeTimes(themeIds)
 const lanes = computed<ThemeLaneData | null>(() => {
   const m = model.value
   const rows = timeRows.value
@@ -40,7 +40,7 @@ const lanes = computed<ThemeLaneData | null>(() => {
     for (let i = 0; i < k; i++) { t[i] = row[0]! + row[2 + i * 2]!; o[i] = row[1 + i * 2]!; slot[i] = slots[o[i]!] ?? 0 }
     const flat = copyRows.value.get(s.id) ?? []
     for (let i = 0; i + 1 < flat.length; i += 2) if (flat[i]! < k) copy[flat[i]!] = 1
-    return [{ id: s.id, name: storyName(s), n: s.articles, t, o, slot, copy }]
+    return [{ id: s.id, name: storyName(s), n: s.articles, t, o, slot, copy, related: relatedRows.value.get(s.id) ?? [] }]
   })
   return { stories, outlets: m.dd.outlets.map(o => ({ name: o.name, group: o.group ?? null })) }
 })

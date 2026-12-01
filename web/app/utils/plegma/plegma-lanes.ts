@@ -2,8 +2,8 @@
 // A lane takes the first row that is free from its title to its count, so rows are shared by stories that do not overlap in time; every story of the theme has its lane.
 
 // A story with, for each of its articles in time order: the time (minutes since 1970, UTC), the outlet (its place in `outlets`), the color slot of its group, and 1 for a copy of an
-// earlier article of another outlet (data/story-copies).
-export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array }
+// earlier article of another outlet (data/story-copies); and the ids of the stories of the theme related to it (data/story-related).
+export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array, related: number[] }
 export interface LaneOutlet { name: string, group: string | null }
 // The stories of a theme and the outlets their articles name.
 export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[] }
