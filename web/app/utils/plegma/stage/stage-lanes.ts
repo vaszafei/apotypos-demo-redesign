@@ -57,6 +57,8 @@ const noise = (n: number) => { const v = Math.sin(n * 12.9898) * 43758.5453; ret
 // leaving, they draw back.
 const LANE_LAG = 0.045
 const LANE_LAST = 1
+// How long (ms) after a turn of the wheel the row under the pointer is held there, while the rows move.
+const HOLD_MS = 1200
 const LANE_GROW = 0.7
 // A day as wide as this (px) has its own label; wider than HOURS_AT, the hours 06, 12 and 18 have a tick and a label.
 const DAY_LABEL_AT = 64
@@ -103,6 +105,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   let zoomAt = 0
   // The scroll of the rows (px), the most it can be, and its speed after a drag (px per ms), as the zoom keeps the speed of a pan.
   const pan = { y: 0, max: 0, vel: 0, from: Number.NaN, at: 0 }
+  // The row under the pointer when the wheel turned, and the y it was at: while the rows close up or open with the zoom it stays there (until `until`).
+  const hold = { row: -1, y: 0, until: 0 }
   // What the last frame drew, for the pointer: each lane's row, the reach of its title and line, and the x and y of its nodes.
   let drawn: { story: number, y: number, half: number, x0: number, x1: number, xs: Float32Array, ys: Float32Array, r: number }[] = []
   const measure = (g: CanvasRenderingContext2D, text: string) => g.measureText(text).width
@@ -228,7 +232,14 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const zoomTarget = () => {
     const B = base
     if (!B || !plegma.themeLanes || plegma.focus?.kind !== 'theme') return null
-    return { zs, frame: { cx: B.mid, cy: 0, k: 1 }, pans: pan.max > 0, inside: (x: number, y: number) => x >= B.left && x <= B.right && y <= B.axisY + 8 && y >= B.top }
+    // `aim`: the zoom turns at a point of the canvas, so the row there stays under it.
+    const aim = (y: number) => {
+      let near: (typeof drawn)[number] | null = null
+      for (const d of drawn) if (!near || Math.abs(d.y - y) < Math.abs(near.y - y)) near = d
+      const lane = near && B.lanes.find(l => l.story === near!.story)
+      if (lane) Object.assign(hold, { row: lane.row, y: near!.y, until: performance.now() + HOLD_MS })
+    }
+    return { zs, frame: { cx: B.mid, cy: 0, k: 1 }, pans: pan.max > 0, aim, inside: (x: number, y: number) => x >= B.left && x <= B.right && y <= B.axisY + 8 && y >= B.top }
   }
   // One step of the zoom for a frame (PlegmaStage.vue); whether it still moves.
   const stepLanesZoom = (now: number) => {
@@ -431,12 +442,21 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     g.beginPath()
     g.rect(B.left - 4, B.top - 2, B.right - B.left + 8, height + 4)
     g.clip()
-    B.lanes.forEach((lane, li) => {
+    const y0s = B.lanes.map((lane, li) => {
       const want = B.top + (at.get(lane.row) ?? lane.row) * laneH + laneH / 2
       const was = laneY.get(li) ?? want
       const y0 = reduced.value ? want : was + (want - was) * Math.min(1, dt * 7)
       laneY.set(li, y0)
-      const ly = y0 - pan.y
+      return y0
+    })
+    // The row the zoom turned at stays under the pointer (or the nearest row still shown, when it has no article in view).
+    if (hold.row >= 0 && performance.now() < hold.until && !zs.drag && shown.length) {
+      const row = at.has(hold.row) ? hold.row : shown.reduce((a, r) => (Math.abs(r - hold.row) < Math.abs(a - hold.row) ? r : a), shown[0]!)
+      const li = B.lanes.findIndex(l => l.row === row)
+      if (li >= 0) pan.y = clamp(y0s[li]! - hold.y, 0, pan.max)
+    }
+    B.lanes.forEach((lane, li) => {
+      const ly = y0s[li]! - pan.y
       const s = list[lane.story]!
       const on = mix > 0.01 && lit === lane.story
       const sx = X(s.t[0]!)

@@ -20,7 +20,7 @@ export interface ZoomDeps extends StageDeps {
 export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore, articles: StageArticles, lanes: StageLanes) => {
   const { plegma, pointerFine, canvas, kick } = deps
   // The zoom in view: the story's web, or the lanes of a theme when the point is over them.
-  const target = (x: number, y: number): { zs: WebZoom, frame: { cx: number, cy: number, k: number }, pans?: boolean } | null => {
+  const target = (x: number, y: number): { zs: WebZoom, frame: { cx: number, cy: number, k: number }, pans?: boolean, aim?: (y: number) => void } | null => {
     const story = core.focusStory()
     if (story) {
       if (!articles.isBranch(story)) return null
@@ -46,6 +46,7 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     if (!v) return
     e.preventDefault()
     zoomWheel(v.zs, { dy: e.deltaY * (e.deltaMode === 1 ? 32 : 1), ctrl: e.ctrlKey, at: v.at }, performance.now())
+    v.tg.aim?.(v.at.y * v.tg.frame.k + v.tg.frame.cy)
     kick()
   }
   // A drag that moved is not a click: the click that ends it opens nothing (stage-pointer.ts reads defaultPrevented).
@@ -87,6 +88,7 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     const v = viewAt(e)
     if (!v || !isZoomed(v.zs)) return
     zoomHome(v.zs, v.at, performance.now())
+    v.tg.aim?.(v.at.y * v.tg.frame.k + v.tg.frame.cy)
     kick()
   }
   return { onWheel, onDown, onMove, onUp, onClickCapture, onDouble }
