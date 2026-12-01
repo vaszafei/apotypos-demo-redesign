@@ -253,7 +253,8 @@ export const buildBranchWeb = (input: BranchInput): PlegmaBranchWeb => {
 // whether it is muted, and how much it shows (the names of the deeper zoom come in over a band of zoom).
 // `tag`: what the name belongs to, for the one who asked (placing keeps it as it is).
 export interface BranchName { x: number, y: number, text: string, size: number, weight: number, anchor: 'start' | 'end' | 'middle', dot: number, mute: boolean, alpha: number, tag?: number }
-export interface BranchNameAsk { x: number, y: number, text: string, size?: number, weight?: number, anchor?: 'start' | 'end' | 'middle', dot?: number, mute?: boolean, fixed?: boolean, alpha?: number, tag?: number }
+// `reach`: how far (px) a name may move up or down from where it was asked (any of the steps when not given).
+export interface BranchNameAsk { x: number, y: number, text: string, size?: number, weight?: number, anchor?: 'start' | 'end' | 'middle', dot?: number, mute?: boolean, fixed?: boolean, alpha?: number, tag?: number, reach?: number }
 
 // The names are placed in order: each takes the first place, from where it was asked and then a line up or down, that meets no node, no name before it and
 // does not leave the region; a fixed name takes its place as it is. `width` measures a text at a size and weight. A node outside the region meets no name (the names keep inside it).
@@ -271,6 +272,7 @@ export const placeBranchNames = (web: Pick<PlegmaBranchWeb, 'n' | 'x' | 'y' | 'r
     const dot = ask.dot ?? -1
     const tw = width(ask.text, size, weight) + (dot >= 0 ? 10 : 0)
     for (const d of ask.fixed ? [0] : [0, 14, -14, 28, -28, 42, -42]) {
+      if (ask.reach !== undefined && Math.abs(d) > ask.reach) continue
       const left = anchor === 'end' ? ask.x - tw : anchor === 'middle' ? ask.x - tw / 2 : ask.x
       const b = { x0: left - 2, x1: left + tw + 2, y0: ask.y + d - size * 0.8, y1: ask.y + d + size * 0.45 }
       if (!ask.fixed && (b.x1 > box.w / 2 || b.x0 < -box.w / 2 || b.y0 < -box.h / 2 || b.y1 > box.h / 2 || taken.some(q => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0))) continue

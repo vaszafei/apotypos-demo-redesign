@@ -12,7 +12,7 @@ export interface ThemeLanes { lanes: ThemeLane[], rows: number }
 
 // The gap between a title and its lane, and between the count at the end of a lane and the next title on its row.
 export const LANE_TITLE_GAP = 8
-const LANE_ROW_GAP = 10
+const LANE_ROW_GAP = 36
 
 // Every story with articles is a lane, in order of its first article, on the first row that is free from its title to its count (a new row when none is).
 // `x`: the place of a minute; `titleW`: the width of the title of a story; `countW`: the width of the count after its lane (with its gap).

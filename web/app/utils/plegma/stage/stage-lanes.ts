@@ -16,8 +16,8 @@ import type { StageDeps } from './stage-core'
 // view leave and the others close up. The rows that do not fit scroll with a drag up and down (a bar at the right says where). A lane that starts before the view has its title held
 // at the left of the view. A part of a ring pointed at (stores/plegma.ts highlight) lights its articles.
 // The height of a row: the rows share the height of the region, never less than ROW_MIN (then they scroll) nor more than ROW_SPREAD.
-const ROW_MIN = 26
-const ROW_SPREAD = 38
+const ROW_MIN = 44
+const ROW_SPREAD = 52
 // Zoomed, the lanes left in view close up to rows this far apart at most, each as tall as its row; deeper, a row grows toward ROW_DEEP so its nodes and names have room (the rows
 // that do not fit scroll).
 const ROW_CLOSE = 72
@@ -29,9 +29,11 @@ const LANE_LEVELS = [1, 2.5, 6, 14]
 const NAMES_AT = [1.8, 2.5]
 const EVERY_AT = [4.5, 6]
 // The room for the titles of the stories that start on the first day, and for the count after a lane.
-const LEAD = 200
+const LEAD = 236
 const TAIL = 36
-const TITLE_MAX = 34
+// A title takes up to two lines this wide (px), the second cut with … when the title is longer; LINE apart.
+const TITLE_W = 220
+const LINE = 13
 const BAND = 40
 const AXIS = 16
 // The room between the last row and the days band.
@@ -76,7 +78,7 @@ type Base = {
   rows: number
   top: number
   bottom: number
-  lanes: { story: number, row: number, title: string, titleW: number, rank: number }[]
+  lanes: { story: number, row: number, title: string[], titleW: number, rank: number }[]
   // The offset of each article of a lane from its row, from -1 to 1 of the room (the first on the row).
   wave: Float32Array[]
   days: number[]
@@ -104,7 +106,25 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // What the last frame drew, for the pointer: each lane's row, the reach of its title and line, and the x and y of its nodes.
   let drawn: { story: number, y: number, half: number, x0: number, x1: number, xs: Float32Array, ys: Float32Array, r: number }[] = []
   const measure = (g: CanvasRenderingContext2D, text: string) => g.measureText(text).width
-  const titleOf = (s: LaneStory) => (s.name.length > TITLE_MAX ? `${s.name.slice(0, TITLE_MAX - 1).trim()}…` : s.name)
+  // A title in lines of up to TITLE_W, word by word; what does not fit in two ends the second with ….
+  const titleOf = (g: CanvasRenderingContext2D, name: string) => {
+    const lines: string[] = []
+    let line = ''
+    const words = name.split(/\s+/)
+    for (let k = 0; k < words.length; k++) {
+      const next = line ? `${line} ${words[k]}` : words[k]!
+      if (!line || measure(g, next) <= TITLE_W) { line = next; continue }
+      lines.push(line)
+      line = words[k]!
+    }
+    lines.push(line)
+    if (lines.length <= 2 && lines.every(l => measure(g, l) <= TITLE_W)) return lines
+    const keep = lines.slice(0, 2)
+    let last = lines.length > 2 ? `${keep[1]} ${lines.slice(2).join(' ')}` : keep[1] ?? keep[0]!
+    while (last.length > 1 && measure(g, `${last}…`) > TITLE_W) last = last.slice(0, -1)
+    keep[keep.length > 1 ? 1 : 0] = `${last.trim()}…`
+    return keep
+  }
 
   const layout = (g: CanvasRenderingContext2D, list: LaneStory[]): Base | null => {
     if (!plegma.region) return null
@@ -127,8 +147,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const X1 = right - TAIL
     const x = (m: number) => X0 + ((m - t0) / (t1 - t0)) * (X1 - X0)
     g.font = `11px ${st.fontText}`
-    const titles = list.map(titleOf)
-    const widths = titles.map(title => measure(g, title))
+    const titles = list.map(s => titleOf(g, s.name))
+    const widths = titles.map(lines => Math.max(...lines.map(l => measure(g, l))))
     const counts = list.map(s => measure(g, fmtInt(s.n)) + 8 + 18)
     const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!)
     const ranks = [...res.lanes].sort((a, b) => list[b.story]!.n - list[a.story]!.n)
@@ -260,7 +280,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       let bestD = lane.r + 3
       for (let j = 0; j < lane.xs.length; j++) { const d = Math.hypot(lane.xs[j]! - x, lane.ys[j]! - y); if (d < bestD) { bestD = d; best = j } }
       if (best >= 0) return { story: lane.story, article: best }
-      if (Math.abs(y - lane.y) < 9 && x >= lane.x0 - 4 && x <= lane.x1 + 30) return { story: lane.story, article: -1 }
+      if (Math.abs(y - lane.y) < LINE + 2 && x >= lane.x0 - 4 && x <= lane.x1 + 30) return { story: lane.story, article: -1 }
     }
     return null
   }
@@ -496,14 +516,15 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
           if (!first && allNamed <= 0) continue
           const name = data!.outlets[o]!.name
           const r = j === 0 ? rFirst : r0
-          const ask = { x: xs[j]! + r + 4 - mx, y: ys[j]! + 4 - my, tag: li }
+          // A name stays on its lane: it moves up or down only inside the lane's height.
+          const ask = { x: xs[j]! + r + 4 - mx, y: ys[j]! + 4 - my, tag: li, reach: Math.max(0, Math.min(ly + laneH / 2 - 2 - (ys[j]! + 4), ys[j]! + 4 - 11 - (ly - laneH / 2 + 2))) }
           if (j === 0) firsts.unshift({ ...ask, text: `${name} · ${athensClock(s.t[j]!)}`, size: 11.5, weight: 600, alpha: named })
           else if (first) firsts.push({ ...ask, text: allNamed > 0 ? `${name} · ${athensClock(s.t[j]!)}` : name, size: 11, alpha: named })
           else rest.push({ ...ask, text: `${name} · ${athensClock(s.t[j]!)}`, size: 10.5, mute: true, alpha: allNamed })
         }
         const tw = lane.titleW
         const txx = Math.max(sx, B.X0) - LANE_TITLE_GAP - (sx >= B.X0 ? rFirst : 0)
-        titles.push({ x: txx - tw / 2 - mx, y: ly + 4 - my, text: lane.title, size: 11, anchor: 'middle', fixed: true, tag: -1 })
+        lane.title.forEach((l, k) => titles.push({ x: txx - tw / 2 - mx, y: ly - ((lane.title.length - 1) * LINE) / 2 + k * LINE + 4 - my, text: l, size: 11, anchor: 'middle', fixed: true, tag: -1 }))
       }
       drawn.push({ story: lane.story, y: ly, half: laneH / 2, x0: Math.max(sx, B.X0) - LANE_TITLE_GAP - lane.titleW, x1: Math.min(ex, B.X1), xs, ys, r: r0 })
       const tx = Math.max(sx, B.X0) - LANE_TITLE_GAP - (sx >= B.X0 ? rFirst : 0)
@@ -513,10 +534,11 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       g.globalAlpha = 0.9 * fade * strong
       g.strokeStyle = st.paper
       g.lineWidth = 3
-      g.strokeText(lane.title, tx, ly)
+      const top = ly - ((lane.title.length - 1) * LINE) / 2
+      lane.title.forEach((l, k) => g.strokeText(l, tx, top + k * LINE))
       g.globalAlpha = fade * strong
       g.fillStyle = on || s.n >= TITLE_QUIET ? st.ink : st.mute
-      g.fillText(lane.title, tx, ly)
+      lane.title.forEach((l, k) => g.fillText(l, tx, top + k * LINE))
       // The count of the story, while it is pointed at.
       if (on && span >= 1 && ex <= B.X1 + 6) {
         g.font = `10.5px ${st.fontText}`
