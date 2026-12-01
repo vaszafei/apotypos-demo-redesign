@@ -26,7 +26,7 @@ export const CAPTURES = 'a, button, input, select, textarea, [role="dialog"], .d
 
 export const createStagePointer = (st: StageState, deps: PointerDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero, lanes: StageLanes) => {
   const { plegma, reduced, locale, pointerFine, phone, canvas, tooltip, t, kick } = deps
-  const { visible, placed, drift, focusStory, focusOutlet, webFocus, behind, name, coreOf, spokeSet, BACK_Z, backFrame, backPoint } = core
+  const { visible, placed, drift, focusStory, webFocus, behind, name, coreOf, spokeSet, BACK_Z, backFrame, backPoint } = core
   const { articleAt, ringAt, sectorOf, byOutlet, nodeArticle, isBranch, lagText, bandAt, nodePoint } = articles
   const { themeNodeAt, themeWebOf, themeRingAt } = theme
   const { explore } = hero
@@ -283,7 +283,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       }
       if (st.hoverLane >= 0) { st.hoverLane = -1; document.documentElement.style.cursor = ''; hide(); if (reduced.value) kick() }
     }
-    // On the web of a theme the pointer finds a story or an outlet of a story; on the web of an outlet, a story or a day of it.
+    // On the web of a group the pointer finds an outlet.
     if (webFocus()) {
       const i = themeNodeAt(p.x, p.y)
       const web = themeWebOf()
@@ -292,17 +292,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
         st.hover = null
         st.hoverNode = i
         const s = web.stories[web.story[i]!]!
-        const o = web.outlet[i]! >= 0 ? s.outlets[web.outlet[i]!]! : null
-        const mineOutlet = focusOutlet() !== null
-        show(s.href
-          ? { title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }], field: true }
-          : mineOutlet
-          ? o
-            ? { title: s.name, rows: [{ label: o.name, value: fmtInt(o.n), color: `var(--cat-${s.slot ?? 0})` }], field: true }
-            : { title: s.name, rows: [{ label: t('home.field.topic'), value: s.theme ?? '', color: `var(--cat-${s.slot ?? 0})` }, { label: t('home.field.articles'), value: fmtInt(s.n) }], field: true }
-          : o
-            ? { title: o.name, rows: [{ label: o.group ?? t('story.nogroup'), value: '', color: `var(--cat-${o.slot})` }, { label: s.name, value: fmtInt(o.n) }], field: true }
-            : { title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, { label: t('entity.fact.outlets'), value: fmtInt(s.media) }], field: true }, e)
+        show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }], field: true }, e)
         return
       }
       if (st.hoverNode >= 0) { st.hoverNode = -1; if (reduced.value) kick() }
@@ -378,7 +368,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       navigateTo(storyHref(lane.id))
       return
     }
-    // A story of the web of a theme opens that story; an outlet of the web of a group opens that outlet.
+    // An outlet of the web of a group opens that outlet.
     const web = webFocus() ? themeWebOf() : null
     if (web && st.hoverNode > 0 && st.hoverNode < web.n) {
       const picked = web.stories[web.story[st.hoverNode]!]!

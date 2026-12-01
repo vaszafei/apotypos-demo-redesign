@@ -61,16 +61,16 @@ export const usePlegmaStore = defineStore('plegma', () => {
   // The stance is a count for the whole story, not for each article, so it is a ring and the nodes keep their sectors. `stance` holds [critical, neutral, supportive].
   const ring = ref<'outlets' | 'groups' | 'stance'>('outlets')
   const stance = ref<number[] | null>(null)
-  // The largest stories of the focused theme with the outlets that wrote each, which the theme view reads from the fixtures; null until it has them. The stage draws its web from them.
+  // The outlets of the focused group (GroupDetail.vue), the nodes of its web (utils/plegma/plegma-theme.ts); null until the view has them.
   const themeStories = ref<PlegmaThemeStory[] | null>(null)
   // All the stories of the focused theme with the times of their articles, for its lanes (utils/plegma/plegma-lanes.ts); null until the theme view has them.
   const themeLanes = shallowRef<LaneStory[] | null>(null)
-  // The groups that wrote the theme, with their articles, for the arcs of the ring of its web; null until the theme view has them.
+  // The arcs of the ring of a group's web, with their articles; null until the view has them.
   const themeGroups = ref<{ name: string, slot: number, n: number }[] | null>(null)
   // The dot picked on the web of a day (Home, Ιστορίες) that dives into a page: the page (`s<story>` or `t<theme>`), the dot's place on the stage (px), its radius and fill (null: a ring of gray).
   // The stage takes it (and sets null) once that page is in view and has its free area (utils/plegma/plegma-dive.ts).
   const diveFrom = ref<{ key: string, x: number, y: number, r: number, fill: string | null } | null>(null)
-  // The color slot of the focused outlet's group, for the center of its web (themeStories then holds the stories of the outlet); 0 for an outlet with no group.
+  // The color slot of the focused group, for the center of its web; 0 for none.
   const outletSlot = ref(0)
   // Home under the hero («Η επικαιρότητα»): the day (an index of the dates) whose best stories are the webs, and the story picked among them. null while the hero is in view:
   // the webs are then the best of the latest week. The section sets and clears them, so no route change has to.
