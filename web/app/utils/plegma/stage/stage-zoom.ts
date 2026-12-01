@@ -20,7 +20,7 @@ export interface ZoomDeps extends StageDeps {
 export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore, articles: StageArticles, lanes: StageLanes) => {
   const { plegma, pointerFine, canvas, kick } = deps
   // The zoom in view: the story's web, or the lanes of a theme when the point is over them.
-  const target = (x: number, y: number): { zs: WebZoom, frame: { cx: number, cy: number, k: number } } | null => {
+  const target = (x: number, y: number): { zs: WebZoom, frame: { cx: number, cy: number, k: number }, pans?: boolean } | null => {
     const story = core.focusStory()
     if (story) {
       if (!articles.isBranch(story)) return null
@@ -53,7 +53,8 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
   const onDown = (e: PointerEvent) => {
     if (e.button !== 0) return
     const v = viewAt(e)
-    if (!v || !isZoomed(v.zs)) return
+    // The lanes of a theme that do not fit scroll with a drag even before a zoom.
+    if (!v || (!isZoomed(v.zs) && !v.tg.pans)) return
     // The page under the map does not select its text while the web is dragged or double-clicked.
     e.preventDefault()
     dragged = false
