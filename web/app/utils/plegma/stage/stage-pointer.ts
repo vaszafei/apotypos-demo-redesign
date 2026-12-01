@@ -323,7 +323,14 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
         document.documentElement.style.cursor = 'pointer'
         st.hover = null
         if (hit.article >= 0) laneArticle(s, hit.story, hit.article, e)
-        else { tipKey = ''; show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e) }
+        else {
+          tipKey = ''
+          // While the lanes are zoomed the rings count the articles in view: the tooltip says how many, so the two agree.
+          const span = plegma.viewSpan
+          let seen = 0
+          if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen++
+          show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, ...(span ? [{ label: t('topic.lanes.inView'), value: fmtInt(seen) }] : []), { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
+        }
         return
       }
       if (st.hoverLane >= 0) { dropLane(); hide(); if (reduced.value) kick() }
