@@ -28,6 +28,7 @@ const DOT = 2.9
 const DOT_FIRST = 4.2
 const DOT_REST = 1.7
 const ZOOM_GROW = 0.3
+const LIT_GROW = 1.3
 // The lanes come in one after another, the largest story first (LANE_LAG s apart), each drawn from its first article to its last in LANE_GROW s; leaving, they draw back.
 const LANE_LAG = 0.045
 const LANE_GROW = 0.7
@@ -140,11 +141,13 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     if (dodged?.key === key) return dodged
     const k = (B.X1 - B.X0) / (B.t1 - B.t0) * zs.z
     const r = DOT * grow()
+    // A node stays whole inside its lane's clip, at its largest (pointed at, or lit by a ring).
+    const room = Math.max(0, B.step / 2 - r * LIT_GROW - 1)
     const lanes = B.lanes.map((lane) => {
       const s = list[lane.story]!
       const place = dodger(8)
       const ys = new Float32Array(s.t.length)
-      for (let j = 0; j < s.t.length; j++) ys[j] = j === 0 ? lane.y : place((s.t[j]! - B.t0) * k, lane.y, r, B.step / 2 - 2)
+      for (let j = 0; j < s.t.length; j++) ys[j] = j === 0 ? lane.y : place((s.t[j]! - B.t0) * k, lane.y, r, room)
       return ys
     })
     const place = dodger(6)
@@ -388,7 +391,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         xs[j] = px
         if (px > reach + 0.5 || !inView(px)) continue
         const lit2 = h ? match(s, j) : false
-        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + 0.3 * hl : 1)
+        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
         const ink = st.groupInk[s.slot[j]!] ?? st.mute
         g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1)
         g.beginPath()
