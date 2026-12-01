@@ -62,3 +62,41 @@ export const useStoryTimes = (id: MaybeRefOrGetter<number>, from: MaybeRefOrGett
   }, { immediate: true })
   return { times, links, copies, pending }
 }
+
+// The rows of data/story-times and data/story-copies for a set of stories (a theme), by story id; empty until their shards are loaded. Loads the shards of those stories only, in the browser.
+export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
+  const rows = shallowRef(new Map<number, number[]>())
+  const copies = shallowRef(new Map<number, number[]>())
+  // The stories of the same theme about the same thing (data/story-related), each way: a story is related to another when either names the other.
+  const related = shallowRef(new Map<number, number[]>())
+  watch(() => toValue(ids), async (list) => {
+    rows.value = new Map()
+    copies.value = new Map()
+    related.value = new Map()
+    if (!import.meta.client || !list.length) return
+    const keys = [...new Set(list.map(id => id % STORY_TIME_SHARDS))]
+    const loaded = await Promise.all(keys.map(k => Promise.all([shardOf<number>('story-times', k), shardOf<number>('story-copies', k), shardOf<[number, number, number[]]>('story-related', k)])))
+    if (toValue(ids) !== list) return
+    const shard = new Map(keys.map((k, i) => [k, loaded[i]!]))
+    const out = new Map<number, number[]>()
+    const copied = new Map<number, number[]>()
+    const inTheme = new Set(list)
+    const linked = new Map<number, Set<number>>()
+    const link = (a: number, b: number) => { const set = linked.get(a) ?? new Set<number>(); set.add(b); linked.set(a, set) }
+    for (const id of list) {
+      const [times, copy, near] = shard.get(id % STORY_TIME_SHARDS)!
+      for (const [other] of near[String(id)] ?? []) if (other !== id && inTheme.has(other)) { link(id, other); link(other, id) }
+      const row = times[String(id)]
+      if (row) out.set(id, row)
+      const flat = copy[String(id)]
+      if (flat?.length) copied.set(id, flat)
+    }
+    copies.value = copied
+    related.value = new Map([...linked].map(([id, set]) => [id, [...set]]))
+    rows.value = out
+  }, { immediate: true })
+  return { rows, copies, related }
+}
+
+// The titles of the articles of a story (data/story-titles, in the order of data/story-times), loaded once for each shard.
+export const storyTitles = async (id: number) => (await shardOf<string>('story-titles', id % STORY_TIME_SHARDS))[String(id)] ?? null

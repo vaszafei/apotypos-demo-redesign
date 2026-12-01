@@ -3,10 +3,13 @@ import { isZoomed, zoomDown, zoomHome, zoomMove, zoomUp, zoomWheel } from '../pl
 import type { StageState } from './stage-state'
 import type { StageCore, StageDeps } from './stage-core'
 import type { StageArticles } from './stage-articles'
+import type { StageLanes } from './stage-lanes'
+import type { WebZoom } from '../plegma-zoom'
 import { CAPTURES } from './stage-pointer'
 
-// The input of the zoom of the story web (#222, utils/plegma/plegma-zoom.ts): on a story page with Κλαδιά, from 1280 px wide and with a mouse or a trackpad,
-// the wheel or a pinch over the map zooms; zoomed, a drag pans and a double-click goes back to the whole web. Over a card or a control the page keeps the pointer.
+// The input of the zoom of the story web (#222, utils/plegma/plegma-zoom.ts) and of the lanes of a theme (stage-lanes.ts, along the time only): on a story page with Κλαδιά or over
+// the lanes of a theme, from 1280 px wide and with a mouse or a trackpad, the wheel or a pinch zooms; zoomed, a drag pans and a double-click goes back to the whole web. Over a card
+// or a control the page keeps the pointer.
 export const ZOOM_MIN_WIDTH = 1280
 export interface ZoomDeps extends StageDeps {
   pointerFine: Ref<boolean>
@@ -14,50 +17,65 @@ export interface ZoomDeps extends StageDeps {
   kick: () => void
 }
 
-export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore, articles: StageArticles) => {
+export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore, articles: StageArticles, lanes: StageLanes) => {
   const { plegma, pointerFine, canvas, kick } = deps
-  // The point of the event in px of the framing from the middle of the web, or null when the zoom does not take it.
+  // The zoom in view: the story's web, or the lanes of a theme when the point is over them.
+  const target = (x: number, y: number): { zs: WebZoom, frame: { cx: number, cy: number, k: number }, pans?: boolean, aim?: (y: number) => void } | null => {
+    const story = core.focusStory()
+    if (story) {
+      if (!articles.isBranch(story)) return null
+      const frame = articles.zoomFrame(story)
+      return frame ? { zs: st.zoom, frame } : null
+    }
+    const own = lanes.zoomTarget()
+    return own && own.inside(x, y) ? own : null
+  }
+  let held: ReturnType<typeof target> = null
+  // The zoom and the point of the event in px of its framing from the middle of the web, or null when the zoom does not take it.
   const viewAt = (e: MouseEvent) => {
     if (!plegma.active || !plegma.landed || plegma.leaving || !pointerFine.value || window.innerWidth < ZOOM_MIN_WIDTH) return null
     if ((e.target as Element | null)?.closest?.(CAPTURES)) return null
-    const story = core.focusStory()
-    if (!story || !articles.isBranch(story)) return null
-    const frame = articles.zoomFrame(story)
     const box = canvas.value?.getBoundingClientRect()
-    if (!frame || !box) return null
-    return { x: (e.clientX - box.left - frame.cx) / frame.k, y: (e.clientY - box.top - frame.cy) / frame.k }
+    if (!box) return null
+    const tg = target(e.clientX - box.left, e.clientY - box.top)
+    if (!tg) return null
+    return { zs: tg.zs, at: { x: (e.clientX - box.left - tg.frame.cx) / tg.frame.k, y: (e.clientY - box.top - tg.frame.cy) / tg.frame.k }, tg }
   }
   const onWheel = (e: WheelEvent) => {
-    const at = viewAt(e)
-    if (!at) return
+    const v = viewAt(e)
+    if (!v) return
     e.preventDefault()
-    zoomWheel(st.zoom, { dy: e.deltaY * (e.deltaMode === 1 ? 32 : 1), ctrl: e.ctrlKey, at }, performance.now())
+    zoomWheel(v.zs, { dy: e.deltaY * (e.deltaMode === 1 ? 32 : 1), ctrl: e.ctrlKey, at: v.at }, performance.now())
+    v.tg.aim?.(v.at.y * v.tg.frame.k + v.tg.frame.cy)
     kick()
   }
   // A drag that moved is not a click: the click that ends it opens nothing (stage-pointer.ts reads defaultPrevented).
   let dragged = false
   const onDown = (e: PointerEvent) => {
-    if (e.button !== 0 || !isZoomed(st.zoom)) return
-    const at = viewAt(e)
-    if (!at) return
+    if (e.button !== 0) return
+    const v = viewAt(e)
+    // The lanes of a theme that do not fit scroll with a drag even before a zoom.
+    if (!v || (!isZoomed(v.zs) && !v.tg.pans)) return
     // The page under the map does not select its text while the web is dragged or double-clicked.
     e.preventDefault()
     dragged = false
-    zoomDown(st.zoom, at, performance.now())
+    held = v.tg
+    zoomDown(v.zs, v.at, performance.now())
     kick()
   }
   const onMove = (e: PointerEvent) => {
-    if (!st.zoom.drag) return
-    const frame = core.focusStory() && articles.zoomFrame(core.focusStory()!)
+    if (!held?.zs.drag) return
     const box = canvas.value?.getBoundingClientRect()
-    if (!frame || !box) return
-    zoomMove(st.zoom, { x: (e.clientX - box.left - frame.cx) / frame.k, y: (e.clientY - box.top - frame.cy) / frame.k }, performance.now())
+    if (!box) return
+    const { zs, frame } = held
+    zoomMove(zs, { x: (e.clientX - box.left - frame.cx) / frame.k, y: (e.clientY - box.top - frame.cy) / frame.k }, performance.now())
     document.documentElement.style.cursor = 'grabbing'
     kick()
   }
   const onUp = () => {
-    if (!st.zoom.drag) return
-    dragged = zoomUp(st.zoom, performance.now()) > 4
+    if (!held?.zs.drag) return
+    dragged = zoomUp(held.zs, performance.now()) > 4
+    held = null
     document.documentElement.style.cursor = ''
     kick()
   }
@@ -67,10 +85,10 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     e.preventDefault()
   }
   const onDouble = (e: MouseEvent) => {
-    if (!isZoomed(st.zoom)) return
-    const at = viewAt(e)
-    if (!at) return
-    zoomHome(st.zoom, at, performance.now())
+    const v = viewAt(e)
+    if (!v || !isZoomed(v.zs)) return
+    zoomHome(v.zs, v.at, performance.now())
+    v.tg.aim?.(v.at.y * v.tg.frame.k + v.tg.frame.cy)
     kick()
   }
   return { onWheel, onDown, onMove, onUp, onClickCapture, onDouble }

@@ -1,0 +1,648 @@
+import { regionBox } from '../plegma-camera'
+import { athensMidnight, placeBranchNames } from '../plegma-branches'
+import type { BranchName, BranchNameAsk } from '../plegma-branches'
+import { smooth } from '../plegma-hero'
+import { LANE_TITLE_GAP, layoutLanes } from '../plegma-lanes'
+import type { LaneStory, ThemeLaneData } from '../plegma-lanes'
+import { createWebZoom, isZoomed, resetWebZoom, stepZoom, zoomMoving } from '../plegma-zoom'
+import type { WebZoom } from '../plegma-zoom'
+import { TAU, clamp, withAlpha } from './stage-draw-util'
+import type { StageState } from './stage-state'
+import type { StageDeps } from './stage-core'
+
+// The lanes of a theme in view (utils/plegma/plegma-lanes.ts), in the map region: a lane per story over the days of the theme, drawn as a branch of Κλαδιά on a story: a loose line
+// through its articles in the color of the group that broke it, a hollow node per article in the color of its group, the first filled and glowing, the title before it. The days band
+// is at the bottom, as on a story. The time zooms as the web of a story does (utils/plegma/plegma-zoom.ts, the input in stage-zoom.ts): only along the time; the lanes with no article in
+// view leave and the others close up. The rows that do not fit scroll with a drag up and down (a bar at the right says where). A lane that starts before the view has its title held
+// at the left of the view. A part of a ring pointed at (stores/plegma.ts highlight) lights its articles.
+// The height of a row: the rows share the height of the region, never less than ROW_MIN (then they scroll) nor more than ROW_SPREAD.
+const ROW_MIN = 44
+const ROW_SPREAD = 52
+// Zoomed, the lanes left in view close up to rows this far apart at most, each as tall as its row; deeper, a row grows toward ROW_DEEP so its nodes and names have room (the rows
+// that do not fit scroll).
+const ROW_CLOSE = 72
+const ROW_DEEP = 96
+// The levels of the zoom of the time: the whole 14 days, about 6, about 2, about one day.
+const LANE_LEVELS = [1, 2.5, 6, 14]
+// The names on the lanes as the zoom opens (as on a story, plegma-branches.ts placeBranchNames): from NAMES_AT the first article of a story and each outlet where it first
+// writes it; from EVERY_AT every article in view with its outlet and time. Each band is the zoom over which they fade in.
+const NAMES_AT = [1.8, 2.5]
+const EVERY_AT = [4.5, 6]
+// The room for the titles of the stories that start on the first day, and for the count after a lane.
+const LEAD = 236
+const TAIL = 36
+// A title takes up to two lines this wide (px), the second cut with … when the title is longer; LINE apart.
+const TITLE_W = 220
+const LINE = 13
+const BAND = 40
+const AXIS = 16
+// The room between the last row and the days band.
+const FOOT = 8
+// The titles of the stories with fewer articles than this are grey.
+const TITLE_QUIET = 10
+// The radius of a node and of the first node of a story; deeper in the zoom the nodes grow (to the power ZOOM_GROW, as on a story, up to ZOOM_CAP times).
+const DOT = 2.9
+const DOT_FIRST = 4.2
+const ZOOM_GROW = 0.45
+const ZOOM_CAP = 2.6
+// The space kept between two nodes of a lane (it grows with the nodes), and the share of the room the wave of a branch takes (the nodes find room around it).
+const NODE_GAP = 1.5
+const WAVE_SHARE = 0.6
+const LIT_GROW = 1.3
+// The branch of a lane wanders off its row by a slow wave (WAVE px long at the whole time) and a little noise for each article, as a share of the room the row has.
+const WAVE = 70
+const WAVE_NOISE = 0.4
+const noise = (n: number) => { const v = Math.sin(n * 12.9898) * 43758.5453; return v - Math.floor(v) }
+// The lanes come in one after another, the largest story first (LANE_LAG s apart, the last no later than LANE_LAST s), each drawn from its first article to its last in LANE_GROW s;
+// leaving, they draw back.
+const LANE_LAG = 0.045
+const LANE_LAST = 1
+// How long (ms) after a turn of the wheel the row under the pointer is held there, while the rows move.
+const HOLD_MS = 1200
+const LANE_GROW = 0.7
+// A day as wide as this (px) has its own label; wider than HOURS_AT, the hours 06, 12 and 18 have a tick and a label.
+const DAY_LABEL_AT = 64
+const HOURS_AT = 320
+
+type Base = {
+  key: string
+  t0: number
+  t1: number
+  left: number
+  right: number
+  X0: number
+  X1: number
+  mid: number
+  axisY: number
+  base: number
+  // The height of a row at the whole time, the number of rows, and the top and bottom of the room of the rows.
+  step: number
+  rows: number
+  top: number
+  bottom: number
+  lanes: { story: number, row: number, title: string[], titleW: number, rank: number }[]
+  // The offset of each article of a lane from its row, from -1 to 1 of the room (the first on the row).
+  wave: Float32Array[]
+  days: number[]
+}
+export const createStageLanes = (st: StageState, deps: StageDeps) => {
+  const { plegma, reduced } = deps
+  let base: Base | null = null
+  const bands = new Map<number, Float32Array>()
+  let lit = -1
+  // The y of each row as drawn (before the scroll), eased toward its place (closer up while zoomed), and the height of a row, eased the same way.
+  const laneY = new Map<number, number>()
+  let laneH = 0
+  // The offset of each node of each lane from its row, for a zoom and a room.
+  let placed: { key: string, lanes: Float32Array[] } | null = null
+  // The names on the lanes as last placed, and for what view.
+  const names = { key: '', list: [] as BranchName[] }
+  let litMix = 0
+  // The place of each story of the theme in the list, by its id.
+  const byId = { list: null as LaneStory[] | null, map: new Map<number, number>() }
+  let since = 0
+  // The zoom of the time, its own (a story's web has st.zoom); it starts over for each theme.
+  const zs: WebZoom = createWebZoom(LANE_LEVELS)
+  let zoomOf: ThemeLaneData | null = null
+  let zoomAt = 0
+  // The scroll of the rows (px), the most it can be, and its speed after a drag (px per ms), as the zoom keeps the speed of a pan.
+  const pan = { y: 0, max: 0, vel: 0, from: Number.NaN, at: 0 }
+  // The row under the pointer when the wheel turned, and the y it was at: while the rows close up or open with the zoom it stays there (until `until`).
+  const hold = { row: -1, y: 0, until: 0 }
+  // What the last frame drew, for the pointer: each lane's row, the reach of its title and line, and the x and y of its nodes.
+  let drawn: { story: number, y: number, half: number, x0: number, x1: number, xs: Float32Array, ys: Float32Array, r: number }[] = []
+  const measure = (g: CanvasRenderingContext2D, text: string) => g.measureText(text).width
+  // A title in lines of up to TITLE_W, word by word; what does not fit in two ends the second with ….
+  const titleOf = (g: CanvasRenderingContext2D, name: string) => {
+    const lines: string[] = []
+    let line = ''
+    const words = name.split(/\s+/)
+    for (let k = 0; k < words.length; k++) {
+      const next = line ? `${line} ${words[k]}` : words[k]!
+      if (!line || measure(g, next) <= TITLE_W) { line = next; continue }
+      lines.push(line)
+      line = words[k]!
+    }
+    lines.push(line)
+    if (lines.length <= 2 && lines.every(l => measure(g, l) <= TITLE_W)) return lines
+    const keep = lines.slice(0, 2)
+    let last = lines.length > 2 ? `${keep[1]} ${lines.slice(2).join(' ')}` : keep[1] ?? keep[0]!
+    while (last.length > 1 && measure(g, `${last}…`) > TITLE_W) last = last.slice(0, -1)
+    keep[keep.length > 1 ? 1 : 0] = `${last.trim()}…`
+    return keep
+  }
+
+  const layout = (g: CanvasRenderingContext2D, list: LaneStory[]): Base | null => {
+    if (!plegma.region) return null
+    const box = regionBox(st.width, st.height, plegma.region)
+    const key = `${st.width}|${st.height}|${box.cx}|${box.cy}|${box.w}|${box.h}|${list.length}|${list[0]?.id}`
+    if (base?.key === key) return base
+    let lo = Infinity
+    let hi = -Infinity
+    for (const s of list) if (s.t.length) { lo = Math.min(lo, s.t[0]!); hi = Math.max(hi, s.t.at(-1)!) }
+    if (!Number.isFinite(lo)) return null
+    const t0 = athensMidnight(lo)
+    const t1 = athensMidnight(athensMidnight(hi) + 1440 + 720)
+    const left = box.cx - box.w / 2
+    const right = box.cx + box.w / 2
+    const top = box.cy - box.h / 2
+    const axisY = box.cy + box.h / 2 - 4
+    const base0 = axisY - AXIS
+    const bottom = base0 - BAND - FOOT
+    const X0 = left + LEAD
+    const X1 = right - TAIL
+    const x = (m: number) => X0 + ((m - t0) / (t1 - t0)) * (X1 - X0)
+    g.font = `11px ${st.fontText}`
+    const titles = list.map(s => titleOf(g, s.name))
+    const widths = titles.map(lines => Math.max(...lines.map(l => measure(g, l))))
+    const counts = list.map(s => measure(g, fmtInt(s.n)) + 8 + 18)
+    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!)
+    const ranks = [...res.lanes].sort((a, b) => list[b.story]!.n - list[a.story]!.n)
+    const step = clamp((bottom - top) / Math.max(1, res.rows), ROW_MIN, ROW_SPREAD)
+    const lanes = res.lanes.map(lane => ({ story: lane.story, row: lane.row, title: titles[lane.story]!, titleW: widths[lane.story]!, rank: ranks.indexOf(lane) }))
+    const wave = lanes.map(lane => Float32Array.from(list[lane.story]!.t, (m, j) => j === 0 ? 0 : (1 - WAVE_NOISE) * Math.sin(x(m) / WAVE + list[lane.story]!.id * 1.7) + WAVE_NOISE * (noise(list[lane.story]!.id * 997 + j) * 2 - 1)))
+    const days: number[] = []
+    for (let d = t0; d < t1; d = athensMidnight(d + 1440 + 720)) days.push(d)
+    base = { key, t0, t1, left, right, X0, X1, mid: (X0 + X1) / 2, axisY, base: base0, step, rows: res.rows, top, bottom, lanes, wave, days }
+    bands.clear()
+    laneY.clear()
+    placed = null
+    return base
+  }
+  // The x of a minute at the zoom, and the minute of an x.
+  const xAt = (B: Base, m: number) => B.mid + (B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0) - B.mid - zs.cam.x) * zs.z
+  const minuteAt = (B: Base, x: number) => B.t0 + ((B.mid + (x - B.mid) / zs.z + zs.cam.x - B.X0) / (B.X1 - B.X0)) * (B.t1 - B.t0)
+  const grow = () => Math.min(ZOOM_CAP, Math.pow(Math.max(1, zs.z), ZOOM_GROW))
+
+  // Each node of a lane near its place on the wave of the branch, at the nearest spot (up or down) where it keeps apart from the nodes placed before it, inside the room of the lane.
+  const place = (B: Base, list: LaneStory[], r: number, rFirst: number, room: number) => {
+    const key = `${B.key}|${zs.z.toFixed(3)}|${room.toFixed(1)}`
+    if (placed?.key === key) return placed.lanes
+    const k = (B.X1 - B.X0) / (B.t1 - B.t0) * zs.z
+    const gap = NODE_GAP * r / DOT
+    const apart = r * 2 + gap
+    const lanes = B.lanes.map((lane, li) => {
+      const s = list[lane.story]!
+      const wave = B.wave[li]!
+      const out = new Float32Array(s.t.length)
+      const grid = new Map<number, number[]>()
+      for (let j = 0; j < s.t.length; j++) {
+        const x = (s.t[j]! - B.t0) * k
+        const rj = j === 0 ? rFirst : r
+        const want = wave[j]! * room * WAVE_SHARE
+        const cell = Math.floor(x / apart)
+        const near: number[] = []
+        for (let c = cell - 2; c <= cell + 2; c++) near.push(...(grid.get(c) ?? []))
+        // The first free spot from the wave out; with none free, the spot that overlaps least.
+        let at = want
+        let best = -Infinity
+        for (let n = 0; n < 60; n++) {
+          const off = Math.ceil(n / 2) * apart * 0.25
+          if (off > room * 2) break
+          const y = want + (n % 2 ? -off : off)
+          if (Math.abs(y) > room) continue
+          let clear = Infinity
+          for (let q = 0; q < near.length; q += 3) clear = Math.min(clear, Math.hypot(near[q]! - x, near[q + 1]! - y) - near[q + 2]! - rj - gap)
+          if (clear > best) { best = clear; at = y }
+          if (clear >= 0) break
+        }
+        out[j] = at
+        const list2 = grid.get(cell) ?? []
+        list2.push(x, at, rj)
+        grid.set(cell, list2)
+      }
+      return out
+    })
+    placed = { key, lanes }
+    return lanes
+  }
+  // The days band in steps that shorten as the zoom opens the time.
+  const bandOf = (B: Base, list: LaneStory[]) => {
+    const step = zs.z >= 4 ? 30 : zs.z >= 2 ? 60 : 180
+    let bins = bands.get(step)
+    if (!bins) {
+      const raw = new Float32Array(Math.ceil((B.t1 - B.t0) / step))
+      for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / step); if (b >= 0 && b < raw.length) raw[b]!++ }
+      bins = Float32Array.from(raw, (_, b) => (raw[b - 1] ?? 0) * 0.25 + raw[b]! * 0.5 + (raw[b + 1] ?? 0) * 0.25)
+      bands.set(step, bins)
+    }
+    return { step, bins }
+  }
+
+  // The zoom of the lanes, for stage-zoom.ts: its state and the framing it takes points in (px from the middle of the time), while a theme's lanes are in view; `inside` says
+  // whether a point of the canvas is over the lanes.
+  const zoomTarget = () => {
+    const B = base
+    if (!B || !plegma.themeLanes || plegma.focus?.kind !== 'theme') return null
+    // `aim`: the zoom turns at a point of the canvas, so the row there stays under it.
+    const aim = (y: number) => {
+      let near: (typeof drawn)[number] | null = null
+      for (const d of drawn) if (!near || Math.abs(d.y - y) < Math.abs(near.y - y)) near = d
+      const lane = near && B.lanes.find(l => l.story === near!.story)
+      if (lane) Object.assign(hold, { row: lane.row, y: near!.y, until: performance.now() + HOLD_MS })
+    }
+    return { zs, frame: { cx: B.mid, cy: 0, k: 1 }, pans: pan.max > 0, aim, inside: (x: number, y: number) => x >= B.left && x <= B.right && y <= B.axisY + 8 && y >= B.top }
+  }
+  // One step of the zoom for a frame (PlegmaStage.vue); whether it still moves.
+  const stepLanesZoom = (now: number) => {
+    const dt = Math.min(64, Math.max(0, now - zoomAt))
+    zoomAt = now
+    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }) }
+    // A drag moves the rows up and down (the zoom moves the time); let go, they keep a little of its speed.
+    const d = zs.drag
+    if (d) {
+      if (Number.isNaN(pan.from)) pan.at = now
+      else if (d.y !== pan.from) {
+        pan.y -= d.y - pan.from
+        pan.vel = 0.7 * pan.vel - (0.3 * (d.y - pan.from)) / Math.max(1, now - pan.at)
+        pan.at = now
+      }
+      pan.from = d.y
+    }
+    else {
+      if (!Number.isNaN(pan.from) && now - pan.at > 80) pan.vel = 0
+      pan.from = Number.NaN
+      if (Math.abs(pan.vel) > 0.01 && !reduced.value) {
+        pan.y += pan.vel * dt
+        pan.vel *= Math.exp(-dt / 220)
+      }
+      else pan.vel = 0
+    }
+    pan.y = clamp(pan.y, 0, pan.max)
+    if (pan.y === 0 || pan.y === pan.max) pan.vel = d ? pan.vel : 0
+    const panning = !!d || pan.vel !== 0
+    if (!base || !isZoomed(zs)) return panning
+    stepZoom(zs, now, dt, { w: base.X1 - base.X0, h: 0 }, reduced.value)
+    zs.cam.y = 0
+    return zoomMoving(zs) || panning
+  }
+  // The time in view while the lanes are zoomed, for the rings (stores/plegma.ts viewSpan): set when the zoom comes to rest.
+  const publishLanesWindow = () => {
+    if (plegma.focus?.kind !== 'theme') return
+    const B = base
+    const next = B && isZoomed(zs) ? { from: Math.round(minuteAt(B, B.X0)), to: Math.round(minuteAt(B, B.X1)) } : null
+    const now = plegma.viewSpan
+    if ((next?.from ?? -1) !== (now?.from ?? -1) || (next?.to ?? -1) !== (now?.to ?? -1)) plegma.setViewSpan(next)
+  }
+
+  // What is under a point: an article (its story and its place) or a lane (its title, its line or its count).
+  const laneAt = (x: number, y: number) => {
+    for (const lane of drawn) {
+      if (Math.abs(y - lane.y) > lane.half) continue
+      let best = -1
+      let bestD = lane.r + 3
+      for (let j = 0; j < lane.xs.length; j++) { const d = Math.hypot(lane.xs[j]! - x, lane.ys[j]! - y); if (d < bestD) { bestD = d; best = j } }
+      if (best >= 0) return { story: lane.story, article: best }
+      if (Math.abs(y - lane.y) < LINE + 2 && x >= lane.x0 - 4 && x <= lane.x1 + 30) return { story: lane.story, article: -1 }
+    }
+    return null
+  }
+  const laneStory = (i: number) => plegma.themeLanes?.stories[i] ?? null
+  // The point and radius of an article as drawn, for the tooltip held beside it.
+  const articlePoint = (story: number, j: number) => {
+    const lane = drawn.find(l => l.story === story)
+    return lane && j < lane.xs.length ? { x: lane.xs[j]!, y: lane.ys[j]!, r: lane.r } : null
+  }
+
+  const drawLanes = (g: CanvasRenderingContext2D, dt: number) => {
+    const data = plegma.themeLanes
+    const list = data?.stories
+    if (!list?.length) return
+    const B = layout(g, list)
+    if (!B) return
+    since = st.introP <= 0 ? 0 : since + dt
+    const leave = 1 - st.ringOut
+    const ease = (v: number) => 1 - Math.pow(1 - clamp(v, 0, 1), 3)
+    // The story pointed at, on its lane or in the card of the stories.
+    const card = plegma.hoverStory !== null ? list.findIndex(s => s.id === plegma.hoverStory) : -1
+    const now = st.hoverLane >= 0 ? st.hoverLane : card
+    if (now >= 0) lit = now
+    litMix += ((now >= 0 ? 1 : 0) - litMix) * Math.min(1, dt * 10)
+    const mix = reduced.value ? (now >= 0 ? 1 : 0) : litMix
+    const back = 1 - 0.65 * mix
+    // The stories related to it (their places in the list) stay lit with it; `starts` gets the first article of each lane drawn, for the links between them.
+    if (byId.list !== list) Object.assign(byId, { list, map: new Map(list.map((x, i) => [x.id, i])) })
+    const near = new Set(mix > 0.01 && lit >= 0 ? (list[lit]?.related ?? []).map(id => byId.map.get(id) ?? -1).filter(i => i >= 0) : [])
+    const starts = new Map<number, { x: number, y: number }>()
+    // The part of a ring pointed at: its articles stay, the others fade.
+    const h = st.hlLast && !('from' in st.hlLast) && !('picks' in st.hlLast) ? st.hlLast : null
+    const hl = h ? st.hlMix : 0
+    const match = (s: LaneStory, j: number) => {
+      const o = data!.outlets[s.o[j]!]!
+      return o.group === h!.group && (h!.outlet === undefined || o.name === h!.outlet) && (!h!.copy || s.copy[j] === 1)
+    }
+    const X = (m: number) => xAt(B, m)
+    const inView = (x: number) => x >= B.X0 - 6 && x <= B.X1 + 6
+    st.wasTheme = true
+    st.diveSpot.clear()
+    drawn = []
+
+    g.save()
+    // The days band and the days.
+    const bandIn = (reduced.value ? 1 : smooth(0.1, 0.6, since)) * leave
+    const colour = st.groupInk[1] ?? st.ink
+    const { step, bins } = bandOf(B, list)
+    const most = Math.max(1, ...bins)
+    const pts: { x: number, y: number }[] = []
+    for (let b = 0; b < bins.length; b++) {
+      const x = X(B.t0 + b * step + step / 2)
+      if (x < B.X0 - 40 || x > B.X1 + 40) continue
+      pts.push({ x, y: B.base - (bins[b]! / most) * BAND })
+    }
+    g.save()
+    g.beginPath()
+    g.rect(B.X0 - 2, 0, B.X1 - B.X0 + 4, st.height)
+    g.clip()
+    if (pts.length > 2) {
+      const area = new Path2D()
+      const line = new Path2D()
+      const curve = (path: Path2D) => {
+        path.moveTo(pts[0]!.x, pts[0]!.y)
+        for (let i = 1; i < pts.length - 1; i++) path.quadraticCurveTo(pts[i]!.x, pts[i]!.y, (pts[i]!.x + pts[i + 1]!.x) / 2, (pts[i]!.y + pts[i + 1]!.y) / 2)
+        path.lineTo(pts.at(-1)!.x, pts.at(-1)!.y)
+      }
+      curve(area)
+      area.lineTo(pts.at(-1)!.x, B.base)
+      area.lineTo(pts[0]!.x, B.base)
+      area.closePath()
+      curve(line)
+      const fade = g.createLinearGradient(0, B.base - BAND, 0, B.base)
+      fade.addColorStop(0, withAlpha(colour, 0.2))
+      fade.addColorStop(1, withAlpha(colour, 0))
+      g.globalAlpha = bandIn
+      g.filter = 'blur(4px)'
+      g.fillStyle = fade
+      g.fill(area)
+      g.filter = 'blur(1.4px)'
+      g.strokeStyle = colour
+      g.globalAlpha = 0.45 * bandIn
+      g.lineWidth = 2
+      g.stroke(line)
+      g.filter = 'none'
+    }
+    g.restore()
+    g.font = `11px ${st.fontText}`
+    g.textAlign = 'center'
+    g.textBaseline = 'alphabetic'
+    g.strokeStyle = st.mute
+    g.fillStyle = st.mute
+    g.lineWidth = 1
+    const dayW = (X(B.t0 + 1440) - X(B.t0))
+    const every = dayW >= DAY_LABEL_AT ? 1 : 2
+    B.days.forEach((d, n) => {
+      const x = X(d)
+      if (x >= B.X0 - 1 && x <= B.X1 + 1) {
+        g.globalAlpha = 0.5 * bandIn
+        g.beginPath()
+        g.moveTo(x, B.base + 2)
+        g.lineTo(x, B.base + 7)
+        g.stroke()
+        if (n % every === 0) { g.globalAlpha = bandIn; g.fillText(fmtDay(athensDate(d)), x, B.axisY) }
+      }
+      if (dayW < HOURS_AT) return
+      for (const hour of [6, 12, 18]) {
+        const hx = X(d + hour * 60)
+        if (hx < B.X0 || hx > B.X1) continue
+        g.globalAlpha = 0.35 * bandIn
+        g.beginPath()
+        g.moveTo(hx, B.base + 2)
+        g.lineTo(hx, B.base + 5)
+        g.stroke()
+        g.globalAlpha = 0.7 * bandIn
+        g.fillText(athensClock(d + hour * 60), hx, B.axisY)
+      }
+    })
+
+    // The lanes: their branches and nodes inside the time in view, their titles before them.
+    g.lineCap = 'round'
+    g.textBaseline = 'middle'
+    const r0 = DOT * grow()
+    const rFirst = DOT_FIRST * grow()
+    const zoomed = isZoomed(zs)
+    const seen = B.lanes.map((lane) => { const s = list[lane.story]!; for (let j = 0; j < s.t.length; j++) if (inView(X(s.t[j]!))) return true; return false })
+    // The rows shown: all of them at the whole time; zoomed, those with an article in view, closer up and taller.
+    const shown = zoomed ? [...new Set(B.lanes.filter((_, li) => seen[li]).map(l => l.row))].sort((a, b) => a - b) : Array.from({ length: B.rows }, (_, r) => r)
+    const at = new Map(shown.map((r, k) => [r, k]))
+    const height = B.bottom - B.top
+    const deep = clamp((zs.z - 1) / 5, 0, 1)
+    const tall = zoomed ? Math.max(clamp(height / Math.max(1, shown.length), B.step, ROW_CLOSE), B.step + (ROW_DEEP - B.step) * deep) : B.step
+    laneH = reduced.value || !laneH ? tall : laneH + (tall - laneH) * Math.min(1, dt * 7)
+    pan.max = Math.max(0, shown.length * laneH - height)
+    pan.y = clamp(pan.y, 0, pan.max)
+    // A node stays whole inside its lane's clip, at its largest (pointed at, or lit by a ring).
+    const room = Math.max(0, laneH / 2 - r0 * LIT_GROW - 1)
+    const offs = place(B, list, r0, rFirst, room)
+    // The names as the zoom opens: asked lane by lane as they are drawn, placed when all are in.
+    const band = (z: number, [a, b]: number[]) => clamp((z - a!) / (b! - a!), 0, 1)
+    const named = band(zs.z, NAMES_AT)
+    const allNamed = band(zs.z, EVERY_AT)
+    const titles: BranchNameAsk[] = []
+    const firsts: BranchNameAsk[] = []
+    const rest: BranchNameAsk[] = []
+    const nodesX: number[] = []
+    const nodesY: number[] = []
+    const strongOf = new Map<number, number>()
+    const mx = (B.X0 + B.X1) / 2
+    const my = (B.top + B.bottom) / 2
+    g.save()
+    g.beginPath()
+    g.rect(B.left - 4, B.top - 2, B.right - B.left + 8, height + 4)
+    g.clip()
+    const y0s = B.lanes.map((lane, li) => {
+      const want = B.top + (at.get(lane.row) ?? lane.row) * laneH + laneH / 2
+      const was = laneY.get(li) ?? want
+      const y0 = reduced.value ? want : was + (want - was) * Math.min(1, dt * 7)
+      laneY.set(li, y0)
+      return y0
+    })
+    // The row the zoom turned at stays under the pointer (or the nearest row still shown, when it has no article in view).
+    if (hold.row >= 0 && performance.now() < hold.until && !zs.drag && shown.length) {
+      const row = at.has(hold.row) ? hold.row : shown.reduce((a, r) => (Math.abs(r - hold.row) < Math.abs(a - hold.row) ? r : a), shown[0]!)
+      const li = B.lanes.findIndex(l => l.row === row)
+      if (li >= 0) pan.y = clamp(y0s[li]! - hold.y, 0, pan.max)
+    }
+    B.lanes.forEach((lane, li) => {
+      const ly = y0s[li]! - pan.y
+      const s = list[lane.story]!
+      const on = mix > 0.01 && lit === lane.story
+      const sx = X(s.t[0]!)
+      const ex = Math.max(X(s.t.at(-1)!), sx + 2)
+      st.diveSpot.set(s.id, { x: sx, y: ly, r: rFirst })
+      if (!seen[li] && (zoomed || ex < B.X0 - 6 || sx > B.X1 + 6)) return
+      if (ly + laneH / 2 < B.top || ly - laneH / 2 > B.bottom) return
+      const span = Math.min(reduced.value ? 1 : ease((since - Math.min(LANE_LAST, lane.rank * LANE_LAG)) / LANE_GROW), leave)
+      if (span <= 0.001) return
+      const reach = sx + (ex - sx) * span
+      let hits = 0
+      if (h) for (let j = 0; j < s.t.length; j++) if (match(s, j)) hits++
+      const strong = (on || near.has(lane.story) ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1)
+      const fade = Math.min(1, span * 3)
+      const xs = Float32Array.from(s.t, m => X(m))
+      const ys = Float32Array.from(offs[li]!, o => ly + o)
+      g.save()
+      g.beginPath()
+      g.rect(B.X0 - 6, ly - laneH / 2, B.X1 - B.X0 + 12, laneH)
+      g.clip()
+      // The branch: a smooth line along the wave of the articles drawn so far (the nodes keep apart around it), in the color of the group that broke the story.
+      // A lane that starts before the view comes in from its left edge, so it reaches the title held there.
+      const pts: number[] = []
+      let before = -1
+      // The line goes on to the first article past the right of the view too, so it runs out of the view rather than stopping at the last article in it.
+      for (let j = 0; j < s.t.length; j++) {
+        if (xs[j]! > reach + 0.5) break
+        if (xs[j]! < B.X0 - 60) { before = j; continue }
+        if (before >= 0 && !pts.length) pts.push(xs[before]!, ly + B.wave[li]![before]! * room * WAVE_SHARE)
+        pts.push(xs[j]!, ly + B.wave[li]![j]! * room * WAVE_SHARE)
+        if (xs[j]! > B.X1 + 60) break
+      }
+      if (sx < B.X0 && pts.length === 2) pts.unshift(Math.max(sx, B.X0 - 60), ly)
+      if (pts.length >= 4) {
+        g.globalAlpha = (on ? 0.85 : 0.5) * strong * fade
+        g.strokeStyle = st.groupInk[s.slot[0]!] ?? st.mute
+        g.lineWidth = on ? 1.4 : 1
+        g.beginPath()
+        g.moveTo(pts[0]!, pts[1]!)
+        for (let q = 2; q < pts.length - 2; q += 2) g.quadraticCurveTo(pts[q]!, pts[q + 1]!, (pts[q]! + pts[q + 2]!) / 2, (pts[q + 1]! + pts[q + 3]!) / 2)
+        g.lineTo(pts.at(-2)!, pts.at(-1)!)
+        g.stroke()
+      }
+      g.lineWidth = 1
+      for (let j = s.t.length - 1; j >= 0; j--) {
+        const px = xs[j]!
+        if (px > reach + 0.5 || !inView(px)) continue
+        const lit2 = h ? match(s, j) : false
+        const ink = st.groupInk[s.slot[j]!] ?? st.mute
+        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
+        g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1)
+        if (j === 0) {
+          const glow = g.createRadialGradient(px, ly, 0, px, ly, r * 2.6)
+          glow.addColorStop(0, withAlpha(ink, 0.35))
+          glow.addColorStop(1, withAlpha(ink, 0))
+          g.fillStyle = glow
+          g.beginPath()
+          g.arc(px, ly, r * 2.6, 0, TAU)
+          g.fill()
+        }
+        g.beginPath()
+        g.arc(px, ys[j]!, r, 0, TAU)
+        g.fillStyle = j === 0 || (lit2 && hl > 0.5) ? ink : st.paper
+        g.fill()
+        g.strokeStyle = ink
+        g.stroke()
+      }
+      g.restore()
+      if (named > 0) {
+        strongOf.set(li, strong * fade)
+        const outlets = new Set<number>()
+        for (let j = 0; j < s.t.length; j++) {
+          const o = s.o[j]!
+          const first = !outlets.has(o)
+          outlets.add(o)
+          if (!inView(xs[j]!) || xs[j]! > reach + 0.5 || ys[j]! < B.top || ys[j]! > B.bottom) continue
+          nodesX.push(xs[j]! - mx)
+          nodesY.push(ys[j]! - my)
+          if (!first && allNamed <= 0) continue
+          const name = data!.outlets[o]!.name
+          const r = j === 0 ? rFirst : r0
+          // A name stays on its lane: it moves up or down only inside the lane's height.
+          const ask = { x: xs[j]! + r + 4 - mx, y: ys[j]! + 4 - my, tag: li, reach: Math.max(0, Math.min(ly + laneH / 2 - 2 - (ys[j]! + 4), ys[j]! + 4 - 11 - (ly - laneH / 2 + 2))) }
+          if (j === 0) firsts.unshift({ ...ask, text: `${name} · ${athensClock(s.t[j]!)}`, size: 11.5, weight: 600, alpha: named })
+          else if (first) firsts.push({ ...ask, text: allNamed > 0 ? `${name} · ${athensClock(s.t[j]!)}` : name, size: 11, alpha: named })
+          else rest.push({ ...ask, text: `${name} · ${athensClock(s.t[j]!)}`, size: 10.5, mute: true, alpha: allNamed })
+        }
+        const tw = lane.titleW
+        const txx = Math.max(sx, B.X0) - LANE_TITLE_GAP - (sx >= B.X0 ? rFirst : 0)
+        lane.title.forEach((l, k) => titles.push({ x: txx - tw / 2 - mx, y: ly - ((lane.title.length - 1) * LINE) / 2 + k * LINE + 4 - my, text: l, size: 11, anchor: 'middle', fixed: true, tag: -1 }))
+      }
+      drawn.push({ story: lane.story, y: ly, half: laneH / 2, x0: Math.max(sx, B.X0) - LANE_TITLE_GAP - lane.titleW, x1: Math.min(ex, B.X1), xs, ys, r: r0 })
+      const tx = Math.max(sx, B.X0) - LANE_TITLE_GAP - (sx >= B.X0 ? rFirst : 0)
+      g.font = `${on ? '600 ' : ''}11px ${st.fontText}`
+      g.textAlign = 'right'
+      g.lineJoin = 'round'
+      g.globalAlpha = 0.9 * fade * strong
+      g.strokeStyle = st.paper
+      g.lineWidth = 3
+      const top = ly - ((lane.title.length - 1) * LINE) / 2
+      lane.title.forEach((l, k) => g.strokeText(l, tx, top + k * LINE))
+      g.globalAlpha = fade * strong
+      g.fillStyle = on || s.n >= TITLE_QUIET ? st.ink : st.mute
+      lane.title.forEach((l, k) => g.fillText(l, tx, top + k * LINE))
+      // The count of the story, while it is pointed at.
+      if (on && span >= 1 && ex <= B.X1 + 6) {
+        g.font = `10.5px ${st.fontText}`
+        g.textAlign = 'left'
+        g.fillStyle = st.mute
+        g.fillText(fmtInt(s.n), ex + 8 + r0, ly)
+      }
+      starts.set(lane.story, { x: Math.max(sx, B.X0), y: ly })
+    })
+    // The stories related to the one pointed at (data/story-related): a dashed bow from its first article to theirs, as the links of a story.
+    const from = near.size ? starts.get(lit) : undefined
+    if (from) {
+      g.setLineDash([3, 4])
+      g.lineWidth = 1.2
+      g.strokeStyle = st.ink
+      g.globalAlpha = 0.55 * mix * leave
+      for (const i of near) {
+        const to = starts.get(i)
+        if (!to) continue
+        const bow = 40 + Math.abs(to.y - from.y) * 0.25
+        g.beginPath()
+        g.moveTo(from.x, from.y)
+        g.bezierCurveTo(from.x + bow, from.y, to.x + bow, to.y, to.x, to.y)
+        g.stroke()
+      }
+      g.setLineDash([])
+    }
+    // The names: the titles hold their places (they are not drawn again), then the first articles and the first of each outlet, then every other article in view.
+    if (named > 0) {
+      const key = `${zs.z.toFixed(2)}|${zs.cam.x.toFixed(0)}|${pan.y.toFixed(0)}|${laneH.toFixed(0)}|${allNamed > 0}|${firsts.length}|${rest.length}`
+      if (key !== names.key) {
+        g.font = `11px ${st.fontText}`
+        const width = (text: string, size: number, weight: number) => { g.font = `${weight > 400 ? `${weight} ` : ''}${size}px ${st.fontText}`; return g.measureText(text).width }
+        names.list = placeBranchNames({ n: nodesX.length, x: Float32Array.from(nodesX), y: Float32Array.from(nodesY), r: r0 }, [...titles, ...firsts, ...rest], { w: B.X1 - B.X0, h: height }, width)
+        names.key = key
+      }
+      g.textAlign = 'left'
+      g.textBaseline = 'alphabetic'
+      g.lineJoin = 'round'
+      for (const nm of names.list) {
+        if (nm.tag === undefined || nm.tag < 0) continue
+        const a = nm.alpha * (strongOf.get(nm.tag) ?? 0)
+        if (a <= 0.01) continue
+        g.font = `${nm.weight > 400 ? `${nm.weight} ` : ''}${nm.size}px ${st.fontText}`
+        g.globalAlpha = 0.9 * a
+        g.strokeStyle = st.paper
+        g.lineWidth = 3
+        g.strokeText(nm.text, nm.x + mx, nm.y + my)
+        g.globalAlpha = a
+        g.fillStyle = nm.mute ? st.mute : st.ink
+        g.fillText(nm.text, nm.x + mx, nm.y + my)
+      }
+    }
+    g.restore()
+    // Where the rows in view are among all of them, while they scroll.
+    if (pan.max > 0) {
+      const x = B.right - 4
+      const thumb = Math.max(24, height * height / (height + pan.max))
+      const y = B.top + (pan.y / pan.max) * (height - thumb)
+      g.lineCap = 'round'
+      g.strokeStyle = st.mute
+      g.lineWidth = 2
+      g.globalAlpha = 0.15 * leave
+      g.beginPath()
+      g.moveTo(x, B.top)
+      g.lineTo(x, B.bottom)
+      g.stroke()
+      g.globalAlpha = 0.5 * leave
+      g.beginPath()
+      g.moveTo(x, y)
+      g.lineTo(x, y + thumb)
+      g.stroke()
+    }
+    g.restore()
+  }
+  return { drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow }
+}
+
+export type StageLanes = ReturnType<typeof createStageLanes>

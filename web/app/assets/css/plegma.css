@@ -55,6 +55,17 @@
 }
 /* A story with no left column: the map takes its room. */
 .plegma-orbit.is-story.no-left { grid-template-areas: "title title title" "map map right" "under under under"; }
+/* The theme as a story with no profile: no left column and no days card, the map takes their room; on the right the rings, and the largest stories under them to the bottom. */
+.plegma-orbit.is-theme.no-left { grid-template-columns: minmax(0, 2fr) minmax(0, 7fr) minmax(0, 3fr); grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "title title title" "map map right"; }
+@media (min-width: 1280px) {
+  .plegma-orbit.is-theme.no-left { grid-template-areas: "title title title" "map map one"; }
+  .plegma-orbit.is-theme .orbit-sub { justify-content: flex-start; }
+  .plegma-orbit.is-theme .orbit-sub > .card-stories { flex: 1 1 0; margin-top: var(--space-5); background: none; backdrop-filter: none; border-color: transparent; }
+  .plegma-orbit.is-theme .card-stories .cut-in { background: none; backdrop-filter: none; border-color: color-mix(in srgb, var(--border) 70%, transparent) !important; box-shadow: none !important; }
+  .plegma-orbit.is-theme .card-stories .dcard { padding: var(--space-3) var(--space-3); }
+  .plegma-orbit.is-theme .card-stories .dcard-title { font-weight: 600; }
+  .plegma-orbit.is-theme .card-stories li { font-size: var(--text-small); }
+}
 /* The stance card is 40% narrower than a column of the right (1.8 of 3 parts); the map takes the rest. */
 /* A story with no profile (October): the other stories alone on the right, as wide as in a story with one (3 of 12 parts); the map takes the rest. */
 .plegma-orbit.is-story.no-left:not(.has-strip) { grid-template-columns: minmax(0, 2fr) minmax(0, 7fr) minmax(0, 3fr); }
@@ -173,7 +184,6 @@
 .orbit-map { position: relative; flex: 1 1 0; min-height: 260px; }
 .orbit-ring-tabs { position: absolute; left: 0; top: 0; pointer-events: auto; }
 /* The card of the groups is not shown (the ring names them), but it keeps its place, so the map does not move when the tab changes. */
-.plegma-orbit .card-ring.is-gone { visibility: hidden; }
 /* The switch of the ring is two rectangular buttons, the look of Σύνδεση and Εγγραφή (6px corners), not a pill with tabs: the pressed one is filled like Εγγραφή. */
 .plegma-orbit .orbit-ring-tabs.segmented { gap: 6px; padding: 0; border: 0; border-radius: 0; background: none; }
 .plegma-orbit .orbit-ring-tabs.segmented button { min-height: 30px; padding: 0 var(--space-3); border: 1px solid var(--border); border-radius: 6px; background: var(--surface-raised); color: var(--text-primary); font-size: var(--text-small); }
@@ -235,17 +245,9 @@
 .plegma-card .how-panel .bar-list > li > :nth-child(3) { grid-column: 2; grid-row: 1; }
 @media (prefers-reduced-motion: reduce) { .plegma-card { transition: none; opacity: 1; } }
 
-/* The theme view (components/plegma/PlegmaThemeView.vue) has the layout of the story view (the rules above): a narrow column with the stories of the theme, the web in the free cell,
-   two columns of cards beside it (the stance, the outlets and the themes like it; the groups and how it is written) and the theme over time under them. */
-.plegma-orbit.is-theme .card-ring { flex: 0 1 auto; }
-.plegma-card .theme-diff-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px var(--space-5); }
-.plegma-card .theme-foot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--space-4); }
-.plegma-card .theme-foot .dcard-sub { margin: 0; }
 .plegma-card .group-cell { display: flex; min-width: 0; max-width: 100%; }
 .plegma-card .group-cell .dot { flex: none; }
 .plegma-card .group-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.plegma-card.card-ring.is-groups .how-panel .bar-list { grid-template-columns: fit-content(60%) minmax(48px, 1fr) auto; }
-.plegma-card.card-ring.is-groups .how-panel .bar-list .row-name { overflow: hidden; }
 /* The bar of a difference list gives way before the value does in a narrow card (it has a 96px minimum elsewhere). */
 .plegma-card .how-panel .dbar { min-width: 0; }
 

@@ -7,6 +7,8 @@ import type { Ref } from 'vue'
 import type { StageCore, StageDeps } from './stage-core'
 import type { StageArticles } from './stage-articles'
 import type { StageTheme } from './stage-theme'
+import type { StageLanes } from './stage-lanes'
+import type { LaneStory } from '../plegma-lanes'
 import type { StageHero } from './stage-hero'
 import type { TipAnchor } from '~/stores/tooltip'
 
@@ -23,9 +25,9 @@ export interface PointerDeps extends StageDeps {
 // The stage is behind the page, so the pointer is read on the window; a card, a link or a control under it is not the map.
 export const CAPTURES = 'a, button, input, select, textarea, [role="dialog"], .dcard, .plegma-card, .plegma-day, .plegma-title, .plegma-dock, .kpi-tile, .page-head, .section-nav, .trail-bar, .header-bar, .sidebar, .page-footer, .tooltip, .outlet-link-hit'
 
-export const createStagePointer = (st: StageState, deps: PointerDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero) => {
+export const createStagePointer = (st: StageState, deps: PointerDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero, lanes: StageLanes) => {
   const { plegma, reduced, locale, pointerFine, phone, canvas, tooltip, t, kick } = deps
-  const { visible, placed, drift, focusStory, focusOutlet, webFocus, behind, name, coreOf, spokeSet, BACK_Z, backFrame, backPoint } = core
+  const { visible, placed, drift, focusStory, webFocus, behind, name } = core
   const { articleAt, ringAt, sectorOf, byOutlet, nodeArticle, isBranch, lagText, bandAt, nodePoint } = articles
   const { themeNodeAt, themeWebOf, themeRingAt } = theme
   const { explore } = hero
@@ -39,28 +41,6 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       // On Home the stories drift (draw), so the pointer finds them where they are drawn.
       if (!plegma.focus && !reduced.value) { const o = drift(s, performance.now() / 1000); p.x += o.x; p.y += o.y }
       const d = Math.hypot(p.x - x, p.y - y)
-      if (d < bestDistance) { bestDistance = d; best = s }
-    }
-    return best
-  }
-  // The stories that are not a dot of the background: the web in view, its pair, the stories of its theme and the webs of the week are drawn at the camera, not at the far zoom of the background.
-  const nearCamera = (s: PlegmaStory) => {
-    const story = focusStory()
-    if (s === story || s.id === plegma.compare) return true
-    if (st.webs.includes(s)) return true
-    const issue = core.focusIssue()
-    return issue !== null ? coreOf(issue).has(s) : !!story?.coded && spokeSet(story.issue).has(s)
-  }
-  // Behind a view the map is dots at the far zoom (stage-core.ts backPoint, which the frame draws them at): the pointer finds one where it is drawn, and only to tell what it is.
-  const pickBack = (x: number, y: number, reach: number) => {
-    const frame = backFrame()
-    const sec = reduced.value ? 0 : performance.now() / 1000
-    let best: PlegmaStory | null = null
-    let bestDistance = reach
-    for (const s of visible(80, Math.min(st.cam.z, BACK_Z))) {
-      if (s.n < PLEGMA_WEB_MIN || nearCamera(s)) continue
-      const at = backPoint(s, frame, sec)
-      const d = Math.hypot(at.x - x, at.y - y)
       if (d < bestDistance) { bestDistance = d; best = s }
     }
     return best
@@ -113,6 +93,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
   const leave = () => {
     st.lantern.on = false
     dropLink()
+    if (st.hoverLane >= 0) dropLane()
     if (!tipOn && !st.hover && st.hoverArticle < 0 && st.hoverNode < 0 && !st.hoverRing && st.hoverBand < 0) return
     st.hover = null
     st.hoverArticle = -1
@@ -145,6 +126,48 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       field: true,
       action: { label: t('story.article.open'), icon: 'eye', run: () => plegma.read(i) }
     }
+  }
+  // A lane of a theme pointed at (stage-lanes.ts): the story is lit there and in the rings (stores/plegma.ts hoverStory).
+  const dropLane = () => {
+    const s = lanes.laneStory(st.hoverLane)
+    st.hoverLane = -1
+    tipKey = ''
+    document.documentElement.style.cursor = ''
+    if (s && plegma.hoverStory === s.id) plegma.setHoverStory(null)
+  }
+  // An article on a lane: its title (data/story-titles, loaded for its story when it is first pointed at), outlet, group, time and how long after the story's first article it came,
+  // held beside its node.
+  const titles = new Map<number, string[] | null>()
+  let tipKey = ''
+  const laneArticle = (s: LaneStory, lane: number, j: number, e: PointerEvent) => {
+    const key = `${s.id}|${j}`
+    const tip = () => {
+      const o = plegma.themeLanes!.outlets[s.o[j]!]!
+      const title = titles.get(s.id)?.[j] || ''
+      return {
+        title: title || o.name,
+        rows: [
+          ...(title ? [{ label: o.name, value: '' }] : []),
+          { label: o.group ?? t('story.nogroup'), value: `${fmtDate(athensDate(s.t[j]!))}, ${athensClock(s.t[j]!)}`, color: `var(--cat-${s.slot[j]})` },
+          j === 0 ? { label: t('story.branches.first'), value: '' } : { label: t('story.branches.after'), value: lagText(s.t[j]! - s.t[0]!) }
+        ],
+        field: true
+      }
+    }
+    const at = () => {
+      const n = lanes.articlePoint(lane, j)
+      const box = canvas.value!.getBoundingClientRect()
+      return n ? { x: box.left + n.x, y: box.top + n.y, r: n.r + 3 } : undefined
+    }
+    if (tipKey === key && titles.get(s.id) !== null) return
+    tipKey = key
+    show(tip(), e, at())
+    if (titles.has(s.id)) return
+    titles.set(s.id, null)
+    storyTitles(s.id).then((list) => {
+      titles.set(s.id, list)
+      if (tipKey === key) show(tip(), e, at())
+    }).catch(() => titles.delete(s.id))
   }
   const onMove = (e: PointerEvent) => {
     if (!plegma.active || !st.world || e.pointerType === 'touch' || !pointerFine.value || phone.value) return
@@ -269,7 +292,28 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       return
     }
     dropLink()
-    // On the web of a theme the pointer finds a story or an outlet of a story; on the web of an outlet, a story or a day of it.
+    // On a theme the pointer finds an article on a lane, or a lane (its title, its line or its count); the rings follow the story pointed at.
+    if (core.focusIssue() !== null) {
+      const hit = lanes.laneAt(p.x, p.y)
+      const s = hit ? lanes.laneStory(hit.story) : null
+      if (hit && s) {
+        if (st.hoverLane !== hit.story) { st.hoverLane = hit.story; plegma.setHoverStory(s.id); if (reduced.value) kick() }
+        document.documentElement.style.cursor = 'pointer'
+        st.hover = null
+        if (hit.article >= 0) laneArticle(s, hit.story, hit.article, e)
+        else {
+          tipKey = ''
+          // While the lanes are zoomed the rings count the articles in view: the tooltip says how many, so the two agree.
+          const span = plegma.viewSpan
+          let seen = 0
+          if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen++
+          show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, ...(span ? [{ label: t('topic.lanes.inView'), value: fmtInt(seen) }] : []), ...(s.related.length ? [{ label: t('story.related.title'), value: fmtInt(s.related.length) }] : []), { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
+        }
+        return
+      }
+      if (st.hoverLane >= 0) { dropLane(); hide(); if (reduced.value) kick() }
+    }
+    // On the web of a group the pointer finds an outlet.
     if (webFocus()) {
       const i = themeNodeAt(p.x, p.y)
       const web = themeWebOf()
@@ -278,17 +322,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
         st.hover = null
         st.hoverNode = i
         const s = web.stories[web.story[i]!]!
-        const o = web.outlet[i]! >= 0 ? s.outlets[web.outlet[i]!]! : null
-        const mineOutlet = focusOutlet() !== null
-        show(s.href
-          ? { title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }], field: true }
-          : mineOutlet
-          ? o
-            ? { title: s.name, rows: [{ label: o.name, value: fmtInt(o.n), color: `var(--cat-${s.slot ?? 0})` }], field: true }
-            : { title: s.name, rows: [{ label: t('home.field.topic'), value: s.theme ?? '', color: `var(--cat-${s.slot ?? 0})` }, { label: t('home.field.articles'), value: fmtInt(s.n) }], field: true }
-          : o
-            ? { title: o.name, rows: [{ label: o.group ?? t('story.nogroup'), value: '', color: `var(--cat-${o.slot})` }, { label: s.name, value: fmtInt(o.n) }], field: true }
-            : { title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, { label: t('entity.fact.outlets'), value: fmtInt(s.media) }], field: true }, e)
+        show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }], field: true }, e)
         return
       }
       if (st.hoverNode >= 0) { st.hoverNode = -1; if (reduced.value) kick() }
@@ -319,12 +353,15 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       }
       if (st.hoverRing) { st.hoverRing = ''; hide(); if (reduced.value) kick() }
     }
-    const best = inHero ? pickAt(p.x, p.y, 14) : pickBack(p.x, p.y, 14)
+    // Only the hero tells of the stories of the world; behind a view (a story, a theme, an outlet, a group) the dots are only its background.
+    if (!inHero) return leave()
+    const best = pickAt(p.x, p.y, 14)
     if (!best) return leave()
     // Ground that is still black has nothing to tell yet.
-    if (inHero && !st.heroCleared && (st.heroRev.get(best.id) ?? 0) < 0.9) { st.hover = null; hide(); return }
-    // In the hero the story pointed at is lit; behind a view it is a dot of the background, and the tooltip is all it has.
-    if (inHero) { if (st.hover !== best && reduced.value) kick(); st.hover = best } else st.hover = null
+    if (!st.heroCleared && (st.heroRev.get(best.id) ?? 0) < 0.9) { st.hover = null; hide(); return }
+    // The story pointed at is lit.
+    if (st.hover !== best && reduced.value) kick()
+    st.hover = best
     const issueName = (st.world.issues[best.issue]!)
     show({
       title: name(best),
@@ -355,7 +392,16 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       navigateTo(storyHref(id))
       return
     }
-    // A story of the web of a theme opens that story; an outlet of the web of a group opens that outlet.
+    // A lane of a theme opens its story.
+    const lane = st.hoverLane >= 0 ? lanes.laneStory(st.hoverLane) : null
+    if (lane) {
+      hide()
+      st.hoverLane = -1
+      document.documentElement.style.cursor = ''
+      navigateTo(storyHref(lane.id))
+      return
+    }
+    // An outlet of the web of a group opens that outlet.
     const web = webFocus() ? themeWebOf() : null
     if (web && st.hoverNode > 0 && st.hoverNode < web.n) {
       const picked = web.stories[web.story[st.hoverNode]!]!

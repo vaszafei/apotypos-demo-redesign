@@ -156,11 +156,5 @@ export const createStageNames = (st: StageState, deps: StageDeps) => {
       ? [{ mid: stanceAt[k * 2]! + stanceAt[k * 2 + 1]! / 2 - back, span: stanceAt[k * 2 + 1]!, text: `${deps.t(`stance.${key}`)} · ${fmtPct(counts[k]! / total)}`, dot: st.stanceInk[k] ?? st.mute }]
       : []))
   }
-  const drawNamesColumns = (g: CanvasRenderingContext2D, a: RingAt, items: NameItem[], alpha: number) => {
-    const lr = plegma.labelRoom
-    if (!lr) return
-    const room = { x0: lr.room.x0 * st.width, y0: lr.room.y0 * st.height, x1: lr.room.x1 * st.width, y1: lr.room.y1 * st.height }
-    drawColumns(g, { fontText: st.fontText, paper: st.paper, ink: st.ink, mute: st.mute }, room, a, items, alpha)
-  }
-  return { drawNames, drawNamesColumns, stanceNames }
+  return { drawNames, stanceNames }
 }

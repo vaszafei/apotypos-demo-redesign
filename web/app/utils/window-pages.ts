@@ -1,6 +1,6 @@
-// The app shows only the days whose articles have times (14–27 Oct). October has no topics and no stance yet (#204, #214), so the pages built on them
+// The app shows only the days whose articles have times (14–27 Oct). The pages October has no data for yet (#204, #214; the topic page has it)
 // are hidden: left out of the nav and the search, and their route goes to Ιστορίες. Πρόσωπα is removed; its old routes go to Home.
-export const HIDDEN_ROUTES = ['/trends', '/topic', '/media', '/media/writing']
+export const HIDDEN_ROUTES = ['/trends', '/media', '/media/writing']
 export const GONE_ROUTES = ['/fingerprints', '/fingerprints/spread']
 
 const bare = (path: string) => path.replace(/\/+$/, '') || '/'

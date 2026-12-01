@@ -65,6 +65,8 @@ export interface StageState {
   // The ring of the story web turns from the arcs of the groups to the arcs of the stance and back: 0 is the groups, 1 the stance.
   ringMix: number
   hoverNode: number
+  // The story whose lane is under the pointer on a theme (its place in plegma.themeLanes), or -1.
+  hoverLane: number
   // The step the camera takes toward a click in the hero.
   walk: PlegmaCamera | null
   // The theme web was in the last frame, and where its story nodes were: the place a picked story is dived into from.
@@ -130,6 +132,7 @@ export const createStageState = (): StageState => ({
   pickLast: null,
   ringMix: 0,
   hoverNode: -1,
+  hoverLane: -1,
   walk: null,
   wasTheme: false,
   diveSpot: new Map(),

@@ -1,8 +1,9 @@
 import { defineStore } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, ref, shallowRef } from 'vue'
 import type { PlegmaRegion } from '../utils/plegma/plegma-camera.ts'
 import type { PlegmaArticle, PlegmaHighlight } from '../utils/plegma/plegma-articles.ts'
 import type { PlegmaThemeStory } from '../utils/plegma/plegma-theme.ts'
+import type { ThemeLaneData } from '../utils/plegma/plegma-lanes.ts'
 import { plegmaFocusOf, samePlegmaFocus } from '../utils/plegma/plegma-route.ts'
 import type { PlegmaFocus } from '../utils/plegma/plegma-route.ts'
 
@@ -60,14 +61,16 @@ export const usePlegmaStore = defineStore('plegma', () => {
   // The stance is a count for the whole story, not for each article, so it is a ring and the nodes keep their sectors. `stance` holds [critical, neutral, supportive].
   const ring = ref<'outlets' | 'groups' | 'stance'>('outlets')
   const stance = ref<number[] | null>(null)
-  // The largest stories of the focused theme with the outlets that wrote each, which the theme view reads from the fixtures; null until it has them. The stage draws its web from them.
+  // The outlets of the focused group (GroupDetail.vue), the nodes of its web (utils/plegma/plegma-theme.ts); null until the view has them.
   const themeStories = ref<PlegmaThemeStory[] | null>(null)
-  // The groups that wrote the theme, with their articles, for the arcs of the ring of its web; null until the theme view has them.
+  // All the stories of the focused theme with the times of their articles, for its lanes (utils/plegma/plegma-lanes.ts); null until the theme view has them.
+  const themeLanes = shallowRef<ThemeLaneData | null>(null)
+  // The arcs of the ring of a group's web, with their articles; null until the view has them.
   const themeGroups = ref<{ name: string, slot: number, n: number }[] | null>(null)
   // The dot picked on the web of a day (Home, Ιστορίες) that dives into a page: the page (`s<story>` or `t<theme>`), the dot's place on the stage (px), its radius and fill (null: a ring of gray).
   // The stage takes it (and sets null) once that page is in view and has its free area (utils/plegma/plegma-dive.ts).
   const diveFrom = ref<{ key: string, x: number, y: number, r: number, fill: string | null } | null>(null)
-  // The color slot of the focused outlet's group, for the center of its web (themeStories then holds the stories of the outlet); 0 for an outlet with no group.
+  // The color slot of the focused group, for the center of its web; 0 for none.
   const outletSlot = ref(0)
   // Home under the hero («Η επικαιρότητα»): the day (an index of the dates) whose best stories are the webs, and the story picked among them. null while the hero is in view:
   // the webs are then the best of the latest week. The section sets and clears them, so no route change has to.
@@ -102,6 +105,7 @@ export const usePlegmaStore = defineStore('plegma', () => {
       ring.value = next?.kind === 'story' || next?.kind === 'theme' ? 'outlets' : 'groups'
       stance.value = null
       themeStories.value = null
+      themeLanes.value = null
       themeGroups.value = null
       outletSlot.value = 0
     }
@@ -126,9 +130,10 @@ export const usePlegmaStore = defineStore('plegma', () => {
   const setThemeGroups = (value: { name: string, slot: number, n: number }[] | null) => { themeGroups.value = value }
   const setOutletSlot = (value: number) => { outletSlot.value = value }
   const setThemeStories = (value: PlegmaThemeStory[] | null) => { themeStories.value = value }
+  const setThemeLanes = (value: ThemeLaneData | null) => { themeLanes.value = value }
   const setHomeDay = (value: number | null) => { homeDay.value = value }
   const pickHome = (id: number | null) => { homePick.value = id }
   const setHomeDim = (value: boolean) => { homeDim.value = value }
 
-  return { active, backdrop, leaving, setLeaving, focus, day, compare, landed, region, articles, labelRoom, highlight, hoverStory, related, articleLinks, outletPick, pickSlots, inkSlot, reading, read, viewSpan, setViewSpan, lanes, setLanes, ring, stance, themeStories, themeGroups, diveFrom, outletSlot, homeDay, homePick, homeDim, syncRoute, stepTo, compareWith, setLanded, setRegion, setLabelRoom, setArticles, setHighlight, setHoverStory, setRelated, setArticleLinks, setOutletPick, setRing, setStance, setThemeStories, setThemeGroups, setDiveFrom, setOutletSlot, setHomeDay, pickHome, setHomeDim }
+  return { active, backdrop, leaving, setLeaving, focus, day, compare, landed, region, articles, labelRoom, highlight, hoverStory, related, articleLinks, outletPick, pickSlots, inkSlot, reading, read, viewSpan, setViewSpan, lanes, setLanes, ring, stance, themeStories, themeLanes, themeGroups, diveFrom, outletSlot, homeDay, homePick, homeDim, syncRoute, stepTo, compareWith, setLanded, setRegion, setLabelRoom, setArticles, setHighlight, setHoverStory, setRelated, setArticleLinks, setOutletPick, setRing, setStance, setThemeStories, setThemeLanes, setThemeGroups, setDiveFrom, setOutletSlot, setHomeDay, pickHome, setHomeDim }
 })

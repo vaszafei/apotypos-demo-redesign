@@ -78,7 +78,7 @@ const lines = computed(() => {
 const webStories = computed(() => {
   const m = model.value
   if (!m) return null
-  return m.grp.outlets.filter(o => o.collected > 0).slice(0, PLEGMA_THEME_STORIES).map((o, i) => ({ id: i + 1, name: o.name, n: o.collected, media: 0, outlets: [], href: outletHref(o.slug) }))
+  return m.grp.outlets.filter(o => o.collected > 0).slice(0, PLEGMA_THEME_STORIES).map((o, i) => ({ id: i + 1, name: o.name, n: o.collected, href: outletHref(o.slug) }))
 })
 watch(webStories, list => plegma.setThemeStories(list?.length ? list : null), { immediate: true })
 watch(() => (model.value ? slotOfColor(model.value.color) : 0), slot => plegma.setOutletSlot(slot), { immediate: true })
