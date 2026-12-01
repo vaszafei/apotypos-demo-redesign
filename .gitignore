@@ -1,3 +1,9 @@
 .context/compound-engineering/
 .visual-check/
 *.dump
+
+# Session prompt media (screenshots, recordings) stay local; only text is versioned
+docs/prompts/**/*.png
+docs/prompts/**/*.webp
+docs/prompts/**/*.webm
+__pycache__/
