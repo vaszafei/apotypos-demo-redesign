@@ -9,13 +9,16 @@ import { TAU, clamp, withAlpha } from './stage-draw-util'
 import type { StageState } from './stage-state'
 import type { StageDeps } from './stage-core'
 
-// The lanes of a theme in view (utils/plegma/plegma-lanes.ts), in the map region: a lane per large story over the days of the theme, a node per article in the color of its
-// group (the first filled), the title before the lane and the articles after it; the other stories as one faint strip under the lanes, and the days band at the bottom, as on a story.
-// The time zooms as the web of a story does (utils/plegma/plegma-zoom.ts, the input in stage-zoom.ts): only along the time, the rows stay. A lane that starts before the view has its
-// title held at the left of the view. A part of a ring pointed at (stores/plegma.ts highlight) lights its articles.
+// The lanes of a theme in view (utils/plegma/plegma-lanes.ts), in the map region: a lane per large story over the days of the theme, drawn as a branch of Κλαδιά on a story: a loose
+// line through its articles in the color of the group that broke it, a hollow node per article in the color of its group, the first filled and glowing, the title before it. The other
+// stories are one faint grey strip under the lanes, and the days band is at the bottom, as on a story. The time zooms as the web of a story does (utils/plegma/plegma-zoom.ts, the input
+// in stage-zoom.ts): only along the time; the lanes with no article in view leave and the others close up. A lane that starts before the view has its title held at the left of the
+// view. A part of a ring pointed at (stores/plegma.ts highlight) lights its articles.
 const ROW_MAX = 22
 const ROW_MIN = 15
-const ROW_SPREAD = 26
+const ROW_SPREAD = 38
+// Zoomed, the lanes left in view close up to rows this far apart at most.
+const ROW_CLOSE = 56
 // The room for the titles of the stories that start on the first day, and for the count after a lane.
 const LEAD = 200
 const TAIL = 36
@@ -29,6 +32,10 @@ const DOT_FIRST = 4.2
 const DOT_REST = 1.7
 const ZOOM_GROW = 0.3
 const LIT_GROW = 1.3
+// The branch of a lane wanders off its row by a slow wave (WAVE px long at the whole time) and a little noise for each article, as a share of the room the row has.
+const WAVE = 70
+const WAVE_NOISE = 0.4
+const noise = (n: number) => { const v = Math.sin(n * 12.9898) * 43758.5453; return v - Math.floor(v) }
 // The lanes come in one after another, the largest story first (LANE_LAG s apart), each drawn from its first article to its last in LANE_GROW s; leaving, they draw back.
 const LANE_LAG = 0.045
 const LANE_GROW = 0.7
@@ -49,11 +56,15 @@ type Base = {
   base: number
   step: number
   lanes: { story: number, y: number, title: string, titleW: number, rank: number }[]
+  // The offset of each article of a lane from its row, from -1 to 1 of the room (the first on the row).
+  wave: Float32Array[]
+  top: number
+  bottom: number
   rest: { count: number, y: number, list: number[] }
   days: number[]
 }
-// The y of each node for a zoom: the nodes of a lane keep apart along it (Observable Plot's dodge), so they spread as the zoom opens the time.
-type Dodged = { key: string, lanes: Float32Array[], rest: Float32Array }
+// The y of each node of the strip for a zoom: they keep apart along it (Observable Plot's dodge), so they spread as the zoom opens the time.
+type Dodged = { key: string, rest: Float32Array }
 
 // Dots on a line that keep apart: each takes the nearest free offset from the line, up to `room`, with the placed ones bucketed by x.
 const dodger = (cell: number) => {
@@ -82,6 +93,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   let dodged: Dodged | null = null
   const bands = new Map<number, Float32Array>()
   let lit = -1
+  // The y of each lane as drawn, eased toward its row (closer up while zoomed).
+  const laneY = new Map<number, number>()
   let litMix = 0
   let since = 0
   // The zoom of the time, its own (a story's web has st.zoom); it starts over for each theme.
@@ -124,11 +137,14 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     // The rows that are used share the height down to the strip (a little more room each, never more than ROW_SPREAD).
     const step = Math.min(ROW_SPREAD, room / Math.max(1, res.rows))
     const lanes = res.lanes.map(lane => ({ story: lane.story, y: top + lane.row * step + step / 2, title: titles[lane.story]!, titleW: widths[lane.story]!, rank: ranks.indexOf(lane) }))
+    const wave = lanes.map(lane => Float32Array.from(list[lane.story]!.t, (m, j) => j === 0 ? 0 : (1 - WAVE_NOISE) * Math.sin(x(m) / WAVE + list[lane.story]!.id * 1.7) + WAVE_NOISE * (noise(list[lane.story]!.id * 997 + j) * 2 - 1)))
+    const ys = lanes.map(lane => lane.y)
     const days: number[] = []
     for (let d = t0; d < t1; d = athensMidnight(d + 1440 + 720)) days.push(d)
-    base = { key, t0, t1, left, right, X0, X1, mid: (X0 + X1) / 2, axisY, base: base0, step, lanes, rest: { count: res.rest.length, y: stripY, list: res.rest }, days }
+    base = { key, t0, t1, left, right, X0, X1, mid: (X0 + X1) / 2, axisY, base: base0, step, lanes, wave, top: Math.min(...ys), bottom: Math.max(...ys), rest: { count: res.rest.length, y: stripY, list: res.rest }, days }
     dodged = null
     bands.clear()
+    laneY.clear()
     return base
   }
   // The x of a minute at the zoom, and the minute of an x.
@@ -140,20 +156,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const key = `${B.key}|${zs.z.toFixed(3)}`
     if (dodged?.key === key) return dodged
     const k = (B.X1 - B.X0) / (B.t1 - B.t0) * zs.z
-    const r = DOT * grow()
-    // A node stays whole inside its lane's clip, at its largest (pointed at, or lit by a ring).
-    const room = Math.max(0, B.step / 2 - r * LIT_GROW - 1)
-    const lanes = B.lanes.map((lane) => {
-      const s = list[lane.story]!
-      const place = dodger(8)
-      const ys = new Float32Array(s.t.length)
-      for (let j = 0; j < s.t.length; j++) ys[j] = j === 0 ? lane.y : place((s.t[j]! - B.t0) * k, lane.y, r, room)
-      return ys
-    })
     const place = dodger(6)
     const rest: number[] = []
     for (const i of B.rest.list) { const s = list[i]!; for (let j = 0; j < s.t.length; j++) rest.push(place((s.t[j]! - B.t0) * k, B.rest.y, DOT_REST, STRIP / 2 - 1)) }
-    dodged = { key, lanes, rest: Float32Array.from(rest) }
+    dodged = { key, rest: Float32Array.from(rest) }
     return dodged
   }
   // The days band in steps that shorten as the zoom opens the time.
@@ -287,10 +293,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       g.stroke(line)
       g.filter = 'none'
     }
-    // The other stories: one strip, a faint dot per article.
+    // The other stories: one strip, a faint grey dot per article (in the color of its group when a ring lights it).
     if (B.rest.count) {
       const restIn = (reduced.value ? 1 : smooth(0.3, 0.9, since)) * leave
-      const fills = new Map<number, Path2D>()
+      const fills = new Path2D()
       const lit = new Map<number, Path2D>()
       let q = 0
       for (const i of B.rest.list) {
@@ -299,15 +305,15 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
           const x = X(s.t[j]!)
           if (!inView(x)) continue
           const slot = s.slot[j]!
-          const into = h && match(s, j) ? lit : fills
-          let path = into.get(slot)
-          if (!path) { path = new Path2D(); into.set(slot, path) }
+          let path = fills
+          if (h && match(s, j)) { path = lit.get(slot) ?? new Path2D(); lit.set(slot, path) }
           path.moveTo(x + DOT_REST, D.rest[q]!)
           path.arc(x, D.rest[q]!, DOT_REST, 0, TAU)
         }
       }
-      g.globalAlpha = 0.4 * restIn * back * (1 - 0.7 * hl)
-      for (const [slot, path] of fills) { g.fillStyle = st.groupInk[slot] ?? st.mute; g.fill(path) }
+      g.globalAlpha = 0.28 * restIn * back * (1 - 0.7 * hl)
+      g.fillStyle = st.mute
+      g.fill(fills)
       // The articles of the part of a ring pointed at stay strong.
       g.globalAlpha = (0.4 + 0.6 * hl) * restIn
       for (const [slot, path] of lit) { g.fillStyle = st.groupInk[slot] ?? st.mute; g.fill(path) }
@@ -354,72 +360,100 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       g.fillText(t('topic.lanes.rest', { n: fmtInt(B.rest.count) }), B.X0 - LANE_TITLE_GAP, B.rest.y)
     }
 
-    // The lanes: their lines and nodes inside the time in view, their titles before them (held at the left of the view when the lane starts before it).
+    // The lanes: their branches and nodes inside the time in view, their titles before them.
     g.lineCap = 'round'
     g.textBaseline = 'middle'
     const r0 = DOT * grow()
     const rFirst = DOT_FIRST * grow()
+    // A node stays whole inside its lane's clip, at its largest (pointed at, or lit by a ring).
+    const room = Math.max(0, B.step / 2 - r0 * LIT_GROW - 1)
+    const zoomed = isZoomed(zs)
+    const seen = B.lanes.map((lane) => { const s = list[lane.story]!; for (let j = 0; j < s.t.length; j++) if (inView(X(s.t[j]!))) return true; return false })
+    const rows = [...new Set(B.lanes.filter((_, li) => seen[li]).map(l => l.y))].sort((a, b) => a - b)
+    const gap = rows.length > 1 ? Math.min(ROW_CLOSE, (B.bottom - B.top) / (rows.length - 1)) : 0
     B.lanes.forEach((lane, li) => {
+      const want = zoomed && seen[li] ? B.top + rows.indexOf(lane.y) * gap : lane.y
+      const was = laneY.get(li) ?? want
+      const ly = reduced.value ? want : was + (want - was) * Math.min(1, dt * 7)
+      laneY.set(li, ly)
       const s = list[lane.story]!
       const on = mix > 0.01 && lit === lane.story
-      const ys = D.lanes[li]!
       const sx = X(s.t[0]!)
       const ex = Math.max(X(s.t.at(-1)!), sx + 2)
-      st.diveSpot.set(s.id, { x: sx, y: lane.y, r: rFirst })
-      if (ex < B.X0 - 6 || sx > B.X1 + 6) return
+      st.diveSpot.set(s.id, { x: sx, y: ly, r: rFirst })
+      if (!seen[li] && (zoomed || ex < B.X0 - 6 || sx > B.X1 + 6)) return
       const span = Math.min(reduced.value ? 1 : ease((since - lane.rank * LANE_LAG) / LANE_GROW), leave)
       if (span <= 0.001) return
       const reach = sx + (ex - sx) * span
       let hits = 0
       if (h) for (let j = 0; j < s.t.length; j++) if (match(s, j)) hits++
       const strong = (on ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1)
-      const xs = new Float32Array(s.t.length)
+      const fade = Math.min(1, span * 3)
+      const xs = Float32Array.from(s.t, m => X(m))
+      const ys = Float32Array.from(B.wave[li]!, w => ly + w * room)
       g.save()
       g.beginPath()
-      g.rect(B.X0 - 6, lane.y - B.step / 2, B.X1 - B.X0 + 12, B.step)
+      g.rect(B.X0 - 6, ly - B.step / 2, B.X1 - B.X0 + 12, B.step)
       g.clip()
-      g.globalAlpha = (on ? 0.7 : 0.35) * strong * Math.min(1, span * 3)
-      g.strokeStyle = on ? st.ink : st.mute
-      g.lineWidth = 0.8 + Math.sqrt(s.n) / 7
-      g.beginPath()
-      g.moveTo(sx, lane.y)
-      g.lineTo(reach, lane.y)
-      g.stroke()
+      // The branch: a smooth line through the articles drawn so far, in the color of the group that broke the story.
+      const pts: number[] = []
+      for (let j = 0; j < s.t.length; j++) {
+        if (xs[j]! > reach + 0.5) break
+        if (xs[j]! >= B.X0 - 60 && xs[j]! <= B.X1 + 60) pts.push(xs[j]!, ys[j]!)
+      }
+      if (pts.length >= 4) {
+        g.globalAlpha = (on ? 0.85 : 0.5) * strong * fade
+        g.strokeStyle = st.groupInk[s.slot[0]!] ?? st.mute
+        g.lineWidth = on ? 1.4 : 1
+        g.beginPath()
+        g.moveTo(pts[0]!, pts[1]!)
+        for (let q = 2; q < pts.length - 2; q += 2) g.quadraticCurveTo(pts[q]!, pts[q + 1]!, (pts[q]! + pts[q + 2]!) / 2, (pts[q + 1]! + pts[q + 3]!) / 2)
+        g.lineTo(pts.at(-2)!, pts.at(-1)!)
+        g.stroke()
+      }
       g.lineWidth = 1
       for (let j = s.t.length - 1; j >= 0; j--) {
-        const px = X(s.t[j]!)
-        xs[j] = px
+        const px = xs[j]!
         if (px > reach + 0.5 || !inView(px)) continue
         const lit2 = h ? match(s, j) : false
-        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
         const ink = st.groupInk[s.slot[j]!] ?? st.mute
+        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
         g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1)
+        if (j === 0) {
+          const glow = g.createRadialGradient(px, ly, 0, px, ly, r * 2.6)
+          glow.addColorStop(0, withAlpha(ink, 0.35))
+          glow.addColorStop(1, withAlpha(ink, 0))
+          g.fillStyle = glow
+          g.beginPath()
+          g.arc(px, ly, r * 2.6, 0, TAU)
+          g.fill()
+        }
         g.beginPath()
         g.arc(px, ys[j]!, r, 0, TAU)
-        g.fillStyle = j === 0 || on || (lit2 && hl > 0.5) ? ink : st.paper
+        g.fillStyle = j === 0 || (lit2 && hl > 0.5) ? ink : st.paper
         g.fill()
         g.strokeStyle = ink
         g.stroke()
       }
       g.restore()
-      drawn.push({ story: lane.story, y: lane.y, x0: Math.max(sx, B.X0) - LANE_TITLE_GAP - lane.titleW, x1: Math.min(ex, B.X1), xs, ys, r: r0 })
-      const words = Math.min(1, span * 3) * strong
-      const tx = Math.max(sx, B.X0) - LANE_TITLE_GAP
+      drawn.push({ story: lane.story, y: ly, x0: Math.max(sx, B.X0) - LANE_TITLE_GAP - lane.titleW, x1: Math.min(ex, B.X1), xs, ys, r: r0 })
+      const tx = Math.max(sx, B.X0) - LANE_TITLE_GAP - (sx >= B.X0 ? rFirst : 0)
       g.font = `${on ? '600 ' : ''}11px ${st.fontText}`
       g.textAlign = 'right'
       g.lineJoin = 'round'
-      g.globalAlpha = 0.9 * words
+      g.globalAlpha = 0.9 * fade * strong
       g.strokeStyle = st.paper
       g.lineWidth = 3
-      g.strokeText(lane.title, tx, lane.y)
-      g.globalAlpha = words
+      g.strokeText(lane.title, tx, ly)
+      g.globalAlpha = fade * strong
       g.fillStyle = st.ink
-      g.fillText(lane.title, tx, lane.y)
-      if (span >= 1 && ex <= B.X1 + 6) {
+      g.fillText(lane.title, tx, ly)
+      // The count of the story, while it is pointed at.
+      if (on && span >= 1 && ex <= B.X1 + 6) {
         g.font = `10.5px ${st.fontText}`
         g.textAlign = 'left'
         g.fillStyle = st.mute
-        g.fillText(fmtInt(s.n), ex + 8, lane.y)
+        g.fillText(fmtInt(s.n), ex + 8 + r0, ly)
       }
     })
     g.restore()

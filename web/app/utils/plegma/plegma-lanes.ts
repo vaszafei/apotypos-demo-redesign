@@ -11,7 +11,7 @@ export interface ThemeLane { story: number, row: number }
 export interface ThemeLanes { lanes: ThemeLane[], rest: number[], rows: number }
 
 // The most lanes: more is a list, not a picture.
-export const THEME_LANES = 34
+export const THEME_LANES = 16
 // The gap between a title and its lane, and between the count at the end of a lane and the next title on its row.
 export const LANE_TITLE_GAP = 8
 const LANE_ROW_GAP = 10
