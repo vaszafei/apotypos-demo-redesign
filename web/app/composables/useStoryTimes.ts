@@ -88,3 +88,23 @@ export const useThemeCopies = (ids: MaybeRefOrGetter<number[]>) => {
   }, { immediate: true })
   return { copiers }
 }
+
+// The rows of data/story-times for a set of stories (a theme), by story id; empty until their shards are loaded. Loads the shards of those stories only, in the browser.
+export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
+  const rows = shallowRef(new Map<number, number[]>())
+  watch(() => toValue(ids), async (list) => {
+    rows.value = new Map()
+    if (!import.meta.client || !list.length) return
+    const keys = [...new Set(list.map(id => id % STORY_TIME_SHARDS))]
+    const loaded = await Promise.all(keys.map(k => shardOf<number>('story-times', k)))
+    if (toValue(ids) !== list) return
+    const shard = new Map(keys.map((k, i) => [k, loaded[i]!]))
+    const out = new Map<number, number[]>()
+    for (const id of list) {
+      const row = shard.get(id % STORY_TIME_SHARDS)![String(id)]
+      if (row) out.set(id, row)
+    }
+    rows.value = out
+  }, { immediate: true })
+  return { rows }
+}

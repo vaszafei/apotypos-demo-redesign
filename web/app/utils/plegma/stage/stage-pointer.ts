@@ -7,6 +7,7 @@ import type { Ref } from 'vue'
 import type { StageCore, StageDeps } from './stage-core'
 import type { StageArticles } from './stage-articles'
 import type { StageTheme } from './stage-theme'
+import type { StageLanes } from './stage-lanes'
 import type { StageHero } from './stage-hero'
 import type { TipAnchor } from '~/stores/tooltip'
 
@@ -23,7 +24,7 @@ export interface PointerDeps extends StageDeps {
 // The stage is behind the page, so the pointer is read on the window; a card, a link or a control under it is not the map.
 export const CAPTURES = 'a, button, input, select, textarea, [role="dialog"], .dcard, .plegma-card, .plegma-day, .plegma-title, .plegma-dock, .kpi-tile, .page-head, .section-nav, .trail-bar, .header-bar, .sidebar, .page-footer, .tooltip, .outlet-link-hit'
 
-export const createStagePointer = (st: StageState, deps: PointerDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero) => {
+export const createStagePointer = (st: StageState, deps: PointerDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero, lanes: StageLanes) => {
   const { plegma, reduced, locale, pointerFine, phone, canvas, tooltip, t, kick } = deps
   const { visible, placed, drift, focusStory, focusOutlet, webFocus, behind, name, coreOf, spokeSet, BACK_Z, backFrame, backPoint } = core
   const { articleAt, ringAt, sectorOf, byOutlet, nodeArticle, isBranch, lagText, bandAt, nodePoint } = articles
@@ -113,6 +114,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
   const leave = () => {
     st.lantern.on = false
     dropLink()
+    if (st.hoverLane >= 0) { st.hoverLane = -1; document.documentElement.style.cursor = '' }
     if (!tipOn && !st.hover && st.hoverArticle < 0 && st.hoverNode < 0 && !st.hoverRing && st.hoverBand < 0) return
     st.hover = null
     st.hoverArticle = -1
@@ -269,6 +271,18 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       return
     }
     dropLink()
+    // On a theme the pointer finds a lane: its title, its line or its count.
+    if (core.focusIssue() !== null) {
+      const i = lanes.laneAt(p.x, p.y)
+      const s = i >= 0 ? lanes.laneStory(i) : null
+      if (s) {
+        if (st.hoverLane !== i) { st.hoverLane = i; document.documentElement.style.cursor = 'pointer'; if (reduced.value) kick() }
+        st.hover = null
+        show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
+        return
+      }
+      if (st.hoverLane >= 0) { st.hoverLane = -1; document.documentElement.style.cursor = ''; hide(); if (reduced.value) kick() }
+    }
     // On the web of a theme the pointer finds a story or an outlet of a story; on the web of an outlet, a story or a day of it.
     if (webFocus()) {
       const i = themeNodeAt(p.x, p.y)
@@ -353,6 +367,15 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       hoverLink = null
       document.documentElement.style.cursor = ''
       navigateTo(storyHref(id))
+      return
+    }
+    // A lane of a theme opens its story.
+    const lane = st.hoverLane >= 0 ? lanes.laneStory(st.hoverLane) : null
+    if (lane) {
+      hide()
+      st.hoverLane = -1
+      document.documentElement.style.cursor = ''
+      navigateTo(storyHref(lane.id))
       return
     }
     // A story of the web of a theme opens that story; an outlet of the web of a group opens that outlet.

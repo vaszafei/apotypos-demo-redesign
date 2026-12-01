@@ -10,16 +10,18 @@ import type { Ref } from 'vue'
 import type { StageCore, StageDeps } from './stage-core'
 import type { StageArticles } from './stage-articles'
 import type { StageTheme } from './stage-theme'
+import type { StageLanes } from './stage-lanes'
 import type { StageHero } from './stage-hero'
 
 // One frame of the stage: the dots of the world, the webs of the stories, the dashed arcs of the themes, the lines from the story in view, and the web in view (the hero, a theme, a story's articles).
 export interface DrawDeps extends StageDeps { canvas: Ref<HTMLCanvasElement | undefined>, canvasFocus: Ref<HTMLCanvasElement | undefined> }
 
-export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero) => {
+export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero, lanes: StageLanes) => {
   const { plegma, reduced, canvas, canvasFocus } = deps
   const { placed, drift, colourOf, focusStory, focusIssue, focusOutlet, behind, coreOf, spokeSet, targetCamera, CLEAR_PAD, visible, arcOf, ease, BACK_Z, backFrame, backPoint } = core
   const { drawArticles, clearRadius, linkFrom, isBranch } = articles
   const { drawTheme } = theme
+  const { drawLanes } = lanes
   const { drawHero } = hero
   const EMPTY = new Set<PlegmaStory>()
   // The most lines from a picked story to other stories.
@@ -344,7 +346,9 @@ export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore,
       a.stroke()
     }
     a.setLineDash([])
-    if (issue !== null || outletOn) drawTheme(f, sec, dt)
+    // A theme has its lanes; an outlet or a group, its web.
+    if (issue !== null) drawLanes(f, dt)
+    else if (outletOn) drawTheme(f, sec, dt)
     // The line the camera travels along (from the story it left to the story in view): lit while the camera goes, it fades as the lines of the story in view come in.
     if (st.travel && !st.flight && linkIn >= 1) st.travel = null
     if (st.travel) {

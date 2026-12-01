@@ -1,8 +1,9 @@
 import { defineStore } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, ref, shallowRef } from 'vue'
 import type { PlegmaRegion } from '../utils/plegma/plegma-camera.ts'
 import type { PlegmaArticle, PlegmaHighlight } from '../utils/plegma/plegma-articles.ts'
 import type { PlegmaThemeStory } from '../utils/plegma/plegma-theme.ts'
+import type { LaneStory } from '../utils/plegma/plegma-lanes.ts'
 import { plegmaFocusOf, samePlegmaFocus } from '../utils/plegma/plegma-route.ts'
 import type { PlegmaFocus } from '../utils/plegma/plegma-route.ts'
 
@@ -62,6 +63,8 @@ export const usePlegmaStore = defineStore('plegma', () => {
   const stance = ref<number[] | null>(null)
   // The largest stories of the focused theme with the outlets that wrote each, which the theme view reads from the fixtures; null until it has them. The stage draws its web from them.
   const themeStories = ref<PlegmaThemeStory[] | null>(null)
+  // All the stories of the focused theme with the times of their articles, for its lanes (utils/plegma/plegma-lanes.ts); null until the theme view has them.
+  const themeLanes = shallowRef<LaneStory[] | null>(null)
   // The groups that wrote the theme, with their articles, for the arcs of the ring of its web; null until the theme view has them.
   const themeGroups = ref<{ name: string, slot: number, n: number }[] | null>(null)
   // The dot picked on the web of a day (Home, Ιστορίες) that dives into a page: the page (`s<story>` or `t<theme>`), the dot's place on the stage (px), its radius and fill (null: a ring of gray).
@@ -102,6 +105,7 @@ export const usePlegmaStore = defineStore('plegma', () => {
       ring.value = next?.kind === 'story' || next?.kind === 'theme' ? 'outlets' : 'groups'
       stance.value = null
       themeStories.value = null
+      themeLanes.value = null
       themeGroups.value = null
       outletSlot.value = 0
     }
@@ -126,9 +130,10 @@ export const usePlegmaStore = defineStore('plegma', () => {
   const setThemeGroups = (value: { name: string, slot: number, n: number }[] | null) => { themeGroups.value = value }
   const setOutletSlot = (value: number) => { outletSlot.value = value }
   const setThemeStories = (value: PlegmaThemeStory[] | null) => { themeStories.value = value }
+  const setThemeLanes = (value: LaneStory[] | null) => { themeLanes.value = value }
   const setHomeDay = (value: number | null) => { homeDay.value = value }
   const pickHome = (id: number | null) => { homePick.value = id }
   const setHomeDim = (value: boolean) => { homeDim.value = value }
 
-  return { active, backdrop, leaving, setLeaving, focus, day, compare, landed, region, articles, labelRoom, highlight, hoverStory, related, articleLinks, outletPick, pickSlots, inkSlot, reading, read, viewSpan, setViewSpan, lanes, setLanes, ring, stance, themeStories, themeGroups, diveFrom, outletSlot, homeDay, homePick, homeDim, syncRoute, stepTo, compareWith, setLanded, setRegion, setLabelRoom, setArticles, setHighlight, setHoverStory, setRelated, setArticleLinks, setOutletPick, setRing, setStance, setThemeStories, setThemeGroups, setDiveFrom, setOutletSlot, setHomeDay, pickHome, setHomeDim }
+  return { active, backdrop, leaving, setLeaving, focus, day, compare, landed, region, articles, labelRoom, highlight, hoverStory, related, articleLinks, outletPick, pickSlots, inkSlot, reading, read, viewSpan, setViewSpan, lanes, setLanes, ring, stance, themeStories, themeLanes, themeGroups, diveFrom, outletSlot, homeDay, homePick, homeDim, syncRoute, stepTo, compareWith, setLanded, setRegion, setLabelRoom, setArticles, setHighlight, setHoverStory, setRelated, setArticleLinks, setOutletPick, setRing, setStance, setThemeStories, setThemeLanes, setThemeGroups, setDiveFrom, setOutletSlot, setHomeDay, pickHome, setHomeDim }
 })

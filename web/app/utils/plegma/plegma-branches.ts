@@ -68,7 +68,7 @@ const athensOffset = (minute: number) => {
   return (Date.UTC(+p.year!, +p.month! - 1, +p.day!, +p.hour!, +p.minute!) / 60000) - minute
 }
 // The minute (UTC) of the Athens midnight that begins the day of a minute.
-const athensMidnight = (minute: number) => {
+export const athensMidnight = (minute: number) => {
   const local = minute + athensOffset(minute)
   const mid = local - (((local % 1440) + 1440) % 1440)
   return mid - athensOffset(mid - athensOffset(minute))

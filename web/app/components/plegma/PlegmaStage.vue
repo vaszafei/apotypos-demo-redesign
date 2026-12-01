@@ -11,6 +11,7 @@ import { createStageState } from '~/utils/plegma/stage/stage-state'
 import { createStageCore } from '~/utils/plegma/stage/stage-core'
 import { createStageArticles } from '~/utils/plegma/stage/stage-articles'
 import { createStageTheme } from '~/utils/plegma/stage/stage-theme'
+import { createStageLanes } from '~/utils/plegma/stage/stage-lanes'
 import { createStageHero } from '~/utils/plegma/stage/stage-hero'
 import { createStageDraw } from '~/utils/plegma/stage/stage-draw'
 import { createStagePointer } from '~/utils/plegma/stage/stage-pointer'
@@ -37,9 +38,10 @@ const core = createStageCore(st, deps)
 const { readTokens, behind, targetCamera } = core
 const articles = createStageArticles(st, deps, core)
 const theme = createStageTheme(st, deps, core)
+const lanes = createStageLanes(st, deps)
 const hero = createStageHero(st, { reduced, tooltip, fogged, kick: () => kick() }, core)
-const draw = createStageDraw(st, { ...deps, canvas, canvasFocus }, core, articles, theme, hero).draw
-const pointer = createStagePointer(st, { ...deps, pointerFine, phone, canvas, tooltip, t, kick: () => kick() }, core, articles, theme, hero)
+const draw = createStageDraw(st, { ...deps, canvas, canvasFocus }, core, articles, theme, hero, lanes).draw
+const pointer = createStagePointer(st, { ...deps, pointerFine, phone, canvas, tooltip, t, kick: () => kick() }, core, articles, theme, hero, lanes)
 const { leave } = pointer
 const zoom = createStageZoom(st, { ...deps, pointerFine, canvas, kick: () => kick() }, core, articles)
 
