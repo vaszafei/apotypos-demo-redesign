@@ -27,7 +27,7 @@ export const CAPTURES = 'a, button, input, select, textarea, [role="dialog"], .d
 
 export const createStagePointer = (st: StageState, deps: PointerDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero, lanes: StageLanes) => {
   const { plegma, reduced, locale, pointerFine, phone, canvas, tooltip, t, kick } = deps
-  const { visible, placed, drift, focusStory, webFocus, behind, name, coreOf, spokeSet, BACK_Z, backFrame, backPoint } = core
+  const { visible, placed, drift, focusStory, webFocus, behind, name } = core
   const { articleAt, ringAt, sectorOf, byOutlet, nodeArticle, isBranch, lagText, bandAt, nodePoint } = articles
   const { themeNodeAt, themeWebOf, themeRingAt } = theme
   const { explore } = hero
@@ -41,28 +41,6 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       // On Home the stories drift (draw), so the pointer finds them where they are drawn.
       if (!plegma.focus && !reduced.value) { const o = drift(s, performance.now() / 1000); p.x += o.x; p.y += o.y }
       const d = Math.hypot(p.x - x, p.y - y)
-      if (d < bestDistance) { bestDistance = d; best = s }
-    }
-    return best
-  }
-  // The stories that are not a dot of the background: the web in view, its pair, the stories of its theme and the webs of the week are drawn at the camera, not at the far zoom of the background.
-  const nearCamera = (s: PlegmaStory) => {
-    const story = focusStory()
-    if (s === story || s.id === plegma.compare) return true
-    if (st.webs.includes(s)) return true
-    const issue = core.focusIssue()
-    return issue !== null ? coreOf(issue).has(s) : !!story?.coded && spokeSet(story.issue).has(s)
-  }
-  // Behind a view the map is dots at the far zoom (stage-core.ts backPoint, which the frame draws them at): the pointer finds one where it is drawn, and only to tell what it is.
-  const pickBack = (x: number, y: number, reach: number) => {
-    const frame = backFrame()
-    const sec = reduced.value ? 0 : performance.now() / 1000
-    let best: PlegmaStory | null = null
-    let bestDistance = reach
-    for (const s of visible(80, Math.min(st.cam.z, BACK_Z))) {
-      if (s.n < PLEGMA_WEB_MIN || nearCamera(s)) continue
-      const at = backPoint(s, frame, sec)
-      const d = Math.hypot(at.x - x, at.y - y)
       if (d < bestDistance) { bestDistance = d; best = s }
     }
     return best
@@ -375,12 +353,15 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       }
       if (st.hoverRing) { st.hoverRing = ''; hide(); if (reduced.value) kick() }
     }
-    const best = inHero ? pickAt(p.x, p.y, 14) : pickBack(p.x, p.y, 14)
+    // Only the hero tells of the stories of the world; behind a view (a story, a theme, an outlet, a group) the dots are only its background.
+    if (!inHero) return leave()
+    const best = pickAt(p.x, p.y, 14)
     if (!best) return leave()
     // Ground that is still black has nothing to tell yet.
-    if (inHero && !st.heroCleared && (st.heroRev.get(best.id) ?? 0) < 0.9) { st.hover = null; hide(); return }
-    // In the hero the story pointed at is lit; behind a view it is a dot of the background, and the tooltip is all it has.
-    if (inHero) { if (st.hover !== best && reduced.value) kick(); st.hover = best } else st.hover = null
+    if (!st.heroCleared && (st.heroRev.get(best.id) ?? 0) < 0.9) { st.hover = null; hide(); return }
+    // The story pointed at is lit.
+    if (st.hover !== best && reduced.value) kick()
+    st.hover = best
     const issueName = (st.world.issues[best.issue]!)
     show({
       title: name(best),
