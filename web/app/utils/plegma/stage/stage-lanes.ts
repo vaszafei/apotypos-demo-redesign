@@ -71,6 +71,8 @@ const LANE_GROW = 0.7
 // A day as wide as this (px) has its own label; wider than HOURS_AT, the hours 06, 12 and 18 have a tick and a label.
 const DAY_LABEL_AT = 64
 const HOURS_AT = 320
+// One day opens with the look of this zoom: the one the week of Ιστορίες opens on (14 days / 7).
+const DAY_LOOK = 2
 
 type Base = {
   key: string
@@ -95,6 +97,10 @@ type Base = {
 }
 export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const { plegma, reduced } = deps
+  // The pages whose lanes the zoom and the rings follow: a theme, a page of Μέσα, Home's «Η επικαιρότητα» while it is in view.
+  const lanesHere = () => plegma.focus?.kind === 'theme' || plegma.backdrop || plegma.homeDay !== null
+  // The day in view (ThemeLaneData.oneDay), as last framed: the minute of its Athens midnight.
+  let shownDay = Number.NaN
   let base: Base | null = null
   const bands = new Map<number, Float32Array>()
   let lit = -1
@@ -145,8 +151,16 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const layout = (g: CanvasRenderingContext2D, list: LaneStory[]): Base | null => {
     if (!plegma.region) return null
     const box = regionBox(st.width, st.height, plegma.region)
-    const key = `${st.width}|${st.height}|${box.cx}|${box.cy}|${box.w}|${box.h}|${list.length}|${list[0]?.id}`
-    if (base?.key === key) return base
+    const key = `${st.width}|${box.cx}|${box.w}|${box.h}|${list.length}|${list[0]?.id}`
+    // The page scrolled under the stage (Home): the same layout, moved up or down with the region.
+    if (base?.key === key) {
+      const dy = box.cy - box.h / 2 - base.top
+      if (dy) {
+        for (const k of ['top', 'bottom', 'axisY', 'base'] as const) base[k] += dy
+        for (const [li, y] of laneY) laneY.set(li, y + dy)
+      }
+      return base
+    }
     let lo = Infinity
     let hi = -Infinity
     for (const s of list) if (s.t.length) { lo = Math.min(lo, s.t[0]!); hi = Math.max(hi, s.t.at(-1)!) }
@@ -187,6 +201,28 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     zs.levels = [z, z * 2, z * 3.5, z * days].filter((l, i, a) => i === 0 || l > a[i - 1]! * 1.2)
     const x = ((B.X1 - B.X0) / 2) * (1 - 1 / z)
     Object.assign(zs, { z, zt: z, anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, cam: { x, y: 0 } })
+  }
+  // The lanes show one day (ThemeLaneData.oneDay): the farthest the zoom goes is the whole day, deeper it halves it, then about 6 hours.
+  const showDay = (B: Base, day: number) => {
+    shownDay = day
+    const z = (B.t1 - B.t0) / 1440
+    zs.levels = [z, z * 2, z * 4]
+    const u = B.X0 + ((day - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
+    const x = u - B.mid - (B.X0 - B.mid) / z
+    Object.assign(zs, { z, zt: z, glide: null, snapAt: 0, vel: { x: 0, y: 0 }, anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, cam: { x, y: 0 } })
+    Object.assign(pan, { y: 0, vel: 0 })
+  }
+  // The view stays inside its day: a zoom or a drag that would show a part of another day is held at the edge of it.
+  const keepInDay = (B: Base) => {
+    if (Number.isNaN(shownDay)) return
+    const perPx = (B.t1 - B.t0) / (B.X1 - B.X0)
+    const { from, to } = { from: minuteAt(B, B.X0), to: minuteAt(B, B.X1) }
+    const end = shownDay + 1440
+    const shift = to - from >= 1440 ? (shownDay + end - from - to) / 2 : from < shownDay ? shownDay - from : to > end ? end - to : 0
+    if (!shift) return
+    zs.cam.x += shift / perPx
+    zs.anchorW.x += shift / perPx
+    if (Math.abs(shift) > 0.5) zs.vel.x = 0
   }
   // The tokens of the overview, read again when the theme changes (st.ink and st.paper change with it).
   const tok = { key: '', accent: '', rule: '', text: '' }
@@ -301,7 +337,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       g.fillText(fmtDay(athensDate(d + 720)), mid, B.axisY)
     })
     // The days in view, over the middle of their part of the line, kept inside the plot.
-    const head = `${fmtDay(athensDate(span.from))} – ${fmtDay(athensDate(span.to - 1))}`
+    const head = athensDate(span.from) === athensDate(span.to - 1) ? fmtDay(athensDate(span.from)) : `${fmtDay(athensDate(span.from))} – ${fmtDay(athensDate(span.to - 1))}`
     g.font = `600 11px ${st.fontText}`
     const hw = g.measureText(head).width
     g.globalAlpha = fadeIn * inRange
@@ -322,6 +358,12 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const seekTo = (from: number) => {
     const B = base
     if (!B) return
+    if (plegma.themeLanes?.oneDay) {
+      const now = windowOf(B)
+      const day = athensMidnight(Math.round(clamp(from + (now.to - now.from) / 2, B.t0, B.t1 - 1)))
+      if (day !== plegma.laneDay) plegma.setLaneDay(day)
+      return
+    }
     const u = B.X0 + ((from - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
     const x = u - B.mid - (B.X0 - B.mid) / zs.z
     Object.assign(zs, { anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, vel: { x: 0, y: 0 } })
@@ -329,7 +371,9 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // The x of a minute at the zoom, and the minute of an x.
   const xAt = (B: Base, m: number) => B.mid + (B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0) - B.mid - zs.cam.x) * zs.z
   const minuteAt = (B: Base, x: number) => B.t0 + ((B.mid + (x - B.mid) / zs.z + zs.cam.x - B.X0) / (B.X1 - B.X0)) * (B.t1 - B.t0)
-  const grow = () => Math.min(ZOOM_CAP, Math.pow(Math.max(1, zs.z), ZOOM_GROW))
+  // The zoom the nodes, the rows and the names follow: one day (ThemeLaneData.oneDay) opens looking as the week of Ιστορίες does, and grows from there as the zoom goes deeper.
+  const look = () => (plegma.themeLanes?.oneDay && !Number.isNaN(shownDay) ? DAY_LOOK * zs.z / zs.levels[0]! : zs.z)
+  const grow = () => Math.min(ZOOM_CAP, Math.pow(Math.max(1, look()), ZOOM_GROW))
 
   // Each node of a lane near its place on the wave of the branch, at the nearest spot (up or down) where it keeps apart from the nodes placed before it, inside the room of the lane.
   const place = (B: Base, list: LaneStory[], r: number, rFirst: number, room: number) => {
@@ -373,6 +417,18 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     placed = { key, lanes }
     return lanes
   }
+  // The articles of each row on the day in view (one day: a row is one story), for their order.
+  const ofDayCache = { day: Number.NaN, list: null as LaneStory[] | null, counts: [] as number[] }
+  const dayCounts = (B: Base, list: LaneStory[]) => {
+    if (ofDayCache.day === shownDay && ofDayCache.list === list) return ofDayCache.counts
+    const counts = Array.from({ length: B.rows }, () => 0)
+    for (const lane of B.lanes) {
+      const s = list[lane.story]!
+      for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= shownDay && s.t[j]! < shownDay + 1440) counts[lane.row]! += s.w?.[j] ?? 1
+    }
+    Object.assign(ofDayCache, { day: shownDay, list, counts })
+    return counts
+  }
   // The days band in steps that shorten as the zoom opens the time.
   const bandOf = (B: Base, list: LaneStory[]) => {
     const step = zs.z >= 4 ? 30 : zs.z >= 2 ? 60 : 180
@@ -390,7 +446,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // whether a point of the canvas is over the lanes.
   const zoomTarget = () => {
     const B = base
-    if (!B || !plegma.themeLanes || (plegma.focus?.kind !== 'theme' && !plegma.backdrop)) return null
+    if (!B || !plegma.themeLanes || !lanesHere()) return null
     // `aim`: the zoom turns at a point of the canvas, so the row there stays under it.
     const aim = (y: number) => {
       let near: (typeof drawn)[number] | null = null
@@ -404,7 +460,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const stepLanesZoom = (now: number) => {
     const dt = Math.min(64, Math.max(0, now - zoomAt))
     zoomAt = now
-    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; zs.levels = LANE_LEVELS; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }); opening = zoomOf?.open ?? 0 }
+    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; zs.levels = LANE_LEVELS; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }); opening = zoomOf?.open ?? 0; shownDay = Number.NaN }
     // A drag moves the rows up and down (the zoom moves the time); let go, they keep a little of its speed.
     const d = zs.drag
     if (d) {
@@ -430,12 +486,13 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const panning = !!d || pan.vel !== 0
     if (!base || !isZoomed(zs)) return panning
     stepZoom(zs, now, dt, { w: base.X1 - base.X0, h: 0 }, reduced.value)
+    if (plegma.themeLanes?.oneDay) keepInDay(base)
     zs.cam.y = 0
     return zoomMoving(zs) || panning
   }
   // The time in view while the lanes are zoomed, for the rings (stores/plegma.ts viewSpan): set when the zoom comes to rest.
   const publishLanesWindow = () => {
-    if (plegma.focus?.kind !== 'theme' && !plegma.backdrop) return
+    if (!lanesHere()) return
     const B = base
     const next = B && isZoomed(zs) ? { from: Math.round(minuteAt(B, B.X0)), to: Math.round(minuteAt(B, B.X1)) } : null
     const now = plegma.viewSpan
@@ -468,6 +525,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const B = layout(g, list)
     if (!B) return
     if (opening) openOn(B, opening)
+    if (data!.oneDay && plegma.laneDay !== null && plegma.laneDay !== shownDay) showDay(B, plegma.laneDay)
     since = st.introP <= 0 ? 0 : since + dt
     const leave = 1 - st.ringOut
     const ease = (v: number) => 1 - Math.pow(1 - clamp(v, 0, 1), 3)
@@ -587,9 +645,14 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const seen = B.lanes.map((lane) => { const s = list[lane.story]!; for (let j = 0; j < s.t.length; j++) if (inView(X(s.t[j]!))) return true; return false })
     // The rows shown: all of them at the whole time; zoomed, those with an article in view, closer up and taller.
     const shown = zoomed ? [...new Set(B.lanes.filter((_, li) => seen[li]).map(l => l.row))].sort((a, b) => a - b) : Array.from({ length: B.rows }, (_, r) => r)
+    // One day: its rows in the order of their articles that day, the largest on top (a row is one story there).
+    if (data!.oneDay && !Number.isNaN(shownDay)) {
+      const ofDay = dayCounts(B, list)
+      shown.sort((a, b) => ofDay[b]! - ofDay[a]! || a - b)
+    }
     const at = new Map(shown.map((r, k) => [r, k]))
     const height = B.bottom - B.top
-    const deep = clamp((zs.z - 1) / 5, 0, 1)
+    const deep = clamp((look() - 1) / 5, 0, 1)
     const tall = zoomed ? Math.max(clamp(height / Math.max(1, shown.length), B.step, ROW_CLOSE), B.step + (ROW_DEEP - B.step) * deep) : B.step
     laneH = reduced.value || !laneH ? tall : laneH + (tall - laneH) * Math.min(1, dt * 7)
     pan.max = Math.max(0, shown.length * laneH - height)
@@ -599,8 +662,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const offs = place(B, list, r0, rFirst, room)
     // The names as the zoom opens: asked lane by lane as they are drawn, placed when all are in.
     const band = (z: number, [a, b]: number[]) => clamp((z - a!) / (b! - a!), 0, 1)
-    const named = band(zs.z, NAMES_AT)
-    const allNamed = band(zs.z, EVERY_AT)
+    const named = band(look(), NAMES_AT)
+    const allNamed = band(look(), EVERY_AT)
     const titles: BranchNameAsk[] = []
     const firsts: BranchNameAsk[] = []
     const rest: BranchNameAsk[] = []
