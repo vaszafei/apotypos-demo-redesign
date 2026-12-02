@@ -6,7 +6,8 @@
 export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array, related: number[] }
 export interface LaneOutlet { name: string, group: string | null }
 // The stories of a theme and the outlets their articles name. `open`: the lanes open zoomed on the last `open` days (Ιστορίες), and a drag goes back in time.
-export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number }
+// `bySize`: a row for each story, the largest first (Ιστορίες), instead of rows shared by stories that do not overlap.
+export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number, bySize?: boolean }
 export interface ThemeLane { story: number, row: number }
 export interface ThemeLanes { lanes: ThemeLane[], rows: number }
 
@@ -16,7 +17,11 @@ const LANE_ROW_GAP = 36
 
 // Every story with articles is a lane, in order of its first article, on the first row that is free from its title to its count (a new row when none is).
 // `x`: the place of a minute; `titleW`: the width of the title of a story; `countW`: the width of the count after its lane (with its gap).
-export const layoutLanes = (stories: LaneStory[], x: (t: number) => number, titleW: (i: number) => number, countW: (i: number) => number): ThemeLanes => {
+export const layoutLanes = (stories: LaneStory[], x: (t: number) => number, titleW: (i: number) => number, countW: (i: number) => number, bySize = false): ThemeLanes => {
+  if (bySize) {
+    const order = stories.map((_, i) => i).filter(i => stories[i]!.t.length > 0).sort((a, b) => stories[b]!.n - stories[a]!.n || a - b)
+    return { lanes: order.map((story, row) => ({ story, row })), rows: order.length }
+  }
   const order = stories.map((_, i) => i).filter(i => stories[i]!.t.length > 0).sort((a, b) => stories[a]!.t[0]! - stories[b]!.t[0]! || a - b)
   const ends: number[] = []
   const lanes: ThemeLane[] = []

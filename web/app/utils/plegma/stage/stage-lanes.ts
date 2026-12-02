@@ -158,7 +158,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const titles = list.map(s => titleOf(g, s.name))
     const widths = titles.map(lines => Math.max(...lines.map(l => measure(g, l))))
     const counts = list.map(s => measure(g, fmtInt(s.n)) + 8 + 18)
-    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!)
+    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!, !!plegma.themeLanes?.bySize)
     const ranks = [...res.lanes].sort((a, b) => list[b.story]!.n - list[a.story]!.n)
     const step = clamp((bottom - top) / Math.max(1, res.rows), ROW_MIN, ROW_SPREAD)
     const lanes = res.lanes.map(lane => ({ story: lane.story, row: lane.row, title: titles[lane.story]!, titleW: widths[lane.story]!, rank: ranks.indexOf(lane) }))

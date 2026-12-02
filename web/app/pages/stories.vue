@@ -5,7 +5,7 @@ import { groupColors, NO_GROUP, slotOfColor } from '~/utils/groups'
 import type { GroupsData } from '~/utils/groups'
 
 // Μέσα › Ιστορίες: all the stories as lanes on the Plegma, as the topic page has them (components/plegma/PlegmaThemeView.vue, drawn by the stage, utils/plegma/stage/stage-lanes.ts):
-// every story a lane over all the days, a node per article in the color of its group. The lanes open on the last week; a drag goes back in time, the wheel zooms.
+// every story a lane over all the days, a node per article in the color of its group, a row each, the largest at the top. The lanes open on the last week; a drag goes back in time, the wheel zooms.
 definePageMeta({ backdrop: true })
 const { t } = useI18n()
 useHead({ title: () => `${t('nav.media')} · ${t('site.name')}` })
@@ -39,7 +39,7 @@ const lanes = computed<ThemeLaneData | null>(() => {
     for (let i = 0; i + 1 < flat.length; i += 2) if (flat[i]! < k) copy[flat[i]!] = 1
     return [{ id: s.id, name: storyName(s), n: k, t, o, slot, copy, related: relatedRows.value.get(s.id) ?? [] }]
   })
-  return stories.length ? { stories, outlets: d.outlets.map(o => ({ name: o.name, group: o.group ?? null })), open: OPEN_DAYS } : null
+  return stories.length ? { stories, outlets: d.outlets.map(o => ({ name: o.name, group: o.group ?? null })), open: OPEN_DAYS, bySize: true } : null
 })
 // Set once the page is mounted, so the page left (a topic) clearing its lanes as it unmounts does not clear these; cleared on leaving only while they are still these.
 onMounted(() => watch(lanes, l => plegma.setThemeLanes(l), { immediate: true }))
