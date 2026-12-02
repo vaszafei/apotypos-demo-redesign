@@ -233,7 +233,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // whether a point of the canvas is over the lanes.
   const zoomTarget = () => {
     const B = base
-    if (!B || !plegma.themeLanes || plegma.focus?.kind !== 'theme') return null
+    if (!B || !plegma.themeLanes || (plegma.focus?.kind !== 'theme' && !plegma.backdrop)) return null
     // `aim`: the zoom turns at a point of the canvas, so the row there stays under it.
     const aim = (y: number) => {
       let near: (typeof drawn)[number] | null = null
@@ -278,7 +278,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   }
   // The time in view while the lanes are zoomed, for the rings (stores/plegma.ts viewSpan): set when the zoom comes to rest.
   const publishLanesWindow = () => {
-    if (plegma.focus?.kind !== 'theme') return
+    if (plegma.focus?.kind !== 'theme' && !plegma.backdrop) return
     const B = base
     const next = B && isZoomed(zs) ? { from: Math.round(minuteAt(B, B.X0)), to: Math.round(minuteAt(B, B.X1)) } : null
     const now = plegma.viewSpan

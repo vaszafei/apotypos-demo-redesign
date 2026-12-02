@@ -293,7 +293,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     }
     dropLink()
     // On a theme the pointer finds an article on a lane, or a lane (its title, its line or its count); the rings follow the story pointed at.
-    if (core.focusIssue() !== null) {
+    if (core.lanesOn()) {
       const hit = lanes.laneAt(p.x, p.y)
       const s = hit ? lanes.laneStory(hit.story) : null
       if (hit && s) {
