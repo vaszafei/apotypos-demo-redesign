@@ -1,55 +1,65 @@
 <script setup lang="ts">
-import { themeSlots } from '~/utils/plegma/plegma-world'
-import type { DayStoryRow } from '~/components/home/DayStoryList.vue'
+import type { StoryDetailData } from '~/types/story-detail'
+import type { ThemeLaneData } from '~/utils/plegma/plegma-lanes'
+import { athensMidnight } from '~/utils/plegma/plegma-branches'
+import { groupColors, NO_GROUP, slotOfColor } from '~/utils/groups'
+import type { GroupsData } from '~/utils/groups'
 
-// Μέσα › Ιστορίες (stories-v2.html): a screen of the Plegma (components/MediaPlegma.vue) whose web is the largest stories of the period, each a small web of its articles in the colors
-// of the groups, grouped by their themes, in an ellipse whose ring is the outlets (or their groups), each arc as long as its share of the articles, and the web fills the ellipse. Left of it, as tall as the two, the list of the stories of the period as Home has it (components/home/DayStoryList.vue): each with its articles, its change against the period before and its theme; above the web the date picker, and under it the lines of the first stories over the days of the period only. The web and the lines follow the date picker. A story or a theme picked on the web or in the list is dived into.
+// Μέσα › Ιστορίες: all the stories as lanes on the Plegma, as the topic page has them (components/plegma/PlegmaThemeView.vue, drawn by the stage, utils/plegma/stage/stage-lanes.ts):
+// every story a lane over all the days, a node per outlet and day (larger when it stands for several articles) in the color of its group, a row each, the largest at the top. The lanes open on the last week; a drag goes back in time, the wheel zooms.
 definePageMeta({ backdrop: true })
 const { t } = useI18n()
 useHead({ title: () => `${t('nav.media')} · ${t('site.name')}` })
-const period = usePeriodStore()
-const { status, refresh, dates, view, range, byDay, list } = await useStories()
+const plegma = usePlegmaStore()
+const { status, refresh, data } = await useStories()
 
-const day = (iso: string) => fmtDate(iso)
-const dateText = computed(() => (view.value.from === view.value.to ? day(view.value.from) : `${day(view.value.from)} – ${day(view.value.to)}`))
+const detail = useFixtureLazy<StoryDetailData>('storyDetail', { required: ['outlets', 'stories', 'base'], isEmpty: b => b.stories.length === 0 })
+const groups = useFixtureLazy<GroupsData>('groups', { required: ['groups'], isEmpty: b => b.groups.length === 0 })
+const colorOfGroup = computed(() => groupColors(groups.data.value?.groups ?? []))
 
-const lines = computed(() => {
-  if (!list.value.length) return null
-  const [i0, i1] = range.value
-  const l = storyLines(list.value, i0, i1)
-  const series = l.lines.map(({ s, values }, i) => ({ key: String(s.id), name: storyName(s), color: `var(--cat-${i + 1})`, values }))
-  return { dates: dates.value.slice(l.d0, l.d1 + 1), series }
+// The days the lanes open on (the latest).
+const OPEN_DAYS = 7
+
+const ids = computed(() => (data.value?.stories ?? []).map(s => s.id))
+const { rows: timeRows, copies: copyRows, related: relatedRows } = useThemeTimes(ids)
+const lanes = computed<ThemeLaneData | null>(() => {
+  const d = detail.data.value
+  const rows = timeRows.value
+  if (!d || !rows.size || !groups.data.value) return null
+  const slots = d.outlets.map(o => slotOfColor((o.group && colorOfGroup.value.get(o.group)) || NO_GROUP))
+  const stories = (data.value?.stories ?? []).flatMap((s) => {
+    const row = rows.get(s.id)
+    if (!row) return []
+    const k = (row.length - 1) / 2
+    const copied = new Set<number>()
+    const flat = copyRows.value.get(s.id) ?? []
+    for (let i = 0; i + 1 < flat.length; i += 2) copied.add(flat[i]!)
+    // The articles of one outlet on one day (Athens) are one node, at the time of the first of them.
+    const nodeOf = new Map<string, number>()
+    const first: number[] = []
+    const many: number[] = []
+    for (let i = 0; i < k; i++) {
+      const key = `${row[1 + i * 2]}|${athensMidnight(row[0]! + row[2 + i * 2]!)}`
+      const at = nodeOf.get(key)
+      if (at === undefined) { nodeOf.set(key, first.length); first.push(i); many.push(1) }
+      else many[at]!++
+    }
+    const t = Float64Array.from(first, i => row[0]! + row[2 + i * 2]!)
+    const o = Uint16Array.from(first, i => row[1 + i * 2]!)
+    const slot = Uint8Array.from(o, x => slots[x] ?? 0)
+    const copy = Uint8Array.from(first, i => (copied.has(i) ? 1 : 0))
+    return [{ id: s.id, name: storyName(s), n: k, t, o, slot, copy, related: relatedRows.value.get(s.id) ?? [], w: Uint16Array.from(many), src: Uint32Array.from(first) }]
+  })
+  return stories.length ? { stories, outlets: d.outlets.map(o => ({ name: o.name, group: o.group ?? null })), open: OPEN_DAYS, bySize: true, overview: true } : null
 })
+// Set once the page is mounted, so the page left (a topic) clearing its lanes as it unmounts does not clear these; cleared on leaving only while they are still these.
+onMounted(() => watch(lanes, l => plegma.setThemeLanes(l), { immediate: true }))
+onBeforeUnmount(() => { if (lanes.value && plegma.themeLanes === lanes.value) plegma.setThemeLanes(null); plegma.setHoverStory(null) })
 
-const changes = computed(() => storyChanges(byDay.value, range.value[0], range.value[1]))
-
-// The web: the stories of the period grouped by their theme only for their color (the web of the stories has no theme nodes), with the color slots of the themes of the period.
-const topicsData = useFixtureLazy<{ issues: unknown[], issueDaily: (number | null)[][] }>('home', { required: ['issues', 'issueDaily'], isEmpty: b => b.issueDaily.length === 0 })
-const slotOfIssue = computed(() => (topicsData.data.value ? themeSlots(topicsData.data.value as never) : new Map<number, number>()))
-const webFrom = computed(() => view.value.from)
-const webTo = computed(() => view.value.to)
-const periodWeb = import.meta.client ? usePeriodWeb(webFrom, webTo, slotOfIssue) : null
-const webThemes = computed(() => (periodWeb?.ready.value ? periodWeb.themesOf(36, 10) : []))
-// The ring of the web, as the story page has it: the outlets, or their groups.
-const ringBy = ref<'outlets' | 'groups'>('outlets')
-
-// The list: every story of the period, the largest first, with its change against the period before (none shown when it had none or too few to compare).
-const changeOf = (id: number): DayStoryRow['change'] => {
-  const c = changes.value?.get(id)
-  if (!c) return undefined
-  if (c.change === null) return undefined
-  const size = fmtDec(Math.abs(c.change * 100))
-  return { size: `${size}%`, dir: Number(size) === 0 ? null : c.change > 0 ? 'up' : 'down' }
-}
-const rows = computed<DayStoryRow[]>(() => (periodWeb?.ready.value ? periodWeb.rows.value.map(r => ({ id: r.s.id, name: storyName(r.s), n: r.n, issue: r.s.issue, theme: periodWeb.themeName(r.s.issue), change: changeOf(r.s.id) })) : []))
-const litIssue = ref<number | null>(null)
-const { web, leaving, hoverStory, open } = useWebDive(litIssue)
-// The line of the story pointed at in the list comes forward on the chart (only the first stories have a line; for the others the chart stays as it is).
-const litLine = computed(() => (hoverStory.value !== null && lines.value?.series.some(l => l.key === String(hoverStory.value)) ? String(hoverStory.value) : null))
-
-// A new period draws the lines in again (assets/motion.js replay); the first view is played by plugins/motion.client.ts.
-const { $motion } = useNuxtApp()
-watch(view, async () => { await nextTick(); $motion.replay(document.querySelector('[data-card="lines"]')) })
+// The region of the lanes is the whole cell, above the note (composables/usePlegmaRegion.ts); `stage` has the box of the stage the region is a share of.
+const stage = ref<HTMLElement>()
+const map = ref<HTMLElement>()
+usePlegmaRegion(stage, map, { fill: () => true })
 </script>
 
 <template>
@@ -63,32 +73,11 @@ watch(view, async () => { await nextTick(); $motion.replay(document.querySelecto
   <div v-else-if="status === 'empty'" class="dash-grid">
     <section class="dcard c-12"><div class="empty-state" data-state="empty"><AppIcon name="inbox" /><p style="margin: 0">{{ t('topics2.empty') }}</p></div></section>
   </div>
-  <MediaPlegma v-else variant="stories">
-    <template #side>
-      <ClientOnly>
-        <DayStoryList class="media-side-card dive-fade" :class="{ 'is-leaving': leaving }" :rows="rows" :title="t('stories.list.title')" :info="t('stories.list.info')" :empty="periodWeb?.ready.value ? t('stories.period.empty') : undefined" @hover="hoverStory = $event" @hover-theme="litIssue = $event" @open="open" />
-      </ClientOnly>
-    </template>
-    <template #map="{ active }">
-      <div class="stories-date dive-fade" :class="{ 'is-leaving': leaving }">
-        <SegmentedControl v-if="webThemes.length" v-model="ringBy" class="media-map-tabs dive-fade" :class="{ 'is-leaving': leaving }" :label="t('stories.ring.label')" :options="[{ value: 'outlets', label: t('stories.ring.outlets') }, { value: 'groups', label: t('stories.ring.groups') }]" />
-        <DateRange plain :dates="dates" :from="view.from" :to="view.to" @change="r => period.set(r.from, r.to)" /></div>
-      <div class="media-map-web">
-        <ClientOnly>
-          <PlegmaDayWeb
-            v-if="webThemes.length" ref="web" v-model:lit="litIssue" :hover-story="hoverStory" :themes="webThemes" :ring="[]" :outlets="ringBy === 'groups' ? periodWeb!.groupRing.value : periodWeb!.outlets.value" mode="stories" :date="dateText" :sub="t('stories.web.sub', { n: fmtInt(list.length) })"
-            :picked="null" ellipse :grouped="topicsShown" spread fill titles :active="active" grow :label="t('topics2.stories.title')" @pick="id => open({ story: id })" @pick-theme="issue => open({ theme: issue })"
-          />
-          <p v-if="webThemes.length" class="media-map-note dive-fade" :class="{ 'is-leaving': leaving }">{{ t('stories.web.note') }}</p>
-        </ClientOnly>
-      </div>
-    </template>
-    <template #under>
-      <DashCard card="lines" class="dive-fade" :class="{ 'is-leaving': leaving }" :title="t('stories.time.title')" :info="t('stories.time.info')">
-        <LinesChart v-if="lines" :lit="litLine" :dates="lines.dates" :series="lines.series" sparse sqrt roomy :tall="220" :caption="t('stories.time.title')" :href-of="s => storyHref(s.key)" />
-        <p v-else class="dcard-empty">{{ t('stories.period.empty') }}</p>
-      </DashCard>
-    </template>
-  </MediaPlegma>
+  <section v-else class="stories-lanes">
+    <div ref="stage" class="stories-lanes-stage" aria-hidden="true" />
+    <div ref="map" class="stories-lanes-map">
+      <p class="plegma-nodes-note">{{ t('topic.map.note') }}</p>
+    </div>
+  </section>
   <p class="proto-note">{{ t('proto.states') }}</p>
 </template>

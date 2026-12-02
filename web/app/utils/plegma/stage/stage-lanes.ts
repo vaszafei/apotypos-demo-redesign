@@ -35,6 +35,11 @@ const TAIL = 36
 const TITLE_W = 220
 const LINE = 13
 const BAND = 40
+// The overview (ThemeLaneData.overview): its plot, the room above it for the label of the days in view, its bins (minutes) and the radius of the frame.
+const OV_PLOT = 46
+const OV_LABEL = 22
+const OV_STEP = 180
+const OV_RADIUS = 5
 const AXIS = 16
 // The room between the last row and the days band.
 const FOOT = 8
@@ -47,6 +52,9 @@ const ZOOM_GROW = 0.45
 const ZOOM_CAP = 2.6
 // The space kept between two nodes of a lane (it grows with the nodes), and the share of the room the wave of a branch takes (the nodes find room around it).
 const NODE_GAP = 1.5
+// A node that stands for several articles is this much larger.
+const GROUP_GROW = 1.4
+const sizeOf = (s: LaneStory, j: number) => ((s.w?.[j] ?? 1) > 1 ? GROUP_GROW : 1)
 const WAVE_SHARE = 0.6
 const LIT_GROW = 1.3
 // The branch of a lane wanders off its row by a slow wave (WAVE px long at the whole time) and a little noise for each article, as a share of the room the row has.
@@ -104,6 +112,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // The zoom of the time, its own (a story's web has st.zoom); it starts over for each theme.
   const zs: WebZoom = createWebZoom(LANE_LEVELS)
   let zoomOf: ThemeLaneData | null = null
+  // The days the new lanes open on (the last ones), applied once their layout is known; 0: the whole time.
+  let opening = 0
   let zoomAt = 0
   // The scroll of the rows (px), the most it can be, and its speed after a drag (px per ms), as the zoom keeps the speed of a pan.
   const pan = { y: 0, max: 0, vel: 0, from: Number.NaN, at: 0 }
@@ -148,7 +158,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const top = box.cy - box.h / 2
     const axisY = box.cy + box.h / 2 - 4
     const base0 = axisY - AXIS
-    const bottom = base0 - BAND - FOOT
+    const bottom = base0 - (plegma.themeLanes?.overview ? OV_PLOT + OV_LABEL : BAND) - FOOT
     const X0 = left + LEAD
     const X1 = right - TAIL
     const x = (m: number) => X0 + ((m - t0) / (t1 - t0)) * (X1 - X0)
@@ -156,7 +166,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const titles = list.map(s => titleOf(g, s.name))
     const widths = titles.map(lines => Math.max(...lines.map(l => measure(g, l))))
     const counts = list.map(s => measure(g, fmtInt(s.n)) + 8 + 18)
-    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!)
+    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!, !!plegma.themeLanes?.bySize)
     const ranks = [...res.lanes].sort((a, b) => list[b.story]!.n - list[a.story]!.n)
     const step = clamp((bottom - top) / Math.max(1, res.rows), ROW_MIN, ROW_SPREAD)
     const lanes = res.lanes.map(lane => ({ story: lane.story, row: lane.row, title: titles[lane.story]!, titleW: widths[lane.story]!, rank: ranks.indexOf(lane) }))
@@ -168,6 +178,153 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     laneY.clear()
     placed = null
     return base
+  }
+  // The lanes open zoomed on the last `days` days, the right end of the view at the end of the time. That is the farthest the zoom goes; deeper it halves the days, then about 2, then 1.
+  const openOn = (B: Base, days: number) => {
+    opening = 0
+    const z = (B.t1 - B.t0) / (days * 1440)
+    if (z <= 1.001) return
+    zs.levels = [z, z * 2, z * 3.5, z * days].filter((l, i, a) => i === 0 || l > a[i - 1]! * 1.2)
+    const x = ((B.X1 - B.X0) / 2) * (1 - 1 / z)
+    Object.assign(zs, { z, zt: z, anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, cam: { x, y: 0 } })
+  }
+  // The tokens of the overview, read again when the theme changes (st.ink and st.paper change with it).
+  const tok = { key: '', accent: '', rule: '', text: '' }
+  const tokens = () => {
+    const key = `${st.ink}|${st.paper}`
+    if (tok.key !== key) {
+      const style = getComputedStyle(document.documentElement)
+      Object.assign(tok, { key, accent: style.getPropertyValue('--accent').trim() || st.ink, rule: style.getPropertyValue('--rule').trim() || st.mute, text: style.getPropertyValue('--text-primary').trim() || st.ink })
+    }
+    return tok
+  }
+  // The articles of the whole time in OV_STEP bins (weighted by the articles of a node), lightly smoothed; for a list of lanes.
+  const ovBins = { list: null as LaneStory[] | null, t0: 0, bins: new Float32Array(0) }
+  const overviewBins = (B: Base, list: LaneStory[]) => {
+    if (ovBins.list === list && ovBins.t0 === B.t0) return ovBins.bins
+    const raw = new Float32Array(Math.ceil((B.t1 - B.t0) / OV_STEP))
+    for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / OV_STEP); if (b >= 0 && b < raw.length) raw[b]! += s.w?.[j] ?? 1 }
+    const bins = Float32Array.from(raw, (v, b) => ((raw[b - 1] ?? v) + 2 * v + (raw[b + 1] ?? v)) / 4)
+    Object.assign(ovBins, { list, t0: B.t0, bins })
+    return bins
+  }
+  // A round number at or above a value, for the top of the overview's scale.
+  const niceTop = (v: number) => { const e = Math.pow(10, Math.floor(Math.log10(Math.max(1, v)))); return [1, 2, 2.5, 5, 10].map(k => k * e).find(k => k >= v)! }
+  // The overview: the articles of all the days as the line charts draw them (a smooth line, dotted rules with their values, the days under it), drawn in from the left. The days in view
+  // are the part of the line in the accent, with a soft area under it and the days it holds above it; it follows the drag of the lanes, and a drag on it moves them.
+  const drawOverview = (g: CanvasRenderingContext2D, B: Base, list: LaneStory[], fadeIn: number) => {
+    const k = tokens()
+    const bins = overviewBins(B, list)
+    const top = niceTop(Math.max(...bins))
+    const y1 = B.base
+    const y0 = y1 - OV_PLOT
+    const Xo = (m: number) => B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
+    const Y = (v: number) => y1 - (v / top) * (y1 - y0)
+    const drawIn = reduced.value ? 1 : smooth(0, 0.9, since)
+    g.save()
+    g.font = `11px ${st.fontText}`
+    // The rules: the base and the half and the top of the scale, dotted, with their values before them.
+    g.lineWidth = 1
+    g.strokeStyle = k.rule
+    g.fillStyle = st.mute
+    g.textAlign = 'right'
+    g.textBaseline = 'middle'
+    for (const [v, dash] of [[0, false], [top / 2, true], [top, true]] as const) {
+      g.globalAlpha = fadeIn * (dash ? 0.6 : 1)
+      g.setLineDash(dash ? [2, 3] : [])
+      g.beginPath()
+      g.moveTo(B.X0, Math.round(Y(v)) + 0.5)
+      g.lineTo(B.X1, Math.round(Y(v)) + 0.5)
+      g.stroke()
+      if (v > 0) { g.globalAlpha = fadeIn; g.fillText(fmtInt(v), B.X0 - 8, Y(v)) }
+    }
+    g.setLineDash([])
+    const pts: number[] = []
+    for (let b = 0; b < bins.length; b++) pts.push(Xo(B.t0 + b * OV_STEP + OV_STEP / 2), Y(bins[b]!))
+    const curve = (path: Path2D) => {
+      path.moveTo(pts[0]!, pts[1]!)
+      for (let q = 2; q < pts.length - 2; q += 2) path.quadraticCurveTo(pts[q]!, pts[q + 1]!, (pts[q]! + pts[q + 2]!) / 2, (pts[q + 1]! + pts[q + 3]!) / 2)
+      path.lineTo(pts.at(-2)!, pts.at(-1)!)
+    }
+    const line = new Path2D()
+    curve(line)
+    const area = new Path2D()
+    curve(area)
+    area.lineTo(pts.at(-2)!, y1)
+    area.lineTo(pts[0]!, y1)
+    area.closePath()
+    const span = windowOf(B)
+    const fx0 = Xo(span.from)
+    const fx1 = Math.max(fx0 + 4, Xo(span.to))
+    const inRange = reduced.value ? 1 : smooth(0.5, 1, since)
+    g.lineJoin = 'round'
+    g.lineWidth = 1.5
+    // The line outside the days in view, quiet; drawn in from the left.
+    g.save()
+    g.beginPath()
+    g.rect(B.X0 - 2, y0 - 6, (B.X1 - B.X0 + 4) * drawIn, OV_PLOT + 8)
+    g.clip()
+    g.globalAlpha = fadeIn
+    g.strokeStyle = k.rule
+    g.stroke(line)
+    g.restore()
+    // The days in view: the line in the accent, a soft area under it.
+    g.save()
+    g.beginPath()
+    g.rect(fx0, y0 - 6, fx1 - fx0, OV_PLOT + 8)
+    g.clip()
+    g.globalAlpha = fadeIn * inRange
+    const fade = g.createLinearGradient(0, y0, 0, y1)
+    fade.addColorStop(0, withAlpha(k.accent, 0.18))
+    fade.addColorStop(1, withAlpha(k.accent, 0.02))
+    g.fillStyle = fade
+    g.fill(area)
+    g.strokeStyle = k.accent
+    g.stroke(line)
+    g.restore()
+    // The days: a tick at each midnight, the date in the middle of its day (every other day when the days are narrow); those in view in the accent.
+    g.textAlign = 'center'
+    g.textBaseline = 'alphabetic'
+    const dayW = Xo(B.t0 + 1440) - Xo(B.t0)
+    B.days.forEach((d, n) => {
+      const x = Xo(d)
+      g.globalAlpha = 0.6 * fadeIn
+      g.strokeStyle = k.rule
+      g.beginPath()
+      g.moveTo(Math.round(x) + 0.5, y1)
+      g.lineTo(Math.round(x) + 0.5, y1 + 4)
+      g.stroke()
+      if (dayW < 56 && n % 2) return
+      const mid = x + dayW / 2
+      g.globalAlpha = fadeIn
+      g.fillStyle = mid >= fx0 && mid <= fx1 ? k.text : st.mute
+      g.fillText(fmtDay(athensDate(d + 720)), mid, B.axisY)
+    })
+    // The days in view, over the middle of their part of the line, kept inside the plot.
+    const head = `${fmtDay(athensDate(span.from))} – ${fmtDay(athensDate(span.to - 1))}`
+    g.font = `600 11px ${st.fontText}`
+    const hw = g.measureText(head).width
+    g.globalAlpha = fadeIn * inRange
+    g.fillStyle = k.accent
+    g.fillText(head, clamp((fx0 + fx1) / 2, B.X0 + hw / 2, B.X1 - hw / 2), y0 - 10)
+    g.restore()
+  }
+  // The days in view (minutes), inside the whole time.
+  const windowOf = (B: Base) => ({ from: clamp(minuteAt(B, B.X0), B.t0, B.t1), to: clamp(minuteAt(B, B.X1), B.t0, B.t1) })
+  // Whether a point of the canvas is on the overview, the minute of the overview at an x, and the days in view now.
+  const overviewAt = (x: number, y: number) => {
+    const B = base
+    return !!B && !!plegma.themeLanes?.overview && x >= B.X0 - 4 && x <= B.X1 + 4 && y >= B.base - OV_PLOT - OV_LABEL && y <= B.axisY + 6
+  }
+  const overviewMinute = (x: number) => (base ? base.t0 + ((x - base.X0) / (base.X1 - base.X0)) * (base.t1 - base.t0) : 0)
+  const viewNow = () => (base ? windowOf(base) : null)
+  // The days in view start at a minute: the time of the lanes moves there (the zoom keeps it inside the whole time).
+  const seekTo = (from: number) => {
+    const B = base
+    if (!B) return
+    const u = B.X0 + ((from - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
+    const x = u - B.mid - (B.X0 - B.mid) / zs.z
+    Object.assign(zs, { anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, vel: { x: 0, y: 0 } })
   }
   // The x of a minute at the zoom, and the minute of an x.
   const xAt = (B: Base, m: number) => B.mid + (B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0) - B.mid - zs.cam.x) * zs.z
@@ -188,7 +345,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       const grid = new Map<number, number[]>()
       for (let j = 0; j < s.t.length; j++) {
         const x = (s.t[j]! - B.t0) * k
-        const rj = j === 0 ? rFirst : r
+        const rj = (j === 0 ? rFirst : r) * sizeOf(s, j)
         const want = wave[j]! * room * WAVE_SHARE
         const cell = Math.floor(x / apart)
         const near: number[] = []
@@ -222,7 +379,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     let bins = bands.get(step)
     if (!bins) {
       const raw = new Float32Array(Math.ceil((B.t1 - B.t0) / step))
-      for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / step); if (b >= 0 && b < raw.length) raw[b]!++ }
+      for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / step); if (b >= 0 && b < raw.length) raw[b]! += s.w?.[j] ?? 1 }
       bins = Float32Array.from(raw, (_, b) => (raw[b - 1] ?? 0) * 0.25 + raw[b]! * 0.5 + (raw[b + 1] ?? 0) * 0.25)
       bands.set(step, bins)
     }
@@ -233,7 +390,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // whether a point of the canvas is over the lanes.
   const zoomTarget = () => {
     const B = base
-    if (!B || !plegma.themeLanes || plegma.focus?.kind !== 'theme') return null
+    if (!B || !plegma.themeLanes || (plegma.focus?.kind !== 'theme' && !plegma.backdrop)) return null
     // `aim`: the zoom turns at a point of the canvas, so the row there stays under it.
     const aim = (y: number) => {
       let near: (typeof drawn)[number] | null = null
@@ -247,7 +404,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const stepLanesZoom = (now: number) => {
     const dt = Math.min(64, Math.max(0, now - zoomAt))
     zoomAt = now
-    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }) }
+    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; zs.levels = LANE_LEVELS; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }); opening = zoomOf?.open ?? 0 }
     // A drag moves the rows up and down (the zoom moves the time); let go, they keep a little of its speed.
     const d = zs.drag
     if (d) {
@@ -278,7 +435,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   }
   // The time in view while the lanes are zoomed, for the rings (stores/plegma.ts viewSpan): set when the zoom comes to rest.
   const publishLanesWindow = () => {
-    if (plegma.focus?.kind !== 'theme') return
+    if (plegma.focus?.kind !== 'theme' && !plegma.backdrop) return
     const B = base
     const next = B && isZoomed(zs) ? { from: Math.round(minuteAt(B, B.X0)), to: Math.round(minuteAt(B, B.X1)) } : null
     const now = plegma.viewSpan
@@ -310,6 +467,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     if (!list?.length) return
     const B = layout(g, list)
     if (!B) return
+    if (opening) openOn(B, opening)
     since = st.introP <= 0 ? 0 : since + dt
     const leave = 1 - st.ringOut
     const ease = (v: number) => 1 - Math.pow(1 - clamp(v, 0, 1), 3)
@@ -342,6 +500,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     drawn = []
 
     g.save()
+    if (data!.overview) drawOverview(g, B, list, (reduced.value ? 1 : smooth(0.1, 0.6, since)) * leave)
+    else {
     // The days band and the days.
     const bandIn = (reduced.value ? 1 : smooth(0.1, 0.6, since)) * leave
     const colour = st.groupInk[1] ?? st.ink
@@ -416,6 +576,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         g.fillText(athensClock(d + hour * 60), hx, B.axisY)
       }
     })
+    }
 
     // The lanes: their branches and nodes inside the time in view, their titles before them.
     g.lineCap = 'round'
@@ -519,7 +680,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         const lit2 = h ? match(s, j) : false
         const kept = pick ? picked(s, j) : true
         const ink = st.groupInk[s.slot[j]!] ?? st.mute
-        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
+        const r = (j === 0 ? rFirst : r0) * sizeOf(s, j) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
         g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1) * (kept ? 1 : 1 - 0.85 * pk)
         if (j === 0) {
           const glow = g.createRadialGradient(px, ly, 0, px, ly, r * 2.6)
@@ -550,7 +711,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
           nodesY.push(ys[j]! - my)
           if (!first && allNamed <= 0) continue
           const name = data!.outlets[o]!.name
-          const r = j === 0 ? rFirst : r0
+          const r = (j === 0 ? rFirst : r0) * sizeOf(s, j)
           // A name stays on its lane: it moves up or down only inside the lane's height.
           const ask = { x: xs[j]! + r + 4 - mx, y: ys[j]! + 4 - my, tag: li, reach: Math.max(0, Math.min(ly + laneH / 2 - 2 - (ys[j]! + 4), ys[j]! + 4 - 11 - (ly - laneH / 2 + 2))) }
           if (j === 0) firsts.unshift({ ...ask, text: `${name} · ${athensClock(s.t[j]!)}`, size: 11.5, weight: 600, alpha: named })
@@ -649,7 +810,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     }
     g.restore()
   }
-  return { drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow }
+  return { drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow, overviewAt, overviewMinute, viewNow, seekTo }
 }
 
 export type StageLanes = ReturnType<typeof createStageLanes>

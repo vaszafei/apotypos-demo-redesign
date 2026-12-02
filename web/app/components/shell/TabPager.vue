@@ -53,7 +53,8 @@ const add = (dy: number) => {
   if (pull.value >= 1 && !going) go(target.to, !down)
 }
 useEventListener(window, 'wheel', (e: WheelEvent) => {
-  if (index.value < 0 || going || e.ctrlKey) return
+  // A wheel the Plegma took (the zoom of the lanes of Ιστορίες) is not a pull.
+  if (index.value < 0 || going || e.ctrlKey || e.defaultPrevented) return
   const now = performance.now()
   if (now - lastWheel > QUIET_MS) fresh = true
   lastWheel = now

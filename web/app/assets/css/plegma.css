@@ -472,6 +472,10 @@
 .groups-tools .media-map-tabs { position: static; translate: none; }
 .groups-web { position: relative; flex: 1 1 0; min-height: 0; }
 .media-plegma.is-groups > .media-plegma-side { grid-column: 1; grid-row: 2; }
+/* Ιστορίες: the lanes of the period fill the cell under the date picker; the stage box is the box of the stage, which the region of the lanes is a share of. */
+.stories-lanes { position: relative; display: flex; flex-direction: column; height: calc(100svh - 64px - 96px); min-height: 620px; }
+.stories-lanes-stage { position: fixed; inset: 64px 0 0 0; visibility: hidden; pointer-events: none; }
+.stories-lanes-map { position: relative; flex: 1 1 0; min-height: 0; }
 .stories-date { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); margin-bottom: var(--space-3); }
 .stories-date .media-map-tabs { position: static; translate: none; }
 .media-side-card { position: absolute; inset: 0; overflow-y: auto; scrollbar-width: thin; }

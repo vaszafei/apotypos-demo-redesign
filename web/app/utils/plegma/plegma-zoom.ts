@@ -67,7 +67,7 @@ export const zoomWheel = (zs: WebZoom, e: { dy: number, ctrl: boolean, at: ZoomP
     return
   }
   if (!zs.snapAt) zs.startZ = zs.zt
-  zs.zt = Math.min(zs.levels.at(-1)! * Z_REACH, Math.max(Z_MIN, zs.zt * Math.exp(-e.dy * (e.ctrl ? 1 / 60 : 1 / 110))))
+  zs.zt = Math.min(zs.levels.at(-1)! * Z_REACH, Math.max(Z_MIN * zs.levels[0]!, zs.zt * Math.exp(-e.dy * (e.ctrl ? 1 / 60 : 1 / 110))))
   zs.snapAt = now + SETTLE_MS
   zs.tau = TAU_SMOOTH
 }
@@ -79,8 +79,8 @@ const glideTo = (zs: WebZoom, z1: number, at: ZoomPoint, now: number, ms: number
   zs.glide = { z0: zs.z, z1, t0: now, ms, a0: { ...zs.anchorW }, home: z1 === 1 }
   zs.zt = z1
 }
-// A double-click: back to the whole web.
-export const zoomHome = (zs: WebZoom, at: ZoomPoint, now: number) => glideTo(zs, 1, at, now, 700)
+// A double-click: back to the whole web (to the first level, where the point under the pointer stays, when a web goes no farther than that).
+export const zoomHome = (zs: WebZoom, at: ZoomPoint, now: number) => glideTo(zs, zs.levels[0]!, at, now, 700)
 
 export const zoomDown = (zs: WebZoom, at: ZoomPoint, now: number) => {
   setAnchor(zs, at)

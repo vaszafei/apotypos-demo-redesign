@@ -18,7 +18,7 @@ export interface DrawDeps extends StageDeps { canvas: Ref<HTMLCanvasElement | un
 
 export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore, articles: StageArticles, theme: StageTheme, hero: StageHero, lanes: StageLanes) => {
   const { plegma, reduced, canvas, canvasFocus } = deps
-  const { placed, drift, colourOf, focusStory, focusIssue, focusOutlet, behind, coreOf, spokeSet, targetCamera, CLEAR_PAD, visible, arcOf, ease, BACK_Z, backFrame, backPoint } = core
+  const { placed, drift, colourOf, focusStory, focusIssue, lanesOn, focusOutlet, behind, coreOf, spokeSet, targetCamera, CLEAR_PAD, visible, arcOf, ease, BACK_Z, backFrame, backPoint } = core
   const { drawArticles, clearRadius, linkFrom, isBranch } = articles
   const { drawTheme } = theme
   const { drawLanes } = lanes
@@ -347,7 +347,7 @@ export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore,
     }
     a.setLineDash([])
     // A theme has its lanes; an outlet or a group, its web.
-    if (issue !== null) drawLanes(f, dt)
+    if (lanesOn()) drawLanes(f, dt)
     else if (outletOn) drawTheme(f, sec, dt)
     // The line the camera travels along (from the story it left to the story in view): lit while the camera goes, it fades as the lines of the story in view come in.
     if (st.travel && !st.flight && linkIn >= 1) st.travel = null

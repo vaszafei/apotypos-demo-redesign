@@ -48,6 +48,8 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
   // What the stage has put in the tooltip, so that it is the stage that takes it away (the tooltip is shared with the charts of the cards): every way out of a hover ends in `leave`.
   let tipOn = false
   const show = (tip: Parameters<typeof tooltip.show>[0], e: PointerEvent, at?: TipAnchor) => { tipOn = true; tooltip.show(tip, e, at) }
+  // The pointer is on the overview of the lanes (its cursor is set).
+  let onOverview = false
   const hide = () => { if (!tipOn) return; tipOn = false; tooltip.hide() }
   const local = (e: PointerEvent) => {
     const box = canvas.value!.getBoundingClientRect()
@@ -143,12 +145,14 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     const key = `${s.id}|${j}`
     const tip = () => {
       const o = plegma.themeLanes!.outlets[s.o[j]!]!
-      const title = titles.get(s.id)?.[j] || ''
+      const title = titles.get(s.id)?.[s.src?.[j] ?? j] || ''
+      const many = s.w?.[j] ?? 1
       return {
         title: title || o.name,
         rows: [
           ...(title ? [{ label: o.name, value: '' }] : []),
           { label: o.group ?? t('story.nogroup'), value: `${fmtDate(athensDate(s.t[j]!))}, ${athensClock(s.t[j]!)}`, color: `var(--cat-${s.slot[j]})` },
+          ...(many > 1 ? [{ label: t('home.field.articles'), value: fmtInt(many) }] : []),
           j === 0 ? { label: t('story.branches.first'), value: '' } : { label: t('story.branches.after'), value: lagText(s.t[j]! - s.t[0]!) }
         ],
         field: true
@@ -174,6 +178,8 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     // The pointer in a held tooltip: what it tells about stays lit.
     if (tooltip.over) return
     if ((e.target as Element | null)?.closest?.(CAPTURES)) return leave()
+    // A drag of the lanes (stage-zoom.ts) moves the time and the rows: nothing under the pointer lights while it lasts.
+    if (e.buttons & 1 && core.lanesOn()) return leave()
     const p = local(e)
     // In the hero the pointer is a lantern: a small patch of the ground under it clears.
     const inHero = plegma.focus === null && !behind()
@@ -293,7 +299,17 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     }
     dropLink()
     // On a theme the pointer finds an article on a lane, or a lane (its title, its line or its count); the rings follow the story pointed at.
-    if (core.focusIssue() !== null) {
+    if (core.lanesOn()) {
+      // The overview of the lanes: the days in view are held there to move them.
+      if (lanes.overviewAt(p.x, p.y)) {
+        if (st.hoverLane >= 0) dropLane()
+        hide()
+        st.hover = null
+        onOverview = true
+        document.documentElement.style.cursor = 'grab'
+        return
+      }
+      if (onOverview) { onOverview = false; document.documentElement.style.cursor = '' }
       const hit = lanes.laneAt(p.x, p.y)
       const s = hit ? lanes.laneStory(hit.story) : null
       if (hit && s) {
@@ -306,7 +322,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
           // While the lanes are zoomed the rings count the articles in view: the tooltip says how many, so the two agree.
           const span = plegma.viewSpan
           let seen = 0
-          if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen++
+          if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen += s.w?.[j] ?? 1
           show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, ...(span ? [{ label: t('topic.lanes.inView'), value: fmtInt(seen) }] : []), ...(s.related.length ? [{ label: t('story.related.title'), value: fmtInt(s.related.length) }] : []), { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
         }
         return

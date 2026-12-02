@@ -126,7 +126,7 @@ const frame = (now: number) => {
   walkAt = now
   const zooming = articles.stepWebZoom(now) && zoomMoving(st.zoom)
   // Each zoom says what is in view on its own page: a story's web, or a theme's lanes.
-  if (!zooming && plegma.focus?.kind !== 'theme') articles.publishWindow()
+  if (!zooming && plegma.focus?.kind !== 'theme' && !plegma.themeLanes) articles.publishWindow()
   const lanesZooming = lanes.stepLanesZoom(now)
   if (!lanesZooming) lanes.publishLanesWindow()
   draw(now)
