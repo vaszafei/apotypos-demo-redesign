@@ -10,7 +10,7 @@ import { RING_START } from '~/utils/plegma/plegma-ring'
 export interface RingPart { key: string, name: string, group: string | null, n: number, color: string, w?: number, silent?: boolean }
 export interface RingMiddle { big: string, bigCap: string, line: string, cap: string }
 const props = withDefaults(defineProps<{ parts: RingPart[], middle: RingMiddle, pointed: (p: RingPart) => RingMiddle, sorted?: boolean, labels?: boolean }>(), { sorted: true, labels: false })
-const emit = defineEmits<{ hover: [part: RingPart | null] }>()
+const emit = defineEmits<{ hover: [part: RingPart | null], pick: [part: RingPart] }>()
 const box = ref<HTMLElement>()
 const w = ref(0)
 const h = ref(0)
@@ -132,7 +132,7 @@ const middle = computed(() => {
   <div ref="box" class="plegma-ring">
     <svg v-if="ring" :width="w" :height="h">
       <path v-for="a in ring.arcs" :key="a.p.key" class="por-arc" :class="{ 'is-on': on === a.p, 'is-silent': a.p.silent }" :d="a.d" :stroke="a.p.silent ? undefined : on === a.p ? a.p.color : soft(a.p.color)" :stroke-width="a.thick + (on === a.p ? 1.4 : 0)" />
-      <path v-for="a in ring.arcs" :key="`h${a.p.key}`" class="por-hit" :d="a.d" @pointerenter="on = a.p" @pointerleave="on = null" />
+      <path v-for="a in ring.arcs" :key="`h${a.p.key}`" class="por-hit" :d="a.d" @pointerenter="on = a.p" @pointerleave="on = null" @click="emit('pick', a.p)" />
       <g v-for="l in ring.names" :key="`n${l.p.key}`" class="por-name" :class="{ 'is-on': on === l.p }">
         <path class="por-lead" :d="l.d" />
         <text :x="l.x" :y="l.y" :text-anchor="l.end ? 'end' : 'start'" @pointerenter="on = l.p" @pointerleave="on = null">{{ l.p.name }}</text>

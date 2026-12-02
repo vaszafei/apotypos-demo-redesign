@@ -52,7 +52,8 @@ test('a page is found by its name and by its section, and has its route', () => 
   const hit = first(pages, 'tab.media.stories')
   assert.equal(hit.route, '/stories')
   assert.equal(hit.h, 'file/stories')
-  assert.ok(!pages.some(p => p.route === '/trends' || p.route === '/fingerprints'))
+  assert.ok(!pages.some(p => p.route === '/fingerprints'))
+  assert.ok(pages.some(p => p.route === '/media/topics'))
   assert.ok(pages.some(p => p.route === '/methodology'))
   assert.equal(placeOf(t, '/stories'), 'nav.media › tab.media.stories')
   assert.equal(placeOf(t, '/story'), 'nav.media')
@@ -63,7 +64,7 @@ test('the page tree has the routes of NAV in assets/shell.js', () => {
   const block = shell.slice(shell.indexOf('const NAV = ['), shell.indexOf('const FOOTER'))
   const routesOf = (text, quote) => [...new Set(text.match(new RegExp(`${quote}/[a-z0-9/-]*${quote}`, 'g')).map(r => r.slice(1, -1)))].sort()
   // Less the pages hidden or removed while the app shows only the days with article times (utils/window-pages.ts).
-  const off = ['/trends', '/topic', '/media/writing', '/fingerprints', '/fingerprints/spread', '/person']
+  const off = ['/topic', '/media/writing', '/fingerprints', '/fingerprints/spread', '/person']
   assert.deepEqual(routesOf(JSON.stringify(PAGE_TREE), '"'), routesOf(block, "'").filter(r => !off.includes(r)))
 })
 

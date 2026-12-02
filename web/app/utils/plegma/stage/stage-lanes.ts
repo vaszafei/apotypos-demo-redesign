@@ -331,6 +331,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       const o = data!.outlets[s.o[j]!]!
       return o.group === h!.group && (h!.outlet === undefined || o.name === h!.outlet) && (!h!.copy || s.copy[j] === 1)
     }
+    // The outlets picked to compare (PlegmaStoryPick.vue): their articles stay, the others and the lanes with none of theirs fade.
+    const pick = st.pickLast?.size ? st.pickLast : null
+    const pk = pick ? st.pickMix : 0
+    const picked = (s: LaneStory, j: number) => pick!.has(data!.outlets[s.o[j]!]!.name)
     const X = (m: number) => xAt(B, m)
     const inView = (x: number) => x >= B.X0 - 6 && x <= B.X1 + 6
     st.wasTheme = true
@@ -475,7 +479,9 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       const reach = sx + (ex - sx) * span
       let hits = 0
       if (h) for (let j = 0; j < s.t.length; j++) if (match(s, j)) hits++
-      const strong = (on || near.has(lane.story) ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1)
+      let mine = 0
+      if (pick) for (let j = 0; j < s.t.length; j++) if (picked(s, j)) mine++
+      const strong = (on || near.has(lane.story) ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1) * (pick && !mine ? 1 - 0.8 * pk : 1)
       const fade = Math.min(1, span * 3)
       const xs = Float32Array.from(s.t, m => X(m))
       const ys = Float32Array.from(offs[li]!, o => ly + o)
@@ -511,9 +517,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         const px = xs[j]!
         if (px > reach + 0.5 || !inView(px)) continue
         const lit2 = h ? match(s, j) : false
+        const kept = pick ? picked(s, j) : true
         const ink = st.groupInk[s.slot[j]!] ?? st.mute
         const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
-        g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1)
+        g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1) * (kept ? 1 : 1 - 0.85 * pk)
         if (j === 0) {
           const glow = g.createRadialGradient(px, ly, 0, px, ly, r * 2.6)
           glow.addColorStop(0, withAlpha(ink, 0.35))
@@ -525,7 +532,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         }
         g.beginPath()
         g.arc(px, ys[j]!, r, 0, TAU)
-        g.fillStyle = j === 0 || (lit2 && hl > 0.5) ? ink : st.paper
+        g.fillStyle = j === 0 || (lit2 && hl > 0.5) || (pick && kept && pk > 0.5) ? ink : st.paper
         g.fill()
         g.strokeStyle = ink
         g.stroke()

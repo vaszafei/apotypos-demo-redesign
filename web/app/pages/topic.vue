@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Θέματα › one topic (topic-v2.html?i=): the theme on the Plegma, with its cards around the map (components/plegma/PlegmaThemeView.vue). A detail page of the tab Θέματα.
-definePageMeta({ detail: '/trends', plegma: true })
+definePageMeta({ detail: '/media/topics', plegma: true })
 const { t } = useI18n()
 useHead({ title: () => `${t('nav.topics')} · ${t('site.name')}` })
 const route = useRoute()

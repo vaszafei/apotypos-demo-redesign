@@ -105,7 +105,7 @@ export const keepWindowTopics = ({ home, media, stories, search, groups }) => {
     const topicOf = new Map(stories.stories.map((s) => [s.id, s.issue]))
     for (const row of search.storyRows) row[2] = topicOf.get(row[0]) ?? row[2]
     if (search.kinds?.topics) {
-      search.kinds.topics = stories.issues.map((x, n) => ({ n: x.el, ...(x.en && x.en !== x.el && { en: x.en }), h: `topic-v2.html?i=${n}`, r: '/trends' }))
+      search.kinds.topics = stories.issues.map((x, n) => ({ n: x.el, ...(x.en && x.en !== x.el && { en: x.en }), h: `topic-v2.html?i=${n}`, r: '/media/topics' }))
     }
   }
 

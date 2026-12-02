@@ -37,7 +37,7 @@ export const SCENES = [
   { name: 'theme-phone', route: '/topic?i=3', ...PHONE },
   { name: 'outlet', route: '/outlet' },
   { name: 'outlet-phone', route: '/outlet', ...PHONE },
-  { name: 'backdrop-trends', route: '/trends' },
+  { name: 'backdrop-trends', route: '/media/topics' },
   { name: 'backdrop-stories', route: '/stories' },
   { name: 'backdrop-media', route: '/media' }
 ]

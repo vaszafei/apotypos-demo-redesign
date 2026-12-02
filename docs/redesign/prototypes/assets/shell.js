@@ -5,7 +5,7 @@
   // The pages with a prototype. Each other sidebar item opens its row in the table of pages.
   const PROTOTYPES = {
     '/': 'index.html',
-    '/trends': 'topics-v2.html',
+    '/media/topics': 'topics-v2.html',
     '/trends/time': 'topics-v2.html',
     '/stories': 'stories-v2.html',
     '/echoes': 'stories-v2.html',
@@ -40,7 +40,7 @@
   // A tab can have sub-tabs (a third item of the tab). Its first sub-tab is its page. Ομιλίες ΟΗΕ holds the Israel–Palestine part of the speeches,
   // Παλαιστίνη–Ισραήλ holds the Gaza and Israel pages.
   // Αναλύσεις & Ιδιοκτησία (/analyze) is not there: ownership is only Μέσα › Ιδιοκτησία, so /analyze opens that tab.
-  // ΜΜΕ & πρόσωπα (/media) is not there: its content is Μέσα › Επισκόπηση. Θέματα (/trends) is a tab of Μέσα, not an item of its own.
+  // ΜΜΕ & πρόσωπα (/media) is not there: its content is Μέσα › Επισκόπηση. Θέματα (/media/topics) is a tab of Μέσα, not an item of its own.
   // Πρόσωπα is hidden for now: it is not an item, and the people are left out of the search.
   // Ιστορίες is a tab of Μέσα, under Θέματα, with no sub-tabs (Επισκόπηση and Ανά μέσο are gone). It was an item of the top bar. Μοτίβα διάδοσης is gone, and Υποθέσεις (/cases) is Αναλύσεις › Ρουβίκωνας.
   // #62: each tab answers one question (question.<item>.<tab>), listed in the table of pages. A new tab is a view of the file of its section (?tab=), so every old route opens the same file.
@@ -49,9 +49,9 @@
   const NAV = [
     { key: 'home', tabs: [['home', '/']] },
     { key: 'media', tabs: [['ownership', '/groups'],
-      ['topics', '/trends'],
+      ['topics', '/media/topics'],
       ['stories', '/stories'],
-      ['writing', '/media/writing']], details: [['/outlet', '/media'], ['/group', '/groups'], ['/topic', '/trends'], ['/story', '/stories']] },
+      ['writing', '/media/writing']], details: [['/outlet', '/media'], ['/group', '/groups'], ['/topic', '/media/topics'], ['/story', '/stories']] },
     { key: 'world', tabs: [['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
       ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
       ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
@@ -61,7 +61,7 @@
   // The icons of the sections and the tabs: Material Symbols Sharp, drawn with the straight, flat-ended strokes of the logo.
   const NAV_ICONS = { home: 'home', media: 'tv', people: 'person', world: 'bar_chart', methodology: 'menu_book', about: 'info' }
   const ROUTE_ICONS = {
-    '/media': 'grid_view', '/groups': 'account_balance', '/trends': 'sell', '/stories': 'sensors', '/media/writing': 'edit', '/similarity': 'content_copy',
+    '/media': 'grid_view', '/groups': 'account_balance', '/media/topics': 'sell', '/stories': 'sensors', '/media/writing': 'edit', '/similarity': 'content_copy',
     '/fingerprints': 'view_list', '/fingerprints/spread': 'tune',
     '/elections': 'how_to_vote', '/elections/outlets': 'newspaper', '/elections/owners': 'account_balance', '/elections/topics': 'sell', '/elections/bylines': 'edit',
     '/speeches': 'mic', '/un-israel-palestine': 'flag', '/narrative': 'space_dashboard', '/gaza': 'newspaper', '/israel': 'visibility', '/gaza-language': 'translate',

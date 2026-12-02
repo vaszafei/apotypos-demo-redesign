@@ -69,10 +69,13 @@ export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
   const copies = shallowRef(new Map<number, number[]>())
   // The stories of the same theme about the same thing (data/story-related), each way: a story is related to another when either names the other.
   const related = shallowRef(new Map<number, number[]>())
+  // The stories of other themes that each story names as about the same thing.
+  const away = shallowRef(new Map<number, number[]>())
   watch(() => toValue(ids), async (list) => {
     rows.value = new Map()
     copies.value = new Map()
     related.value = new Map()
+    away.value = new Map()
     if (!import.meta.client || !list.length) return
     const keys = [...new Set(list.map(id => id % STORY_TIME_SHARDS))]
     const loaded = await Promise.all(keys.map(k => Promise.all([shardOf<number>('story-times', k), shardOf<number>('story-copies', k), shardOf<[number, number, number[]]>('story-related', k)])))
@@ -82,10 +85,14 @@ export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
     const copied = new Map<number, number[]>()
     const inTheme = new Set(list)
     const linked = new Map<number, Set<number>>()
+    const outside = new Map<number, number[]>()
     const link = (a: number, b: number) => { const set = linked.get(a) ?? new Set<number>(); set.add(b); linked.set(a, set) }
     for (const id of list) {
       const [times, copy, near] = shard.get(id % STORY_TIME_SHARDS)!
-      for (const [other] of near[String(id)] ?? []) if (other !== id && inTheme.has(other)) { link(id, other); link(other, id) }
+      for (const [other] of near[String(id)] ?? []) {
+        if (other !== id && inTheme.has(other)) { link(id, other); link(other, id) }
+        else if (!inTheme.has(other)) outside.set(id, [...(outside.get(id) ?? []), other])
+      }
       const row = times[String(id)]
       if (row) out.set(id, row)
       const flat = copy[String(id)]
@@ -93,10 +100,30 @@ export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
     }
     copies.value = copied
     related.value = new Map([...linked].map(([id, set]) => [id, [...set]]))
+    away.value = outside
     rows.value = out
   }, { immediate: true })
-  return { rows, copies, related }
+  return { rows, copies, related, away }
 }
 
 // The titles of the articles of a story (data/story-titles, in the order of data/story-times), loaded once for each shard.
 export const storyTitles = async (id: number) => (await shardOf<string>('story-titles', id % STORY_TIME_SHARDS))[String(id)] ?? null
+
+// The rows of data/story-times and the related stories (data/story-related) of every story, from all the shards (about 0.4 MB), for the lanes of Θέματα (TopicLanes.vue).
+export const useAllStoryTimes = () => {
+  const times = shallowRef(new Map<number, number[]>())
+  const related = shallowRef(new Map<number, number[]>())
+  if (import.meta.client) {
+    Promise.all(Array.from({ length: STORY_TIME_SHARDS }, (_, k) => Promise.all([shardOf<number>('story-times', k), shardOf<[number, number, number[]]>('story-related', k)]))).then((all) => {
+      const t = new Map<number, number[]>()
+      const r = new Map<number, number[]>()
+      for (const [rows, near] of all) {
+        for (const id in rows) t.set(Number(id), rows[id]!)
+        for (const id in near) r.set(Number(id), near[id]!.map(x => x[0]))
+      }
+      related.value = r
+      times.value = t
+    })
+  }
+  return { times, related }
+}

@@ -1,5 +1,5 @@
 // Compare a Nuxt page with the static page it replaced, pixel by pixel.
-// Usage (in web/): npm run check:pixel -- /trends [--limit 0.05] [--out <dir>] [--nuxt-url <url>] [--static-url <url>]
+// Usage (in web/): npm run check:pixel -- /media/topics [--limit 0.05] [--out <dir>] [--nuxt-url <url>] [--static-url <url>]
 // Both pages are loaded signed in as lolovios, with reduced motion, after the DOM stops changing.
 // A pixel differs when a channel differs by more than 24 of 255. Screenshots and diff images go to --out
 // (default: the temporary folder), never to the repo. Exit code 1 when a screen is over the limit or has another size.
@@ -104,7 +104,7 @@ const main = async () => {
   const args = process.argv.slice(2)
   const option = (name, fallback) => { const i = args.indexOf(`--${name}`); return i > -1 ? args[i + 1] : fallback }
   const route = args.find((a, i) => !a.startsWith('--') && !args[i - 1]?.startsWith('--'))
-  if (!route) { console.error('Usage: npm run check:pixel -- <route> (for example /trends)'); process.exit(2) }
+  if (!route) { console.error('Usage: npm run check:pixel -- <route> (for example /media/topics)'); process.exit(2) }
   // A detail page has its id in the query (/story?id=100): the query goes to both pages.
   const [path, query] = route.split('?')
   const staticFile = staticUrlOf(path)
