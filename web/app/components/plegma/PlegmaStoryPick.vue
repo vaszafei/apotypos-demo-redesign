@@ -1,19 +1,20 @@
 <script setup lang="ts">
-import type { StoryView } from '~/composables/useStoryView'
 import type { PlegmaHighlight } from '~/utils/plegma/plegma-articles'
 
 // The outlets picked to follow on the Plegma: one, a few from anywhere, or all those of a group (a group on the left picks or drops its outlets at once).
 // Their articles stay lit on the map while they are picked; what the pointer lights for a moment (a ring, a related story) comes back to them when it leaves.
-// The rings show only the picked outlets (plegma.outletPick). A group shows how many of its outlets are picked. It opens as the date picker does (assets/date-range.css), from the top right of the story.
-const props = defineProps<{ view: StoryView }>()
+// The rings show only the picked outlets (plegma.outletPick). A group shows how many of its outlets are picked. It opens as the date picker does (assets/date-range.css), from the top right of the story
+// or the topic. `articles` (a story's) are lit as a highlight of their own; the lanes of a topic fade the other outlets by plegma.outletPick themselves. A new `reset` clears the pick.
+export interface PickPart { name: string, group: string | null, n: number, color: string }
+const props = defineProps<{ outlets: PickPart[], groups: PickPart[], articles?: { outlet: string }[], reset: unknown }>()
 const { t } = useI18n()
 const plegma = usePlegmaStore()
 const open = ref(false)
 const picked = computed(() => plegma.outletPick)
 const short = (g: string | null) => (g ?? t('story.nogroup')).replace(/^(Συμφέροντα|Όμιλος)\s+/, '')
 
-const outlets = computed(() => props.view.outletParts.value)
-const groups = computed(() => props.view.groupParts.value.map(g => ({ ...g, outlets: outlets.value.filter(o => o.group === g.group).map(o => o.name) })).filter(g => g.outlets.length))
+const outlets = computed(() => props.outlets)
+const groups = computed(() => props.groups.map(g => ({ ...g, outlets: outlets.value.filter(o => o.group === g.group).map(o => o.name) })).filter(g => g.outlets.length))
 const has = (name: string) => picked.value.has(name)
 const allOf = (names: string[]) => names.every(has)
 const set = (next: Set<string>) => plegma.setOutletPick(next)
@@ -22,7 +23,7 @@ const toggleGroup = (names: string[]) => { const next = new Set(picked.value); c
 const clear = () => set(new Set())
 const pickedOf = (names: string[]) => names.filter(has).length
 const colorOf = (o: { name: string, color: string }) => { const slot = plegma.pickSlots.get(o.name); return slot ? `var(--cat-${slot})` : o.color }
-watch(() => props.view.model.value?.story.id, clear)
+watch(() => props.reset, clear)
 
 const chosen = computed(() => outlets.value.filter(o => has(o.name)))
 const label = computed(() => (chosen.value.length === 0 ? t('story.pick.button') : chosen.value.length === 1 ? chosen.value[0]!.name : t('story.pick.count', { n: fmtInt(chosen.value.length) })))
@@ -30,9 +31,9 @@ const label = computed(() => (chosen.value.length === 0 ? t('story.pick.button')
 // The pick as a highlight of its own (the map keys its lit nodes by `story`), set again whenever the highlight is let go.
 let seq = 0
 const lit = computed<PlegmaHighlight | null>(() => {
-  if (!picked.value.size) return null
+  if (!picked.value.size || !props.articles) return null
   const picks = new Set<number>()
-  props.view.articles.value.forEach((a, k) => { if (picked.value.has(a.outlet)) picks.add(k) })
+  props.articles.forEach((a, k) => { if (picked.value.has(a.outlet)) picks.add(k) })
   return { story: -1_000_000 - (++seq), picks }
 })
 let last: PlegmaHighlight | null = null
