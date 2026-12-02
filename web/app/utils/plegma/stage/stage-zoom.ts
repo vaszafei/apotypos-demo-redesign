@@ -45,14 +45,36 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     const v = viewAt(e)
     if (!v) return
     e.preventDefault()
+    // Fixed lanes do not zoom: the wheel scrolls their rows, and sideways moves their time.
+    if (lanes.fixed() && v.zs !== st.zoom) {
+      const k = e.deltaMode === 1 ? 32 : 1
+      lanes.scrollBy(e.deltaX * k, e.deltaY * k)
+      kick()
+      return
+    }
     zoomWheel(v.zs, { dy: e.deltaY * (e.deltaMode === 1 ? 32 : 1), ctrl: e.ctrlKey, at: v.at }, performance.now())
     v.tg.aim?.(v.at.y * v.tg.frame.k + v.tg.frame.cy)
     kick()
   }
   // A drag that moved is not a click: the click that ends it opens nothing (stage-pointer.ts reads defaultPrevented).
   let dragged = false
+  // A drag on the overview of fixed lanes moves the days in view: from where it is held, or centered on the pointer when it starts outside them (`offset`: minutes from their start).
+  let seek: { offset: number } | null = null
+  const canvasX = (e: MouseEvent) => e.clientX - (canvas.value?.getBoundingClientRect().left ?? 0)
   const onDown = (e: PointerEvent) => {
     if (e.button !== 0) return
+    const box = canvas.value?.getBoundingClientRect()
+    const now = lanes.viewNow()
+    if (box && now && lanes.fixed() && plegma.active && plegma.landed && !plegma.leaving && !(e.target as Element | null)?.closest?.(CAPTURES) && lanes.overviewAt(e.clientX - box.left, e.clientY - box.top)) {
+      e.preventDefault()
+      const m = lanes.overviewMinute(e.clientX - box.left)
+      seek = { offset: m >= now.from && m <= now.to ? m - now.from : (now.to - now.from) / 2 }
+      lanes.seekTo(m - seek.offset)
+      dragged = true
+      document.documentElement.style.cursor = 'grabbing'
+      kick()
+      return
+    }
     const v = viewAt(e)
     // The lanes of a theme that do not fit scroll with a drag even before a zoom.
     if (!v || (!isZoomed(v.zs) && !v.tg.pans)) return
@@ -64,6 +86,7 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     kick()
   }
   const onMove = (e: PointerEvent) => {
+    if (seek) { lanes.seekTo(lanes.overviewMinute(canvasX(e)) - seek.offset); kick(); return }
     if (!held?.zs.drag) return
     const box = canvas.value?.getBoundingClientRect()
     if (!box) return
@@ -73,6 +96,7 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     kick()
   }
   const onUp = () => {
+    if (seek) { seek = null; document.documentElement.style.cursor = ''; kick(); return }
     if (!held?.zs.drag) return
     dragged = zoomUp(held.zs, performance.now()) > 4
     held = null
@@ -86,7 +110,7 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
   }
   const onDouble = (e: MouseEvent) => {
     const v = viewAt(e)
-    if (!v || !isZoomed(v.zs)) return
+    if (!v || !isZoomed(v.zs) || (lanes.fixed() && v.zs !== st.zoom)) return
     zoomHome(v.zs, v.at, performance.now())
     v.tg.aim?.(v.at.y * v.tg.frame.k + v.tg.frame.cy)
     kick()
