@@ -104,6 +104,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // The zoom of the time, its own (a story's web has st.zoom); it starts over for each theme.
   const zs: WebZoom = createWebZoom(LANE_LEVELS)
   let zoomOf: ThemeLaneData | null = null
+  // The days the new lanes open on (the last ones), applied once their layout is known; 0: the whole time.
+  let opening = 0
   let zoomAt = 0
   // The scroll of the rows (px), the most it can be, and its speed after a drag (px per ms), as the zoom keeps the speed of a pan.
   const pan = { y: 0, max: 0, vel: 0, from: Number.NaN, at: 0 }
@@ -168,6 +170,15 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     laneY.clear()
     placed = null
     return base
+  }
+  // The lanes open zoomed on the last `days` days, the right end of the view at the end of the time; that zoom is one of the levels.
+  const openOn = (B: Base, days: number) => {
+    opening = 0
+    const z = (B.t1 - B.t0) / (days * 1440)
+    if (z <= 1.001) return
+    zs.levels = [...new Set([...LANE_LEVELS, z])].sort((a, b) => a - b)
+    const x = ((B.X1 - B.X0) / 2) * (1 - 1 / z)
+    Object.assign(zs, { z, zt: z, anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, cam: { x, y: 0 } })
   }
   // The x of a minute at the zoom, and the minute of an x.
   const xAt = (B: Base, m: number) => B.mid + (B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0) - B.mid - zs.cam.x) * zs.z
@@ -247,7 +258,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const stepLanesZoom = (now: number) => {
     const dt = Math.min(64, Math.max(0, now - zoomAt))
     zoomAt = now
-    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }) }
+    if (plegma.themeLanes !== zoomOf) { zoomOf = plegma.themeLanes; zs.levels = LANE_LEVELS; resetWebZoom(zs); Object.assign(pan, { y: 0, vel: 0, from: Number.NaN }); opening = zoomOf?.open ?? 0 }
     // A drag moves the rows up and down (the zoom moves the time); let go, they keep a little of its speed.
     const d = zs.drag
     if (d) {
@@ -310,6 +321,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     if (!list?.length) return
     const B = layout(g, list)
     if (!B) return
+    if (opening) openOn(B, opening)
     since = st.introP <= 0 ? 0 : since + dt
     const leave = 1 - st.ringOut
     const ease = (v: number) => 1 - Math.pow(1 - clamp(v, 0, 1), 3)

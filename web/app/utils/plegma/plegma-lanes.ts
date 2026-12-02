@@ -5,8 +5,8 @@
 // earlier article of another outlet (data/story-copies); and the ids of the stories of the theme related to it (data/story-related).
 export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array, related: number[] }
 export interface LaneOutlet { name: string, group: string | null }
-// The stories of a theme and the outlets their articles name.
-export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[] }
+// The stories of a theme and the outlets their articles name. `open`: the lanes open zoomed on the last `open` days (Ιστορίες), and a drag goes back in time.
+export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number }
 export interface ThemeLane { story: number, row: number }
 export interface ThemeLanes { lanes: ThemeLane[], rows: number }
 
