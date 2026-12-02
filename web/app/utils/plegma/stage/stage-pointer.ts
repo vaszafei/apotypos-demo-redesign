@@ -174,6 +174,8 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     // The pointer in a held tooltip: what it tells about stays lit.
     if (tooltip.over) return
     if ((e.target as Element | null)?.closest?.(CAPTURES)) return leave()
+    // A drag of the lanes (stage-zoom.ts) moves the time and the rows: nothing under the pointer lights while it lasts.
+    if (e.buttons & 1 && core.lanesOn()) return leave()
     const p = local(e)
     // In the hero the pointer is a lantern: a small patch of the ground under it clears.
     const inHero = plegma.focus === null && !behind()
