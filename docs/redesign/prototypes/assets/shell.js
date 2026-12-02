@@ -6,7 +6,6 @@
   const PROTOTYPES = {
     '/': 'index.html',
     '/media/topics': 'topics-v2.html',
-    '/trends/time': 'topics-v2.html',
     '/stories': 'stories-v2.html',
     '/echoes': 'stories-v2.html',
     '/similarity': 'similarity-v2.html',
