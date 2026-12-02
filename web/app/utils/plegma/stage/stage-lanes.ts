@@ -179,12 +179,12 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     placed = null
     return base
   }
-  // The lanes open zoomed on the last `days` days, the right end of the view at the end of the time; that zoom is one of the levels.
+  // The lanes open zoomed on the last `days` days, the right end of the view at the end of the time. That is the farthest the zoom goes; deeper it halves the days, then about 2, then 1.
   const openOn = (B: Base, days: number) => {
     opening = 0
     const z = (B.t1 - B.t0) / (days * 1440)
     if (z <= 1.001) return
-    zs.levels = [...new Set([...LANE_LEVELS, z])].sort((a, b) => a - b)
+    zs.levels = [z, z * 2, z * 3.5, z * days].filter((l, i, a) => i === 0 || l > a[i - 1]! * 1.2)
     const x = ((B.X1 - B.X0) / 2) * (1 - 1 / z)
     Object.assign(zs, { z, zt: z, anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, cam: { x, y: 0 } })
   }
@@ -311,8 +311,6 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   }
   // The days in view (minutes), inside the whole time.
   const windowOf = (B: Base) => ({ from: clamp(minuteAt(B, B.X0), B.t0, B.t1), to: clamp(minuteAt(B, B.X1), B.t0, B.t1) })
-  // The days in view do not change (ThemeLaneData.fixed): the lanes move, they do not zoom.
-  const fixed = () => !!plegma.themeLanes?.fixed
   // Whether a point of the canvas is on the overview, the minute of the overview at an x, and the days in view now.
   const overviewAt = (x: number, y: number) => {
     const B = base
@@ -327,13 +325,6 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const u = B.X0 + ((from - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
     const x = u - B.mid - (B.X0 - B.mid) / zs.z
     Object.assign(zs, { anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, vel: { x: 0, y: 0 } })
-  }
-  // The wheel over fixed lanes: up and down it scrolls the rows, sideways it moves the time.
-  const scrollBy = (dx: number, dy: number) => {
-    pan.y = clamp(pan.y + dy, 0, pan.max)
-    pan.vel = 0
-    zs.anchorW = { x: zs.anchorW.x + dx / zs.z, y: zs.anchorW.y }
-    zs.vel = { x: 0, y: 0 }
   }
   // The x of a minute at the zoom, and the minute of an x.
   const xAt = (B: Base, m: number) => B.mid + (B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0) - B.mid - zs.cam.x) * zs.z
@@ -819,7 +810,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     }
     g.restore()
   }
-  return { drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow, fixed, overviewAt, overviewMinute, viewNow, seekTo, scrollBy }
+  return { drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow, overviewAt, overviewMinute, viewNow, seekTo }
 }
 
 export type StageLanes = ReturnType<typeof createStageLanes>

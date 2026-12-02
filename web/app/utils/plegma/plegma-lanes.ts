@@ -6,11 +6,10 @@
 // A node may stand for several articles of its outlet on its day (Ιστορίες): `w` has how many (1 when absent), `src` the place of its first article among the story's articles.
 export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array, related: number[], w?: Uint16Array, src?: Uint32Array }
 export interface LaneOutlet { name: string, group: string | null }
-// The stories of a theme and the outlets their articles name. `open`: the lanes open zoomed on the last `open` days (Ιστορίες), and a drag goes back in time.
+// The stories of a theme and the outlets their articles name. `open`: the lanes open on the last `open` days (Ιστορίες), the most they show: the zoom goes deeper only, and a drag goes back in time.
 // `bySize`: a row for each story, the largest first (Ιστορίες), instead of rows shared by stories that do not overlap.
 // `overview`: under the lanes a chart of the articles over the whole time, with the days in view framed on it, in place of the band of the days in view.
-// `fixed`: the days in view stay `open` days: the lanes move along the time (a drag, the wheel sideways, a drag on the overview), they do not zoom.
-export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number, bySize?: boolean, overview?: boolean, fixed?: boolean }
+export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number, bySize?: boolean, overview?: boolean }
 export interface ThemeLane { story: number, row: number }
 export interface ThemeLanes { lanes: ThemeLane[], rows: number }
 

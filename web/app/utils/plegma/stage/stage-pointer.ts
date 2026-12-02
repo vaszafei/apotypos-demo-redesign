@@ -48,7 +48,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
   // What the stage has put in the tooltip, so that it is the stage that takes it away (the tooltip is shared with the charts of the cards): every way out of a hover ends in `leave`.
   let tipOn = false
   const show = (tip: Parameters<typeof tooltip.show>[0], e: PointerEvent, at?: TipAnchor) => { tipOn = true; tooltip.show(tip, e, at) }
-  // The pointer is on the overview of fixed lanes (its cursor is set).
+  // The pointer is on the overview of the lanes (its cursor is set).
   let onOverview = false
   const hide = () => { if (!tipOn) return; tipOn = false; tooltip.hide() }
   const local = (e: PointerEvent) => {
@@ -300,8 +300,8 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     dropLink()
     // On a theme the pointer finds an article on a lane, or a lane (its title, its line or its count); the rings follow the story pointed at.
     if (core.lanesOn()) {
-      // The overview of fixed lanes: the days in view are held there to move them.
-      if (lanes.fixed() && lanes.overviewAt(p.x, p.y)) {
+      // The overview of the lanes: the days in view are held there to move them.
+      if (lanes.overviewAt(p.x, p.y)) {
         if (st.hoverLane >= 0) dropLane()
         hide()
         st.hover = null
