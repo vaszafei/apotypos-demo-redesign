@@ -47,6 +47,9 @@ const ZOOM_GROW = 0.45
 const ZOOM_CAP = 2.6
 // The space kept between two nodes of a lane (it grows with the nodes), and the share of the room the wave of a branch takes (the nodes find room around it).
 const NODE_GAP = 1.5
+// A node that stands for several articles is this much larger.
+const GROUP_GROW = 1.4
+const sizeOf = (s: LaneStory, j: number) => ((s.w?.[j] ?? 1) > 1 ? GROUP_GROW : 1)
 const WAVE_SHARE = 0.6
 const LIT_GROW = 1.3
 // The branch of a lane wanders off its row by a slow wave (WAVE px long at the whole time) and a little noise for each article, as a share of the room the row has.
@@ -199,7 +202,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       const grid = new Map<number, number[]>()
       for (let j = 0; j < s.t.length; j++) {
         const x = (s.t[j]! - B.t0) * k
-        const rj = j === 0 ? rFirst : r
+        const rj = (j === 0 ? rFirst : r) * sizeOf(s, j)
         const want = wave[j]! * room * WAVE_SHARE
         const cell = Math.floor(x / apart)
         const near: number[] = []
@@ -233,7 +236,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     let bins = bands.get(step)
     if (!bins) {
       const raw = new Float32Array(Math.ceil((B.t1 - B.t0) / step))
-      for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / step); if (b >= 0 && b < raw.length) raw[b]!++ }
+      for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / step); if (b >= 0 && b < raw.length) raw[b]! += s.w?.[j] ?? 1 }
       bins = Float32Array.from(raw, (_, b) => (raw[b - 1] ?? 0) * 0.25 + raw[b]! * 0.5 + (raw[b + 1] ?? 0) * 0.25)
       bands.set(step, bins)
     }
@@ -531,7 +534,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         const lit2 = h ? match(s, j) : false
         const kept = pick ? picked(s, j) : true
         const ink = st.groupInk[s.slot[j]!] ?? st.mute
-        const r = (j === 0 ? rFirst : r0) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
+        const r = (j === 0 ? rFirst : r0) * sizeOf(s, j) * (on ? 1.15 : 1) * (lit2 ? 1 + (LIT_GROW - 1) * hl : 1)
         g.globalAlpha = strong * (h && !lit2 ? 1 - 0.8 * hl : 1) * (kept ? 1 : 1 - 0.85 * pk)
         if (j === 0) {
           const glow = g.createRadialGradient(px, ly, 0, px, ly, r * 2.6)
@@ -562,7 +565,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
           nodesY.push(ys[j]! - my)
           if (!first && allNamed <= 0) continue
           const name = data!.outlets[o]!.name
-          const r = j === 0 ? rFirst : r0
+          const r = (j === 0 ? rFirst : r0) * sizeOf(s, j)
           // A name stays on its lane: it moves up or down only inside the lane's height.
           const ask = { x: xs[j]! + r + 4 - mx, y: ys[j]! + 4 - my, tag: li, reach: Math.max(0, Math.min(ly + laneH / 2 - 2 - (ys[j]! + 4), ys[j]! + 4 - 11 - (ly - laneH / 2 + 2))) }
           if (j === 0) firsts.unshift({ ...ask, text: `${name} · ${athensClock(s.t[j]!)}`, size: 11.5, weight: 600, alpha: named })

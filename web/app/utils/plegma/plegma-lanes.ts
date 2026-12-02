@@ -3,7 +3,8 @@
 
 // A story with, for each of its articles in time order: the time (minutes since 1970, UTC), the outlet (its place in `outlets`), the color slot of its group, and 1 for a copy of an
 // earlier article of another outlet (data/story-copies); and the ids of the stories of the theme related to it (data/story-related).
-export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array, related: number[] }
+// A node may stand for several articles of its outlet on its day (Ιστορίες): `w` has how many (1 when absent), `src` the place of its first article among the story's articles.
+export interface LaneStory { id: number, name: string, n: number, t: Float64Array, o: Uint16Array, slot: Uint8Array, copy: Uint8Array, related: number[], w?: Uint16Array, src?: Uint32Array }
 export interface LaneOutlet { name: string, group: string | null }
 // The stories of a theme and the outlets their articles name. `open`: the lanes open zoomed on the last `open` days (Ιστορίες), and a drag goes back in time.
 // `bySize`: a row for each story, the largest first (Ιστορίες), instead of rows shared by stories that do not overlap.

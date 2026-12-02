@@ -143,12 +143,14 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
     const key = `${s.id}|${j}`
     const tip = () => {
       const o = plegma.themeLanes!.outlets[s.o[j]!]!
-      const title = titles.get(s.id)?.[j] || ''
+      const title = titles.get(s.id)?.[s.src?.[j] ?? j] || ''
+      const many = s.w?.[j] ?? 1
       return {
         title: title || o.name,
         rows: [
           ...(title ? [{ label: o.name, value: '' }] : []),
           { label: o.group ?? t('story.nogroup'), value: `${fmtDate(athensDate(s.t[j]!))}, ${athensClock(s.t[j]!)}`, color: `var(--cat-${s.slot[j]})` },
+          ...(many > 1 ? [{ label: t('home.field.articles'), value: fmtInt(many) }] : []),
           j === 0 ? { label: t('story.branches.first'), value: '' } : { label: t('story.branches.after'), value: lagText(s.t[j]! - s.t[0]!) }
         ],
         field: true
@@ -308,7 +310,7 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
           // While the lanes are zoomed the rings count the articles in view: the tooltip says how many, so the two agree.
           const span = plegma.viewSpan
           let seen = 0
-          if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen++
+          if (span) for (let j = 0; j < s.t.length; j++) if (s.t[j]! >= span.from && s.t[j]! <= span.to) seen += s.w?.[j] ?? 1
           show({ title: s.name, rows: [{ label: t('home.field.articles'), value: fmtInt(s.n) }, ...(span ? [{ label: t('topic.lanes.inView'), value: fmtInt(seen) }] : []), ...(s.related.length ? [{ label: t('story.related.title'), value: fmtInt(s.related.length) }] : []), { label: t('story.branches.started'), value: `${fmtDay(athensDate(s.t[0]!))}, ${athensClock(s.t[0]!)}` }], field: true }, e)
         }
         return

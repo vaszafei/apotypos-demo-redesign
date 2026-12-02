@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import type { StoryDetailData } from '~/types/story-detail'
 import type { ThemeLaneData } from '~/utils/plegma/plegma-lanes'
+import { athensMidnight } from '~/utils/plegma/plegma-branches'
 import { groupColors, NO_GROUP, slotOfColor } from '~/utils/groups'
 import type { GroupsData } from '~/utils/groups'
 
 // Μέσα › Ιστορίες: all the stories as lanes on the Plegma, as the topic page has them (components/plegma/PlegmaThemeView.vue, drawn by the stage, utils/plegma/stage/stage-lanes.ts):
-// every story a lane over all the days, a node per article in the color of its group, a row each, the largest at the top. The lanes open on the last week; a drag goes back in time, the wheel zooms.
+// every story a lane over all the days, a node per outlet and day (larger when it stands for several articles) in the color of its group, a row each, the largest at the top. The lanes open on the last week; a drag goes back in time, the wheel zooms.
 definePageMeta({ backdrop: true })
 const { t } = useI18n()
 useHead({ title: () => `${t('nav.media')} · ${t('site.name')}` })
@@ -30,14 +31,24 @@ const lanes = computed<ThemeLaneData | null>(() => {
     const row = rows.get(s.id)
     if (!row) return []
     const k = (row.length - 1) / 2
-    const t = new Float64Array(k)
-    const o = new Uint16Array(k)
-    const slot = new Uint8Array(k)
-    const copy = new Uint8Array(k)
-    for (let i = 0; i < k; i++) { t[i] = row[0]! + row[2 + i * 2]!; o[i] = row[1 + i * 2]!; slot[i] = slots[o[i]!] ?? 0 }
+    const copied = new Set<number>()
     const flat = copyRows.value.get(s.id) ?? []
-    for (let i = 0; i + 1 < flat.length; i += 2) if (flat[i]! < k) copy[flat[i]!] = 1
-    return [{ id: s.id, name: storyName(s), n: k, t, o, slot, copy, related: relatedRows.value.get(s.id) ?? [] }]
+    for (let i = 0; i + 1 < flat.length; i += 2) copied.add(flat[i]!)
+    // The articles of one outlet on one day (Athens) are one node, at the time of the first of them.
+    const nodeOf = new Map<string, number>()
+    const first: number[] = []
+    const many: number[] = []
+    for (let i = 0; i < k; i++) {
+      const key = `${row[1 + i * 2]}|${athensMidnight(row[0]! + row[2 + i * 2]!)}`
+      const at = nodeOf.get(key)
+      if (at === undefined) { nodeOf.set(key, first.length); first.push(i); many.push(1) }
+      else many[at]!++
+    }
+    const t = Float64Array.from(first, i => row[0]! + row[2 + i * 2]!)
+    const o = Uint16Array.from(first, i => row[1 + i * 2]!)
+    const slot = Uint8Array.from(o, x => slots[x] ?? 0)
+    const copy = Uint8Array.from(first, i => (copied.has(i) ? 1 : 0))
+    return [{ id: s.id, name: storyName(s), n: k, t, o, slot, copy, related: relatedRows.value.get(s.id) ?? [], w: Uint16Array.from(many), src: Uint32Array.from(first) }]
   })
   return stories.length ? { stories, outlets: d.outlets.map(o => ({ name: o.name, group: o.group ?? null })), open: OPEN_DAYS, bySize: true } : null
 })
