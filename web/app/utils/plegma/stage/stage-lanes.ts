@@ -40,6 +40,8 @@ const OV_PLOT = 46
 const OV_LABEL = 22
 const OV_STEP = 180
 const OV_RADIUS = 5
+// The room at the left of a wide overview for the values of its scale.
+const OV_SCALE = 40
 const AXIS = 16
 // The room between the last row and the days band.
 const FOOT = 8
@@ -244,6 +246,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     Object.assign(ovBins, { list, t0: B.t0, bins })
     return bins
   }
+  // The left of the overview's plot: one day (Home) has it as wide as the lanes with their titles, past the room of the values of its scale; elsewhere it starts with the lanes' time.
+  const ovLeft = (B: Base) => (plegma.themeLanes?.oneDay ? B.left + OV_SCALE : B.X0)
   // A round number at or above a value, for the top of the overview's scale.
   const niceTop = (v: number) => { const e = Math.pow(10, Math.floor(Math.log10(Math.max(1, v)))); return [1, 2, 2.5, 5, 10].map(k => k * e).find(k => k >= v)! }
   // The overview: the articles of all the days as the line charts draw them (a smooth line, dotted rules with their values, the days under it), drawn in from the left. The days in view
@@ -254,7 +258,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const top = niceTop(Math.max(...bins))
     const y1 = B.base
     const y0 = y1 - OV_PLOT
-    const Xo = (m: number) => B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
+    const L = ovLeft(B)
+    const Xo = (m: number) => L + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - L)
     const Y = (v: number) => y1 - (v / top) * (y1 - y0)
     const drawIn = reduced.value ? 1 : smooth(0, 0.9, since)
     g.save()
@@ -269,10 +274,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       g.globalAlpha = fadeIn * (dash ? 0.6 : 1)
       g.setLineDash(dash ? [2, 3] : [])
       g.beginPath()
-      g.moveTo(B.X0, Math.round(Y(v)) + 0.5)
+      g.moveTo(L, Math.round(Y(v)) + 0.5)
       g.lineTo(B.X1, Math.round(Y(v)) + 0.5)
       g.stroke()
-      if (v > 0) { g.globalAlpha = fadeIn; g.fillText(fmtInt(v), B.X0 - 8, Y(v)) }
+      if (v > 0) { g.globalAlpha = fadeIn; g.fillText(fmtInt(v), L - 8, Y(v)) }
     }
     g.setLineDash([])
     const pts: number[] = []
@@ -298,7 +303,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     // The line outside the days in view, quiet; drawn in from the left.
     g.save()
     g.beginPath()
-    g.rect(B.X0 - 2, y0 - 6, (B.X1 - B.X0 + 4) * drawIn, OV_PLOT + 8)
+    g.rect(L - 2, y0 - 6, (B.X1 - L + 4) * drawIn, OV_PLOT + 8)
     g.clip()
     g.globalAlpha = fadeIn
     g.strokeStyle = k.rule
@@ -342,7 +347,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const hw = g.measureText(head).width
     g.globalAlpha = fadeIn * inRange
     g.fillStyle = k.accent
-    g.fillText(head, clamp((fx0 + fx1) / 2, B.X0 + hw / 2, B.X1 - hw / 2), y0 - 10)
+    g.fillText(head, clamp((fx0 + fx1) / 2, L + hw / 2, B.X1 - hw / 2), y0 - 10)
     g.restore()
   }
   // The days in view (minutes), inside the whole time.
@@ -350,9 +355,9 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   // Whether a point of the canvas is on the overview, the minute of the overview at an x, and the days in view now.
   const overviewAt = (x: number, y: number) => {
     const B = base
-    return !!B && !!plegma.themeLanes?.overview && x >= B.X0 - 4 && x <= B.X1 + 4 && y >= B.base - OV_PLOT - OV_LABEL && y <= B.axisY + 6
+    return !!B && !!plegma.themeLanes?.overview && x >= ovLeft(B) - 4 && x <= B.X1 + 4 && y >= B.base - OV_PLOT - OV_LABEL && y <= B.axisY + 6
   }
-  const overviewMinute = (x: number) => (base ? base.t0 + ((x - base.X0) / (base.X1 - base.X0)) * (base.t1 - base.t0) : 0)
+  const overviewMinute = (x: number) => (base ? base.t0 + ((x - ovLeft(base)) / (base.X1 - ovLeft(base))) * (base.t1 - base.t0) : 0)
   const viewNow = () => (base ? windowOf(base) : null)
   // The days in view start at a minute: the time of the lanes moves there (the zoom keeps it inside the whole time).
   const seekTo = (from: number) => {

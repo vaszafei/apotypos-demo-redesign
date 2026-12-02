@@ -308,9 +308,11 @@
 .home-days-window { min-width: 0; }
 .home-calendar .home-days { overflow: visible; padding: 22px 0 0; scroll-snap-type: none; }
 .home-calendar .home-days > li { position: relative; flex: 1 1 0; min-width: 0; }
-.home-calendar .home-day-btn { width: 100%; }
+.home-calendar .home-day-btn { width: 100%; padding: 4px 4px 5px; gap: 0; }
+.home-calendar .home-day-num { font-size: 17px; }
+.home-calendar .home-day-n { margin-top: 2px; }
 .home-day-month { position: absolute; left: 2px; top: -20px; font-size: var(--text-caption); font-weight: 600; text-transform: capitalize; white-space: nowrap; color: var(--text-primary); }
-.home-days-step { align-self: end; margin-bottom: 30px; }
+.home-days-step { align-self: end; margin-bottom: 22px; }
 .home-days-step:disabled { opacity: 0.3; cursor: default; }
 @media (max-width: 1023px) {
   .home-today { display: flex; flex-direction: column; height: auto; min-height: 0; }
