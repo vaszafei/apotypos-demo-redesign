@@ -40,7 +40,7 @@ type Tab = [key: string, route: string, subs?: [string, string][]]
 interface Item { key: string, tabs: Tab[], details?: [string, string][] }
 export const PAGE_TREE: Item[] = [
   { key: 'home', tabs: [['home', '/']] },
-  { key: 'media', tabs: [['ownership', '/groups'], ['stories', '/stories']], details: [['/outlet', '/media'], ['/group', '/groups'], ['/story', '/stories']] },
+  { key: 'media', tabs: [['ownership', '/groups'], ['topics', '/media/topics'], ['stories', '/stories']], details: [['/outlet', '/media'], ['/group', '/groups'], ['/story', '/stories']] },
   { key: 'world', tabs: [
     ['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
     ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],

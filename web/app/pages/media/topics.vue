@@ -1,36 +1,11 @@
 <script setup lang="ts">
-import { useElementSize } from '@vueuse/core'
-// Θέματα (topics-v2.html): a screen of the Plegma (components/MediaPlegma.vue) whose web is the largest themes of the period with their largest stories, and beside it the lines over
-// time and the list of the topics; the movers on its left.
+// Μέσα › Θέματα (topics-v2.html): a screen of the Plegma (components/plegma/MediaPlegma.vue) whose web, on the left, is the topics of the period as lanes in time
+// (components/topic/TopicLanes.vue), and beside it the date picker and the movers.
 definePageMeta({ backdrop: true })
 const { t } = useI18n()
-const lit = ref<number | null>(null)
 useHead({ title: () => `${t('nav.topics')} · ${t('site.name')}` })
 const period = usePeriodStore()
-const { status, refresh, dates, view, range, rows, total, colorOf, series } = await useTopics()
-
-// The web (components/TopicWeb.vue): the themes that have a color (the lines and the list have the same), each with its largest stories of the period.
-const slotOfIssue = computed(() => new Map([...colorOf.value].map(([k, c]) => [k, Number(/--cat-(\d+)/.exec(c)?.[1] ?? 0)])))
-const webFrom = computed(() => view.value.from)
-const webTo = computed(() => view.value.to)
-const periodWeb = import.meta.client ? usePeriodWeb(webFrom, webTo, slotOfIssue) : null
-const webThemes = computed(() => (periodWeb?.ready.value ? periodWeb.themesFor([...colorOf.value.keys()]) : []))
-// The topics of the Sankey: the largest ones, the first 8 with a color.
-const FLOW_TOPICS = 18
-const FLOW_OUTLETS = 22
-const flow = computed(() => (periodWeb?.ready.value ? periodWeb.flows(rows.value.slice(0, FLOW_TOPICS).map(r => r.k), new Map(rows.value.map(r => [r.k, r.count])), total.value, FLOW_OUTLETS) : null))
-// The line of the theme pointed at, on the web or on the Sankey, comes forward on the chart.
-const litLine = computed(() => (lit.value !== null && series.value.some(s => s.key === String(lit.value)) ? String(lit.value) : null))
-// The lines card ends where the Sankey card ends: the chart is as tall as the room under the web and the trends (the card's own title and padding are CHART_CHROME).
-const CHART_CHROME = 68
-const underBox = ref<HTMLElement>()
-const { height: underHeight } = useElementSize(underBox)
-const chartTall = computed(() => Math.min(420, Math.max(120, Math.floor(underHeight.value - CHART_CHROME) || 196)))
-const sliced = computed(() => dates.value.slice(range.value[0], range.value[1] + 1))
-// A new period draws the lines in again (assets/motion.js replay); the first view is played by plugins/motion.client.ts.
-const { $motion } = useNuxtApp()
-watch(sliced, async () => { await nextTick(); $motion.replay(document.querySelector('[data-card="time"]')) })
-const timeInfo = computed(() => `${t('topics2.time.title')}. ${t('topics2.time.sub')}`)
+const { status, refresh, dates, view, range, rows } = await useTopics()
 // The trends: the articles of each topic in the period against the period of the same length right before it (as the trends of the stories). A topic needs MIN_BEFORE articles in the period
 // before; the catch-all topic is not a trend. null when there is no period before.
 const MIN_BEFORE = 30
@@ -64,14 +39,14 @@ const trendVs = computed(() => {
   <div v-else-if="status === 'empty' || (status === 'ready' && !rows.length)" class="dash-grid">
     <div class="card-col c-12"><section class="dcard"><div class="empty-state" data-state="empty"><p>{{ t('topics2.empty') }}</p></div></section></div>
   </div>
-  <MediaPlegma v-else variant="topics">
-    <template #map="{ active }">
-      <div v-if="dates.length" class="topics-date"><DateRange plain :dates="dates" :from="view.from" :to="view.to" @change="r => period.set(r.from, r.to)" /></div>
-      <div class="media-map-web">
-        <ClientOnly><TopicWeb :lit="lit" :rows="rows" :total="total" :color-of="colorOf" :themes="webThemes" :zoom="1.12" :active="active && webThemes.length > 0" @update:lit="v => lit = v" /></ClientOnly>
+  <MediaPlegma v-else variant="similarity">
+    <template #map>
+      <div class="topics-map">
+        <div v-if="dates.length" class="topics-date"><DateRange plain :dates="dates" :from="view.from" :to="view.to" @change="r => period.set(r.from, r.to)" /></div>
+        <ClientOnly><TopicLanes :rows="rows" :dates="dates" :range="range" /></ClientOnly>
       </div>
     </template>
-    <template #side>
+    <template #aside>
       <DashCard class="topic-trends" :title="t('topics2.move.title')" :info="`${trendVs ? `${trendVs} ` : ''}${t('topics2.trend.info2', { n: MIN_BEFORE })}`">
         <p v-if="!trends" class="dcard-empty">{{ t('stories.trend.empty') }}</p>
         <template v-else>
@@ -80,18 +55,6 @@ const trendVs = computed(() => {
           <BarList v-if="trends.down.length" :rows="trends.down.map(trendRow)" :max="trends.widest" />
           <p v-else class="dcard-empty">{{ t('stories.trend.none') }}</p>
         </template>
-      </DashCard>
-    </template>
-    <template #under>
-      <div ref="underBox" class="topics-under">
-        <DashCard :title="t('topics2.time.title')" :info="timeInfo" card="time">
-          <LinesChart v-if="series.length" :lit="litLine" roomy :dates="sliced" :series="series" :tall="chartTall" :caption="t('topics2.time.title')" />
-        </DashCard>
-      </div>
-    </template>
-    <template #aside>
-      <DashCard :title="t('topics2.flow.title')" :info="t('topics2.flow.info')">
-        <ClientOnly><TopicOutletFlow v-if="flow" :data="flow" :lit="lit" @update:lit="v => lit = v" /></ClientOnly>
       </DashCard>
     </template>
   </MediaPlegma>

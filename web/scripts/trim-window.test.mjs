@@ -66,7 +66,7 @@ test('only the topics with articles in the window stay, and every index of a top
   fx.media.issueOutlet = [null, [2], [3]]
   fx.stories.stories = [{ id: 1, days: [0, 3], issue: 0 }, { id: 2, days: [2, 2], issue: 2 }, { id: 3, days: [3, 3], issue: 1 }]
   fx.storyDetail.stories = [{ id: 2, t: [0, 2, 2] }, { id: 3, t: [0, 3, 3] }]
-  fx.search = { storyRows: [[2, 'b', 2, 1], [3, 'c', 1, 1]], kinds: { topics: issues.map((x, i) => ({ n: x.el, h: `topic-v2.html?i=${i}`, r: '/trends' })) } }
+  fx.search = { storyRows: [[2, 'b', 2, 1], [3, 'c', 1, 1]], kinds: { topics: issues.map((x, i) => ({ n: x.el, h: `topic-v2.html?i=${i}`, r: '/media/topics' })) } }
   fx.groups.issues = issues
   fx.groups.topicsAll = [9, 9, 9]
   fx.groups.groups[0].topics = [9, 9, 9]
@@ -77,7 +77,7 @@ test('only the topics with articles in the window stay, and every index of a top
   assert.deepEqual(fx.media.issueOutlet, [[2], [3]])
   assert.deepEqual(fx.stories.stories.map(s => [s.id, s.issue]), [[2, 1], [3, 0]])
   assert.deepEqual(fx.search.storyRows.map(r => [r[0], r[2]]), [[2, 1], [3, 0]])
-  assert.deepEqual(fx.search.kinds.topics, [{ n: 'new1', h: 'topic-v2.html?i=0', r: '/trends' }, { n: 'new2', en: 'New 2', h: 'topic-v2.html?i=1', r: '/trends' }])
+  assert.deepEqual(fx.search.kinds.topics, [{ n: 'new1', h: 'topic-v2.html?i=0', r: '/media/topics' }, { n: 'new2', en: 'New 2', h: 'topic-v2.html?i=1', r: '/media/topics' }])
   assert.deepEqual(fx.groups.topicsAll, [2, 3])
   assert.deepEqual(fx.groups.groups[0].topics, [2, 3])
 })

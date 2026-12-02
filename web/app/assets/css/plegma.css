@@ -396,6 +396,35 @@
 .topic-trends .bar-list .row-name a { text-decoration: none; }
 .topic-trends .bar-list .row-name a:hover { text-decoration: underline; }
 .topic-trends .bar-list .row-sub { font-size: 11px; }
+/* Θέματα as lanes (components/topic/TopicLanes.vue): the web on the left, scrolled up and down through the topics; the date picker over the movers on the right. */
+.topics-map { height: 100%; display: flex; flex-direction: column; gap: var(--space-2); }
+.topics-map > .topics-date { flex: none; justify-content: flex-end; }
+.topics-map > .topic-lanes { flex: 1 1 0; min-height: 0; }
+.topic-lanes { position: relative; height: 100%; display: flex; flex-direction: column; }
+.topic-lanes-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+.topic-lanes-body { position: relative; }
+.topic-lanes-svg { display: block; overflow: visible; }
+.tl-day { stroke: var(--text-secondary); stroke-opacity: 0.08; }
+.tl-hit { fill: transparent; cursor: pointer; }
+.tl-lane { transition: opacity var(--motion-base, 200ms) var(--ease-out); }
+.topic-lanes.is-on .tl-lane:not(.is-on) { opacity: 0.16; }
+.tl-ribbon { fill: var(--text-primary); fill-opacity: 0.07; pointer-events: none; }
+.tl-lane.is-on .tl-ribbon { fill-opacity: 0.12; }
+.tl-axis { stroke: var(--text-primary); stroke-opacity: 0.22; stroke-width: 0.8; pointer-events: none; }
+.tl-node { stroke-width: 1.1; pointer-events: none; }
+.tl-glow { opacity: 0.13; pointer-events: none; }
+.tl-story { font-size: 10px; fill: var(--text-secondary); paint-order: stroke; stroke: var(--surface-page); stroke-width: 4px; stroke-linejoin: round; dominant-baseline: middle; pointer-events: none; }
+.tl-link { fill: none; stroke: var(--text-primary); stroke-opacity: 0.45; pointer-events: none; }
+.tl-name { position: absolute; left: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 1px; text-align: right; text-decoration: none; color: var(--text-primary); transition: opacity var(--motion-base, 200ms) var(--ease-out); }
+.tl-name.is-off { opacity: 0.35; }
+.tl-name:hover .tl-title, .tl-name:focus-visible .tl-title { text-decoration: underline; }
+.tl-title { font-size: 12px; font-weight: 600; line-height: 1.25; }
+.tl-sub { font-size: 10.5px; color: var(--text-secondary); }
+.tl-sub .is-up { color: var(--emph-more); }
+.tl-sub .is-down { color: var(--emph-less); }
+.topic-lanes-days { flex: none; display: block; }
+.tl-day-name { font-size: 10.5px; fill: var(--text-secondary); text-anchor: middle; }
+.topic-lanes > .plegma-nodes-note { position: static; flex: none; margin: 4px 0 0; }
 .media-plegma-aside { min-width: 0; min-height: 0; display: flex; flex-direction: column; margin-left: var(--space-5); }
 .media-plegma-aside > .dcard { flex: none; height: calc(100svh - 104px); min-height: 560px; display: flex; flex-direction: column; }
 /* Ιστορίες: the stories by outlet or group are a column of 2.5 on the left, as tall as the two rows of the column of 5 on the right: the web, as tall as what is left of the screen over the lines (100svh minus the head, the date picker, the lines card and the gaps), and under it the lines. */
@@ -671,6 +700,9 @@
 .plegma-views { flex: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(190px, 26vh) minmax(184px, 20vh); gap: var(--space-3) var(--space-4); }
 /* The ring of the outlets alone on the first row, bigger; the groups and the copies under it. */
 .plegma-view.is-outlets { grid-column: 1 / -1; }
+/* A topic has four, two by two: the outlets beside the groups, then the share and the topics next to it. */
+.plegma-orbit.is-theme .plegma-view.is-outlets { grid-column: auto; }
+.plegma-ring.is-picking .por-hit { cursor: pointer; }
 .plegma-view { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .plegma-view-title { margin: 0; font-size: var(--text-caption); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
 .plegma-view-title::before { content: "/ "; }

@@ -9,7 +9,7 @@ export const NAV: NavSection[] = [
   { key: 'home', to: '/', icon: 'home', tabs: [] },
   { key: 'media', to: '/groups', icon: 'tv', tabs: [
     { key: 'ownership', to: '/groups', icon: 'account_balance' },
-    { key: 'topics', to: '/trends', icon: 'sell' },
+    { key: 'topics', to: '/media/topics', icon: 'sell' },
     { key: 'stories', to: '/stories', icon: 'sensors' },
     { key: 'writing', to: '/media/writing', icon: 'edit' }
   ].filter(tab => !isHidden(tab.to)) },
