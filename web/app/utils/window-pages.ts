@@ -6,9 +6,6 @@ export const GONE_ROUTES = ['/fingerprints', '/fingerprints/spread']
 const bare = (path: string) => path.replace(/\/+$/, '') || '/'
 export const isHidden = (path: string) => HIDDEN_ROUTES.includes(bare(path))
 export const isGone = (path: string) => GONE_ROUTES.includes(bare(path))
-// The pages that moved, by their old route: Θέματα was /trends, now a tab of Μέσα.
-const MOVED_ROUTES: Record<string, string> = { '/trends': '/media/topics' }
-export const movedTo = (path: string) => MOVED_ROUTES[bare(path)]
 // The kinds of the search index that lead to those pages.
 export const HIDDEN_KINDS = ['topics', 'people']
 // The topic of a story, a topic count or link anywhere in the app.
