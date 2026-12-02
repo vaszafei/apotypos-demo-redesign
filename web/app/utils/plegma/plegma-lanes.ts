@@ -8,7 +8,8 @@ export interface LaneStory { id: number, name: string, n: number, t: Float64Arra
 export interface LaneOutlet { name: string, group: string | null }
 // The stories of a theme and the outlets their articles name. `open`: the lanes open zoomed on the last `open` days (Ιστορίες), and a drag goes back in time.
 // `bySize`: a row for each story, the largest first (Ιστορίες), instead of rows shared by stories that do not overlap.
-export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number, bySize?: boolean }
+// `overview`: under the lanes a chart of the articles over the whole time, with the days in view framed on it, in place of the band of the days in view.
+export interface ThemeLaneData { stories: LaneStory[], outlets: LaneOutlet[], open?: number, bySize?: boolean, overview?: boolean }
 export interface ThemeLane { story: number, row: number }
 export interface ThemeLanes { lanes: ThemeLane[], rows: number }
 

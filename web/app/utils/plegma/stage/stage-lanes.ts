@@ -35,6 +35,11 @@ const TAIL = 36
 const TITLE_W = 220
 const LINE = 13
 const BAND = 40
+// The overview (ThemeLaneData.overview): its plot, the room above it for the label of the days in view, its bins (minutes) and the radius of the frame.
+const OV_PLOT = 46
+const OV_LABEL = 22
+const OV_STEP = 180
+const OV_RADIUS = 5
 const AXIS = 16
 // The room between the last row and the days band.
 const FOOT = 8
@@ -153,7 +158,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const top = box.cy - box.h / 2
     const axisY = box.cy + box.h / 2 - 4
     const base0 = axisY - AXIS
-    const bottom = base0 - BAND - FOOT
+    const bottom = base0 - (plegma.themeLanes?.overview ? OV_PLOT + OV_LABEL : BAND) - FOOT
     const X0 = left + LEAD
     const X1 = right - TAIL
     const x = (m: number) => X0 + ((m - t0) / (t1 - t0)) * (X1 - X0)
@@ -182,6 +187,158 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     zs.levels = [...new Set([...LANE_LEVELS, z])].sort((a, b) => a - b)
     const x = ((B.X1 - B.X0) / 2) * (1 - 1 / z)
     Object.assign(zs, { z, zt: z, anchor: { x: 0, y: 0 }, anchorW: { x, y: 0 }, cam: { x, y: 0 } })
+  }
+  // The tokens of the overview, read again when the theme changes (st.ink and st.paper change with it).
+  const tok = { key: '', accent: '', rule: '', text: '' }
+  const tokens = () => {
+    const key = `${st.ink}|${st.paper}`
+    if (tok.key !== key) {
+      const style = getComputedStyle(document.documentElement)
+      Object.assign(tok, { key, accent: style.getPropertyValue('--accent').trim() || st.ink, rule: style.getPropertyValue('--rule').trim() || st.mute, text: style.getPropertyValue('--text-primary').trim() || st.ink })
+    }
+    return tok
+  }
+  // The articles of the whole time in OV_STEP bins (weighted by the articles of a node), lightly smoothed; for a list of lanes.
+  const ovBins = { list: null as LaneStory[] | null, t0: 0, bins: new Float32Array(0) }
+  const overviewBins = (B: Base, list: LaneStory[]) => {
+    if (ovBins.list === list && ovBins.t0 === B.t0) return ovBins.bins
+    const raw = new Float32Array(Math.ceil((B.t1 - B.t0) / OV_STEP))
+    for (const s of list) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - B.t0) / OV_STEP); if (b >= 0 && b < raw.length) raw[b]! += s.w?.[j] ?? 1 }
+    const bins = Float32Array.from(raw, (v, b) => ((raw[b - 1] ?? v) + 2 * v + (raw[b + 1] ?? v)) / 4)
+    Object.assign(ovBins, { list, t0: B.t0, bins })
+    return bins
+  }
+  // A round number at or above a value, for the top of the overview's scale.
+  const niceTop = (v: number) => { const e = Math.pow(10, Math.floor(Math.log10(Math.max(1, v)))); return [1, 2, 2.5, 5, 10].map(k => k * e).find(k => k >= v)! }
+  // The overview: the articles of all the days as the line charts draw them (a smooth line, the rules and labels of the axes), drawn in from the left as they are, and the days in
+  // view framed on it, the frame following the zoom and the drag of the lanes as they move, with the days it holds above it.
+  const drawOverview = (g: CanvasRenderingContext2D, B: Base, list: LaneStory[], fadeIn: number) => {
+    const k = tokens()
+    const bins = overviewBins(B, list)
+    const top = niceTop(Math.max(...bins))
+    const y1 = B.base
+    const y0 = y1 - OV_PLOT
+    const Xo = (m: number) => B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
+    const Y = (v: number) => y1 - (v / top) * (y1 - y0)
+    const drawIn = reduced.value ? 1 : smooth(0, 0.9, since)
+    g.save()
+    g.font = `11px ${st.fontText}`
+    // The rules: the base and the half and the top of the scale, dotted, with their values before them.
+    g.lineWidth = 1
+    g.strokeStyle = k.rule
+    g.fillStyle = st.mute
+    g.textAlign = 'right'
+    g.textBaseline = 'middle'
+    for (const [v, dash] of [[0, false], [top / 2, true], [top, true]] as const) {
+      g.globalAlpha = fadeIn * (dash ? 0.7 : 1)
+      g.setLineDash(dash ? [2, 3] : [])
+      g.beginPath()
+      g.moveTo(B.X0, Math.round(Y(v)) + 0.5)
+      g.lineTo(B.X1, Math.round(Y(v)) + 0.5)
+      g.stroke()
+      if (v > 0) { g.globalAlpha = fadeIn; g.fillText(fmtInt(v), B.X0 - 8, Y(v)) }
+    }
+    g.setLineDash([])
+    // The line and the soft area under it, drawn in from the left.
+    const pts: number[] = []
+    for (let b = 0; b < bins.length; b++) pts.push(Xo(B.t0 + b * OV_STEP + OV_STEP / 2), Y(bins[b]!))
+    const curve = (path: Path2D) => {
+      path.moveTo(pts[0]!, pts[1]!)
+      for (let q = 2; q < pts.length - 2; q += 2) path.quadraticCurveTo(pts[q]!, pts[q + 1]!, (pts[q]! + pts[q + 2]!) / 2, (pts[q + 1]! + pts[q + 3]!) / 2)
+      path.lineTo(pts.at(-2)!, pts.at(-1)!)
+    }
+    const line = new Path2D()
+    curve(line)
+    const area = new Path2D()
+    curve(area)
+    area.lineTo(pts.at(-2)!, y1)
+    area.lineTo(pts[0]!, y1)
+    area.closePath()
+    const ink = st.groupInk[1] ?? st.ink
+    g.save()
+    g.beginPath()
+    g.rect(B.X0 - 2, y0 - 6, (B.X1 - B.X0 + 4) * drawIn, OV_PLOT + 8)
+    g.clip()
+    const fade = g.createLinearGradient(0, y0, 0, y1)
+    fade.addColorStop(0, withAlpha(ink, 0.16))
+    fade.addColorStop(1, withAlpha(ink, 0.02))
+    g.globalAlpha = fadeIn
+    g.fillStyle = fade
+    g.fill(area)
+    g.strokeStyle = ink
+    g.lineWidth = 1.5
+    g.lineJoin = 'round'
+    g.stroke(line)
+    g.restore()
+    // The days: a tick at each midnight, the date in the middle of its day (every other day when the days are narrow).
+    g.textAlign = 'center'
+    g.textBaseline = 'alphabetic'
+    const dayW = Xo(B.t0 + 1440) - Xo(B.t0)
+    B.days.forEach((d, n) => {
+      const x = Xo(d)
+      g.globalAlpha = 0.6 * fadeIn
+      g.strokeStyle = k.rule
+      g.beginPath()
+      g.moveTo(Math.round(x) + 0.5, y1)
+      g.lineTo(Math.round(x) + 0.5, y1 + 4)
+      g.stroke()
+      if (dayW < 56 && n % 2) return
+      g.globalAlpha = fadeIn
+      g.fillStyle = st.mute
+      g.fillText(fmtDay(athensDate(d + 720)), x + dayW / 2, B.axisY)
+    })
+    // The days in view: a frame of the accent over the plot, its area lit; the days it holds above it.
+    const from = clamp(minuteAt(B, B.X0), B.t0, B.t1)
+    const to = clamp(minuteAt(B, B.X1), B.t0, B.t1)
+    const fx0 = Xo(from)
+    const fx1 = Math.max(fx0 + 6, Xo(to))
+    const frameIn = fadeIn * (reduced.value ? 1 : smooth(0.55, 1, since))
+    if (frameIn > 0.01) {
+      const fy0 = y0 - 4
+      const fh = y1 - fy0
+      g.save()
+      g.globalAlpha = frameIn
+      g.beginPath()
+      g.roundRect(fx0, fy0, fx1 - fx0, fh, OV_RADIUS)
+      g.fillStyle = withAlpha(k.accent, 0.07)
+      g.fill()
+      g.save()
+      g.clip()
+      g.fillStyle = withAlpha(ink, 0.14)
+      g.fill(area)
+      g.lineWidth = 2
+      g.strokeStyle = ink
+      g.stroke(line)
+      g.restore()
+      g.lineWidth = 1.25
+      g.strokeStyle = k.accent
+      g.beginPath()
+      g.roundRect(fx0 + 0.5, fy0 + 0.5, fx1 - fx0 - 1, fh - 1, OV_RADIUS)
+      g.stroke()
+      // A small grip on each side.
+      g.fillStyle = k.accent
+      for (const gx of [fx0, fx1]) { g.beginPath(); g.roundRect(gx - 1.5, fy0 + fh / 2 - 7, 3, 14, 1.5); g.fill() }
+      // The days it holds, over its middle, kept inside the plot.
+      const days = Math.max(1, Math.round((to - from) / 1440))
+      const head = `${fmtDay(athensDate(from))} – ${fmtDay(athensDate(to - 1))}`
+      const tail = ` · ${deps.t('originality.lag.d', { n: days })}`
+      g.font = `600 12px ${st.fontText}`
+      const hw = g.measureText(head).width
+      g.font = `11px ${st.fontText}`
+      const tw = g.measureText(tail).width
+      const cx = clamp((fx0 + fx1) / 2, B.X0 + (hw + tw) / 2, B.X1 - (hw + tw) / 2)
+      const ly = fy0 - 8
+      g.textAlign = 'left'
+      g.textBaseline = 'alphabetic'
+      g.font = `600 12px ${st.fontText}`
+      g.fillStyle = k.text
+      g.fillText(head, cx - (hw + tw) / 2, ly)
+      g.font = `11px ${st.fontText}`
+      g.fillStyle = st.mute
+      g.fillText(tail, cx - (hw + tw) / 2 + hw, ly)
+      g.restore()
+    }
+    g.restore()
   }
   // The x of a minute at the zoom, and the minute of an x.
   const xAt = (B: Base, m: number) => B.mid + (B.X0 + ((m - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0) - B.mid - zs.cam.x) * zs.z
@@ -357,6 +514,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     drawn = []
 
     g.save()
+    if (data!.overview) drawOverview(g, B, list, (reduced.value ? 1 : smooth(0.1, 0.6, since)) * leave)
+    else {
     // The days band and the days.
     const bandIn = (reduced.value ? 1 : smooth(0.1, 0.6, since)) * leave
     const colour = st.groupInk[1] ?? st.ink
@@ -431,6 +590,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         g.fillText(athensClock(d + hour * 60), hx, B.axisY)
       }
     })
+    }
 
     // The lanes: their branches and nodes inside the time in view, their titles before them.
     g.lineCap = 'round'

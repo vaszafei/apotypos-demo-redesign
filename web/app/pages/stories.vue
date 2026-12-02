@@ -50,7 +50,7 @@ const lanes = computed<ThemeLaneData | null>(() => {
     const copy = Uint8Array.from(first, i => (copied.has(i) ? 1 : 0))
     return [{ id: s.id, name: storyName(s), n: k, t, o, slot, copy, related: relatedRows.value.get(s.id) ?? [], w: Uint16Array.from(many), src: Uint32Array.from(first) }]
   })
-  return stories.length ? { stories, outlets: d.outlets.map(o => ({ name: o.name, group: o.group ?? null })), open: OPEN_DAYS, bySize: true } : null
+  return stories.length ? { stories, outlets: d.outlets.map(o => ({ name: o.name, group: o.group ?? null })), open: OPEN_DAYS, bySize: true, overview: true } : null
 })
 // Set once the page is mounted, so the page left (a topic) clearing its lanes as it unmounts does not clear these; cleared on leaving only while they are still these.
 onMounted(() => watch(lanes, l => plegma.setThemeLanes(l), { immediate: true }))
