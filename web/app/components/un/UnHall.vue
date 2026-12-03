@@ -15,8 +15,10 @@ const props = defineProps<{
   // The speeches (the tooltip of a dot tells about its speech) and the country in focus (hovered or picked in the hall or in the list): its dot gets a ring.
   speeches?: UnSpeech[]
   focus?: string | null
+  // The countries that stay lit (the region and the day picked); null: all.
+  visible?: Set<string> | null
 }>()
-const emit = defineEmits<{ hover: [country: string | null], pick: [country: string] }>()
+const emit = defineEmits<{ hover: [country: string | null] }>()
 const { t, te, locale } = useI18n()
 const { speechTip } = useUnTip()
 const tooltip = useTooltipStore()
@@ -100,7 +102,7 @@ onMounted(() => go(layout.value, true))
 watch(layout, to => go(to))
 onBeforeUnmount(() => { cancelAnimationFrame(raf); clearTimeout(timer) })
 
-const dim = (c: UnCountry) => (props.region && c.region !== props.region ? 0.15 : 1)
+const dim = (c: UnCountry) => ((props.region && c.region !== props.region) || (props.visible && !props.visible.has(c.name)) ? 0.15 : 1)
 const hint = computed(() => t(props.tab === 'hall' ? (props.israel ? 'un.hint.hall.il' : 'un.hint.hall') : props.israel ? 'un.hint.attacks.il' : `un.hint.${props.tab}`))
 const speechOf = computed(() => new Map((props.speeches ?? []).map(r => [r.country, r])))
 const tipOf = (c: UnCountry): Tip => {
@@ -114,10 +116,9 @@ const tipOf = (c: UnCountry): Tip => {
 }
 const tip = (c: UnCountry, e: PointerEvent) => { tooltip.show(tipOf(c), e); emit('hover', c.name) }
 const leave = () => { tooltip.hide(); emit('hover', null) }
-// A click pins the tooltip beside the dot (it has the button to the speech) and picks the country, so the list scrolls to its row.
+// A click pins the tooltip beside the dot (it has the button to the speech).
 const click = (c: UnCountry, e: MouseEvent) => {
   const box = (e.currentTarget as SVGCircleElement).getBoundingClientRect()
-  emit('pick', c.name)
   tooltip.pin(tipOf(c), e, { x: box.left + box.width / 2, y: box.top + box.height / 2, r: box.width / 2 })
 }
 const ring = () => dots.forEach((d, i) => circles.value[i]?.classList.toggle('is-focus', d.c.name === props.focus))
