@@ -3,7 +3,7 @@ import PlegmaRing from '~/components/plegma/PlegmaRing.vue'
 import PlegmaCard from '~/components/plegma/PlegmaCard.vue'
 import type { RingMiddle, RingPart } from '~/components/plegma/PlegmaRing.vue'
 
-// Αναλύσεις › ΟΗΕ › Όλες οι ομιλίες, laid out as the pages of a story and of a theme: the title and its facts, the web (here the hall of the General Assembly, a dot for each country in its seat) filling the
+// Αναλύσεις › ΟΗΕ › Όλες οι ομιλίες, laid out as the pages of a story and of a theme: the web (here the hall of the General Assembly, a dot for each country in its seat) filling the
 // stage, two rings beside it (the regions, and the view of the tab: the roles, the topics, the targets of the attacks or the tones toward Greece), the list of the speeches in one card under them, and the six
 // days of the session as the date control under the hall. The rings and the days are the filters: a part of the regions ring, or a day, dims the other countries and narrows the list.
 const props = defineProps<{ rows: UnSpeech[] }>()
@@ -89,14 +89,6 @@ const TABS: UnTab[] = ['hall', 'themes', 'attacks', 'greece']
 
 <template>
   <div class="plegma-orbit un-orbit is-in">
-    <div class="plegma-title entity-grid">
-      <EntityTitle :kind="t('un.kind')" :title="t('un.session')">
-        <EntityFact :label="t('un.facts.speeches')" :value="fmtInt(scope.length)" />
-        <EntityFact :label="t('un.facts.hours')" :value="fmtDec(hours(scope))" />
-        <EntityFact :label="t('un.facts.days')" :value="fmtInt(new Set(scope.map(r => r.date)).size)" />
-      </EntityTitle>
-    </div>
-
     <div class="orbit-map">
       <SegmentedControl v-model="tab" class="un-tabs" :label="t('un.tabs.label')" :options="TABS.map(k => ({ value: k, label: t(`un.tab.${k}`) }))" />
       <ClientOnly>

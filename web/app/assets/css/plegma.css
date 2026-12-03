@@ -804,8 +804,7 @@
 
 /* Αναλύσεις › ΟΗΕ as an orbit of the Plegma (components/un/UnOrbit.vue): in the page, beside the tabs of Αναλύσεις (not over the window as the story and the theme), the title and its facts, the hall with its tabs, the
    rings and the list of the speeches on the right, the days of the session under the hall. */
-.plegma-orbit.un-orbit { position: relative; inset: auto; z-index: 1; height: calc(100svh - 96px); min-height: 620px; padding: 0 0 var(--space-3); grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "title title" "map right" "under right"; }
-.un-orbit .plegma-title { grid-area: title; }
+.plegma-orbit.un-orbit { position: relative; inset: auto; z-index: 1; height: calc(100svh - 96px); min-height: 620px; padding: 0 0 var(--space-3); grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "map right" "under right"; }
 .un-orbit .orbit-map { grid-area: map; margin-top: 0; display: flex; flex-direction: column; gap: var(--space-2); pointer-events: auto; min-height: 0; }
 .un-orbit .orbit-right { grid-area: right; pointer-events: auto; }
 .un-orbit .orbit-under { grid-area: under; pointer-events: auto; }
