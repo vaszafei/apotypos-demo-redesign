@@ -36,7 +36,7 @@ const print = (r: UnSpeech) => {
     <template v-if="list.length">
       <li v-for="(r, i) in list" :key="r.vid" class="un-row">
         <span class="un-rank">{{ i + 1 }}</span>
-        <span class="un-name"><a class="quiet-link" :href="r.url" target="_blank" rel="noopener">{{ r.speaker }}</a><span class="muted-text">{{ countryOf(r.country) }}</span></span>
+        <span class="un-name"><a class="quiet-link" :href="unSpeechUrl(r)" :title="r.speaker" target="_blank" rel="noopener">{{ r.speaker }}</a><span class="muted-text" :title="countryOf(r.country)">{{ countryOf(r.country) }}</span></span>
         <HBar :value="current.value(r)" :max="max" :color="current.color" />
         <strong class="un-val">{{ fmtInt(Math.round(current.value(r))) }}</strong>
         <span class="un-print"><StackedBar :segments="print(r)" /></span>

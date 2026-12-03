@@ -56,7 +56,7 @@ const columns = computed(() => [
       </DashCard>
       <DashCard :title="t('unpi.table.title')" :info="t('unpi.table.info.short')">
         <DataTable :columns="columns" :rows="onTopic" rank-column :page-size="10" :empty-text="t('topics2.empty')">
-          <template #cell-speaker="{ row }"><span class="leader-cell"><a class="quiet-link" :href="row.url || `https://www.youtube.com/watch?v=${row.vid}`" target="_blank" rel="noopener">{{ row.speaker }}</a><span class="row-sub">{{ nameOf(row.country) }} · {{ row.role }}</span></span></template>
+          <template #cell-speaker="{ row }"><span class="leader-cell"><a class="quiet-link" :href="unSpeechUrl(row)" target="_blank" rel="noopener">{{ row.speaker }}</a><span class="row-sub">{{ nameOf(row.country) }} · {{ row.role }}</span></span></template>
           <template #cell-minutes="{ row }">{{ fmtDec(row.minutes) }}</template>
           <template #cell-share="{ row }">{{ fmtPct(row.share) }}</template>
         </DataTable>

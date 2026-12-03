@@ -7,6 +7,11 @@ export interface UnSpeech {
   greece: { n: number, tones: Record<string, number>, refers_to: string[] }
 }
 export interface UnData { rows: UnSpeech[] }
+// The video of a speech: the row's own link, else the one of its video id (the data has only the id).
+export const unSpeechUrl = (r: Pick<UnSpeech, 'url' | 'vid'>) => r.url || `https://www.youtube.com/watch?v=${r.vid}`
+// Two names of one target in the speeches (the model wrote both): they count as one.
+const UN_TARGET_ALIAS: Record<string, string> = { 'Western countries': 'Western nations', 'Houthis': 'Houthi militia', 'International Criminal Court': 'ICC', 'United Nations Security Council': 'UN Security Council' }
+export const unTargetKey = (key: string) => UN_TARGET_ALIAS[key] ?? key
 
 export const UN_REGIONS = ['North America', 'Europe', 'Middle East', 'Africa', 'Asia-Pacific', 'Latin America & Caribbean'] as const
 const REGION_COLOR: Record<string, string> = {

@@ -19,7 +19,7 @@ const regionCount = (r: string) => countries.value.filter(c => c.region === r).l
 
 const nameOf = (country: string) => (locale.value === 'el' ? UN_COUNTRY_EL[country] ?? country : country)
 const topicName = (key: string) => (locale.value === 'el' && te(`un.topic.${key}`) ? t(`un.topic.${key}`) : key)
-const targetName = (key: string) => (locale.value === 'el' && te(`un.target.${key}`) ? t(`un.target.${key}`) : key)
+const targetName = (key: string) => { const k = unTargetKey(key); return locale.value === 'el' && te(`un.target.${k}`) ? t(`un.target.${k}`) : k }
 const inRegion = (r: UnSpeech) => !region.value || r.region === region.value
 
 // Who received the attacks (the 8 largest targets of the picked region), with the leaders who made them.

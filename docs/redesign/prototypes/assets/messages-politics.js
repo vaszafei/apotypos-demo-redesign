@@ -923,7 +923,26 @@ Object.assign(window.MESSAGES.el, {
   'un.target.Western countries': 'Δυτικές χώρες',
   'un.target.United Nations': 'ΟΗΕ',
   'un.target.European Union': 'ΕΕ',
-  'un.target.Houthi militia': 'Χούθι'
+  'un.target.Houthi militia': 'Χούθι',
+  'un.target.France': 'Γαλλία',
+  'un.target.Turkey': 'Τουρκία',
+  'un.target.International Community': 'Διεθνής κοινότητα',
+  'un.target.UN Human Rights Council': 'Συμβούλιο Ανθρωπίνων Δικαιωμάτων του ΟΗΕ',
+  'un.target.UN delegates': 'Αντιπρόσωποι του ΟΗΕ',
+  'un.target.New York City Mayor Eric Adams': 'Δήμαρχος Νέας Υόρκης Έρικ Άνταμς',
+  'un.target.Hamas': 'Χαμάς',
+  'un.target.Gaza': 'Γάζα',
+  'un.target.Political Opponents': 'Πολιτικοί αντίπαλοι',
+  'un.target.Globalists': 'Παγκοσμιοποιητές',
+  'un.target.ICC': 'Διεθνές Ποινικό Δικαστήριο',
+  'un.target.Media outlets': 'Μέσα ενημέρωσης',
+  'un.target.UN Security Council': 'Συμβούλιο Ασφαλείας του ΟΗΕ',
+  'un.target.International institutions': 'Διεθνείς θεσμοί',
+  'un.target.United Kingdom': 'Ηνωμένο Βασίλειο',
+  'un.target.Japan': 'Ιαπωνία',
+  'un.target.Guatemala': 'Γουατεμάλα',
+  'un.target.Bolivia': 'Βολιβία',
+  'un.target.States': 'Κράτη'
 })
 Object.assign(window.MESSAGES.en, {
   'un.region.all': 'All regions',
