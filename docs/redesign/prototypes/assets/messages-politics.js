@@ -883,7 +883,7 @@ Object.assign(window.MESSAGES.el, {
   'un.tab.attacks': 'Επιθέσεις',
   'un.tab.attacksIl': 'Επιθέσεις στο Ισραήλ',
   'un.tab.greece': 'Ελλάδα–Κύπρος',
-  'un.hint.hall': 'Κάτοψη της Γενικής Συνέλευσης, 81η σύνοδος: αγγλική αλφαβητική σειρά με πρώτο το Μαρόκο (κλήρωση). Οι σειρές και οι διάδρομοι είναι σχηματικά.',
+  'un.hint.hall': 'Κάτοψη της Γενικής Συνέλευσης, 81η σύνοδος: αγγλική αλφαβητική σειρά με πρώτο το Μαρόκο (κλήρωση). Οι σειρές και οι διάδρομοι είναι σχηματικά. Το χρώμα είναι η περιοχή, το μέγεθος τα λεπτά ομιλίας.',
   'un.hint.themes': 'Κάθε χώρα στο κύριο θέμα της ομιλίας της. Το χρώμα είναι η περιοχή, οπότε βλέπεις τι απασχολεί κάθε περιοχή.',
   'un.hint.attacks': 'Οι επιθέσεις: κάθε γραμμή πάει από τη χώρα που μιλά σε αυτόν που στοχεύει. Δείχνει μόνο όσους κάθονται στην αίθουσα.',
   'un.hint.greece': 'Ελλάδα και Κύπρος: οι γραμμές πάνε από όποιον τις ανέφερε· μωβ = φιλικός ή συμφιλιωτικός τόνος, κόκκινο = επικριτικός, γκρι = ουδέτερος.',
@@ -894,6 +894,17 @@ Object.assign(window.MESSAGES.el, {
   'un.tip.minutes': 'Λεπτά ομιλίας',
   'un.tip.israel': 'Λεπτά για Ισραήλ–Παλαιστίνη',
   'un.tip.attacksIl': 'Επιθέσεις στο Ισραήλ',
+  'un.tip.role': 'Ιδιότητα',
+  'un.tip.day': 'Ημέρα',
+  'un.tip.topics': 'Κύρια θέματα',
+  'un.tip.open': 'Άνοιγμα της ομιλίας',
+  'un.role.President': 'Πρόεδρος',
+  'un.role.Prime Minister': 'Πρωθυπουργός',
+  'un.role.Foreign Minister': 'Υπουργός Εξωτερικών',
+  'un.role.Vice President': 'Αντιπρόεδρος',
+  'un.role.Permanent Representative': 'Μόνιμος Αντιπρόσωπος',
+  'un.role.Deputy Prime Minister': 'Αναπληρωτής Πρωθυπουργός',
+  'un.role.Minister for Foreign Affairs': 'Υπουργός Εξωτερικών',
   'un.topic.Domestic affairs': 'Εσωτερικά',
   'un.topic.UN & its reform': 'ΟΗΕ και μεταρρύθμιση',
   'un.topic.International Law & Order': 'Διεθνές δίκαιο και τάξη',
@@ -998,7 +1009,7 @@ Object.assign(window.MESSAGES.en, {
   'un.tab.attacks': 'Attacks',
   'un.tab.attacksIl': 'Attacks on Israel',
   'un.tab.greece': 'Greece–Cyprus',
-  'un.hint.hall': 'Floor plan of the General Assembly, 81st session: English alphabetical order, first seat Morocco (drawn by lot). The rows and aisles are schematic.',
+  'un.hint.hall': 'Floor plan of the General Assembly, 81st session: English alphabetical order, first seat Morocco (drawn by lot). The rows and aisles are schematic. Color is the region, size is the minutes of speech.',
   'un.hint.themes': 'Each country at the main topic of its speech. The color is the region, so you see what each region is concerned with.',
   'un.hint.attacks': 'The attacks: each line goes from the country that speaks to the one it targets. Only those who sit in the hall are shown.',
   'un.hint.greece': 'Greece and Cyprus: the lines go from whoever named them; purple = friendly or conciliatory tone, red = critical, gray = neutral.',
@@ -1008,7 +1019,11 @@ Object.assign(window.MESSAGES.en, {
   'un.tip.region': 'Region',
   'un.tip.minutes': 'Minutes of speech',
   'un.tip.israel': 'Minutes on Israel–Palestine',
-  'un.tip.attacksIl': 'Attacks on Israel'
+  'un.tip.attacksIl': 'Attacks on Israel',
+  'un.tip.role': 'Role',
+  'un.tip.day': 'Day',
+  'un.tip.topics': 'Main topics',
+  'un.tip.open': 'Open the speech'
 })
 
 // Πολιτική, Πρόσωπα (φάκελος προσώπου)

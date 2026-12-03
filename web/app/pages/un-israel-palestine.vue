@@ -42,7 +42,7 @@ const columns = computed(() => [
     <template #map="{ active }">
       <div class="media-map-web un-web">
         <SegmentedControl :model-value="tab === 'hall' ? '' : tab" class="media-map-tabs" :label="t('un.tabs.label')" :options="[{ value: 'attacks', label: t('un.tab.attacksIl') }]" @update:model-value="v => pick(v as UnTab)" @again="v => pick(v as UnTab)" />
-        <ClientOnly><UnHall :countries="countries" :seats="seats" :tab="tab" :region="region" :active="active" israel /></ClientOnly>
+        <ClientOnly><UnHall :countries="countries" :seats="seats" :tab="tab" :region="region" :active="active" :speeches="rows" israel /></ClientOnly>
       </div>
       <div class="un-chips region-pills" role="group" :aria-label="t('un.regions')">
         <button v-for="r in UN_REGIONS" :key="r" type="button" :aria-pressed="region === r" @click="region = region === r ? null : r">

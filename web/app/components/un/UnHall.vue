@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useMediaQuery } from '@vueuse/core'
+import type { Tip } from '~/stores/tooltip'
 
 // The Plegma of Αναλύσεις › ΟΗΕ: a dot for each of the 192 countries, in the seats of the hall of the General Assembly. A tab asks for another arrangement (the topics, who attacked whom, who named Greece and Cyprus) and the dots move there
 // from left to right, then the curves draw in. The hall is drawn, not measured: the order of the seats is the UN's, the rows and aisles are schematic (the note under the plan says so).
@@ -11,8 +12,13 @@ const props = defineProps<{
   israel?: boolean
   region: string | null
   active?: boolean
+  // The speeches (the tooltip of a dot tells about its speech) and the country in focus (hovered or picked in the hall or in the list): its dot gets a ring.
+  speeches?: UnSpeech[]
+  focus?: string | null
 }>()
+const emit = defineEmits<{ hover: [country: string | null], pick: [country: string] }>()
 const { t, te, locale } = useI18n()
+const { speechTip } = useUnTip()
 const tooltip = useTooltipStore()
 const reduced = useMediaQuery('(prefers-reduced-motion: reduce)')
 
@@ -96,16 +102,27 @@ onBeforeUnmount(() => { cancelAnimationFrame(raf); clearTimeout(timer) })
 
 const dim = (c: UnCountry) => (props.region && c.region !== props.region ? 0.15 : 1)
 const hint = computed(() => t(props.tab === 'hall' ? (props.israel ? 'un.hint.hall.il' : 'un.hint.hall') : props.israel ? 'un.hint.attacks.il' : `un.hint.${props.tab}`))
-const tip = (c: UnCountry, e: PointerEvent) => tooltip.show({
-  title: nameOf(c.name),
-  rows: [
-    { label: t('un.tip.speaker'), value: c.speaker },
-    { label: t('un.tip.region'), value: t(`un.region.${c.region}`), color: unRegionColor(c.region) },
-    { label: t('un.tip.minutes'), value: fmtInt(Math.round(c.seconds / 60)) },
+const speechOf = computed(() => new Map((props.speeches ?? []).map(r => [r.country, r])))
+const tipOf = (c: UnCountry): Tip => {
+  const extra = [
     ...(props.israel ? [{ label: t('un.tip.israel'), value: fmtDec(c.israelMinutes) }] : []),
     ...(props.tab === 'attacks' && c.attacksOnIsrael ? [{ label: t('un.tip.attacksIl'), value: fmtInt(c.attacksOnIsrael) }] : [])
   ]
-}, e)
+  const r = speechOf.value.get(c.name)
+  if (r) return speechTip(r, extra)
+  return { title: nameOf(c.name), rows: [{ label: t('un.tip.speaker'), value: c.speaker }, { label: t('un.tip.region'), value: t(`un.region.${c.region}`), color: unRegionColor(c.region) }, { label: t('un.tip.minutes'), value: fmtInt(Math.round(c.seconds / 60)) }, ...extra] }
+}
+const tip = (c: UnCountry, e: PointerEvent) => { tooltip.show(tipOf(c), e); emit('hover', c.name) }
+const leave = () => { tooltip.hide(); emit('hover', null) }
+// A click pins the tooltip beside the dot (it has the button to the speech) and picks the country, so the list scrolls to its row.
+const click = (c: UnCountry, e: MouseEvent) => {
+  const box = (e.currentTarget as SVGCircleElement).getBoundingClientRect()
+  emit('pick', c.name)
+  tooltip.pin(tipOf(c), e, { x: box.left + box.width / 2, y: box.top + box.height / 2, r: box.width / 2 })
+}
+const ring = () => dots.forEach((d, i) => circles.value[i]?.classList.toggle('is-focus', d.c.name === props.focus))
+watch(() => props.focus, ring)
+onMounted(ring)
 </script>
 
 <template>
@@ -123,7 +140,7 @@ const tip = (c: UnCountry, e: PointerEvent) => tooltip.show({
       <g class="un-dots">
         <circle
           v-for="(d, i) in dots" :ref="el => { if (el) circles[i] = el as SVGCircleElement }" :key="d.c.name" :fill="unRegionColor(d.c.region)" :fill-opacity="dim(d.c)"
-          @pointermove="e => tip(d.c, e)" @pointerleave="tooltip.hide()"
+          @pointermove="e => tip(d.c, e)" @pointerleave="leave" @click="e => click(d.c, e)"
         />
       </g>
       <g class="un-labels" :class="{ 'is-in': drawn }">

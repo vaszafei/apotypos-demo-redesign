@@ -605,7 +605,10 @@
 .un-labels.is-in .un-label { opacity: 1; }
 .un-edge { fill: none; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
 .un-edge.is-in { stroke-dashoffset: 0; }
-.un-dots circle { transition: fill-opacity 0.45s; }
+.un-dots circle { transition: fill-opacity 0.45s; cursor: pointer; }
+.un-dots circle.is-focus { fill-opacity: 1; stroke: var(--ink); stroke-width: 2.5px; }
+.media-plegma.is-un .un-row { cursor: pointer; }
+.media-plegma.is-un .un-row.is-focus { background: color-mix(in srgb, var(--accent) 12%, transparent); box-shadow: inset 2px 0 0 var(--accent); }
 .un-chips { gap: 3px; }
 .un-chips button { min-height: 24px; padding: 0 6px; font-size: 11px; display: inline-flex; align-items: center; gap: 5px; background: transparent; }
 .un-chip-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }

@@ -15,6 +15,15 @@ const region = ref<string | null>(null)
 const TABS: UnTab[] = ['themes', 'attacks', 'greece']
 // A click on the tab that is on, or on its card, goes back to the hall.
 const pick = (to: UnTab) => { tab.value = tab.value === to ? 'hall' : to }
+// A country in focus: the dot of the hall and the row of the list light up together. Hovering sets it for a moment, a click picks it (a click on the dot also pins its tooltip) until the tooltip is let go or it is clicked again.
+const hovered = ref<string | null>(null)
+const picked = ref<string | null>(null)
+const focus = computed(() => hovered.value ?? picked.value)
+const scrollTo = ref<string | null>(null)
+const tooltip = useTooltipStore()
+const pickFromHall = (c: string) => { picked.value = c; scrollTo.value = null; nextTick(() => { scrollTo.value = c }) }
+const pickFromList = (c: string) => { picked.value = picked.value === c ? null : c; scrollTo.value = null }
+watch(() => tooltip.pinned, (on) => { if (!on) picked.value = null })
 const regionCount = (r: string) => countries.value.filter(c => c.region === r).length
 
 const nameOf = (country: string) => (locale.value === 'el' ? UN_COUNTRY_EL[country] ?? country : country)
@@ -71,7 +80,7 @@ const greek = computed(() => rows.value.filter(inRegion).filter(r => r.greece.n)
     <template #map="{ active }">
       <div class="media-map-web un-web">
         <SegmentedControl :model-value="tab === 'hall' ? '' : tab" class="media-map-tabs" :label="t('un.tabs.label')" :options="TABS.map(k => ({ value: k, label: t(`un.tab.${k}`) }))" @update:model-value="v => pick(v as UnTab)" @again="v => pick(v as UnTab)" />
-        <ClientOnly><UnHall :countries="countries" :seats="seats" :tab="tab" :region="region" :active="active" /></ClientOnly>
+        <ClientOnly><UnHall :countries="countries" :seats="seats" :tab="tab" :region="region" :active="active" :speeches="rows" :focus="focus" @hover="c => (hovered = c)" @pick="pickFromHall" /></ClientOnly>
       </div>
       <div class="un-chips region-pills" role="group" :aria-label="t('un.regions')">
         <button v-for="r in UN_REGIONS" :key="r" type="button" :aria-pressed="region === r" @click="region = region === r ? null : r">
@@ -81,7 +90,7 @@ const greek = computed(() => rows.value.filter(inRegion).filter(r => r.greece.n)
     </template>
     <template #side>
       <DashCard :title="t('un.table.title')" :info="t('un.table.info')">
-        <UnSpeechList :rows="rows.filter(inRegion)" :topic-name="topicName" />
+        <UnSpeechList :rows="rows.filter(inRegion)" :topic-name="topicName" :focus="focus" :scroll-to="scrollTo" @hover="c => (hovered = c)" @pick="pickFromList" />
       </DashCard>
     </template>
     <template #aside>
