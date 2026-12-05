@@ -76,6 +76,8 @@ export const usePlegmaStore = defineStore('plegma', () => {
   // the webs are then the best of the latest week. The section sets and clears them, so no route change has to.
   const homeDay = ref<number | null>(null)
   const homePick = ref<number | null>(null)
+  // The day the lanes of «Η επικαιρότητα» show (ThemeLaneData.oneDay): the minute of its Athens midnight. The calendar sets it, and so does a drag on the overview under the lanes.
+  const laneDay = ref<number | null>(null)
   // Home's «Μεθοδολογία» (components/home/HomeMethod.vue): the same dim world behind it, with no day.
   const homeDim = ref(false)
 
@@ -132,8 +134,9 @@ export const usePlegmaStore = defineStore('plegma', () => {
   const setThemeStories = (value: PlegmaThemeStory[] | null) => { themeStories.value = value }
   const setThemeLanes = (value: ThemeLaneData | null) => { themeLanes.value = value }
   const setHomeDay = (value: number | null) => { homeDay.value = value }
+  const setLaneDay = (value: number | null) => { laneDay.value = value }
   const pickHome = (id: number | null) => { homePick.value = id }
   const setHomeDim = (value: boolean) => { homeDim.value = value }
 
-  return { active, backdrop, leaving, setLeaving, focus, day, compare, landed, region, articles, labelRoom, highlight, hoverStory, related, articleLinks, outletPick, pickSlots, inkSlot, reading, read, viewSpan, setViewSpan, lanes, setLanes, ring, stance, themeStories, themeLanes, themeGroups, diveFrom, outletSlot, homeDay, homePick, homeDim, syncRoute, stepTo, compareWith, setLanded, setRegion, setLabelRoom, setArticles, setHighlight, setHoverStory, setRelated, setArticleLinks, setOutletPick, setRing, setStance, setThemeStories, setThemeLanes, setThemeGroups, setDiveFrom, setOutletSlot, setHomeDay, pickHome, setHomeDim }
+  return { active, backdrop, leaving, setLeaving, focus, day, compare, landed, region, articles, labelRoom, highlight, hoverStory, related, articleLinks, outletPick, pickSlots, inkSlot, reading, read, viewSpan, setViewSpan, lanes, setLanes, ring, stance, themeStories, themeLanes, themeGroups, diveFrom, outletSlot, homeDay, homePick, laneDay, homeDim, syncRoute, stepTo, compareWith, setLanded, setRegion, setLabelRoom, setArticles, setHighlight, setHoverStory, setRelated, setArticleLinks, setOutletPick, setRing, setStance, setThemeStories, setThemeLanes, setThemeGroups, setDiveFrom, setOutletSlot, setHomeDay, setLaneDay, pickHome, setHomeDim }
 })

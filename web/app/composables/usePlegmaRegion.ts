@@ -46,8 +46,9 @@ const clearEllipse = (orbit: HTMLElement, stage: DOMRect, cell: DOMRect, maxSide
   return null
 }
 
-// `fill`: while it is true the region is the whole cell, above the note under it (Κλαδιά of a story, utils/plegma/plegma-branches.ts), not a square.
-export const usePlegmaRegion = (orbit: Ref<HTMLElement | undefined>, map: Ref<HTMLElement | undefined>, room: { side?: number, top?: number, bottom?: number, lean?: number, names?: boolean, clear?: boolean, aspect?: number, ringPerSide?: number, fill?: () => boolean } = {}) => {
+// `fill`: while it is true the region is the whole cell, above the note under it (Κλαδιά of a story, utils/plegma/plegma-branches.ts), not a square. `scroll`: the page scrolls under the
+// fixed stage (Home), so the region is measured again as it does.
+export const usePlegmaRegion = (orbit: Ref<HTMLElement | undefined>, map: Ref<HTMLElement | undefined>, room: { side?: number, top?: number, bottom?: number, lean?: number, names?: boolean, clear?: boolean, aspect?: number, ringPerSide?: number, fill?: () => boolean, scroll?: boolean } = {}) => {
   const aspect = room.aspect ?? 1
   const maxSide = room.side ?? REGION_SIDE
   const gapTop = room.top ?? REGION_GAP_TOP
@@ -104,5 +105,6 @@ export const usePlegmaRegion = (orbit: Ref<HTMLElement | undefined>, map: Ref<HT
     measure()
   }, { flush: 'post' })
   useEventListener(window, 'resize', measure)
+  if (room.scroll) useEventListener(window, 'scroll', measure, { passive: true })
   onBeforeUnmount(() => { watcher?.disconnect(); if (room.names) plegma.setLabelRoom(null) })
 }
