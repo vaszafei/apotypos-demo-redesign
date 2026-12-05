@@ -1,11 +1,12 @@
 <script setup lang="ts">
+import { unWithOrder } from '~/utils/un-order'
 // Αναλύσεις › ΟΗΕ › Όλες οι ομιλίες (speeches-v2.html): the 192 speeches of the 81st General Assembly, laid out as the pages of a story and of a theme (components/un/UnOrbit.vue): the hall of the General Assembly as the web, a dot for each
 // country in its seat, the rings and the list of the speeches beside it, the six days of the session under it.
 definePageMeta({ backdrop: true })
 const { t } = useI18n()
 useHead({ title: () => `${t('nav.world')} · ${t('site.name')}` })
 const { data, status, refresh } = await useFixture<UnData>('speeches', { required: ['rows'], isEmpty: b => b.rows.length === 0 })
-const rows = computed(() => data.value?.rows ?? [])
+const rows = computed(() => unWithOrder(data.value?.rows ?? []))
 </script>
 
 <template>
@@ -19,6 +20,6 @@ const rows = computed(() => data.value?.rows ?? [])
   <div v-else-if="status !== 'ready'" class="dash-grid">
     <section class="dcard c-12"><div class="empty-state" data-state="empty"><AppIcon name="inbox" /><p style="margin: 0">{{ t('topics2.empty') }}</p></div></section>
   </div>
-  <ClientOnly v-else><UnOrbit :rows="rows" /></ClientOnly>
+  <ClientOnly v-else><UnStage :rows="rows" /></ClientOnly>
   <p class="proto-note">{{ t('un.note') }}</p>
 </template>
