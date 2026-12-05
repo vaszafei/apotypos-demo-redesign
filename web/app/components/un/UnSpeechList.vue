@@ -1,7 +1,10 @@
 <script setup lang="ts">
 // The list «Όλες οι ομιλίες» (speeches-v2.html): the speeches by the measure the visitor picks, with the fingerprint of the topics of each. It scrolls inside its card and has every speech of the picked region.
-const props = defineProps<{ rows: UnSpeech[], topicName: (key: string) => string }>()
+const props = defineProps<{ rows: UnSpeech[], topicName: (key: string) => string, focus?: string | null }>()
+const emit = defineEmits<{ hover: [country: string | null] }>()
 const { t, locale } = useI18n()
+const tooltip = useTooltipStore()
+const { speechTip } = useUnTip()
 const MEASURES = [
   { key: 'seconds', label: 'un.measure.minutes', value: (r: UnSpeech) => r.seconds / 60, color: undefined },
   { key: 'claims', label: 'un.measure.claims', value: (r: UnSpeech) => r.counts.claims, color: undefined },
@@ -34,9 +37,9 @@ const print = (r: UnSpeech) => {
   </div>
   <ul class="un-list">
     <template v-if="list.length">
-      <li v-for="(r, i) in list" :key="r.vid" class="un-row">
+      <li v-for="(r, i) in list" :key="r.vid" class="un-row" :class="{ 'is-focus': focus === r.country }" :data-country="r.country" @pointermove="tooltip.show(speechTip(r), $event); emit('hover', r.country)" @pointerleave="tooltip.hide(); emit('hover', null)">
         <span class="un-rank">{{ i + 1 }}</span>
-        <span class="un-name"><a class="quiet-link" :href="r.url" target="_blank" rel="noopener">{{ r.speaker }}</a><span class="muted-text">{{ countryOf(r.country) }}</span></span>
+        <span class="un-name"><a class="quiet-link" :href="unSpeechUrl(r)" :title="r.speaker" target="_blank" rel="noopener">{{ r.speaker }}</a><span class="muted-text" :title="countryOf(r.country)">{{ countryOf(r.country) }}</span></span>
         <HBar :value="current.value(r)" :max="max" :color="current.color" />
         <strong class="un-val">{{ fmtInt(Math.round(current.value(r))) }}</strong>
         <span class="un-print"><StackedBar :segments="print(r)" /></span>

@@ -573,12 +573,19 @@
 .media-plegma.is-un .dn-legend .dn-row { min-height: 0; padding: 1px 8px; line-height: 1.3; }
 .media-plegma.is-un .dn-wrap + .legend { justify-content: center; }
 .media-plegma.is-un .media-plegma-side .un-list { max-height: calc(100svh - 300px); }
+.un-orbit .un-list { max-height: none; }
 .un-web { height: auto; padding-top: 44px; }
 .media-plegma.is-un .leader-cell { min-width: 0; }
 @media (max-width: 1750px) { .media-plegma.is-un .stats-2x2 { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; } }
-.media-plegma.is-un .un-scroll { max-height: 340px; overflow-y: auto; padding-right: var(--space-2); }
+:is(.media-plegma.is-un, .un-orbit) .un-scroll { max-height: 340px; overflow-y: auto; padding-right: var(--space-2); }
 .media-plegma.is-un .media-plegma-side { display: flex; flex-direction: column; gap: var(--space-3); }
-.media-plegma.is-un .un-row { grid-template-columns: 22px minmax(0, 1.5fr) minmax(0, 0.7fr) 30px 110px; gap: var(--space-3); }
+:is(.media-plegma.is-un, .un-orbit) .un-row { grid-template-columns: 22px minmax(0, 1fr) 30px 96px; grid-template-areas: "rank name val print" "rank bar val print"; column-gap: var(--space-3); row-gap: 3px; padding-block: 5px; }
+:is(.media-plegma.is-un, .un-orbit) .un-row > .un-rank { grid-area: rank; }
+:is(.media-plegma.is-un, .un-orbit) .un-row > .un-name { grid-area: name; }
+:is(.media-plegma.is-un, .un-orbit) .un-row > .hbar { grid-area: bar; }
+:is(.media-plegma.is-un, .un-orbit) .un-row > .un-val { grid-area: val; }
+:is(.media-plegma.is-un, .un-orbit) .un-row > .un-print { grid-area: print; }
+:is(.media-plegma.is-un, .un-orbit) .un-name > * { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .un-hall { margin: 0; height: 100%; display: flex; flex-direction: column; }
 .un-hall svg { flex: none; width: 100%; aspect-ratio: 660 / 530; }
 .un-hint { font-size: var(--text-caption); color: var(--text-secondary); text-align: center; min-height: 2.6em; }
@@ -592,13 +599,16 @@
 .un-labels.is-in .un-label { opacity: 1; }
 .un-edge { fill: none; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
 .un-edge.is-in { stroke-dashoffset: 0; }
-.un-dots circle { transition: fill-opacity 0.45s; }
+.un-dots circle { transition: fill-opacity 0.45s; cursor: pointer; }
+.un-dots circle.is-focus { fill-opacity: 1; stroke: var(--ink); stroke-width: 2.5px; }
+:is(.media-plegma.is-un, .un-orbit) .un-row { cursor: pointer; }
+:is(.media-plegma.is-un, .un-orbit) .un-row.is-focus { background: var(--bar-track); }
 .un-chips { gap: 3px; }
 .un-chips button { min-height: 24px; padding: 0 6px; font-size: 11px; display: inline-flex; align-items: center; gap: 5px; background: transparent; }
 .un-chip-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
 @media (prefers-reduced-motion: reduce) { .un-edge, .un-labels .un-label { transition: none; } }
-.media-plegma.is-un .un-name { display: grid; line-height: 1.25; }
-.media-plegma.is-un .un-name .muted-text { margin-left: 0; }
+:is(.media-plegma.is-un, .un-orbit) .un-name { display: grid; line-height: 1.25; }
+:is(.media-plegma.is-un, .un-orbit) .un-name .muted-text { margin-left: 0; }
 
 /* The story view only: the left column (the other stories of the theme) is a little wider, the two columns of cards on the right a little narrower, so the web has more room (from 1600px; below it the columns keep their old widths). The names of the stories are in the small caption size. */
 @media (min-width: 1600px) {
@@ -784,3 +794,72 @@
 .art-copy-text { font-size: var(--text-caption); line-height: 1.5; color: var(--text-secondary); }
 /* The tabs of the branches of a story (Μέσα, Όμιλοι), at the top left of its map: the look of the ring tabs. */
 .orbit-map > .story-lanes { z-index: 3; }
+
+/* Αναλύσεις › ΟΗΕ as an orbit of the Plegma (components/un/UnOrbit.vue): in the page, beside the tabs of Αναλύσεις (not over the window as the story and the theme), the title and its facts, the hall with its tabs, the
+   rings and the list of the speeches on the right, the days of the session under the hall. */
+.plegma-orbit.un-orbit { position: relative; inset: auto; z-index: 1; height: calc(100svh - 96px); min-height: 620px; padding: 0 0 var(--space-3); grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "map right" "under right"; }
+.un-orbit .orbit-map { grid-area: map; margin-top: 0; display: flex; flex-direction: column; gap: var(--space-2); pointer-events: auto; min-height: 0; }
+.un-orbit .orbit-right { grid-area: right; pointer-events: auto; }
+.un-orbit .orbit-under { grid-area: under; pointer-events: auto; }
+.un-orbit .orbit-subs { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+.un-orbit .orbit-sub { flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+.un-orbit .plegma-views { grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(2, minmax(172px, 19vh)); gap: var(--space-2); }
+.un-orbit .plegma-views .plegma-ring { min-height: 120px; }
+.un-orbit .card-speeches { flex: none; height: max(380px, calc(100svh - 300px)); }
+.un-orbit .card-speeches .dcard { height: 100%; display: flex; flex-direction: column; }
+.un-orbit .card-speeches .un-list { flex: 1 1 0; min-height: 0; }
+.un-orbit .un-tabs { align-self: flex-start; }
+.un-orbit .un-hall { flex: 1 1 0; min-height: 0; justify-content: center; }
+.un-orbit .un-hall svg { flex: 1 1 0; min-height: 0; width: 100%; aspect-ratio: auto; }
+.un-days { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-2); }
+.un-days button { display: grid; gap: 3px; padding: 6px 8px; text-align: left; border: 1px solid var(--border); border-radius: var(--radius); background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
+.un-days button:hover { border-color: var(--text-secondary); }
+.un-days button[aria-pressed="true"] { background: color-mix(in srgb, var(--accent) 12%, transparent); border-color: var(--accent); }
+.un-day-name { font-size: var(--text-caption); font-weight: 600; }
+.un-day-bar { display: block; height: 6px; border-radius: 3px; background: var(--bar-track); overflow: hidden; }
+.un-day-bar i { display: block; height: 100%; border-radius: 3px; background: var(--bar-fill); }
+.un-day-n { font-size: 11px; }
+
+/* LAB (uncommitted): the stage with the speakers at the left. */
+.plegma-orbit.un-orbit.un-stage { height: auto; min-height: 0; grid-template-columns: minmax(0, 10fr) minmax(0, 9fr); grid-template-rows: auto auto; grid-template-areas: "bar bar" "side hall"; gap: var(--space-3) var(--space-4); }
+.un-stage .un-topbar { grid-area: bar; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-4); justify-content: stretch; }
+.un-stage .un-topbar .un-pick { justify-self: start; }
+.un-stage .un-topbar .un-tabs { justify-self: start; }
+.un-stage .stage-side { grid-area: side; display: flex; flex-direction: column; gap: var(--space-4); pointer-events: auto; min-width: 0; }
+.un-stage .stage-hall { grid-area: hall; pointer-events: auto; min-width: 0; }
+.un-stage .un-people { display: flex; flex-direction: column; pointer-events: auto; }
+.un-stage .un-hall { align-items: flex-start; }
+.un-stage .un-people .un-hall svg { max-width: 920px; }
+.un-stage .un-hall svg { flex: 0 1 auto; width: 100%; max-width: 760px; }
+.un-stage .plegma-views { grid-template-columns: minmax(0, 1fr); grid-template-rows: 170px; }
+.un-topbar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); pointer-events: auto; }
+.un-stage .un-pick { grid-area: auto; justify-self: auto; align-self: auto; }
+.un-stage .un-pick .story-pick-trigger { min-height: 24px; font-size: var(--text-caption); }
+.un-nodes { pointer-events: none; opacity: 0; transition: opacity 0.5s; }
+.un-nodes.is-in { opacity: 1; }
+.un-nodes circle.is-node { pointer-events: auto; cursor: pointer; transition: fill-opacity 0.45s; }
+.un-nodes circle.is-focus { stroke: var(--ink); stroke-width: 2px; }
+.un-stage .un-hall { height: auto; flex: none; justify-content: flex-start; }
+.un-stage .un-hall svg { flex: none; min-height: 0; height: auto; }
+.un-stage .stage-hall .un-hall svg { max-width: 760px; }
+.un-stage .stage-hall .un-hall svg { max-width: 585px; }
+.un-stage .stage-hall .un-hall svg { max-width: none; }
+.un-stage .stage-hall .un-hall { margin-top: 6px; }
+.un-stage .stage-hall { display: flex; flex-direction: column; gap: var(--space-4); }
+.un-stage .stage-ring { grid-template-columns: minmax(0, 1fr); grid-template-rows: 200px; gap: var(--space-2); }
+.un-stage .stage-ring.is-double { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.un-people .un-dots circle { stroke: transparent; stroke-width: 5px; pointer-events: all; }
+.un-people .un-dots circle.is-focus { stroke: var(--ink); stroke-width: 1.5px; }
+.un-hall.is-branches .un-label { paint-order: stroke; stroke: var(--surface-page); stroke-width: 3.5px; stroke-linejoin: round; }
+.un-hall.is-branches .un-label:not(.is-small) { font-size: 11.5px; }
+.un-stage .un-topbar { display: flex; justify-content: flex-end; align-items: center; gap: var(--space-3); }
+.un-stage .un-topbar .un-tabs { order: 1; justify-self: auto; }
+.un-stage .un-topbar .un-pick { order: 2; justify-self: auto; }
+.un-stage .un-pick .story-pick-pop { left: auto; right: 0; }
+.un-stage .un-people .un-hall svg { max-height: calc(100vh - 215px); }
+.un-stage .stage-hall .un-hall svg { max-height: calc(100vh - 470px); }
+.un-dots circle[opacity="0.00"] { pointer-events: none; }
+.un-hall .un-focus-label { font-weight: 700; opacity: 1; fill: var(--ink); }
+.un-hover-edges path { fill: none; opacity: 0.75; pointer-events: none; stroke-linecap: round; }
+.un-stage .stage-hall .un-tabs { align-self: center; flex: none; }
+.story-pick-head-2 { margin-top: var(--space-3); }
