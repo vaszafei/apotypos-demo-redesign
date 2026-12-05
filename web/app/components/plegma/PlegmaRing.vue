@@ -7,9 +7,10 @@ import { RING_START } from '~/utils/plegma/plegma-ring'
 // against the largest's, in the calm color of its group (a silent part, which has no articles, is a thin dashed arc). Not in a card: it lies on the Plegma. An arc under the pointer
 // (its band, wider than the arc) is the part pointed at (`hover`). In the middle: a big number and a line under it (`middle`), or those of the part pointed at (`pointed`).
 // With `labels`, each part's name beside the ring, on the side of its arc, with a thin line to it; the ring leaves them room on both sides.
-export interface RingPart { key: string, name: string, group: string | null, n: number, color: string, w?: number, silent?: boolean }
+export interface RingPart { key: string, name: string, label?: string, group: string | null, n: number, color: string, w?: number, silent?: boolean }
 export interface RingMiddle { big: string, bigCap: string, line: string, cap: string }
-const props = withDefaults(defineProps<{ parts: RingPart[], middle: RingMiddle, pointed: (p: RingPart) => RingMiddle, sorted?: boolean, labels?: boolean }>(), { sorted: true, labels: false })
+// minR: the smallest radius (px) at which the names and the middle are drawn; a smaller ring keeps them when a page asks for it.
+const props = withDefaults(defineProps<{ parts: RingPart[], middle: RingMiddle, pointed: (p: RingPart) => RingMiddle, sorted?: boolean, labels?: boolean, minR?: number }>(), { sorted: true, labels: false, minR: 60 })
 const emit = defineEmits<{ hover: [part: RingPart | null], pick: [part: RingPart] }>()
 const box = ref<HTMLElement>()
 const w = ref(0)
@@ -37,8 +38,8 @@ const layout = computed(() => {
   const parts = props.sorted ? [...props.parts].filter(p => p.n > 0).sort((a, b) => b.n - a.n) : props.parts
   const weight = (p: RingPart) => p.w ?? p.n
   const total = parts.reduce((s, p) => s + weight(p), 0)
-  const room = props.labels ? Math.max(0, ...parts.map(p => width(p.name, NAME_FONT))) + 18 : 0
-  const named = props.labels && Math.min(h.value / 2 - 6, w.value / 2 - 6 - room) >= 60
+  const room = props.labels ? Math.max(0, ...parts.map(p => width(p.label ?? p.name, NAME_FONT))) + 18 : 0
+  const named = props.labels && Math.min(h.value / 2 - 6, w.value / 2 - 6 - room) >= props.minR
   const R = Math.min(h.value / 2 - 6, w.value / 2 - 6 - (named ? room : 0), 90)
   if (!total || R < 40) return null
   const top = Math.max(1, ...parts.map(p => p.n))
@@ -106,7 +107,7 @@ const ring = computed(() => {
     }
   }
   // The middle holds a number and a line when the ring leaves them room.
-  return { arcs, names, cx, cy, R, middle: R >= 60 }
+  return { arcs, names, cx, cy, R, middle: R >= props.minR }
 })
 // The middle: each line as wide as the inside of the ring at its height; a long line takes a smaller size before it is cut (a name of an outlet or a group is read whole).
 const MIDDLE_Y = { big: -24, bigCap: -4, line: 18, cap: 34 }
@@ -135,7 +136,7 @@ const middle = computed(() => {
       <path v-for="a in ring.arcs" :key="`h${a.p.key}`" class="por-hit" :d="a.d" @pointerenter="on = a.p" @pointerleave="on = null" @click="emit('pick', a.p)" />
       <g v-for="l in ring.names" :key="`n${l.p.key}`" class="por-name" :class="{ 'is-on': on === l.p }">
         <path class="por-lead" :d="l.d" />
-        <text :x="l.x" :y="l.y" :text-anchor="l.end ? 'end' : 'start'" @pointerenter="on = l.p" @pointerleave="on = null">{{ l.p.name }}</text>
+        <text :x="l.x" :y="l.y" :text-anchor="l.end ? 'end' : 'start'" @pointerenter="on = l.p" @pointerleave="on = null">{{ l.p.label ?? l.p.name }}</text>
       </g>
       <g v-if="ring.middle" class="por-middle" :transform="middle.line || middle.cap ? undefined : 'translate(0 14)'">
         <text :x="ring.cx" :y="ring.cy + MIDDLE_Y.big" class="por-big">{{ middle.big }}</text>
