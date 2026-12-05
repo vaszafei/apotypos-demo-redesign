@@ -42,6 +42,8 @@ export const createStageZoom = (st: StageState, deps: ZoomDeps, core: StageCore,
     return { zs: tg.zs, at: { x: (e.clientX - box.left - tg.frame.cx) / tg.frame.k, y: (e.clientY - box.top - tg.frame.cy) / tg.frame.k }, tg }
   }
   const onWheel = (e: WheelEvent) => {
+    // On Home the wheel scrolls the page; a pinch (or the wheel with Ctrl) zooms the lanes of the day.
+    if (plegma.homeDay !== null && !e.ctrlKey) return
     const v = viewAt(e)
     if (!v) return
     e.preventDefault()
