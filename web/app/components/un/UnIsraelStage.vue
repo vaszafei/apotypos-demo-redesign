@@ -1,12 +1,13 @@
 <script setup lang="ts">
-import { useElementSize } from '@vueuse/core'
+import { useElementSize, useWindowSize } from '@vueuse/core'
 import PlegmaRing from '~/components/plegma/PlegmaRing.vue'
 import type { RingMiddle, RingPart } from '~/components/plegma/PlegmaRing.vue'
 import type { Tip } from '~/stores/tooltip'
 // Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη, from its data: the earth as a lattice of dots in 75% of the body, and a column of rings and lists in the other 25%. A country is its own land, tinted by the share of its speech
 // on the topic (stronger = deeper), so there is no dot for each country: a dot appears only where a country is too small to have land and on a zoom into a region. A pointer on a country reads its speech,
-// a click on the name of a region zooms in, the button changes the layer (the topic, or the attacks on Israel), and a day lights who spoke that day.
-const props = defineProps<{ rows: UnSpeech[], map?: UnMapData }>()
+// a click on the name of a region goes into it, the wheel zooms in and out at the pointer and a drag moves the map, the button changes the layer (the topic, or the attacks on Israel), and a day of the
+// chart under the map lights who spoke that day.
+const props = defineProps<{ rows: UnSpeech[] }>()
 const { t, locale } = useI18n()
 const route = useRoute()
 const router = useRouter()
@@ -16,9 +17,8 @@ const rows = computed(() => unMapRows(props.rows))
 const regionOfCountry = computed(() => new Map(rows.value.map(r => [r.country, r.region])))
 const days = computed(() => unMapDays(props.rows))
 const page = computed(() => unIsraelPage(props.rows))
-const W = props.map ?? unMap
-const WORLD = W.view ?? UN_MAP_WORLD
-const trial = computed(() => (UN_MAP_TRIALS.includes(route.query.map as string) ? (route.query.map as string) : ''))
+const W = unMap
+const WORLD = W.view
 const layer = computed(() => (route.query.layer === 'attacks' ? 'attacks' : 'topic'))
 const zoom = computed(() => (UN_MAP_ZOOMS.includes(route.query.zoom as string) ? (route.query.zoom as string) : null))
 const nav = (q: Record<string, string | undefined>) => router.replace({ query: { ...route.query, ...q } })
@@ -36,11 +36,9 @@ const regionAnchor = (g: string) => {
   return best
 }
 
-// The view moves between the world and a region.
+// The view moves between the world and a region, and with the wheel and a drag.
 const boxOf = (z: string | null) => { if (!z) return WORLD; const b = W.boxes[z]!; return { x: b.x - b.w * 0.04, y: b.y - b.h * 0.04, w: b.w * 1.08, h: b.h * 1.08 } }
 const view = reactive({ ...boxOf(zoom.value) })
-// The finer lattice of a region is drawn once the view has arrived.
-const shownZoom = ref<string | null>(zoom.value)
 let raf = 0
 const go = (to: typeof WORLD, done?: () => void) => {
   cancelAnimationFrame(raf)
@@ -55,14 +53,55 @@ const go = (to: typeof WORLD, done?: () => void) => {
   }
   raf = requestAnimationFrame(step)
 }
-watch(zoom, (z) => { shownZoom.value = null; go(boxOf(z), () => { shownZoom.value = z }) })
+watch(zoom, z => go(boxOf(z)))
 onBeforeUnmount(() => cancelAnimationFrame(raf))
 // px: how many units of the map a pixel of the screen is, so that dots and names keep their size when the view changes.
 const MAX_HEIGHT = 640
 const mapEl = ref<HTMLElement>()
+const svgEl = ref<SVGSVGElement>()
 const { width: mapWidth } = useElementSize(mapEl)
 const mapW = computed(() => mapWidth.value || 830)
 const px = computed(() => view.w / Math.min(mapW.value, MAX_HEIGHT * view.w / view.h))
+// How many times the view is zoomed in from the world (the deepest is DEEPEST). Zoomed in, the names of the countries come and the names of the regions go.
+const DEEPEST = 12
+const scale = computed(() => WORLD.w / view.w)
+const NAMES_AT = 2.2
+// The finer lattices, each fetched the first time the map is zoomed in far enough for it.
+const { app } = useRuntimeConfig()
+const lazyLattice = (name: string, at: number) => {
+  const got = shallowRef<UnMapFine | null>(null)
+  let asked = false
+  watch(scale, (k) => { if (k > at && !asked) { asked = true; $fetch<UnMapFine>(`${app.baseURL}assets/un-map/${name}.json`).then((f) => { got.value = f }).catch(() => { asked = false }) } }, { immediate: true })
+  return got
+}
+const FINE_AT = 1.8, DEEP_AT = 3.5
+const fine = lazyLattice('fine', 1.3)
+const deep = lazyLattice('deep', 2.5)
+// The wheel (and a pinch on a touchpad) zooms at the pointer; zoomed out to the whole world, a region zoomed into is left.
+const atPointer = (e: { clientX: number, clientY: number }) => { const r = svgEl.value!.getBoundingClientRect(); return [view.x + (e.clientX - r.left) / r.width * view.w, view.y + (e.clientY - r.top) / r.height * view.h] as const }
+const onWheel = (e: WheelEvent) => {
+  e.preventDefault()
+  cancelAnimationFrame(raf)
+  tooltip.hide()
+  const [mx, my] = atPointer(e)
+  Object.assign(view, unZoomView(view, WORLD, Math.exp(-e.deltaY * (e.ctrlKey ? 0.012 : 0.0025)), mx, my, DEEPEST))
+  if (zoom.value && scale.value <= 1) nav({ zoom: undefined })
+}
+// A drag moves the map while it is zoomed in; a drag is not a click.
+let drag: { x: number, y: number, vx: number, vy: number, moved: boolean } | null = null
+let dragged = false
+const onDown = (e: PointerEvent) => { if (e.button !== 0 || scale.value <= 1.001) return; drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false }; dragged = false }
+const onMove = (e: PointerEvent) => {
+  if (!drag) return
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y
+  if (!drag.moved && Math.hypot(dx, dy) < 4) return
+  if (!drag.moved) { drag.moved = true; svgEl.value?.setPointerCapture(e.pointerId); cancelAnimationFrame(raf); tooltip.hide() }
+  const r = svgEl.value!.getBoundingClientRect()
+  Object.assign(view, unClampView({ ...view, x: drag.vx - dx / r.width * view.w, y: drag.vy - dy / r.height * view.h }, WORLD))
+}
+const onUp = () => { dragged = !!drag?.moved; drag = null }
+const onClickCapture = (e: MouseEvent) => { if (dragged) { e.stopPropagation(); dragged = false } }
+const toWorld = () => (zoom.value ? nav({ zoom: undefined }) : go(WORLD))
 
 const hovered = ref<string | null>(null)
 const dayOn = ref<number | null>(null)
@@ -99,21 +138,39 @@ const arcFrom = (d: Dot) => { const mx = (d.x + IL.x) / 2, my = (d.y + IL.y) / 2
 const arcShown = (d: Dot) => layer.value === 'attacks' || hovered.value === d.r.country
 const arcOpacity = (d: Dot) => (hovered.value ? (hovered.value === d.r.country ? 0.95 : 0.08) : dayOn.value !== null || regionOn.value ? (lit(d.r) ? 0.7 : 0.06) : 0.5)
 
-// The land: a path of dots for each country.
-const grid = computed(() => (shownZoom.value ? W.zgrids[shownZoom.value]! : W.grid))
-// On a bent map (dome, cylinder) a country is a few paths: the dots far round the bend are smaller and paler.
-const shade = computed(() => (shownZoom.value ? W.zshade?.[shownZoom.value] : W.shade))
-const land = computed(() => Object.entries(grid.value).flatMap(([a3, pts]) => {
-  const dot = byA3.value.get(a3)
-  const sh = shade.value?.[a3]
-  if (!sh || !W.bands) return [{ key: a3, a3, d: unDotPath(pts), dot, s: 1, o: 1 }]
-  const parts = new Map<number, number[]>()
-  sh.forEach((b, i) => { const l = parts.get(b) ?? []; l.push(pts[2 * i]!, pts[2 * i + 1]!); parts.set(b, l) })
-  return [...parts].map(([b, p]) => ({ key: `${a3}.${b}`, a3, d: unDotPath(p), dot, s: W.bands![b]!.s, o: W.bands![b]!.o }))
-}))
+// The land: a path of dots for each country, from the lattice that fits the zoom: the world's; zoomed in, the finer one (only its tiles in view); zoomed in deep, the deep one over the boxes
+// of the regions and the finer one around them.
+const lod = computed(() => (deep.value && scale.value >= DEEP_AT ? 'deep' : fine.value && scale.value >= FINE_AT ? 'fine' : 'world'))
+// p: the distance between two dots of the path's lattice; the size of a dot is a part of it, so that the land keeps its look at every zoom.
+interface LandPath { key: string, a3: string, d: string, p: number }
+const paths = (g: Record<string, number[]>, pre: string, p: number): LandPath[] => Object.entries(g).filter(([, pts]) => pts.length).map(([a3, pts]) => ({ key: `${pre}${a3}`, a3, d: unDotPath(pts), p }))
+const worldLand = computed(() => paths(W.grid, '', W.pitch))
+const inBoxes = (x: number, y: number) => UN_MAP_ZOOMS.some((z) => { const b = W.boxes[z]!; return x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h })
+// The paths of a tile (cached); `around`: only its dots outside the boxes of the regions.
+const tileLand = new Map<string, LandPath[]>()
+const tilePaths = (src: UnMapFine, name: string, k: string, around: boolean) => {
+  const key = `${name}${around ? '-' : ''}|${k}`
+  if (!tileLand.has(key)) {
+    const g = Object.fromEntries(Object.entries(src.tiles[k]!).map(([a3, pts]) => {
+      if (!around) return [a3, pts]
+      const kept: number[] = []
+      for (let i = 0; i < pts.length; i += 2) if (!inBoxes(pts[i]!, pts[i + 1]!)) kept.push(pts[i]!, pts[i + 1]!)
+      return [a3, kept]
+    }))
+    tileLand.set(key, paths(g, `${key}:`, src.pitch))
+  }
+  return tileLand.get(key)!
+}
+const tilesOf = (src: UnMapFine | null) => (src ? unTilesIn(src, view).join(';') : '')
+const fineInView = computed(() => (lod.value === 'world' ? '' : tilesOf(fine.value)))
+const deepInView = computed(() => (lod.value === 'deep' ? tilesOf(deep.value) : ''))
+const land = computed(() => {
+  const list = lod.value === 'world'
+    ? worldLand.value
+    : [...(fineInView.value ? fineInView.value.split(';').flatMap(k => tilePaths(fine.value!, 'f', k, lod.value === 'deep')) : []), ...(deepInView.value ? deepInView.value.split(';').flatMap(k => tilePaths(deep.value!, 'd', k, false)) : [])]
+  return list.map(c => ({ ...c, dot: byA3.value.get(c.a3) }))
+})
 const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
-// The size of a dot is a part of the distance between two dots, so that the land keeps its look at every width of the screen.
-const pitch = computed(() => (shownZoom.value ? W.boxes[shownZoom.value]!.pitch : W.pitch ?? UN_MAP_PITCH))
 const landStyle = (d: Dot | undefined) => {
   const attack = layer.value === 'attacks'
   if (!d?.r.share) return { c: 'var(--ink)', o: attack ? 0.12 : 0.24, w: 0.52 }
@@ -121,7 +178,7 @@ const landStyle = (d: Dot | undefined) => {
   if (attack) return d.r.il ? { c: 'var(--stance-critical)', o: on ? 0.85 : 0.15, w: 0.74 } : { c: unRegionColor(d.r.region), o: (on ? 0.5 : 0.1) * depth(d) / 0.9, w: 0.64 }
   return { c: unRegionColor(d.r.region), o: on ? depth(d) : 0.1, w: 0.62 + Math.min(0.28, d.r.share * 0.7) }
 }
-const hoverLand = computed(() => { const a3 = hovered.value ? base.value.find(d => d.r.country === hovered.value)?.a3 : null; const pts = a3 ? grid.value[a3] : null; return pts ? unDotPath(pts) : null })
+const hoverLand = computed(() => { const a3 = hovered.value ? base.value.find(d => d.r.country === hovered.value)?.a3 : null; return a3 ? land.value.filter(c => c.a3 === a3) : [] })
 const hoverDot = computed(() => (hovered.value ? relaxed.value.find(d => d.r.country === hovered.value) ?? null : null))
 
 // Names beside the dots, each in the first place where it covers no other name.
@@ -142,6 +199,8 @@ const placeNames = (list: { d: Dot, text: string, r?: number }[], u: number) => 
 const names = computed(() => {
   const u = px.value
   if (zoom.value) return placeNames(dots.value.filter(d => lit(d.r)).map(d => ({ d, text: layer.value === 'attacks' && d.r.il ? `${countryName(d.r.country)} · ${d.r.il}` : countryName(d.r.country) })), u)
+  // Zoomed in with the wheel: the countries in view that spoke on the topic (or attacked Israel, on that layer), by their capitals.
+  if (scale.value >= NAMES_AT) return placeNames(base.value.filter(d => lit(d.r) && (layer.value === 'attacks' ? d.r.il : d.r.share) && inBox(d, view)).map(d => ({ d, text: layer.value === 'attacks' ? `${countryName(d.r.country)} · ${d.r.il}` : countryName(d.r.country), r: 2 })), u)
   if (layer.value === 'attacks') return placeNames(attackers.value.filter(d => lit(d.r) && Math.hypot(d.x - IL.x, d.y - IL.y) > 170).map(d => ({ d, text: `${countryName(d.r.country)} · ${d.r.il}`, r: 3 })), u)
   return []
 })
@@ -182,6 +241,14 @@ const dayTip = (i: number): Tip => {
 }
 const ilTip = computed<Tip>(() => ({ title: t('unil.il.title'), rows: [{ label: t('unil.il.attacks'), value: t('unil.il.attacks.value', { n: page.value.israelAttacks, k: page.value.israel.length }) }, ...ilByRegion.value.map(([g, n]) => ({ label: regionName(g), value: String(n), color: unRegionColor(g) }))], note: t('unil.il.note') }))
 
+// The chart of the days under the map, as the days of a story: one line, the minutes on the topic (or the attacks on Israel, on that layer). A day under the pointer lights who spoke that day.
+const { height: winH } = useWindowSize()
+const chartTall = computed(() => Math.round(Math.min(300, Math.max(110, winH.value * 0.12))))
+const dayIso = computed(() => days.value.map(d => `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6, 8)}`))
+const daySeries = computed(() => (layer.value === 'attacks'
+  ? [{ key: 'attacks', name: t('unil.days.attacks'), color: 'var(--stance-critical)', values: days.value.map((_, i) => rows.value.filter(r => r.day === i).reduce((a, r) => a + r.il, 0)) }]
+  : [{ key: 'minutes', name: t('unil.days.minutes'), color: 'var(--cat-1)', values: dayStats.value.map(s => Math.round(s.minutes)) }]))
+
 // The lists of the column.
 const zoomList = computed(() => rows.value.filter(r => r.share && r.region === zoom.value).sort((a, b) => b.minutes - a.minutes))
 const focusList = computed(() => rows.value.filter(r => r.il && (!zoom.value || r.region === zoom.value)).sort((a, b) => b.il - a.il || b.il / b.attacks - a.il / a.attacks).slice(0, 9))
@@ -214,21 +281,22 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
     <div class="un-il-top">
       <h3 class="plegma-view-title">{{ t('unil.title') }}</h3>
       <div class="un-il-controls">
-        <SegmentedControl :model-value="trial" class="un-il-tab" :label="t('unil.trial.label')" :options="[{ value: '', label: t('unil.trial.now') }, ...UN_MAP_TRIALS.map(m => ({ value: m, label: t(`unil.trial.${m}`) }))]" @update:model-value="v => nav({ map: v || undefined, zoom: undefined })" />
-        <button v-if="zoom" type="button" class="un-il-chip" @click="nav({ zoom: undefined })">{{ t('unil.back') }}</button>
+        <button v-if="zoom || scale > 1.001" type="button" class="un-il-chip" @click="toWorld">{{ t('unil.back') }}</button>
         <SegmentedControl :model-value="layer === 'attacks' ? 'attacks' : ''" class="un-il-tab" :label="t('unil.layer.label')" :options="[{ value: 'attacks', label: t('unil.layer.attacks') }]" @update:model-value="v => nav({ layer: v })" @again="nav({ layer: undefined })" />
       </div>
     </div>
     <div class="un-il-body">
       <div ref="mapEl" class="un-il-map">
-        <svg :viewBox="`${view.x} ${view.y} ${view.w} ${view.h}`" :style="{ aspectRatio: `${view.w} / ${view.h}`, maxHeight: `${MAX_HEIGHT}px` }" role="img" :aria-label="t('unil.map.aria')">
+        <svg
+          ref="svgEl" :viewBox="`${view.x} ${view.y} ${view.w} ${view.h}`" :class="{ 'is-zoomed': scale > 1.001 }" :style="{ aspectRatio: `${view.w} / ${view.h}`, maxHeight: `${MAX_HEIGHT}px` }" role="img" :aria-label="t('unil.map.aria')"
+          @wheel="onWheel" @pointerdown="onDown" @pointermove="onMove" @pointerup="onUp" @pointercancel="onUp" @click.capture="onClickCapture"
+        >
           <g fill="none" stroke-linecap="round" class="un-il-land">
-            <path v-if="W.frame && !zoom" :d="W.frame" stroke="var(--ink)" :stroke-width="px" stroke-opacity="0.14" />
-            <path v-for="c in land" :key="c.key" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * pitch * c.s" :stroke-opacity="landStyle(c.dot).o * c.o" />
+            <path v-for="c in land" :key="c.key" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * c.p" :stroke-opacity="landStyle(c.dot).o" />
           </g>
           <g fill="none" stroke-linecap="round">
-            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.key}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="pitch * 2.4" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
-            <path v-if="hoverLand" :d="hoverLand" stroke="var(--ink)" :stroke-width="pitch * 0.85" stroke-opacity="0.8" pointer-events="none" />
+            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.key}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="c.p * 2.4" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
+            <path v-for="c in hoverLand" :key="`o${c.key}`" :d="c.d" stroke="var(--ink)" :stroke-width="c.p * 0.85" stroke-opacity="0.8" pointer-events="none" />
           </g>
           <g fill="none">
             <template v-for="d in attackers" :key="`a${d.r.country}`">
@@ -250,7 +318,7 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
             <text v-for="n in names" :key="n.key" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px`, opacity: hovered && hovered !== n.key ? 0.25 : 1 }" :x="n.x" :y="n.y" :text-anchor="n.end ? 'end' : 'start'">{{ n.text }}</text>
             <text v-if="hoverDot && !names.some(n => n.key === hoverDot!.r.country)" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px` }" :x="hoverDot.x + (hoverDot.rr + 5) * px" :y="hoverDot.y + 4 * px">{{ countryName(hoverDot.r.country) }}</text>
           </g>
-          <g v-if="!zoom">
+          <g v-if="!zoom && scale < NAMES_AT">
             <g v-for="g in UN_REGIONS" :key="g" class="un-il-region" :class="{ 'is-link': UN_MAP_ZOOMS.includes(g) }" @pointermove="e => { regionOn = g; show(regionTip(g), e) }" @pointerleave="regionOn = null; tooltip.hide()" @click="UN_MAP_ZOOMS.includes(g) && nav({ zoom: g })">
               <template v-if="regionAnchors[g]">
                 <rect :x="regionAnchors[g]!.x - 60 * px" :y="regionAnchors[g]!.y - 20 * px" :width="120 * px" :height="40 * px" fill="transparent" />
@@ -260,13 +328,11 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
             </g>
           </g>
         </svg>
-        <div class="un-il-days" role="group" :aria-label="t('unil.days.label')">
-          <span class="un-il-days-label">{{ t('unil.days.label') }}</span>
-          <button v-for="(d, i) in days" :key="d" type="button" class="un-il-chip" :aria-pressed="dayOn === i" @pointerenter="e => { dayOn = i; show(dayTip(i), e) }" @pointermove="e => show(dayTip(i), e)" @pointerleave="dayOn = null; tooltip.hide()">
-            {{ dayName(d) }} <i>{{ dayStats[i]!.on }}</i>
-          </button>
-        </div>
         <p class="un-il-note">{{ t('unil.note') }}</p>
+        <section class="un-il-card">
+          <h3 class="plegma-view-title">{{ daySeries[0]!.name }}</h3>
+          <LinesChart :dates="dayIso" :series="daySeries" plain :tall="chartTall" :caption="daySeries[0]!.name" :tip-of="dayTip" @hover="i => dayOn = i" />
+        </section>
       </div>
       <aside class="un-il-side">
         <div class="un-il-rings">

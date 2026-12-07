@@ -1,53 +1,108 @@
+// The map of Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη: node scripts/un-map/build.mjs, from web/ (after match.mjs when the speeches change).
+// Natural Earth 50 m (public domain) in the Miller projection, 1000 units wide. Each country is a lattice of evenly spaced dots on its land; a dot too near the sea is left out, so that narrow seas
+// (the Red Sea, the Aegean, the Gulf) stay open. Writes app/utils/un-map.json (the lattice of the world, the boxes of the regions the tab zooms into, the capitals), and two finer lattices in tiles,
+// fetched when the map is zoomed in, to docs/redesign/prototypes/assets/un-map/: fine.json (the whole world, twice as dense) and deep.json (the boxes of the regions, four times as dense,
+// on one grid so that boxes that overlap meet without a seam).
 import fs from 'node:fs'
-import { createRequire } from 'node:module'
-const base = process.argv[2]
-const req = createRequire(`${base}/package.json`)
-const { feature } = req('topojson-client')
-const match = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'))
-match['European Union'] = { a3: 'EUU', n3: null, latlng: [50.85, 4.35] }
-// Equal Earth
-const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796
-const eq = (lon, lat) => {
-  const l = lon * Math.PI / 180, p = lat * Math.PI / 180
-  const t = Math.asin(Math.sqrt(3) / 2 * Math.sin(p)), t2 = t * t, t6 = t2 ** 3
-  const x = 2 * Math.sqrt(3) * l * Math.cos(t) / (3 * (9 * A4 * t6 * t2 + 7 * A3 * t6 + 3 * A2 * t2 + A1))
-  const y = t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2))
-  return [x, y]
-}
-const [xmax] = eq(180, 0)
-const K = 1000 / (2 * xmax)
-const LAT_TOP = 84, LAT_BOT = -57
-const yTop = eq(0, LAT_TOP)[1]
-const proj = (lon, lat) => { const [x, y] = eq(lon, lat); return [K * (x + xmax), K * (yTop - y)] }
-const H = K * (yTop - eq(0, LAT_BOT)[1])
-const path = (geom, eps) => {
-  const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.coordinates
-  let d = ''
-  for (const poly of polys) for (const ring of poly) {
-    let last = null, s = ''
-    ring.forEach(([lon, lat], i) => {
-      const p = proj(lon, lat)
-      if (last && Math.hypot(p[0] - last[0], p[1] - last[1]) < eps && i < ring.length - 1) return
-      const jump = last && Math.abs(p[0] - last[0]) > 400
-      s += (s && !jump ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)
-      last = p
-    })
-    d += s + (s.split('M').length > 2 ? '' : 'Z')
-  }
-  return d
-}
-const load = f => JSON.parse(fs.readFileSync(`${base}/node_modules/world-atlas/${f}`, 'utf8'))
-const wc = JSON.parse(fs.readFileSync(`${base}/node_modules/world-countries/countries.json`, 'utf8'))
+import { feature } from 'topojson-client'
+
+const nm = new URL('../../node_modules/', import.meta.url)
+const match = JSON.parse(fs.readFileSync(new URL('./match.json', import.meta.url), 'utf8'))
+const wc = JSON.parse(fs.readFileSync(new URL('world-countries/countries.json', nm), 'utf8'))
 const a3ByN3 = new Map(wc.map(c => [c.ccn3, c.cca3]))
-const mk = (file, eps, keep) => {
-  const t = load(file)
-  return feature(t, t.objects.countries).features.filter(f => f.id !== '010').map(f => ({ a3: a3ByN3.get(f.id) ?? f.id, name: f.properties.name, d: path(f.geometry, eps), box: f.geometry })).filter(keep)
+const rad = Math.PI / 180
+
+// Miller: a cylinder whose scale grows with the latitude more slowly than Mercator's, from 84° N to 57° S.
+const millerY = lat => 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat * rad))
+const proj = (lon, lat) => [(lon + 180) / 360 * 1000, (millerY(84) - millerY(lat)) * 1000 / (2 * Math.PI)]
+const H = proj(0, -57)[1]
+
+// The countries, their rings with the antimeridian unwrapped, and a copy moved by 360° when a ring runs past it; projected, with their boxes.
+const t50 = JSON.parse(fs.readFileSync(new URL('world-atlas/countries-50m.json', nm), 'utf8'))
+const shapes = feature(t50, t50.objects.countries).features.filter(f => f.id !== '010').map((f) => {
+  const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates
+  const rings = []
+  for (const r of polys.flat()) {
+    let off = 0
+    const u = r.map(([lo, la], i) => { if (i && Math.abs(lo + off - (r[i - 1][0] + off)) > 180) off += lo < 0 ? 360 : -360; return [lo + off, la] })
+    rings.push(u)
+    const lo = u.map(p => p[0])
+    if (Math.max(...lo) > 180) rings.push(u.map(([a, b]) => [a - 360, b]))
+    if (Math.min(...lo) < -180) rings.push(u.map(([a, b]) => [a + 360, b]))
+  }
+  const rs = rings.map(r => r.map(([lo, la]) => proj(lo, la)))
+  const xs = rs.flat().map(p => p[0]), ys = rs.flat().map(p => p[1])
+  return { a3: a3ByN3.get(f.id) ?? f.id, rs, box: [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)] }
+})
+
+// The lattice: rows `pitch` apart; on each row the edges of every country are cut. A dot belongs to the country it falls in, and is kept only if the land also reaches a third of the pitch
+// to its left, right, above and below.
+const spans = (y, x0, x1) => {
+  const out = []
+  for (const c of shapes) {
+    if (y < c.box[2] || y > c.box[3] || c.box[1] < x0 || c.box[0] > x1) continue
+    const cuts = []
+    for (const r of c.rs) for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+      const [xi, yi] = r[i], [xj, yj] = r[j]
+      if ((yi > y) !== (yj > y)) cuts.push((xj - xi) * (y - yi) / (yj - yi) + xi)
+    }
+    cuts.sort((a, b) => a - b)
+    for (let k = 0; k + 1 < cuts.length; k += 2) out.push({ a3: c.a3, a: cuts[k], b: cuts[k + 1] })
+  }
+  return out
 }
-const world = mk('countries-110m.json', 0.5, () => true).map(({ a3, name, d }) => ({ a3, name, d }))
-// the zoom: the 50 m shapes of the Middle East and its neighbours only
-const inBox = (g) => { const pts = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).flat(2); return pts.some(([lo, la]) => lo > 24 && lo < 64 && la > 8 && la < 42) }
-const zoom = mk('countries-50m.json', 0.12, c => inBox(c.box)).map(({ a3, name, d }) => ({ a3, name, d }))
-const dots = Object.fromEntries(Object.entries(match).map(([n, m]) => { const [x, y] = proj(m.latlng[1], m.latlng[0]); return [n, { a3: m.a3, x: +x.toFixed(1), y: +y.toFixed(1) }] }))
-const out = { w: 1000, h: +H.toFixed(1), world, zoom, dots }
-fs.writeFileSync(process.argv[4], JSON.stringify(out))
-console.log('world', world.length, 'zoom', zoom.length, 'bytes', JSON.stringify(out).length, 'h', out.h)
+const onLand = (sp, x) => sp.some(s => x >= s.a && x < s.b)
+// The dots stand on one grid of the whole map (x and y are multiples of the pitch), so lattices of the same pitch over boxes that overlap agree; `seen` keeps a dot from being put twice.
+const lattice = (b, pitch, put, seen = new Set()) => {
+  const e = pitch * 0.32
+  let total = 0
+  for (let m = Math.ceil(b.y0 / pitch); m * pitch <= b.y1; m++) {
+    const y = m * pitch
+    const here = spans(y, b.x0, b.x1), up = spans(y - e, b.x0, b.x1), down = spans(y + e, b.x0, b.x1)
+    for (const s of here) {
+      for (let n = Math.ceil(Math.max(s.a, b.x0) / pitch); n * pitch < Math.min(s.b, b.x1); n++) {
+        const x = n * pitch
+        if (seen.has(`${n},${m}`) || !onLand(here, x - e) || !onLand(here, x + e) || !onLand(up, x) || !onLand(down, x)) continue
+        seen.add(`${n},${m}`)
+        put(s.a3, +x.toFixed(2), +y.toFixed(2)); total++
+      }
+    }
+  }
+  return total
+}
+const into = obj => (a3, x, y) => (obj[a3] ??= []).push(x, y)
+
+const PITCH = 3.2
+const grid = {}
+console.log('world dots', lattice({ x0: 0, x1: 1000, y0: 2, y1: H }, PITCH, into(grid)))
+
+// The finer lattices, in tiles of TILE units, so that only the tiles in view are drawn.
+const TILE = 125
+const tiled = tiles => (a3, x, y) => { const k = `${Math.floor(x / TILE)},${Math.floor(y / TILE)}`; ((tiles[k] ??= {})[a3] ??= []).push(+x.toFixed(1), +y.toFixed(1)) }
+const FINE = 1.6, DEEP = 0.8
+const fineTiles = {}, deepTiles = {}
+console.log('fine dots', lattice({ x0: 0, x1: 1000, y0: 1, y1: H }, FINE, tiled(fineTiles)))
+
+// The regions the tab zooms into with a click: the box of each from its edges in degrees. The deep lattice covers them.
+const BOXES = { 'Middle East': [26, 40.5, 62, 18.5], 'Europe': [-12, 70, 46, 35], 'Africa': [-20, 38, 52, -36], 'Asia-Pacific': [60, 40, 180, -48] }
+const boxes = {}
+const seen = new Set()
+for (const [name, [lo0, la0, lo1, la1]] of Object.entries(BOXES)) {
+  const [x0, y0] = proj(lo0, la0), [x1, y1] = proj(lo1, la1)
+  console.log(name, 'deep dots', lattice({ x0, x1, y0, y1 }, DEEP, tiled(deepTiles), seen))
+  boxes[name] = { x: +x0.toFixed(1), y: +y0.toFixed(1), w: +(x1 - x0).toFixed(1), h: +(y1 - y0).toFixed(1) }
+}
+
+const dots = Object.fromEntries(Object.entries({ ...match, 'European Union': { a3: 'EUU', latlng: [50.85, 4.35] } }).map(([n, m]) => { const [x, y] = proj(m.latlng[1], m.latlng[0]); return [n, { a3: m.a3, x: +x.toFixed(1), y: +y.toFixed(1) }] }))
+// The view of the world: from the Bering Strait to the east end of the land.
+let east = 0
+for (const pts of Object.values(grid)) for (let i = 0; i < pts.length; i += 2) if (pts[i] < 995) east = Math.max(east, pts[i])
+const west = proj(-169, 66)[0] - 8
+const view = { x: +west.toFixed(1), y: 0, w: +(Math.min(1000, east + 8) - west).toFixed(1), h: +H.toFixed(1) }
+
+const main = new URL('../../app/utils/un-map.json', import.meta.url)
+const assets = new URL('../../../docs/redesign/prototypes/assets/un-map/', import.meta.url)
+fs.writeFileSync(main, JSON.stringify({ w: 1000, h: +H.toFixed(1), view, pitch: PITCH, grid, boxes, dots }))
+fs.writeFileSync(new URL('fine.json', assets), JSON.stringify({ pitch: FINE, tile: TILE, tiles: fineTiles }))
+fs.writeFileSync(new URL('deep.json', assets), JSON.stringify({ pitch: DEEP, tile: TILE, tiles: deepTiles }))
+console.log('view', view, 'bytes', fs.statSync(main).size, fs.statSync(new URL('fine.json', assets)).size, fs.statSync(new URL('deep.json', assets)).size)

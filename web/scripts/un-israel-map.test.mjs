@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { unWithOrder } from '../app/utils/un-order.ts'
 import { unMapRows, unMapDays, unMapRegions, unMapDayStats } from '../app/utils/un-israel-map.ts'
 import { unIsraelPage } from '../app/utils/un-israel.ts'
-import { unMap, unDotPath, UN_MAP_ZOOMS } from '../app/utils/un-map.ts'
+import { unMap, unDotPath, unTilesIn, unZoomView, UN_MAP_ZOOMS } from '../app/utils/un-map.ts'
 import { UN_REGIONS } from '../app/utils/un-hall.ts'
 
 const speeches = unWithOrder(JSON.parse(readFileSync(new URL('../public/data/speeches.json', import.meta.url), 'utf8')).rows)
@@ -35,13 +35,38 @@ test('the regions and the days add up to the whole', () => {
   assert.equal(days.reduce((a, d) => a + d.on, 0), page.speeches)
 })
 
-test('every country that spoke has a place on the map, and every region to zoom into has a lattice and a box', () => {
+const lattice = name => JSON.parse(readFileSync(new URL(`../public/assets/un-map/${name}.json`, import.meta.url), 'utf8'))
+
+test('every country that spoke has a place on the map, every region to zoom into has a box, and the deep lattice covers each box', () => {
   assert.ok(rows.every(r => unMap.dots[r.country]), rows.filter(r => !unMap.dots[r.country]).map(r => r.country).join(', '))
-  for (const z of UN_MAP_ZOOMS) { assert.ok(unMap.boxes[z] && Object.keys(unMap.zgrids[z]).length > 5, z) }
+  const deep = lattice('deep')
+  for (const z of UN_MAP_ZOOMS) { assert.ok(unMap.boxes[z], z); assert.ok(unTilesIn(deep, unMap.boxes[z]).length > 0, z) }
   assert.ok(unMap.dots.Israel)
   assert.ok(Object.values(unMap.grid).every(p => p.length % 2 === 0))
 })
 
 test('a lattice becomes one path of dots', () => {
   assert.equal(unDotPath([1, 2, 3.5, 4]), 'M1 2h0M3.5 4h0')
+})
+
+test('the finer lattices are tiles of dots, twice and four times as dense as the world', () => {
+  const fine = lattice('fine'), deep = lattice('deep')
+  assert.equal(fine.pitch * 2, unMap.pitch)
+  assert.equal(deep.pitch * 4, unMap.pitch)
+  for (const f of [fine, deep]) for (const [k, g] of Object.entries(f.tiles)) {
+    const [c, r] = k.split(',').map(Number)
+    for (const pts of Object.values(g)) for (let i = 0; i < pts.length; i += 2) {
+      assert.ok(Math.floor(pts[i] / f.tile) === c && Math.floor(pts[i + 1] / f.tile) === r, `${k}: ${pts[i]} ${pts[i + 1]}`)
+    }
+  }
+})
+
+test('the wheel zooms at the pointer, keeps the shape of the view inside the world, and zoomed out is the world', () => {
+  const world = unMap.view
+  const v = unZoomView(world, world, 2, world.x + world.w / 2, world.y + world.h / 2, 12)
+  assert.ok(Math.abs(v.w - world.w / 2) < 1e-9 && Math.abs(v.w / v.h - world.w / world.h) < 1e-9)
+  assert.ok(Math.abs(v.x + v.w / 2 - (world.x + world.w / 2)) < 1e-9)
+  const deepest = unZoomView(v, world, 1000, world.x, world.y, 12)
+  assert.ok(Math.abs(deepest.w - world.w / 12) < 1e-9 && deepest.x >= world.x && deepest.y >= world.y)
+  assert.deepEqual(unZoomView(v, world, 0.4, 0, 0, 12), world)
 })
