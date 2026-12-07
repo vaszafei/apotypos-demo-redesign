@@ -877,11 +877,15 @@
 .un-il-arc { transition: opacity 0.2s; }
 .un-il-hit { fill: transparent; cursor: pointer; }
 .un-il-region { cursor: default; }
+/* The button of the layer is the one of the overview (a rectangle of 6 px, black while it is on). */
+.un-il-tab.segmented { gap: 6px; padding: 0; border: 0; border-radius: 0; background: none; }
+.un-il-tab.segmented button { min-height: 24px; padding: 0 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-raised); color: var(--text-primary); font-size: var(--text-caption); }
+.un-il-tab.segmented button[aria-pressed="true"] { border-color: var(--text-primary); background: var(--text-primary); color: var(--on-ink); font-weight: 600; }
 .un-il-region.is-link { cursor: pointer; }
 .un-il-region.is-link:hover text:first-of-type { text-decoration: underline; }
 .un-il-days { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .un-il-days-label { font-size: var(--text-caption); color: var(--text-secondary); margin-right: 6px; text-transform: uppercase; letter-spacing: 0.08em; }
-.un-il-chip { height: 26px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--card-glass); backdrop-filter: blur(10px); font: 500 var(--text-caption) var(--font-sans, inherit); color: var(--ink); cursor: default; }
+.un-il-chip { min-height: 24px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-raised); font: 500 var(--text-caption) var(--font-sans, inherit); color: var(--ink); cursor: default; }
 .un-il-chip i { font-style: normal; color: var(--text-secondary); margin-left: 4px; }
 .un-il-chip[aria-pressed="true"] { border-color: var(--ink); }
 button.un-il-chip:not([aria-pressed]) { cursor: pointer; }
@@ -889,7 +893,8 @@ button.un-il-chip:not([aria-pressed]) { cursor: pointer; }
 .un-il-side { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
 .un-il-ring { display: flex; flex-direction: column; gap: 4px; }
 .un-il-ring .plegma-view-title { margin: 0; }
-.un-il-ringbox { height: 190px; display: flex; }
+.un-il-rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--space-3); }
+.un-il-ringbox { height: 150px; display: flex; }
 .un-il-legend { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: var(--text-caption); color: var(--text-secondary); }
 .un-il-legend span { display: inline-flex; align-items: center; }
 .un-il-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }

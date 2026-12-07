@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { unWithOrder } from '../app/utils/un-order.ts'
 import { unMapRows, unMapDays, unMapRegions, unMapDayStats } from '../app/utils/un-israel-map.ts'
 import { unIsraelPage } from '../app/utils/un-israel.ts'
-import { unMap, unDotPath, UN_MAP_ZOOMS, UN_MAP_LABELS } from '../app/utils/un-map.ts'
+import { unMap, unDotPath, UN_MAP_ZOOMS } from '../app/utils/un-map.ts'
 import { UN_REGIONS } from '../app/utils/un-hall.ts'
 
 const speeches = unWithOrder(JSON.parse(readFileSync(new URL('../public/data/speeches.json', import.meta.url), 'utf8')).rows)
@@ -37,7 +37,7 @@ test('the regions and the days add up to the whole', () => {
 
 test('every country that spoke has a place on the map, and every region to zoom into has a lattice and a box', () => {
   assert.ok(rows.every(r => unMap.dots[r.country]), rows.filter(r => !unMap.dots[r.country]).map(r => r.country).join(', '))
-  for (const z of UN_MAP_ZOOMS) { assert.ok(unMap.boxes[z] && Object.keys(unMap.zgrids[z]).length > 5, z); assert.ok(UN_MAP_LABELS[z]) }
+  for (const z of UN_MAP_ZOOMS) { assert.ok(unMap.boxes[z] && Object.keys(unMap.zgrids[z]).length > 5, z) }
   assert.ok(unMap.dots.Israel)
   assert.ok(Object.values(unMap.grid).every(p => p.length % 2 === 0))
 })

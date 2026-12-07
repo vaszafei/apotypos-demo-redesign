@@ -13,6 +13,7 @@ const router = useRouter()
 const tooltip = useTooltipStore()
 const { speechTip } = useUnTip()
 const rows = computed(() => unMapRows(props.rows))
+const regionOfCountry = computed(() => new Map(rows.value.map(r => [r.country, r.region])))
 const days = computed(() => unMapDays(props.rows))
 const page = computed(() => unIsraelPage(props.rows))
 const W = unMap
@@ -22,6 +23,16 @@ const nav = (q: Record<string, string | undefined>) => router.replace({ query: {
 const countryName = (c: string) => (locale.value === 'el' ? UN_COUNTRY_EL[c] ?? c : c)
 const regionName = (g: string) => t(`un.region.${g}`).replace(/ (&|και) .*$/, '')
 const IL = W.dots['Israel']!
+// The place on the land each region name points to: the dot of the lattice nearest to the middle of the capitals of the region.
+const regionAnchor = (g: string) => {
+  const ds = Object.entries(W.dots).filter(([c]) => regionOfCountry.value.get(c) === g && W.grid[W.dots[c]!.a3])
+  if (!ds.length) return null
+  const mx = ds.reduce((a, [, d]) => a + d.x, 0) / ds.length
+  const my = ds.reduce((a, [, d]) => a + d.y, 0) / ds.length
+  let best = { x: mx, y: my }, bd = Infinity
+  for (const [, d] of ds) { const pts = W.grid[d.a3]!; for (let i = 0; i < pts.length; i += 2) { const dd = (pts[i]! - mx) ** 2 + (pts[i + 1]! - my) ** 2; if (dd < bd) { bd = dd; best = { x: pts[i]!, y: pts[i + 1]! } } } }
+  return best
+}
 
 // The view moves between the world and a region.
 const boxOf = (z: string | null) => { if (!z) return UN_MAP_WORLD; const b = W.boxes[z]!; return { x: b.x - b.w * 0.04, y: b.y - b.h * 0.04, w: b.w * 1.08, h: b.h * 1.08 } }
@@ -90,14 +101,15 @@ const arcOpacity = (d: Dot) => (hovered.value ? (hovered.value === d.r.country ?
 const grid = computed(() => (shownZoom.value ? W.zgrids[shownZoom.value]! : W.grid))
 const land = computed(() => Object.entries(grid.value).map(([a3, pts]) => ({ a3, d: unDotPath(pts), dot: byA3.value.get(a3) })))
 const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
+// The size of a dot is a part of the distance between two dots, so that the land keeps its look at every width of the screen.
+const pitch = computed(() => (shownZoom.value ? W.boxes[shownZoom.value]!.pitch : UN_MAP_PITCH))
 const landStyle = (d: Dot | undefined) => {
   const attack = layer.value === 'attacks'
-  if (!d?.r.share) return { c: 'var(--ink)', o: attack ? 0.12 : 0.24, w: 2.3 }
+  if (!d?.r.share) return { c: 'var(--ink)', o: attack ? 0.12 : 0.24, w: 0.52 }
   const on = lit(d.r)
-  if (attack) return d.r.il ? { c: 'var(--stance-critical)', o: on ? 0.85 : 0.15, w: 3 } : { c: unRegionColor(d.r.region), o: (on ? 0.5 : 0.1) * depth(d) / 0.9, w: 2.7 }
-  return { c: unRegionColor(d.r.region), o: on ? depth(d) : 0.1, w: 2.7 + Math.min(1.6, d.r.share * 3.5) }
+  if (attack) return d.r.il ? { c: 'var(--stance-critical)', o: on ? 0.85 : 0.15, w: 0.74 } : { c: unRegionColor(d.r.region), o: (on ? 0.5 : 0.1) * depth(d) / 0.9, w: 0.64 }
+  return { c: unRegionColor(d.r.region), o: on ? depth(d) : 0.1, w: 0.62 + Math.min(0.28, d.r.share * 0.7) }
 }
-const finer = computed(() => (shownZoom.value ? 1.35 : 1))
 const hoverLand = computed(() => { const a3 = hovered.value ? base.value.find(d => d.r.country === hovered.value)?.a3 : null; const pts = a3 ? grid.value[a3] : null; return pts ? unDotPath(pts) : null })
 const hoverDot = computed(() => (hovered.value ? relaxed.value.find(d => d.r.country === hovered.value) ?? null : null))
 
@@ -126,6 +138,7 @@ const names = computed(() => {
 // What the pointer reads.
 const dayName = (d: string) => new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8)))
 const regions = computed(() => unMapRegions(rows.value))
+const regionAnchors = computed(() => Object.fromEntries(UN_REGIONS.map((g) => { const a = regionAnchor(g); const s = UN_MAP_LABEL_SHIFT[g]; return [g, a && s ? { x: a.x + s.x, y: a.y + s.y } : a] })) as Record<string, { x: number, y: number } | null>)
 const dayStats = computed(() => unMapDayStats(rows.value, days.value))
 const silent = computed(() => rows.value.filter(r => r.share === 0))
 const offTopic = computed(() => rows.value.filter(r => r.share === 0 && r.il))
@@ -191,18 +204,18 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
       <h3 class="plegma-view-title">{{ t('unil.title') }}</h3>
       <div class="un-il-controls">
         <button v-if="zoom" type="button" class="un-il-chip" @click="nav({ zoom: undefined })">{{ t('unil.back') }}</button>
-        <SegmentedControl :model-value="layer" :label="t('unil.layer.label')" :options="[{ value: 'topic', label: t('unil.layer.topic') }, { value: 'attacks', label: t('unil.layer.attacks') }]" @update:model-value="v => nav({ layer: v === 'topic' ? undefined : v })" />
+        <SegmentedControl :model-value="layer === 'attacks' ? 'attacks' : ''" class="un-il-tab" :label="t('unil.layer.label')" :options="[{ value: 'attacks', label: t('unil.layer.attacks') }]" @update:model-value="v => nav({ layer: v })" @again="nav({ layer: undefined })" />
       </div>
     </div>
     <div class="un-il-body">
       <div ref="mapEl" class="un-il-map">
         <svg :viewBox="`${view.x} ${view.y} ${view.w} ${view.h}`" :style="{ aspectRatio: `${view.w} / ${view.h}`, maxHeight: `${MAX_HEIGHT}px` }" role="img" :aria-label="t('unil.map.aria')">
           <g fill="none" stroke-linecap="round" class="un-il-land">
-            <path v-for="c in land" :key="c.a3" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * px * finer" :stroke-opacity="landStyle(c.dot).o" />
+            <path v-for="c in land" :key="c.a3" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * pitch" :stroke-opacity="landStyle(c.dot).o" />
           </g>
           <g fill="none" stroke-linecap="round">
-            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.a3}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="9 * px * finer" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
-            <path v-if="hoverLand" :d="hoverLand" stroke="var(--ink)" :stroke-width="2.8 * px * finer" stroke-opacity="0.8" pointer-events="none" />
+            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.a3}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="pitch * 2.4" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
+            <path v-if="hoverLand" :d="hoverLand" stroke="var(--ink)" :stroke-width="pitch * 0.85" stroke-opacity="0.8" pointer-events="none" />
           </g>
           <g fill="none">
             <template v-for="d in attackers" :key="`a${d.r.country}`">
@@ -225,10 +238,12 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
             <text v-if="hoverDot && !names.some(n => n.key === hoverDot!.r.country)" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px` }" :x="hoverDot.x + (hoverDot.rr + 5) * px" :y="hoverDot.y + 4 * px">{{ countryName(hoverDot.r.country) }}</text>
           </g>
           <g v-if="!zoom">
-            <g v-for="(at, g) in UN_MAP_LABELS" :key="g" class="un-il-region" :class="{ 'is-link': UN_MAP_ZOOMS.includes(g) }" @pointermove="e => { regionOn = g; show(regionTip(g), e) }" @pointerleave="regionOn = null; tooltip.hide()" @click="UN_MAP_ZOOMS.includes(g) && nav({ zoom: g })">
-              <rect :x="at.x - 6" :y="at.y - 14" width="130" height="34" fill="transparent" />
-              <text class="un-label" :x="at.x" :y="at.y" :style="{ fill: 'var(--ink)', fontSize: `${14 * px}px`, strokeWidth: `${3 * px}px` }">{{ regionName(g) }}{{ UN_MAP_ZOOMS.includes(g) ? ' ⌕' : '' }}</text>
-              <text class="un-label is-small" :x="at.x" :y="at.y + 15 * px" :style="{ fontSize: `${12 * px}px`, strokeWidth: `${3 * px}px` }">{{ fmtPct(regions.find(s => s.key === g)!.rate) }} · {{ fmtInt(Math.round(regions.find(s => s.key === g)!.minutes)) }}′</text>
+            <g v-for="g in UN_REGIONS" :key="g" class="un-il-region" :class="{ 'is-link': UN_MAP_ZOOMS.includes(g) }" @pointermove="e => { regionOn = g; show(regionTip(g), e) }" @pointerleave="regionOn = null; tooltip.hide()" @click="UN_MAP_ZOOMS.includes(g) && nav({ zoom: g })">
+              <template v-if="regionAnchors[g]">
+                <rect :x="regionAnchors[g]!.x - 60 * px" :y="regionAnchors[g]!.y - 20 * px" :width="120 * px" :height="40 * px" fill="transparent" />
+                <text class="un-label" text-anchor="middle" :x="regionAnchors[g]!.x" :y="regionAnchors[g]!.y - 2 * px" :style="{ fill: 'var(--ink)', fontSize: `${14 * px}px`, strokeWidth: `${3.5 * px}px` }">{{ regionName(g) }}{{ UN_MAP_ZOOMS.includes(g) ? ' ⌕' : '' }}</text>
+                <text class="un-label is-small" text-anchor="middle" :x="regionAnchors[g]!.x" :y="regionAnchors[g]!.y + 13 * px" :style="{ fontSize: `${12 * px}px`, strokeWidth: `${3.5 * px}px` }">{{ fmtPct(regions.find(s => s.key === g)!.rate) }} · {{ fmtInt(Math.round(regions.find(s => s.key === g)!.minutes)) }}′</text>
+              </template>
             </g>
           </g>
         </svg>
@@ -241,15 +256,17 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
         <p class="un-il-note">{{ t('unil.note') }}</p>
       </div>
       <aside class="un-il-side">
-        <section class="un-il-ring">
-          <h3 class="plegma-view-title">{{ t('unil.ring.minutes') }}{{ zoom ? ` · ${regionName(zoom)}` : '' }}</h3>
-          <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="minuteParts" :middle="minuteMiddle" :pointed="minutePointed" @hover="onRing" /></div>
-          <p v-if="!zoom" class="un-il-legend"><span v-for="g in UN_REGIONS" :key="g"><i class="un-il-dot" :style="{ background: unRegionColor(g) }" />{{ regionName(g) }}</span></p>
-        </section>
-        <section class="un-il-ring">
-          <h3 class="plegma-view-title">{{ t('unil.ring.attacks') }}{{ zoom ? ` · ${regionName(zoom)}` : '' }}</h3>
-          <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="attackParts" :middle="attackMiddle" :pointed="attackPointed" @hover="onRing" /></div>
-        </section>
+        <div class="un-il-rings">
+          <section class="un-il-ring">
+            <h3 class="plegma-view-title">{{ t('unil.ring.minutes') }}{{ zoom ? ` · ${regionName(zoom)}` : '' }}</h3>
+            <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="minuteParts" :middle="minuteMiddle" :pointed="minutePointed" @hover="onRing" /></div>
+          </section>
+          <section class="un-il-ring">
+            <h3 class="plegma-view-title">{{ t('unil.ring.attacks') }}{{ zoom ? ` · ${regionName(zoom)}` : '' }}</h3>
+            <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="attackParts" :middle="attackMiddle" :pointed="attackPointed" @hover="onRing" /></div>
+          </section>
+        </div>
+        <p v-if="!zoom" class="un-il-legend"><span v-for="g in UN_REGIONS" :key="g"><i class="un-il-dot" :style="{ background: unRegionColor(g) }" />{{ regionName(g) }}</span></p>
         <section v-if="zoom" class="un-il-card">
           <h3 class="plegma-view-title">{{ t('unil.speakers.title', { region: regionName(zoom) }) }}</h3>
           <div class="un-il-rows is-scroll">
