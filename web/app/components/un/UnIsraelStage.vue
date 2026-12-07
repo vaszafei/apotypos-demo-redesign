@@ -1,0 +1,281 @@
+<script setup lang="ts">
+import { useElementSize } from '@vueuse/core'
+import PlegmaRing from '~/components/plegma/PlegmaRing.vue'
+import type { RingMiddle, RingPart } from '~/components/plegma/PlegmaRing.vue'
+import type { Tip } from '~/stores/tooltip'
+// Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη, from its data: the earth as a lattice of dots in 75% of the body, and a column of rings and lists in the other 25%. A country is its own land, tinted by the share of its speech
+// on the topic (stronger = deeper), so there is no dot for each country: a dot appears only where a country is too small to have land and on a zoom into a region. A pointer on a country reads its speech,
+// a click on the name of a region zooms in, the button changes the layer (the topic, or the attacks on Israel), and a day lights who spoke that day.
+const props = defineProps<{ rows: UnSpeech[] }>()
+const { t, locale } = useI18n()
+const route = useRoute()
+const router = useRouter()
+const tooltip = useTooltipStore()
+const { speechTip } = useUnTip()
+const rows = computed(() => unMapRows(props.rows))
+const days = computed(() => unMapDays(props.rows))
+const page = computed(() => unIsraelPage(props.rows))
+const W = unMap
+const layer = computed(() => (route.query.layer === 'attacks' ? 'attacks' : 'topic'))
+const zoom = computed(() => (UN_MAP_ZOOMS.includes(route.query.zoom as string) ? (route.query.zoom as string) : null))
+const nav = (q: Record<string, string | undefined>) => router.replace({ query: { ...route.query, ...q } })
+const countryName = (c: string) => (locale.value === 'el' ? UN_COUNTRY_EL[c] ?? c : c)
+const regionName = (g: string) => t(`un.region.${g}`).replace(/ (&|και) .*$/, '')
+const IL = W.dots['Israel']!
+
+// The view moves between the world and a region.
+const boxOf = (z: string | null) => { if (!z) return UN_MAP_WORLD; const b = W.boxes[z]!; return { x: b.x - b.w * 0.04, y: b.y - b.h * 0.04, w: b.w * 1.08, h: b.h * 1.08 } }
+const view = reactive({ ...boxOf(zoom.value) })
+// The finer lattice of a region is drawn once the view has arrived.
+const shownZoom = ref<string | null>(zoom.value)
+let raf = 0
+const go = (to: typeof UN_MAP_WORLD, done?: () => void) => {
+  cancelAnimationFrame(raf)
+  const from = { ...view }
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { Object.assign(view, to); done?.(); return }
+  const t0 = performance.now()
+  const step = (now: number) => {
+    const k = Math.min(1, (now - t0) / 750)
+    const e = k < 0.5 ? 4 * k * k * k : 1 - (-2 * k + 2) ** 3 / 2
+    view.x = from.x + (to.x - from.x) * e; view.y = from.y + (to.y - from.y) * e; view.w = from.w + (to.w - from.w) * e; view.h = from.h + (to.h - from.h) * e
+    if (k < 1) raf = requestAnimationFrame(step); else done?.()
+  }
+  raf = requestAnimationFrame(step)
+}
+watch(zoom, (z) => { shownZoom.value = null; go(boxOf(z), () => { shownZoom.value = z }) })
+onBeforeUnmount(() => cancelAnimationFrame(raf))
+// px: how many units of the map a pixel of the screen is, so that dots and names keep their size when the view changes.
+const MAX_HEIGHT = 640
+const mapEl = ref<HTMLElement>()
+const { width: mapWidth } = useElementSize(mapEl)
+const mapW = computed(() => mapWidth.value || 830)
+const px = computed(() => view.w / Math.min(mapW.value, MAX_HEIGHT * view.w / view.h))
+
+const hovered = ref<string | null>(null)
+const dayOn = ref<number | null>(null)
+const regionOn = ref<string | null>(null)
+const lit = (r: UnMapRow) => (dayOn.value !== null ? r.day === dayOn.value : regionOn.value ? r.region === regionOn.value : true)
+const dotR = (m: number) => 2.6 + Math.sqrt(m) * 1.7
+interface Dot { r: UnMapRow, a3: string, x: number, y: number, ox: number, oy: number, rr: number }
+const base = computed<Dot[]>(() => rows.value.flatMap((r) => { const p = W.dots[r.country]; return p ? [{ r, a3: p.a3, x: p.x, y: p.y, ox: p.x, oy: p.y, rr: r.share ? dotR(r.minutes) : 1.8 }] : [] }))
+const byA3 = computed(() => new Map(base.value.map(d => [d.a3, d])))
+const inBox = (d: Dot, b: { x: number, y: number, w: number, h: number }) => d.x > b.x && d.x < b.x + b.w && d.y > b.y && d.y < b.y + b.h
+// A country with no land on the lattice of the world (Malta, Monaco, the small islands).
+const tiny = (d: Dot) => (W.grid[d.a3]?.length ?? 0) < 2
+// In a zoom the dots that overlap are pushed apart (a thin line keeps each one tied to its capital).
+const relaxed = computed<Dot[]>(() => {
+  const list = base.value.map(d => ({ ...d }))
+  const z = zoom.value
+  if (!z) return list
+  const b = boxOf(z)
+  const u = b.w / Math.min(mapW.value, MAX_HEIGHT * b.w / b.h)
+  const act = list.filter(d => d.r.share && inBox(d, b))
+  for (let k = 0; k < 160; k++) for (let i = 0; i < act.length; i++) for (let j = i + 1; j < act.length; j++) {
+    const a = act[i]!, c = act[j]!
+    let dx = c.x - a.x, dy = c.y - a.y
+    const dist = Math.hypot(dx, dy) || 0.001
+    const min = (a.rr + c.rr + 6) * u
+    if (dist < min) { dx /= dist; dy /= dist; const m = (min - dist) / 2; a.x -= dx * m; a.y -= dy * m; c.x += dx * m; c.y += dy * m }
+  }
+  return list
+})
+// The dots that are drawn: on a zoom, every country of the region that spoke on the topic; on the world only the ones too small to have land.
+const dots = computed(() => relaxed.value.filter(d => d.r.share && (zoom.value ? inBox(d, boxOf(zoom.value)) : tiny(d))))
+const attackers = computed(() => relaxed.value.filter(d => d.r.il))
+const arcFrom = (d: Dot) => { const mx = (d.x + IL.x) / 2, my = (d.y + IL.y) / 2; const dist = Math.hypot(IL.x - d.x, IL.y - d.y); return `M${d.x.toFixed(1)} ${d.y.toFixed(1)} Q${mx.toFixed(1)} ${(my - dist * 0.22).toFixed(1)} ${IL.x} ${IL.y}` }
+const arcShown = (d: Dot) => layer.value === 'attacks' || hovered.value === d.r.country
+const arcOpacity = (d: Dot) => (hovered.value ? (hovered.value === d.r.country ? 0.95 : 0.08) : dayOn.value !== null || regionOn.value ? (lit(d.r) ? 0.7 : 0.06) : 0.5)
+
+// The land: a path of dots for each country.
+const grid = computed(() => (shownZoom.value ? W.zgrids[shownZoom.value]! : W.grid))
+const land = computed(() => Object.entries(grid.value).map(([a3, pts]) => ({ a3, d: unDotPath(pts), dot: byA3.value.get(a3) })))
+const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
+const landStyle = (d: Dot | undefined) => {
+  const attack = layer.value === 'attacks'
+  if (!d?.r.share) return { c: 'var(--ink)', o: attack ? 0.12 : 0.24, w: 2.3 }
+  const on = lit(d.r)
+  if (attack) return d.r.il ? { c: 'var(--stance-critical)', o: on ? 0.85 : 0.15, w: 3 } : { c: unRegionColor(d.r.region), o: (on ? 0.5 : 0.1) * depth(d) / 0.9, w: 2.7 }
+  return { c: unRegionColor(d.r.region), o: on ? depth(d) : 0.1, w: 2.7 + Math.min(1.6, d.r.share * 3.5) }
+}
+const finer = computed(() => (shownZoom.value ? 1.35 : 1))
+const hoverLand = computed(() => { const a3 = hovered.value ? base.value.find(d => d.r.country === hovered.value)?.a3 : null; const pts = a3 ? grid.value[a3] : null; return pts ? unDotPath(pts) : null })
+const hoverDot = computed(() => (hovered.value ? relaxed.value.find(d => d.r.country === hovered.value) ?? null : null))
+
+// Names beside the dots, each in the first place where it covers no other name.
+const placeNames = (list: { d: Dot, text: string, r?: number }[], u: number) => {
+  const placed: { x0: number, x1: number, y: number }[] = []
+  const free = (x0: number, x1: number, y: number) => !placed.some(b => Math.abs(b.y - y) < 11.5 * u && x0 < b.x1 && x1 > b.x0)
+  return [...list].sort((a, b) => (b.r ?? b.d.rr) - (a.r ?? a.d.rr)).map(({ d, text, r }) => {
+    const rr = r ?? d.rr
+    const w = text.length * 6.3 * u
+    const tries = [[1, 0], [-1, 0], [1, -1], [-1, -1], [1, 1], [-1, 1], [1, -2], [-1, -2], [1, 2], [-1, 2]] as const
+    const spans = (s: number, row: number) => { const x = d.x + s * (rr + 5) * u; const y = d.y + row * 12 * u; return [s > 0 ? x : x - w, s > 0 ? x + w : x, y] as const }
+    const pick = tries.find(([s, rw]) => free(...spans(s, rw))) ?? tries[0]
+    const [x0, x1, y] = spans(pick[0], pick[1])
+    placed.push({ x0, x1, y })
+    return { key: d.r.country, x: pick[0] > 0 ? x0 : x1, y: y + 4 * u, text, end: pick[0] < 0 }
+  })
+}
+const names = computed(() => {
+  const u = px.value
+  if (zoom.value) return placeNames(dots.value.filter(d => lit(d.r)).map(d => ({ d, text: layer.value === 'attacks' && d.r.il ? `${countryName(d.r.country)} · ${d.r.il}` : countryName(d.r.country) })), u)
+  if (layer.value === 'attacks') return placeNames(attackers.value.filter(d => lit(d.r) && Math.hypot(d.x - IL.x, d.y - IL.y) > 170).map(d => ({ d, text: `${countryName(d.r.country)} · ${d.r.il}`, r: 3 })), u)
+  return []
+})
+
+// What the pointer reads.
+const dayName = (d: string) => new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8)))
+const regions = computed(() => unMapRegions(rows.value))
+const dayStats = computed(() => unMapDayStats(rows.value, days.value))
+const silent = computed(() => rows.value.filter(r => r.share === 0))
+const offTopic = computed(() => rows.value.filter(r => r.share === 0 && r.il))
+const ilByRegion = computed(() => { const m = new Map<string, number>(); for (const r of rows.value) if (r.il) m.set(r.region, (m.get(r.region) ?? 0) + r.il); return [...m].sort((a, b) => b[1] - a[1]) })
+const rowTip = (d: Dot) => speechTip(d.r.r, [
+  { label: t('unil.tip.topic'), value: d.r.share ? t('unil.tip.topic.value', { share: fmtPct(d.r.share), m: fmtDec(d.r.minutes) }) : t('unil.tip.silent') },
+  ...(d.r.il ? [{ label: t('unil.tip.il'), value: t('unil.tip.il.value', { n: d.r.il, all: d.r.attacks }) }] : [])
+])
+const enter = (d: Dot, e: PointerEvent) => { hovered.value = d.r.country; tooltip.show(rowTip(d), e) }
+const leave = () => { hovered.value = null; tooltip.hide() }
+const pin = (d: Dot, e: MouseEvent) => { tooltip.pin(rowTip(d), e, { x: e.clientX, y: e.clientY, r: 6 }) }
+const show = (tip: Tip, e: PointerEvent) => tooltip.show(tip, e)
+const regionTip = (g: string): Tip => {
+  const s = regions.value.find(x => x.key === g)!
+  return { title: regionName(g), rows: [
+    { label: t('unil.rtip.speeches'), value: t('unil.rtip.speeches.value', { on: s.on, all: s.speeches }) },
+    { label: t('unil.rtip.minutes'), value: `${fmtInt(Math.round(s.minutes))}′` },
+    { label: t('unil.rtip.rate'), value: fmtPct(s.rate) },
+    { label: t('unil.tip.il'), value: String(ilByRegion.value.find(x => x[0] === g)?.[1] ?? 0) }
+  ], note: UN_MAP_ZOOMS.includes(g) ? t('unil.rtip.zoom') : null }
+}
+const dayTip = (i: number): Tip => {
+  const s = dayStats.value[i]!
+  const top = rows.value.filter(r => r.day === i && r.share).sort((a, b) => b.minutes - a.minutes).slice(0, 3)
+  return { title: dayName(days.value[i]!), rows: [
+    { label: t('unil.rtip.speeches'), value: t('unil.rtip.speeches.value', { on: s.on, all: s.speeches }) },
+    { label: t('unil.rtip.minutes'), value: t('unil.dtip.minutes.value', { m: fmtInt(Math.round(s.minutes)), rate: fmtPct(s.rate) }) },
+    { label: t('unil.tip.il'), value: String(rows.value.filter(r => r.day === i).reduce((a, r) => a + r.il, 0)) }
+  ], note: t('unil.dtip.top', { list: top.map(r => `${countryName(r.country)} ${fmtDec(r.minutes)}′`).join(', ') }) }
+}
+const ilTip = computed<Tip>(() => ({ title: t('unil.il.title'), rows: [{ label: t('unil.il.attacks'), value: t('unil.il.attacks.value', { n: page.value.israelAttacks, k: page.value.israel.length }) }, ...ilByRegion.value.map(([g, n]) => ({ label: regionName(g), value: String(n), color: unRegionColor(g) }))], note: t('unil.il.note') }))
+
+// The lists of the column.
+const zoomList = computed(() => rows.value.filter(r => r.share && r.region === zoom.value).sort((a, b) => b.minutes - a.minutes))
+const focusList = computed(() => rows.value.filter(r => r.il && (!zoom.value || r.region === zoom.value)).sort((a, b) => b.il - a.il || b.il / b.attacks - a.il / a.attacks).slice(0, 9))
+const hamasBy = computed(() => rows.value.filter(r => r.hamas).map(r => countryName(r.country)))
+// The leader of Israel: how many attacks, and whether none was on Palestine or Hamas.
+const israelRow = computed(() => rows.value.find(r => r.country === 'Israel'))
+const israelSparedPalestine = computed(() => !!israelRow.value && israelRow.value.attacks > 0 && !israelRow.value.r.targets.some(([k]) => /Palestin|Hamas|Gaza/.test(k)))
+const withoutAttack = computed(() => rows.value.filter(r => r.share && !r.attacks).length)
+
+// The rings: minutes on the topic and attacks on Israel, by region; on a zoom, by country of the region. A part under the pointer lights its region (or country) on the map.
+const REST = '\u0000rest'
+const ringParts = (value: (r: UnMapRow) => number): RingPart[] => {
+  if (!zoom.value) return UN_REGIONS.map(g => ({ key: g, name: regionName(g), group: null, n: rows.value.filter(r => r.region === g).reduce((a, r) => a + value(r), 0), color: unRegionColor(g) }))
+  const l = rows.value.filter(r => r.region === zoom.value && value(r) > 0).sort((a, b) => value(b) - value(a))
+  const rest = l.slice(6).reduce((a, r) => a + value(r), 0)
+  return [...l.slice(0, 6).map(r => ({ key: r.country, name: countryName(r.country), group: null, n: value(r), color: unRegionColor(r.region) })), ...(rest ? [{ key: REST, name: t('unil.ring.others'), group: null, n: rest, color: 'var(--bar-track)' }] : [])]
+}
+const minuteParts = computed(() => ringParts(r => r.minutes))
+const attackParts = computed(() => ringParts(r => r.il))
+const sum = (parts: RingPart[]) => parts.reduce((a, p) => a + p.n, 0)
+const minuteMiddle = computed<RingMiddle>(() => ({ big: fmtInt(Math.round(sum(minuteParts.value))), bigCap: t('unil.unit.minutes'), line: '', cap: zoom.value ? '' : t('unil.ring.speeches', { n: page.value.speeches }) }))
+const attackMiddle = computed<RingMiddle>(() => ({ big: fmtInt(sum(attackParts.value)), bigCap: t('unil.unit.attacks'), line: '', cap: zoom.value ? '' : t('unil.ring.leaders', { n: page.value.israel.length }) }))
+const minutePointed = (p: RingPart): RingMiddle => ({ big: fmtInt(Math.round(p.n)), bigCap: t('unil.unit.minutes'), line: p.name, cap: fmtPct(p.n / Math.max(1, sum(minuteParts.value))) })
+const attackPointed = (p: RingPart): RingMiddle => ({ big: fmtInt(p.n), bigCap: t('unil.unit.attacks'), line: p.name, cap: fmtPct(p.n / Math.max(1, sum(attackParts.value))) })
+const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.key !== REST ? p.key : null; else regionOn.value = p?.key ?? null }
+</script>
+
+<template>
+  <div class="un-il">
+    <div class="un-il-top">
+      <h3 class="plegma-view-title">{{ t('unil.title') }}</h3>
+      <div class="un-il-controls">
+        <button v-if="zoom" type="button" class="un-il-chip" @click="nav({ zoom: undefined })">{{ t('unil.back') }}</button>
+        <SegmentedControl :model-value="layer" :label="t('unil.layer.label')" :options="[{ value: 'topic', label: t('unil.layer.topic') }, { value: 'attacks', label: t('unil.layer.attacks') }]" @update:model-value="v => nav({ layer: v === 'topic' ? undefined : v })" />
+      </div>
+    </div>
+    <div class="un-il-body">
+      <div ref="mapEl" class="un-il-map">
+        <svg :viewBox="`${view.x} ${view.y} ${view.w} ${view.h}`" :style="{ aspectRatio: `${view.w} / ${view.h}`, maxHeight: `${MAX_HEIGHT}px` }" role="img" :aria-label="t('unil.map.aria')">
+          <g fill="none" stroke-linecap="round" class="un-il-land">
+            <path v-for="c in land" :key="c.a3" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * px * finer" :stroke-opacity="landStyle(c.dot).o" />
+          </g>
+          <g fill="none" stroke-linecap="round">
+            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.a3}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="9 * px * finer" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
+            <path v-if="hoverLand" :d="hoverLand" stroke="var(--ink)" :stroke-width="2.8 * px * finer" stroke-opacity="0.8" pointer-events="none" />
+          </g>
+          <g fill="none">
+            <template v-for="d in attackers" :key="`a${d.r.country}`">
+              <path v-if="arcShown(d)" :d="arcFrom(d)" class="un-il-arc" stroke="var(--stance-critical)" :stroke-width="(0.9 + d.r.il * 0.55) * px" :opacity="arcOpacity(d)" pointer-events="none" />
+              <circle v-if="arcShown(d)" :cx="d.x" :cy="d.y" :r="2.6 * px" fill="var(--stance-critical)" :opacity="arcOpacity(d)" pointer-events="none" />
+            </template>
+          </g>
+          <g>
+            <template v-for="d in dots" :key="d.r.country">
+              <line v-if="d.x !== d.ox || d.y !== d.oy" :x1="d.ox" :y1="d.oy" :x2="d.x" :y2="d.y" stroke="var(--ink)" :stroke-width="px" opacity="0.4" />
+              <circle :cx="d.x" :cy="d.y" :r="d.rr * px" :fill="d.r.main ? unRegionColor(d.r.region) : 'var(--surface-page)'" :stroke="layer === 'attacks' && d.r.il ? 'var(--stance-critical)' : unRegionColor(d.r.region)" :stroke-width="1.5 * px" :opacity="!lit(d.r) ? 0.12 : layer === 'attacks' ? (d.r.il ? 1 : 0.4) : 1" />
+              <circle v-if="d.r.r.greece.n && layer === 'topic' && lit(d.r)" :cx="d.x" :cy="d.y" :r="(d.rr + 3.5) * px" fill="none" stroke="var(--ink)" :stroke-width="px" :stroke-dasharray="`${2 * px} ${2 * px}`" />
+              <circle class="un-il-hit" :cx="d.x" :cy="d.y" :r="Math.max(d.rr, 6) * px" @pointermove="e => enter(d, e)" @pointerleave="leave" @click="e => pin(d, e)" />
+            </template>
+            <circle :cx="IL.x" :cy="IL.y" :r="(zoom === 'Middle East' ? 9 : 5.5) * px" fill="var(--ink)" />
+            <circle class="un-il-hit" :cx="IL.x" :cy="IL.y" :r="9 * px" @pointermove="e => show(ilTip, e)" @pointerleave="tooltip.hide()" />
+          </g>
+          <g pointer-events="none">
+            <text v-for="n in names" :key="n.key" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px`, opacity: hovered && hovered !== n.key ? 0.25 : 1 }" :x="n.x" :y="n.y" :text-anchor="n.end ? 'end' : 'start'">{{ n.text }}</text>
+            <text v-if="hoverDot && !names.some(n => n.key === hoverDot!.r.country)" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px` }" :x="hoverDot.x + (hoverDot.rr + 5) * px" :y="hoverDot.y + 4 * px">{{ countryName(hoverDot.r.country) }}</text>
+          </g>
+          <g v-if="!zoom">
+            <g v-for="(at, g) in UN_MAP_LABELS" :key="g" class="un-il-region" :class="{ 'is-link': UN_MAP_ZOOMS.includes(g) }" @pointermove="e => { regionOn = g; show(regionTip(g), e) }" @pointerleave="regionOn = null; tooltip.hide()" @click="UN_MAP_ZOOMS.includes(g) && nav({ zoom: g })">
+              <rect :x="at.x - 6" :y="at.y - 14" width="130" height="34" fill="transparent" />
+              <text class="un-label" :x="at.x" :y="at.y" :style="{ fill: 'var(--ink)', fontSize: `${14 * px}px`, strokeWidth: `${3 * px}px` }">{{ regionName(g) }}{{ UN_MAP_ZOOMS.includes(g) ? ' ⌕' : '' }}</text>
+              <text class="un-label is-small" :x="at.x" :y="at.y + 15 * px" :style="{ fontSize: `${12 * px}px`, strokeWidth: `${3 * px}px` }">{{ fmtPct(regions.find(s => s.key === g)!.rate) }} · {{ fmtInt(Math.round(regions.find(s => s.key === g)!.minutes)) }}′</text>
+            </g>
+          </g>
+        </svg>
+        <div class="un-il-days" role="group" :aria-label="t('unil.days.label')">
+          <span class="un-il-days-label">{{ t('unil.days.label') }}</span>
+          <button v-for="(d, i) in days" :key="d" type="button" class="un-il-chip" :aria-pressed="dayOn === i" @pointerenter="e => { dayOn = i; show(dayTip(i), e) }" @pointermove="e => show(dayTip(i), e)" @pointerleave="dayOn = null; tooltip.hide()">
+            {{ dayName(d) }} <i>{{ dayStats[i]!.on }}</i>
+          </button>
+        </div>
+        <p class="un-il-note">{{ t('unil.note') }}</p>
+      </div>
+      <aside class="un-il-side">
+        <section class="un-il-ring">
+          <h3 class="plegma-view-title">{{ t('unil.ring.minutes') }}{{ zoom ? ` · ${regionName(zoom)}` : '' }}</h3>
+          <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="minuteParts" :middle="minuteMiddle" :pointed="minutePointed" @hover="onRing" /></div>
+          <p v-if="!zoom" class="un-il-legend"><span v-for="g in UN_REGIONS" :key="g"><i class="un-il-dot" :style="{ background: unRegionColor(g) }" />{{ regionName(g) }}</span></p>
+        </section>
+        <section class="un-il-ring">
+          <h3 class="plegma-view-title">{{ t('unil.ring.attacks') }}{{ zoom ? ` · ${regionName(zoom)}` : '' }}</h3>
+          <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="attackParts" :middle="attackMiddle" :pointed="attackPointed" @hover="onRing" /></div>
+        </section>
+        <section v-if="zoom" class="un-il-card">
+          <h3 class="plegma-view-title">{{ t('unil.speakers.title', { region: regionName(zoom) }) }}</h3>
+          <div class="un-il-rows is-scroll">
+            <div v-for="r in zoomList" :key="r.country" class="un-il-row" @pointerenter="hovered = r.country" @pointerleave="hovered = null">
+              <span>{{ countryName(r.country) }}</span><i>{{ fmtDec(r.minutes) }}′ · {{ fmtPct(r.share) }}</i>
+              <span class="un-il-track"><u :style="{ width: `${r.share * 100}%`, background: unRegionColor(r.region) }" /></span>
+            </div>
+          </div>
+        </section>
+        <section v-if="layer === 'attacks'" class="un-il-card">
+          <h3 class="plegma-view-title">{{ t('unil.centrality.title') }}</h3>
+          <div class="un-il-rows">
+            <div v-for="r in focusList" :key="r.country" class="un-il-row" @pointerenter="hovered = r.country" @pointerleave="hovered = null">
+              <span>{{ countryName(r.country) }}</span><i>{{ t('unil.centrality.value', { n: r.il, all: r.attacks }) }}</i>
+              <span class="un-il-track"><u :style="{ width: `${r.il / Math.max(1, r.attacks) * 100}%`, background: 'var(--stance-critical)' }" /></span>
+            </div>
+          </div>
+        </section>
+        <section class="un-il-card">
+          <h3 class="plegma-view-title">{{ t('unil.silence.title') }}</h3>
+          <p class="un-il-note">{{ t('unil.silence.silent', { n: silent.length, m: withoutAttack, k: page.speeches }) }}</p>
+          <p v-if="offTopic.length" class="un-il-note">{{ t('unil.silence.offtopic', { n: offTopic.length, list: offTopic.map(r => countryName(r.country)).join(', ') }) }}</p>
+          <p v-if="hamasBy.length" class="un-il-note">{{ t('unil.silence.hamas', { list: hamasBy.join(', ') }) }}</p>
+          <p v-if="israelSparedPalestine" class="un-il-note">{{ t('unil.silence.israel', { n: israelRow!.attacks }) }}</p>
+        </section>
+      </aside>
+    </div>
+  </div>
+</template>

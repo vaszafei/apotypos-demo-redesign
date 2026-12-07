@@ -863,3 +863,43 @@
 .un-hover-edges path { fill: none; opacity: 0.75; pointer-events: none; stroke-linecap: round; }
 .un-stage .stage-hall .un-tabs { align-self: center; flex: none; }
 .story-pick-head-2 { margin-top: var(--space-3); }
+
+/* Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη (components/un/UnIsraelStage.vue): the map in 75% of the body, a column of rings and lists in the other 25%. The map is a lattice of dots, so a country is its own land;
+   the rings are those of the Plegma, not in a card; the lists are glass cards. */
+.un-il { --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-3) 0 var(--space-4); }
+.un-il-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.un-il-top .plegma-view-title { margin: 0; }
+.un-il-controls { display: flex; align-items: center; gap: 8px; }
+.un-il-body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: var(--space-4); align-items: start; }
+.un-il-map { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.un-il-map svg { width: 100%; height: auto; display: block; margin: 0 auto; }
+.un-il-land { transition: opacity 0.45s; }
+.un-il-arc { transition: opacity 0.2s; }
+.un-il-hit { fill: transparent; cursor: pointer; }
+.un-il-region { cursor: default; }
+.un-il-region.is-link { cursor: pointer; }
+.un-il-region.is-link:hover text:first-of-type { text-decoration: underline; }
+.un-il-days { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.un-il-days-label { font-size: var(--text-caption); color: var(--text-secondary); margin-right: 6px; text-transform: uppercase; letter-spacing: 0.08em; }
+.un-il-chip { height: 26px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--card-glass); backdrop-filter: blur(10px); font: 500 var(--text-caption) var(--font-sans, inherit); color: var(--ink); cursor: default; }
+.un-il-chip i { font-style: normal; color: var(--text-secondary); margin-left: 4px; }
+.un-il-chip[aria-pressed="true"] { border-color: var(--ink); }
+button.un-il-chip:not([aria-pressed]) { cursor: pointer; }
+.un-il-note { margin: 0; font-size: var(--text-caption); color: var(--text-secondary); line-height: 1.45; }
+.un-il-side { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.un-il-ring { display: flex; flex-direction: column; gap: 4px; }
+.un-il-ring .plegma-view-title { margin: 0; }
+.un-il-ringbox { height: 190px; display: flex; }
+.un-il-legend { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: var(--text-caption); color: var(--text-secondary); }
+.un-il-legend span { display: inline-flex; align-items: center; }
+.un-il-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+.un-il-card { padding: var(--space-3); background: var(--card-glass); backdrop-filter: blur(10px); border: 1px solid var(--border); border-radius: var(--radius); display: flex; flex-direction: column; gap: 8px; }
+.un-il-card .plegma-view-title { margin: 0; }
+.un-il-rows { display: flex; flex-direction: column; gap: 7px; }
+.un-il-rows.is-scroll { max-height: 300px; overflow-y: auto; padding-right: 4px; }
+.un-il-row { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: var(--text-caption); color: var(--ink); }
+.un-il-row i { font-style: normal; color: var(--text-secondary); }
+.un-il-row:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.un-il-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; }
+.un-il-track u { display: block; height: 100%; border-radius: 2px; text-decoration: none; }
+@media (max-width: 1100px) { .un-il-body { grid-template-columns: minmax(0, 1fr); } }

@@ -39,5 +39,5 @@ export default defineNuxtConfig({
   },
   experimental: { viewTransition: true },
   // Netlify selects its own preset, which writes to dist. Keep .output/public.
-  nitro: { preset: 'static', serverAssets: [{ baseName: 'fixtures', dir: '../public/data' }], prerender: { routes: ['/mock-il-g'] } }
+  nitro: { preset: 'static', serverAssets: [{ baseName: 'fixtures', dir: '../public/data' }] }
 })
