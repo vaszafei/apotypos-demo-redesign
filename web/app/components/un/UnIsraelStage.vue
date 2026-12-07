@@ -6,7 +6,7 @@ import type { Tip } from '~/stores/tooltip'
 // Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη, from its data: the earth as a lattice of dots in 75% of the body, and a column of rings and lists in the other 25%. A country is its own land, tinted by the share of its speech
 // on the topic (stronger = deeper), so there is no dot for each country: a dot appears only where a country is too small to have land and on a zoom into a region. A pointer on a country reads its speech,
 // a click on the name of a region zooms in, the button changes the layer (the topic, or the attacks on Israel), and a day lights who spoke that day.
-const props = defineProps<{ rows: UnSpeech[] }>()
+const props = defineProps<{ rows: UnSpeech[], map?: UnMapData }>()
 const { t, locale } = useI18n()
 const route = useRoute()
 const router = useRouter()
@@ -16,7 +16,9 @@ const rows = computed(() => unMapRows(props.rows))
 const regionOfCountry = computed(() => new Map(rows.value.map(r => [r.country, r.region])))
 const days = computed(() => unMapDays(props.rows))
 const page = computed(() => unIsraelPage(props.rows))
-const W = unMap
+const W = props.map ?? unMap
+const WORLD = W.view ?? UN_MAP_WORLD
+const trial = computed(() => (UN_MAP_TRIALS.includes(route.query.map as string) ? (route.query.map as string) : ''))
 const layer = computed(() => (route.query.layer === 'attacks' ? 'attacks' : 'topic'))
 const zoom = computed(() => (UN_MAP_ZOOMS.includes(route.query.zoom as string) ? (route.query.zoom as string) : null))
 const nav = (q: Record<string, string | undefined>) => router.replace({ query: { ...route.query, ...q } })
@@ -35,12 +37,12 @@ const regionAnchor = (g: string) => {
 }
 
 // The view moves between the world and a region.
-const boxOf = (z: string | null) => { if (!z) return UN_MAP_WORLD; const b = W.boxes[z]!; return { x: b.x - b.w * 0.04, y: b.y - b.h * 0.04, w: b.w * 1.08, h: b.h * 1.08 } }
+const boxOf = (z: string | null) => { if (!z) return WORLD; const b = W.boxes[z]!; return { x: b.x - b.w * 0.04, y: b.y - b.h * 0.04, w: b.w * 1.08, h: b.h * 1.08 } }
 const view = reactive({ ...boxOf(zoom.value) })
 // The finer lattice of a region is drawn once the view has arrived.
 const shownZoom = ref<string | null>(zoom.value)
 let raf = 0
-const go = (to: typeof UN_MAP_WORLD, done?: () => void) => {
+const go = (to: typeof WORLD, done?: () => void) => {
   cancelAnimationFrame(raf)
   const from = { ...view }
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { Object.assign(view, to); done?.(); return }
@@ -102,7 +104,7 @@ const grid = computed(() => (shownZoom.value ? W.zgrids[shownZoom.value]! : W.gr
 const land = computed(() => Object.entries(grid.value).map(([a3, pts]) => ({ a3, d: unDotPath(pts), dot: byA3.value.get(a3) })))
 const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
 // The size of a dot is a part of the distance between two dots, so that the land keeps its look at every width of the screen.
-const pitch = computed(() => (shownZoom.value ? W.boxes[shownZoom.value]!.pitch : UN_MAP_PITCH))
+const pitch = computed(() => (shownZoom.value ? W.boxes[shownZoom.value]!.pitch : W.pitch ?? UN_MAP_PITCH))
 const landStyle = (d: Dot | undefined) => {
   const attack = layer.value === 'attacks'
   if (!d?.r.share) return { c: 'var(--ink)', o: attack ? 0.12 : 0.24, w: 0.52 }
@@ -203,6 +205,7 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
     <div class="un-il-top">
       <h3 class="plegma-view-title">{{ t('unil.title') }}</h3>
       <div class="un-il-controls">
+        <SegmentedControl :model-value="trial" class="un-il-tab" :label="t('unil.trial.label')" :options="[{ value: '', label: t('unil.trial.now') }, ...UN_MAP_TRIALS.map(m => ({ value: m, label: t(`unil.trial.${m}`) }))]" @update:model-value="v => nav({ map: v || undefined, zoom: undefined })" />
         <button v-if="zoom" type="button" class="un-il-chip" @click="nav({ zoom: undefined })">{{ t('unil.back') }}</button>
         <SegmentedControl :model-value="layer === 'attacks' ? 'attacks' : ''" class="un-il-tab" :label="t('unil.layer.label')" :options="[{ value: 'attacks', label: t('unil.layer.attacks') }]" @update:model-value="v => nav({ layer: v })" @again="nav({ layer: undefined })" />
       </div>
