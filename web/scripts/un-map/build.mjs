@@ -1,8 +1,7 @@
 // The map of Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη: node scripts/un-map/build.mjs, from web/ (after match.mjs when the speeches change).
 // Natural Earth 50 m (public domain) in the Miller projection, 1000 units wide. Each country is a lattice of evenly spaced dots on its land; a dot too near the sea is left out, so that narrow seas
-// (the Red Sea, the Aegean, the Gulf) stay open. Writes app/utils/un-map.json (the lattice of the world, the boxes of the regions the tab zooms into, the capitals), and two finer lattices in tiles,
-// fetched when the map is zoomed in, to docs/redesign/prototypes/assets/un-map/: fine.json (the whole world, twice as dense) and deep.json (the boxes of the regions, four times as dense,
-// on one grid so that boxes that overlap meet without a seam).
+// (the Red Sea, the Aegean, the Gulf) stay open. Writes app/utils/un-map.json (the lattice of the world, the boxes of the regions the tab zooms into, the capitals, the index of the tiles), and two
+// finer lattices of the world, twice and four times as dense, one file a tile, to docs/redesign/prototypes/assets/un-map/<fine|deep>/<column>_<row>.json, fetched when the map is zoomed in.
 import fs from 'node:fs'
 import { feature } from 'topojson-client'
 
@@ -52,18 +51,19 @@ const spans = (y, x0, x1) => {
   return out
 }
 const onLand = (sp, x) => sp.some(s => x >= s.a && x < s.b)
-// The dots stand on one grid of the whole map (x and y are multiples of the pitch), so lattices of the same pitch over boxes that overlap agree; `seen` keeps a dot from being put twice.
-const lattice = (b, pitch, put, seen = new Set()) => {
+// The dots stand on one grid of the whole map: x and y are multiples of the pitch.
+const lattice = (b, pitch, put) => {
   const e = pitch * 0.32
   let total = 0
   for (let m = Math.ceil(b.y0 / pitch); m * pitch <= b.y1; m++) {
     const y = m * pitch
     const here = spans(y, b.x0, b.x1), up = spans(y - e, b.x0, b.x1), down = spans(y + e, b.x0, b.x1)
+    const taken = new Set()
     for (const s of here) {
       for (let n = Math.ceil(Math.max(s.a, b.x0) / pitch); n * pitch < Math.min(s.b, b.x1); n++) {
         const x = n * pitch
-        if (seen.has(`${n},${m}`) || !onLand(here, x - e) || !onLand(here, x + e) || !onLand(up, x) || !onLand(down, x)) continue
-        seen.add(`${n},${m}`)
+        if (taken.has(n) || !onLand(here, x - e) || !onLand(here, x + e) || !onLand(up, x) || !onLand(down, x)) continue
+        taken.add(n)
         put(s.a3, +x.toFixed(2), +y.toFixed(2)); total++
       }
     }
@@ -76,22 +76,17 @@ const PITCH = 3.2
 const grid = {}
 console.log('world dots', lattice({ x0: 0, x1: 1000, y0: 2, y1: H }, PITCH, into(grid)))
 
-// The finer lattices, in tiles of TILE units, so that only the tiles in view are drawn.
-const TILE = 125
-const tiled = tiles => (a3, x, y) => { const k = `${Math.floor(x / TILE)},${Math.floor(y / TILE)}`; ((tiles[k] ??= {})[a3] ??= []).push(+x.toFixed(1), +y.toFixed(1)) }
-const FINE = 1.6, DEEP = 0.8
-const fineTiles = {}, deepTiles = {}
-console.log('fine dots', lattice({ x0: 0, x1: 1000, y0: 1, y1: H }, FINE, tiled(fineTiles)))
-
-// The regions the tab zooms into with a click: the box of each from its edges in degrees. The deep lattice covers them.
-const BOXES = { 'Middle East': [26, 40.5, 62, 18.5], 'Europe': [-12, 70, 46, 35], 'Africa': [-20, 38, 52, -36], 'Asia-Pacific': [60, 40, 180, -48] }
-const boxes = {}
-const seen = new Set()
-for (const [name, [lo0, la0, lo1, la1]] of Object.entries(BOXES)) {
-  const [x0, y0] = proj(lo0, la0), [x1, y1] = proj(lo1, la1)
-  console.log(name, 'deep dots', lattice({ x0, x1, y0, y1 }, DEEP, tiled(deepTiles), seen))
-  boxes[name] = { x: +x0.toFixed(1), y: +y0.toFixed(1), w: +(x1 - x0).toFixed(1), h: +(y1 - y0).toFixed(1) }
+// The finer lattices of the whole world, twice and four times as dense, in square tiles (map units): one file a tile, so that only the tiles in view are fetched and drawn.
+const LEVELS = { fine: { pitch: 1.6, tile: 125 }, deep: { pitch: 0.8, tile: 62.5 } }
+const tiles = {}
+for (const [level, { pitch, tile }] of Object.entries(LEVELS)) {
+  const t = tiles[level] = {}
+  console.log(level, 'dots', lattice({ x0: 0, x1: 1000, y0: 0, y1: H }, pitch, (a3, x, y) => { const k = `${Math.floor(x / tile)}_${Math.floor(y / tile)}`; ((t[k] ??= {})[a3] ??= []).push(+x.toFixed(1), +y.toFixed(1)) }))
 }
+
+// The regions the tab zooms into with a click: the box of each from its edges in degrees.
+const BOXES = { 'Middle East': [26, 40.5, 62, 18.5], 'Europe': [-12, 70, 46, 35], 'Africa': [-20, 38, 52, -36], 'Asia-Pacific': [60, 40, 180, -48] }
+const boxes = Object.fromEntries(Object.entries(BOXES).map(([name, [lo0, la0, lo1, la1]]) => { const [x0, y0] = proj(lo0, la0), [x1, y1] = proj(lo1, la1); return [name, { x: +x0.toFixed(1), y: +y0.toFixed(1), w: +(x1 - x0).toFixed(1), h: +(y1 - y0).toFixed(1) }] }))
 
 const dots = Object.fromEntries(Object.entries({ ...match, 'European Union': { a3: 'EUU', latlng: [50.85, 4.35] } }).map(([n, m]) => { const [x, y] = proj(m.latlng[1], m.latlng[0]); return [n, { a3: m.a3, x: +x.toFixed(1), y: +y.toFixed(1) }] }))
 // The view of the world: from the Bering Strait to the east end of the land.
@@ -102,7 +97,14 @@ const view = { x: +west.toFixed(1), y: 0, w: +(Math.min(1000, east + 8) - west).
 
 const main = new URL('../../app/utils/un-map.json', import.meta.url)
 const assets = new URL('../../../docs/redesign/prototypes/assets/un-map/', import.meta.url)
-fs.writeFileSync(main, JSON.stringify({ w: 1000, h: +H.toFixed(1), view, pitch: PITCH, grid, boxes, dots }))
-fs.writeFileSync(new URL('fine.json', assets), JSON.stringify({ pitch: FINE, tile: TILE, tiles: fineTiles }))
-fs.writeFileSync(new URL('deep.json', assets), JSON.stringify({ pitch: DEEP, tile: TILE, tiles: deepTiles }))
-console.log('view', view, 'bytes', fs.statSync(main).size, fs.statSync(new URL('fine.json', assets)).size, fs.statSync(new URL('deep.json', assets)).size)
+fs.rmSync(assets, { recursive: true, force: true })
+const levels = {}
+for (const [level, t] of Object.entries(tiles)) {
+  fs.mkdirSync(new URL(`${level}/`, assets), { recursive: true })
+  for (const [k, g] of Object.entries(t)) fs.writeFileSync(new URL(`${level}/${k}.json`, assets), JSON.stringify(g))
+  levels[level] = { ...LEVELS[level], keys: Object.keys(t).sort() }
+  const sizes = Object.keys(t).map(k => fs.statSync(new URL(`${level}/${k}.json`, assets)).size)
+  console.log(level, sizes.length, 'tiles, largest', Math.max(...sizes), 'all', sizes.reduce((a, b) => a + b, 0))
+}
+fs.writeFileSync(main, JSON.stringify({ w: 1000, h: +H.toFixed(1), view, pitch: PITCH, levels, grid, boxes, dots }))
+console.log('view', view, 'bytes', fs.statSync(main).size)

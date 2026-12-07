@@ -35,12 +35,11 @@ test('the regions and the days add up to the whole', () => {
   assert.equal(days.reduce((a, d) => a + d.on, 0), page.speeches)
 })
 
-const lattice = name => JSON.parse(readFileSync(new URL(`../public/assets/un-map/${name}.json`, import.meta.url), 'utf8'))
+const tile = key => JSON.parse(readFileSync(new URL(`../public/assets/un-map/${key}.json`, import.meta.url), 'utf8'))
 
-test('every country that spoke has a place on the map, every region to zoom into has a box, and the deep lattice covers each box', () => {
+test('every country that spoke has a place on the map, and every region to zoom into has a box with tiles of the deep lattice', () => {
   assert.ok(rows.every(r => unMap.dots[r.country]), rows.filter(r => !unMap.dots[r.country]).map(r => r.country).join(', '))
-  const deep = lattice('deep')
-  for (const z of UN_MAP_ZOOMS) { assert.ok(unMap.boxes[z], z); assert.ok(unTilesIn(deep, unMap.boxes[z]).length > 0, z) }
+  for (const z of UN_MAP_ZOOMS) { assert.ok(unMap.boxes[z], z); assert.ok(unTilesIn(unMap.levels.deep, unMap.boxes[z]).length > 0, z) }
   assert.ok(unMap.dots.Israel)
   assert.ok(Object.values(unMap.grid).every(p => p.length % 2 === 0))
 })
@@ -49,14 +48,13 @@ test('a lattice becomes one path of dots', () => {
   assert.equal(unDotPath([1, 2, 3.5, 4]), 'M1 2h0M3.5 4h0')
 })
 
-test('the finer lattices are tiles of dots, twice and four times as dense as the world', () => {
-  const fine = lattice('fine'), deep = lattice('deep')
-  assert.equal(fine.pitch * 2, unMap.pitch)
-  assert.equal(deep.pitch * 4, unMap.pitch)
-  for (const f of [fine, deep]) for (const [k, g] of Object.entries(f.tiles)) {
-    const [c, r] = k.split(',').map(Number)
-    for (const pts of Object.values(g)) for (let i = 0; i < pts.length; i += 2) {
-      assert.ok(Math.floor(pts[i] / f.tile) === c && Math.floor(pts[i + 1] / f.tile) === r, `${k}: ${pts[i]} ${pts[i + 1]}`)
+test('the finer lattices are twice and four times as dense as the world, and every dot of a tile is inside it', () => {
+  assert.equal(unMap.levels.fine.pitch * 2, unMap.pitch)
+  assert.equal(unMap.levels.deep.pitch * 4, unMap.pitch)
+  for (const [level, l] of Object.entries(unMap.levels)) for (const k of l.keys) {
+    const [c, r] = k.split('_').map(Number)
+    for (const pts of Object.values(tile(`${level}/${k}`))) for (let i = 0; i < pts.length; i += 2) {
+      assert.ok(Math.floor(pts[i] / l.tile) === c && Math.floor(pts[i + 1] / l.tile) === r, `${level}/${k}: ${pts[i]} ${pts[i + 1]}`)
     }
   }
 })

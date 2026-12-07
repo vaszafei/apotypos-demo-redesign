@@ -1,12 +1,13 @@
 // Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη as a map: a lattice of dots on the land of each country, the boxes of the regions the map zooms into, and the capital of each country that spoke.
-// Natural Earth 50 m (public domain) in the Miller projection, made by scripts/un-map/build.mjs. Two finer lattices are fetched when the map is zoomed in: the whole world twice as dense
-// (assets/un-map/fine.json) and the boxes of the regions four times as dense (assets/un-map/deep.json).
+// Natural Earth 50 m (public domain) in the Miller projection, made by scripts/un-map/build.mjs. Zoomed in, two finer lattices of the whole world (twice and four times as dense) are fetched
+// tile by tile, only the tiles in view (assets/un-map/<fine|deep>/<column>_<row>.json).
 import map from './un-map.json' with { type: 'json' }
 
 export interface UnMapView { x: number, y: number, w: number, h: number }
-export interface UnMapData { w: number, h: number, view: UnMapView, pitch: number, grid: Record<string, number[]>, boxes: Record<string, UnMapView>, dots: Record<string, { a3: string, x: number, y: number }> }
-// A finer lattice in square tiles of `tile` units, keyed "column,row", so that only the tiles in view are drawn.
-export interface UnMapFine { pitch: number, tile: number, tiles: Record<string, Record<string, number[]>> }
+// A finer lattice: the distance between its dots, the side of its square tiles (map units) and the tiles that have land ("column_row").
+export interface UnMapLevel { pitch: number, tile: number, keys: string[] }
+export type UnMapLevelName = 'fine' | 'deep'
+export interface UnMapData { w: number, h: number, view: UnMapView, pitch: number, levels: Record<UnMapLevelName, UnMapLevel>, grid: Record<string, number[]>, boxes: Record<string, UnMapView>, dots: Record<string, { a3: string, x: number, y: number }> }
 export const unMap = map as UnMapData
 // The regions the map can zoom into with a click. The name of a region stands on its land.
 export const UN_MAP_ZOOMS = ['Middle East', 'Europe', 'Africa', 'Asia-Pacific']
@@ -15,10 +16,13 @@ export const UN_MAP_ZOOMS = ['Middle East', 'Europe', 'Africa', 'Asia-Pacific']
 export const UN_MAP_LABEL_SHIFT: Record<string, { x: number, y: number }> = { 'Middle East': { x: 12, y: 40 }, 'Latin America & Caribbean': { x: -10, y: -55 } }
 // The points of a lattice as one path of dots (a zero-length line with a round cap), so that thousands of dots cost one element.
 export const unDotPath = (pts: number[]) => { let d = ''; for (let i = 0; i < pts.length; i += 2) d += `M${pts[i]} ${pts[i + 1]}h0`; return d }
-// The tiles of a finer lattice that a view touches.
-export const unTilesIn = (fine: UnMapFine, v: UnMapView) => {
+// The tiles with land of a finer lattice that a view touches.
+const keySets = new WeakMap<UnMapLevel, Set<string>>()
+export const unTilesIn = (level: UnMapLevel, v: UnMapView) => {
+  if (!keySets.has(level)) keySets.set(level, new Set(level.keys))
+  const has = keySets.get(level)!
   const out: string[] = []
-  for (let c = Math.floor(v.x / fine.tile); c <= Math.floor((v.x + v.w) / fine.tile); c++) for (let r = Math.floor(v.y / fine.tile); r <= Math.floor((v.y + v.h) / fine.tile); r++) if (fine.tiles[`${c},${r}`]) out.push(`${c},${r}`)
+  for (let c = Math.floor(v.x / level.tile); c <= Math.floor((v.x + v.w) / level.tile); c++) for (let r = Math.floor(v.y / level.tile); r <= Math.floor((v.y + v.h) / level.tile); r++) if (has.has(`${c}_${r}`)) out.push(`${c}_${r}`)
   return out
 }
 // A view zoomed by `k` around the point (px, py) of the map, with the same shape, kept inside `world` and no smaller than `world` divided by `deepest`; zoomed out to the size of the world it is the world.

@@ -63,20 +63,18 @@ const { width: mapWidth } = useElementSize(mapEl)
 const mapW = computed(() => mapWidth.value || 830)
 const px = computed(() => view.w / Math.min(mapW.value, MAX_HEIGHT * view.w / view.h))
 // How many times the view is zoomed in from the world (the deepest is DEEPEST). Zoomed in, the names of the countries come and the names of the regions go.
-const DEEPEST = 12
+const DEEPEST = 8
 const scale = computed(() => WORLD.w / view.w)
 const NAMES_AT = 2.2
-// The finer lattices, each fetched the first time the map is zoomed in far enough for it.
+// The finer lattices: from FETCH_AT on, the tiles of a level in view are fetched; from SHOW_AT on the level is drawn, once all its tiles in view have come.
 const { app } = useRuntimeConfig()
-const lazyLattice = (name: string, at: number) => {
-  const got = shallowRef<UnMapFine | null>(null)
-  let asked = false
-  watch(scale, (k) => { if (k > at && !asked) { asked = true; $fetch<UnMapFine>(`${app.baseURL}assets/un-map/${name}.json`).then((f) => { got.value = f }).catch(() => { asked = false }) } }, { immediate: true })
-  return got
-}
-const FINE_AT = 1.8, DEEP_AT = 3.5
-const fine = lazyLattice('fine', 1.3)
-const deep = lazyLattice('deep', 2.5)
+const FETCH_AT = { fine: 1.3, deep: 2.6 }
+const SHOW_AT = { fine: 1.8, deep: 3.5 }
+const loaded = shallowReactive(new Map<string, Record<string, number[]>>())
+const asked = new Set<string>()
+const ask = (key: string) => { if (asked.has(key)) return; asked.add(key); $fetch<Record<string, number[]>>(`${app.baseURL}assets/un-map/${key}.json`).then(g => loaded.set(key, g)).catch(() => asked.delete(key)) }
+const tilesIn = (level: UnMapLevelName) => unTilesIn(W.levels[level], view).map(k => `${level}/${k}`)
+watch(() => [scale.value, view.x, view.y], () => { for (const level of ['fine', 'deep'] as const) if (scale.value > FETCH_AT[level]) tilesIn(level).forEach(ask) }, { immediate: true })
 // The wheel (and a pinch on a touchpad) zooms at the pointer; zoomed out to the whole world, a region zoomed into is left.
 const atPointer = (e: { clientX: number, clientY: number }) => { const r = svgEl.value!.getBoundingClientRect(); return [view.x + (e.clientX - r.left) / r.width * view.w, view.y + (e.clientY - r.top) / r.height * view.h] as const }
 const onWheel = (e: WheelEvent) => {
@@ -138,36 +136,21 @@ const arcFrom = (d: Dot) => { const mx = (d.x + IL.x) / 2, my = (d.y + IL.y) / 2
 const arcShown = (d: Dot) => layer.value === 'attacks' || hovered.value === d.r.country
 const arcOpacity = (d: Dot) => (hovered.value ? (hovered.value === d.r.country ? 0.95 : 0.08) : dayOn.value !== null || regionOn.value ? (lit(d.r) ? 0.7 : 0.06) : 0.5)
 
-// The land: a path of dots for each country, from the lattice that fits the zoom: the world's; zoomed in, the finer one (only its tiles in view); zoomed in deep, the deep one over the boxes
-// of the regions and the finer one around them.
-const lod = computed(() => (deep.value && scale.value >= DEEP_AT ? 'deep' : fine.value && scale.value >= FINE_AT ? 'fine' : 'world'))
+// The land: a path of dots for each country, from the lattice that fits the zoom: the world's, or zoomed in the finer or the deep one (only their tiles in view).
+const lod = computed<UnMapLevelName | 'world'>(() => {
+  const ready = (level: UnMapLevelName) => scale.value >= SHOW_AT[level] && tilesIn(level).every(k => loaded.has(k))
+  return ready('deep') ? 'deep' : ready('fine') ? 'fine' : 'world'
+})
 // p: the distance between two dots of the path's lattice; the size of a dot is a part of it, so that the land keeps its look at every zoom.
 interface LandPath { key: string, a3: string, d: string, p: number }
-const paths = (g: Record<string, number[]>, pre: string, p: number): LandPath[] => Object.entries(g).filter(([, pts]) => pts.length).map(([a3, pts]) => ({ key: `${pre}${a3}`, a3, d: unDotPath(pts), p }))
+const paths = (g: Record<string, number[]>, pre: string, p: number): LandPath[] => Object.entries(g).map(([a3, pts]) => ({ key: `${pre}${a3}`, a3, d: unDotPath(pts), p }))
 const worldLand = computed(() => paths(W.grid, '', W.pitch))
-const inBoxes = (x: number, y: number) => UN_MAP_ZOOMS.some((z) => { const b = W.boxes[z]!; return x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h })
-// The paths of a tile (cached); `around`: only its dots outside the boxes of the regions.
+// The paths of a tile, made once.
 const tileLand = new Map<string, LandPath[]>()
-const tilePaths = (src: UnMapFine, name: string, k: string, around: boolean) => {
-  const key = `${name}${around ? '-' : ''}|${k}`
-  if (!tileLand.has(key)) {
-    const g = Object.fromEntries(Object.entries(src.tiles[k]!).map(([a3, pts]) => {
-      if (!around) return [a3, pts]
-      const kept: number[] = []
-      for (let i = 0; i < pts.length; i += 2) if (!inBoxes(pts[i]!, pts[i + 1]!)) kept.push(pts[i]!, pts[i + 1]!)
-      return [a3, kept]
-    }))
-    tileLand.set(key, paths(g, `${key}:`, src.pitch))
-  }
-  return tileLand.get(key)!
-}
-const tilesOf = (src: UnMapFine | null) => (src ? unTilesIn(src, view).join(';') : '')
-const fineInView = computed(() => (lod.value === 'world' ? '' : tilesOf(fine.value)))
-const deepInView = computed(() => (lod.value === 'deep' ? tilesOf(deep.value) : ''))
+const tilePaths = (key: string, p: number) => { if (!tileLand.has(key)) tileLand.set(key, paths(loaded.get(key)!, `${key}:`, p)); return tileLand.get(key)! }
 const land = computed(() => {
-  const list = lod.value === 'world'
-    ? worldLand.value
-    : [...(fineInView.value ? fineInView.value.split(';').flatMap(k => tilePaths(fine.value!, 'f', k, lod.value === 'deep')) : []), ...(deepInView.value ? deepInView.value.split(';').flatMap(k => tilePaths(deep.value!, 'd', k, false)) : [])]
+  const l = lod.value
+  const list = l === 'world' ? worldLand.value : tilesIn(l).flatMap(k => tilePaths(k, W.levels[l].pitch))
   return list.map(c => ({ ...c, dot: byA3.value.get(c.a3) }))
 })
 const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
