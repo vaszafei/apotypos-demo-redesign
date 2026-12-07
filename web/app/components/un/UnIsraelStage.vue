@@ -101,7 +101,16 @@ const arcOpacity = (d: Dot) => (hovered.value ? (hovered.value === d.r.country ?
 
 // The land: a path of dots for each country.
 const grid = computed(() => (shownZoom.value ? W.zgrids[shownZoom.value]! : W.grid))
-const land = computed(() => Object.entries(grid.value).map(([a3, pts]) => ({ a3, d: unDotPath(pts), dot: byA3.value.get(a3) })))
+// On a bent map (dome, cylinder) a country is a few paths: the dots far round the bend are smaller and paler.
+const shade = computed(() => (shownZoom.value ? W.zshade?.[shownZoom.value] : W.shade))
+const land = computed(() => Object.entries(grid.value).flatMap(([a3, pts]) => {
+  const dot = byA3.value.get(a3)
+  const sh = shade.value?.[a3]
+  if (!sh || !W.bands) return [{ key: a3, a3, d: unDotPath(pts), dot, s: 1, o: 1 }]
+  const parts = new Map<number, number[]>()
+  sh.forEach((b, i) => { const l = parts.get(b) ?? []; l.push(pts[2 * i]!, pts[2 * i + 1]!); parts.set(b, l) })
+  return [...parts].map(([b, p]) => ({ key: `${a3}.${b}`, a3, d: unDotPath(p), dot, s: W.bands![b]!.s, o: W.bands![b]!.o }))
+}))
 const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
 // The size of a dot is a part of the distance between two dots, so that the land keeps its look at every width of the screen.
 const pitch = computed(() => (shownZoom.value ? W.boxes[shownZoom.value]!.pitch : W.pitch ?? UN_MAP_PITCH))
@@ -214,10 +223,11 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
       <div ref="mapEl" class="un-il-map">
         <svg :viewBox="`${view.x} ${view.y} ${view.w} ${view.h}`" :style="{ aspectRatio: `${view.w} / ${view.h}`, maxHeight: `${MAX_HEIGHT}px` }" role="img" :aria-label="t('unil.map.aria')">
           <g fill="none" stroke-linecap="round" class="un-il-land">
-            <path v-for="c in land" :key="c.a3" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * pitch" :stroke-opacity="landStyle(c.dot).o" />
+            <path v-if="W.frame && !zoom" :d="W.frame" stroke="var(--ink)" :stroke-width="px" stroke-opacity="0.14" />
+            <path v-for="c in land" :key="c.key" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * pitch * c.s" :stroke-opacity="landStyle(c.dot).o * c.o" />
           </g>
           <g fill="none" stroke-linecap="round">
-            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.a3}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="pitch * 2.4" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
+            <path v-for="c in land.filter(c => c.dot)" :key="`h${c.key}`" :d="c.d" class="un-il-hit" stroke="transparent" :stroke-width="pitch * 2.4" @pointermove="e => enter(c.dot!, e)" @pointerleave="leave" @click="e => pin(c.dot!, e)" />
             <path v-if="hoverLand" :d="hoverLand" stroke="var(--ink)" :stroke-width="pitch * 0.85" stroke-opacity="0.8" pointer-events="none" />
           </g>
           <g fill="none">
