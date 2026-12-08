@@ -90,11 +90,15 @@ const APP_GROUP = [[/^Wide Media/, 'Συμφέροντα Μπάκου-Καϋμε
 const appGroup = (g) => APP_GROUP.find(([re]) => re.test(g))?.[1] ?? g
 const outletGroup = new Map([['παραπολιτικα', 'DPG Digital Media']])
 const outletsMeta = JSON.parse(readFileSync(`${pollDir}outlets.meta.json`, 'utf8'))
-const slugGroup = new Map(outletsMeta.outlets.map((o) => [o.slug, appGroup(o.group)]))
-for (const o of outletsMeta.outlets) outletGroup.set(plain(o.name), appGroup(o.group))
+const slugGroup = new Map(outletsMeta.outlets.map((o) => [o.slug, o.appGroup ?? appGroup(o.group)]))
+for (const o of outletsMeta.outlets) outletGroup.set(plain(o.name), o.appGroup ?? appGroup(o.group))
 for (const g of outletsMeta.groups) for (const name of g.outlets) outletGroup.set(plain(name), appGroup(g.name))
 for (const pm of JSON.parse(readFileSync(`${pollDir}pollsters.meta.json`, 'utf8')).pollsters) for (const c of pm.mediaClients ?? []) if (!outletGroup.has(plain(c.outlet))) outletGroup.set(plain(c.outlet), appGroup(c.group))
 const groupOf = (p) => (p.clientSlug && slugGroup.get(p.clientSlug)) || (p.client ? outletGroup.get(plain(p.client.replace(/\s+90,1 FM$/, ''))) ?? null : null)
+
+// Ownership that changed inside the window (the `changes` of polls/outlets.meta.json): before the date the outlet belonged to a person or a cooperative with no group, so its polls are `independent`.
+const OWNED_FROM = { protagon: '2026-11-03', efsyn: '2025-12-12', iefimerida: '2026-01-01' }
+const groupAt = (p) => (p.clientSlug in OWNED_FROM && p.fieldworkEnd < OWNED_FROM[p.clientSlug] ? 'independent' : groupOf(p))
 
 const polls = records.map((p) => {
   const intention = p.intention ?? null
@@ -103,7 +107,7 @@ const polls = records.map((p) => {
     id: p.id,
     pollster: p.pollster,
     client: p.client ?? null,
-    g: groupOf(p),
+    g: groupAt(p),
     from: p.fieldworkStart,
     to: p.fieldworkEnd,
     n: p.sample ?? null,
