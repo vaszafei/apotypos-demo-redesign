@@ -4,22 +4,21 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, second pass.
 
 ## Result
 
-- 27 national polls, 2023-09-27 → 2026-11-14.
+- 28 national polls, 2023-09-27 → 2026-11-14.
 - Client: ΣΚΑΪ. Source tiers: 20 `pollster-document` (Pulse decks hosted by SKAI) and 7 `pollster-site` (slide images on pulserc.gr).
-- 24 polls have both intention and estimate; 3 have no estimate (June 2024 final European survey printed ranges only; September 2024 printed no estimate slide; September 2026 estimate was published only as a partial first-half chart).
+- 25 polls have both intention and estimate; 3 have no estimate (June 2024 final European survey printed ranges only; September 2024 printed no estimate slide; September 2026 estimate was published only as a partial first-half chart).
 
 ## How the later releases were found
 
 - `pulserc.gr` carries one post per ΣΚΑΪ release (IDs 1444, 1453, 1459, 1505, 1516, 1531, 1535, 1548, 1587, 1595, 1602). Each post links to the SKAI article that hosts the Pulse deck.
 - The SKAI articles carry the full slide decks as images. The vote charts print the current measurement in the large lower bar and the previous measurement in the small upper box.
 - The March 2026, May/June 2026 and July 2026 deck pages print the ταυτότητα in the footer (dates, sample). The September–November 2026 pages do not; their dates and samples are printed in the Pulse release note.
-- Added this pass: 2026-03-10 (n=1,056), 2026-03-31 (n=1,018), 2026-05-31 (n=1,108), 2026-07-07 (n=1,126), 2026-09-15 (n=1,106, intention only), 2026-10-20 (n=1,107) and 2026-11-14 (n=1,109).
+- Added this pass: 2026-01-19 (n=1,123), 2026-03-10 (n=1,056), 2026-03-31 (n=1,018), 2026-05-31 (n=1,108), 2026-07-07 (n=1,126), 2026-09-15 (n=1,106, intention only), 2026-10-20 (n=1,107) and 2026-11-14 (n=1,109).
 
 ## Gaps
 
-- Nov 2025 (pulserc 1444), Dec 2025 (1453), Jan 2026 (1459) and May 2026 (1531) are still missing.
+- Nov 2025 (pulserc 1444), Dec 2025 (1453) and May 2026 (1531) are still missing.
   - Nov 2025, Dec 2025 and May 2026 posts do not print the fieldwork dates/sample, and their SKAI articles could not be resolved to a full deck.
-  - Jan 2026: the Pulse post prints 16-19 Jan 2026, n=1,123, but the SKAI link now serves the March 2026 article; the January deck images were not found.
   - The 2 April leads are the 29-31 March release (pulserc 1516), now recorded.
 - Jul-Aug 2024, Jun 2025 and Aug 2025 are missing from the published series.
 - The 2026 releases after January are video-first; their slide images are in the SKAI articles and were read image by image.
@@ -46,5 +45,5 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, second pass.
 
 ## Effort
 
-- 27 polls, about 25 values each; PDFs/slides read by eye, 3 deck PDFs parsed with `pdftotext`.
-- About 40 SKAI/Pulse pages and 120 slide images checked in this pass.
+- 28 polls, about 25 values each; PDFs/slides read by eye, 3 deck PDFs parsed with `pdftotext`.
+- About 45 SKAI/Pulse/Ta Nea pages and 130 slide images checked in this pass.
