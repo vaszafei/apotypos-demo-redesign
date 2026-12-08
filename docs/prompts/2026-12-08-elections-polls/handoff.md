@@ -9,7 +9,7 @@ resume_focus: "Work the 102 leads: GPO 46 and MRB 34 are the biggest sets. Marc 
 repository: "github.com/vaszafei/apotypos-demo-redesign"
 repo_root_sha: "7e07496eb580d9bb6dcf0c9d72f5c103f293bd53"
 branch: "claude/analyses-restyle"
-head: "73f6dfb"
+head: "f8766d5"
 ---
 
 # Εκλογές: polls, ownership, outlet coverage
@@ -164,7 +164,7 @@ web/scripts/elections/polls/
     README.md
 ```
 
-The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; the MRB/Marc/Pulse pass is `0d89155`, `f88fa7b`, `abe77ca`, `ea631e6`, `7a2b369`; the later adds are `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024), `673e156` (coverage/leads), `db89553` (docs), `1aa325c` (handoff pointers) and `fb15b88` (count fix); this pass is `496f05c` (six Enikos Marc records), `944763e` (coverage/leads), `f5c3a39` (lead checks), `33653aa` (two Proto Thema PDFs), `58bfb9f` (coverage/leads), `52dde03` (Feb 2026 Marc poll), `f8766d5` (coverage/leads) and `73f6dfb` (docs) on `claude/analyses-restyle`.
+The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; the MRB/Marc/Pulse pass is `0d89155`, `f88fa7b`, `abe77ca`, `ea631e6`, `7a2b369`; the later adds are `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024), `673e156` (coverage/leads), `db89553` (docs), `1aa325c` (handoff pointers) and `fb15b88` (count fix); this pass is `496f05c` (six Enikos Marc records), `944763e` (coverage/leads), `f5c3a39` (lead checks), `33653aa` (two Proto Thema PDFs), `58bfb9f` (coverage/leads), `52dde03` (Feb 2026 Marc poll) and `f8766d5` (coverage/leads) on `claude/analyses-restyle`.
 
 ## Important data caveats
 
