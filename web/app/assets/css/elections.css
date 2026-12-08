@@ -37,3 +37,31 @@
 .elw-lane-rule { stroke: var(--border); opacity: 0.6; }
 .elw-lane-name { font-size: 12px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
 .elw-lane.is-empty .elw-lane-name { fill: var(--text-secondary); font-weight: 400; }
+
+/* Εκλογές › Επισκόπηση (components/elections/ElectionsMap.vue): the map in the wider column, a column of rings and lists beside it, as the map of the speeches. */
+.elw-map { --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-3) 0 var(--space-4); }
+.elw-map-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.elw-map-top .plegma-view-title { margin: 0; }
+.elw-map-controls { display: flex; align-items: center; gap: 8px; }
+.elw-map-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+.elw-map-land { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.elw-map-land > svg { width: 100%; height: auto; display: block; margin: 0 auto; user-select: none; -webkit-user-select: none; touch-action: none; }
+.elw-map-land > svg.is-zoomed { cursor: grab; }
+.elw-map-land > svg.is-zoomed:active { cursor: grabbing; }
+.elw-map-dots { transition: opacity 0.45s; }
+.elw-map-hit { fill: transparent; cursor: pointer; }
+.elw-map-tab.segmented { gap: 6px; padding: 0; border: 0; border-radius: 0; background: none; }
+.elw-map-tab.segmented button { min-height: 24px; padding: 0 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-raised); color: var(--text-primary); font-size: var(--text-caption); }
+.elw-map-tab.segmented button[aria-pressed="true"] { border-color: var(--text-primary); background: var(--text-primary); color: var(--on-ink); font-weight: 600; }
+.elw-chip { min-height: 24px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-raised); font-family: inherit; font-size: var(--text-caption); font-weight: 500; color: var(--ink); cursor: pointer; }
+.elw-map-side { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.elw-map-rings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.elw-map-ring { display: flex; flex-direction: column; gap: 4px; }
+.elw-map-ring .plegma-view-title { margin: 0; }
+.elw-map-ringbox { height: 230px; display: flex; }
+.elw-map-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.elw-map-rows li { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: var(--text-caption); color: var(--ink); cursor: pointer; padding: 1px 4px; margin: 0 -4px; border-radius: 4px; }
+.elw-map-rows li i { font-style: normal; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.elw-map-rows li:hover, .elw-map-rows li.is-on { background: var(--card-tint); }
+.elw-map-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; }
+.elw-map-track u { display: block; height: 100%; border-radius: 2px; text-decoration: none; }

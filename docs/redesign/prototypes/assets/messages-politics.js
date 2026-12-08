@@ -1472,3 +1472,40 @@ Object.assign(window.MESSAGES.en, {
   'elw.note': 'Results: Ministry of the Interior. Polls: the releases of the pollsters themselves, dated by the end of fieldwork. The vote estimate is the pollster’s projection onto the valid vote; the intention includes the undecided and abstention.',
   'tab.world.elections.world': 'Polls',
 })
+
+// Εκλογές › Επισκόπηση (the map of the results)
+Object.assign(window.MESSAGES.el, {
+  'elw.map.title': 'Αποτελέσματα ανά εκλογική περιφέρεια',
+  'elw.map.back': '← Όλη η χώρα',
+  'elw.map.election': 'Εκλογές',
+  'elw.map.layer': 'Επίπεδο',
+  'elw.map.layer.share': 'Ποσοστό: {party}',
+  'elw.map.aria': 'Χάρτης της Ελλάδας με το κόμμα που ήρθε πρώτο σε κάθε εκλογική περιφέρεια',
+  'elw.map.note': 'Κάθε εκλογική περιφέρεια είναι η γη της, χρωματισμένη με το κόμμα που ήρθε πρώτο, πιο έντονα όσο μεγαλύτερη η διαφορά του. Ο τροχός ζουμάρει, το σύρσιμο μετακινεί, το κλικ μπαίνει σε μια περιφέρεια. Στον δακτύλιο, το κλικ διαλέγει το κόμμα του επιπέδου «Ποσοστό». Πηγή: Υπουργείο Εσωτερικών.',
+  'elw.map.ring.vote': 'Ψήφοι',
+  'elw.map.ring.seats': 'Έδρες',
+  'elw.map.seats': 'Έδρες',
+  'elw.map.others': 'Άλλα',
+  'elw.map.novote': 'Χωρίς ψήφο',
+  'elw.map.wins.title': 'Πρώτο κόμμα σε {n} περιφέρειες',
+  'elw.map.close.title': 'Οι πιο κοντινές περιφέρειες',
+  'tab.world.elections.overview': 'Επισκόπηση',
+})
+
+Object.assign(window.MESSAGES.en, {
+  'elw.map.title': 'Results by electoral district',
+  'elw.map.back': '← Whole country',
+  'elw.map.election': 'Election',
+  'elw.map.layer': 'Layer',
+  'elw.map.layer.share': 'Share: {party}',
+  'elw.map.aria': 'Map of Greece with the party that came first in each electoral district',
+  'elw.map.note': 'Each electoral district is its own land, tinted by the party that came first, stronger the larger its lead. The wheel zooms, a drag moves the map, a click goes into a district. In a ring, a click picks the party of the «Share» layer. Source: Ministry of the Interior.',
+  'elw.map.ring.vote': 'Votes',
+  'elw.map.ring.seats': 'Seats',
+  'elw.map.seats': 'Seats',
+  'elw.map.others': 'Others',
+  'elw.map.novote': 'No vote',
+  'elw.map.wins.title': 'First in {n} districts',
+  'elw.map.close.title': 'Closest districts',
+  'tab.world.elections.overview': 'Overview',
+})

@@ -1,8 +1,10 @@
 // Εκλογές as a plegma (public/data/electionsWorld.json, made by scripts/elections/build-fixture.mjs): the official results and the poll records.
-export interface ElwElection { id: string, date: string, type: 'parliament' | 'european', registered: number, valid: number, blank: number, invalid: number, official: boolean, results: Record<string, number> }
+export interface ElwElection { id: string, date: string, type: 'parliament' | 'european', registered: number, valid: number, blank: number, invalid: number, official: boolean, results: Record<string, number>, seats: Record<string, number> }
+// A district (the ids of the Ministry): its seats and, for each election, the valid votes, the registered, the blank and the invalid, and the share of each party.
+export interface ElwDistrict { name: string, seats: number | null, e: Record<string, { valid: number, reg: number, blank: number, invalid: number, r: Record<string, number> }> }
 // `e` is the vote estimate as printed; `i` the intention as a share of the valid vote, only when the release has no estimate; `u` the share of the sample that named no party.
 export interface ElwPoll { id: string, pollster: string, client: string | null, from: string, to: string, n: number | null, scope: 'parliament' | 'european', e: Record<string, number> | null, i: Record<string, number> | null, u: number | null, url: string | null }
-export interface ElwData { elections: ElwElection[], parties: { key: string, n: number, vote: boolean }[], pollsters: { name: string, n: number }[], polls: ElwPoll[] }
+export interface ElwData { elections: ElwElection[], districts: Record<string, ElwDistrict>, parties: { key: string, n: number, vote: boolean }[], pollsters: { name: string, n: number }[], polls: ElwPoll[] }
 export type ElwView = 'time' | 'lanes'
 
 const DAY = 86400000
