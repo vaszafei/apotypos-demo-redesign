@@ -72,18 +72,21 @@ const outletMiddle = computed<RingMiddle>(() => ({ big: String(new Set(outletPar
 const outletPointed = (p: RingPart): RingMiddle => ({ big: String(p.n), bigCap: t('elw.ring.polls'), line: p.name, cap: p.group ?? '' })
 const onOutlet = (p: RingPart | null) => { focus.value = null; focusPair.value = p ? { c: p.group!, o: p.key.split('\u0000')[1]! } : null }
 // The third ring: the ownership groups of those outlets (the polls of an outlet with no group in our data are one thin dashed arc).
-const groupColor = computed(() => groupColors(Object.values(ELW_OUTLET_GROUP).map(name => ({ name }))))
+const INDEPENDENT = 'independent'
+const groupName = (g: string) => (g === INDEPENDENT ? t('elw.ring.independent') : shortName(g))
+const groupNames = computed(() => [...new Set(shownPolls.value.flatMap(p => (p.g ? [p.g] : [])))].filter(g => g !== INDEPENDENT))
+const groupColor = computed(() => groupColors(groupNames.value.map(name => ({ name }))))
 const groupParts = computed<RingPart[]>(() => {
   const by = new Map<string, number>()
-  for (const p of shownPolls.value) { const g = elwGroup(p) ?? NONE; by.set(g, (by.get(g) ?? 0) + 1) }
-  const list = [...by].filter(([g]) => g !== NONE).sort((a, b) => b[1] - a[1]).map(([g, n]) => ({ key: g, name: shortName(g), group: g, n, color: groupColor.value.get(g) ?? NO_GROUP }) as RingPart)
+  for (const p of shownPolls.value) { const g = p.g ?? NONE; by.set(g, (by.get(g) ?? 0) + 1) }
+  const list = [...by].filter(([g]) => g !== NONE).sort((a, b) => b[1] - a[1]).map(([g, n]) => ({ key: g, name: groupName(g), group: g, n, color: g === INDEPENDENT ? 'color-mix(in srgb, var(--ink) 35%, var(--surface-page))' : groupColor.value.get(g) ?? NO_GROUP }) as RingPart)
   return by.has(NONE) ? [...list, { key: NONE, name: t('elw.ring.nogroup'), group: null, n: by.get(NONE)!, color: NO_GROUP, silent: true }] : list
 })
 const groupMiddle = computed<RingMiddle>(() => ({ big: String(groupParts.value.filter(p => p.key !== NONE).length), bigCap: t('elw.ring.group'), line: '', cap: '' }))
 const groupPointed = (p: RingPart): RingMiddle => ({ big: String(p.n), bigCap: t('elw.ring.polls'), line: p.name, cap: '' })
 const onGroup = (p: RingPart | null) => { focus.value = null; focusPair.value = null; focusGroup.value = p?.key ?? null }
 const anyFocus = computed(() => !!focus.value || !!focusPair.value || focusGroup.value !== null)
-const isLit = (p: ElwPoll) => (focusGroup.value !== null ? (elwGroup(p) ?? NONE) === focusGroup.value : focus.value ? p.pollster === focus.value : !!focusPair.value && p.pollster === focusPair.value.c && elwOutlet(p) === focusPair.value.o)
+const isLit = (p: ElwPoll) => (focusGroup.value !== null ? (p.g ?? NONE) === focusGroup.value : focus.value ? p.pollster === focus.value : !!focusPair.value && p.pollster === focusPair.value.c && elwOutlet(p) === focusPair.value.o)
 
 // The line of each picked party: a smooth curve through its dots (the polls of one day are one point, their mean), drawn on past the window so it does not stop at its edge. Its value at the right edge is where the name stands.
 const trends = computed(() => {

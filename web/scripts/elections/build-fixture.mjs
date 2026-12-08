@@ -83,6 +83,18 @@ for (const file of readdirSync(pollDir).filter((f) => f.endsWith('.json') && !ME
 }
 records.sort((a, b) => a.fieldworkEnd.localeCompare(b.fieldworkEnd) || a.id.localeCompare(b.id))
 
+// The group that owns the outlet a poll was made for: from the outlets of polls/outlets.meta.json and its groups, then the media clients of polls/pollsters.meta.json (which also say `independent`).
+// The names of the groups are those of the app (docs/redesign/prototypes/data/ownership.json) where it has the group. A client that no file knows (Παραπολιτικά is in the media of the app, under DPG; ΤΑΣΕΙΣ is the barometer of MRB; a self-funded poll) has none.
+const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s*\(.*\)$/, '').trim()
+const APP_GROUP = [[/^Wide Media/, 'Συμφέροντα Μπάκου-Καϋμενάκη'], [/^Vardinogiannis/, 'Όμιλος Βαρδινογιάννη'], [/SKAI/, 'Όμιλος ΣΚΑΪ'], [/^Dimera/, 'Συμφέροντα Σαββίδη']]
+const appGroup = (g) => APP_GROUP.find(([re]) => re.test(g))?.[1] ?? g
+const outletGroup = new Map([['παραπολιτικα', 'DPG Digital Media']])
+const outletsMeta = JSON.parse(readFileSync(`${pollDir}outlets.meta.json`, 'utf8'))
+for (const o of outletsMeta.outlets) outletGroup.set(plain(o.name), appGroup(o.group))
+for (const g of outletsMeta.groups) for (const name of g.outlets) outletGroup.set(plain(name), appGroup(g.name))
+for (const pm of JSON.parse(readFileSync(`${pollDir}pollsters.meta.json`, 'utf8')).pollsters) for (const c of pm.mediaClients ?? []) if (!outletGroup.has(plain(c.outlet))) outletGroup.set(plain(c.outlet), appGroup(c.group))
+const groupOf = (client) => (client ? outletGroup.get(plain(client.replace(/\s+90,1 FM$/, ''))) ?? null : null)
+
 const polls = records.map((p) => {
   const intention = p.intention ?? null
   const gone = intention ? ['undecided', 'blank_invalid', 'abstain', 'no_answer'].reduce((s, k) => s + (intention[k] ?? 0), 0) : 0
@@ -90,6 +102,7 @@ const polls = records.map((p) => {
     id: p.id,
     pollster: p.pollster,
     client: p.client ?? null,
+    g: groupOf(p.client),
     from: p.fieldworkStart,
     to: p.fieldworkEnd,
     n: p.sample ?? null,
@@ -116,4 +129,4 @@ const body = { elections, parties, pollsters, polls }
 writeFileSync(out, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsWorld"]=${JSON.stringify(body)};\n`)
 const outMap = here('../../../docs/redesign/prototypes/data/electionsMap.js')
 writeFileSync(outMap, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsMap"]=${JSON.stringify({ districts, towns })};\n`)
-console.log(`${elections.length} elections, ${polls.length} polls (${polls.filter((p) => p.e).length} with an estimate, ${polls.filter((p) => p.i).length} with an intention), ${parties.length} parties, ${pollsters.length} pollsters -> ${out}`)
+console.log(`${elections.length} elections, ${polls.length} polls (${polls.filter((p) => p.e).length} with an estimate, ${polls.filter((p) => p.i).length} with an intention, ${polls.filter((p) => p.g).length} with a group), ${parties.length} parties, ${pollsters.length} pollsters -> ${out}`)
