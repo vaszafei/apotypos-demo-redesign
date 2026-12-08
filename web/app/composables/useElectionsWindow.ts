@@ -7,9 +7,7 @@ export const ELW_STRIP = { top: 46, h: 22 }
 export const ELW_MAX_SPAN = 61
 const MIN_SPAN = 14
 
-export const ELW_COL_GAP = 20
-
-export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void, initial: { from: number, to: number }, cols: Ref<number> = ref(1)) => {
+export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void, initial: { from: number, to: number }) => {
   const { t, locale } = useI18n()
   const tooltip = useTooltipStore()
   const box = ref<HTMLElement | null>(null)
@@ -18,10 +16,8 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
   const view = useState('elw-window', () => ({ ...initial }))
   const W = computed(() => Math.max(320, width.value))
   const H = computed(() => Math.max(260, height.value))
-  // PW is the width of the strip of all the years; CW the width of a chart (the charts stand in `cols` columns, each with its own margin on the left, which hold the scale).
   const PW = computed(() => W.value - M.l - M.r)
-  const CW = computed(() => (PW.value - (cols.value - 1) * (M.l + ELW_COL_GAP)) / cols.value)
-  const offset = (c: number) => c * (CW.value + M.l + ELW_COL_GAP)
+  const CW = PW
   const span = computed(() => view.value.to - view.value.from)
   const x = (day: number) => M.l + (day - view.value.from) / span.value * CW.value
   const mx = (day: number) => M.l + (day - ELW_FULL.from) / (ELW_FULL.to - ELW_FULL.from) * PW.value
@@ -49,24 +45,21 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
     return true
   }
   const up = () => { drag = null; dragging.value = false }
-  // The wheel scrolls the charts up and down as it does a page; with Ctrl (or a pinch) it zooms the window at the pointer, and a sideways wheel moves it in time.
+  // The wheel zooms the window at the pointer, and a sideways wheel moves it in time.
   const onWheel = (e: WheelEvent) => {
+    e.preventDefault()
+    tooltip.hide()
     const r = svgEl.value!.getBoundingClientRect()
-    if (e.ctrlKey) {
-      e.preventDefault()
-      tooltip.hide()
-      const rel = Math.min(CW.value, Math.max(0, ((e.clientX - r.left - M.l) % (CW.value + M.l + ELW_COL_GAP))))
-      const at = view.value.from + rel / CW.value * span.value
-      const k = Math.exp(e.deltaY * 0.012)
-      const s = Math.min(ELW_MAX_SPAN, Math.max(MIN_SPAN, span.value * k))
-      const f = at - (at - view.value.from) / span.value * s
-      clamp(f, f + s)
-    } else if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
-      e.preventDefault()
-      tooltip.hide()
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
       const days = e.deltaX / CW.value * span.value
       clamp(view.value.from + days, view.value.to + days)
+      return
     }
+    const rel = Math.min(CW.value, Math.max(0, e.clientX - r.left - M.l))
+    const at = view.value.from + rel / CW.value * span.value
+    const s = Math.min(ELW_MAX_SPAN, Math.max(MIN_SPAN, span.value * Math.exp(e.deltaY * (e.ctrlKey ? 0.012 : 0.0016))))
+    const f = at - rel / CW.value * s
+    clamp(f, f + s)
   }
 
   // The strip of all the years: a press moves the window there, and a drag goes on moving it.
@@ -97,5 +90,5 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
   })
   const electionLabel = (e: ElwElection) => `${t(`elw.election.${e.type}.short`)} ${new Intl.DateTimeFormat(locale.value, { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(Date.parse(`${e.date}T00:00:00Z`))}`
 
-  return { box, svgEl, W, H, PW, CW, offset, view, span, x, mx, inside, clamp, dragging, onDown, dragMove, up, onWheel, stripDown, stripMove, stripUp, ticks, electionLabel }
+  return { box, svgEl, W, H, PW, CW, view, span, x, mx, inside, clamp, dragging, onDown, dragMove, up, onWheel, stripDown, stripMove, stripUp, ticks, electionLabel }
 }

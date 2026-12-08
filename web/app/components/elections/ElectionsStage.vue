@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Εκλογές › Δημοσκοπήσεις as a plegma: a chart for every party and a line in it for every polling company (components/elections/ElectionsHouses.vue), with a tab for each kind of poll: the vote estimate of the company, or the intention
+// Εκλογές › Δημοσκοπήσεις as a plegma: one chart with a dot for every poll (components/elections/ElectionsPolls.vue), with a tab for each kind of poll: the vote estimate of the company, or the intention
 // (the share of the valid vote, from the intention the company printed). All the parties are shown to begin with (those with a poll in the window), each in its color; the picker narrows them.
 // The kind and the parties are in the address (?kind=intention&parties=nd,elas), so the page can be sent as it is.
 const props = defineProps<{ data: ElwData }>()
@@ -22,6 +22,6 @@ watch([kind, picked], () => router.replace({ query: { ...route.query, kind: kind
       <SegmentedControl v-model="kind" class="is-chart" :label="t('elw.tab.label')" :options="[{ value: 'estimate', label: t('elw.tab.estimate') }, { value: 'intention', label: t('elw.tab.intention') }]" />
       <ElectionsPick v-model="picked" :parties="data.parties" />
     </div>
-    <ElectionsHouses :data="ofKind" :picked="ordered" />
+    <ElectionsPolls :data="ofKind" :picked="ordered" />
   </div>
 </template>
