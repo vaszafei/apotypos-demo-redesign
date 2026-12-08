@@ -12,20 +12,58 @@
       "esr": 4,
       "founded": 1996,
       "ownership": [
-        {"holder": "Στράτος Φαναράς", "pct": 76, "basis": "ESR registry 2023"},
-        {"holder": "Δημήτρης Μπουλαμάτσης", "pct": 12, "basis": "ESR registry 2023"},
-        {"holder": "Αγγελική Σταθοπούλου", "pct": 12, "basis": "ESR registry 2023"}
+        {
+          "holder": "Στράτος Φαναράς",
+          "pct": 76,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Δημήτρης Μπουλαμάτσης",
+          "pct": 12,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Αγγελική Σταθοπούλου",
+          "pct": 12,
+          "basis": "ESR registry 2023"
+        }
       ],
       "keyPeople": [
-        {"name": "Στράτος Φαναράς", "role": "Πρόεδρος & Διευθύνων Σύμβουλος"}
+        {
+          "name": "Στράτος Φαναράς",
+          "role": "Πρόεδρος & Διευθύνων Σύμβουλος"
+        }
       ],
       "mediaClients": [
-        {"outlet": "MEGA", "group": "Alter Ego Media", "owner": "Βαγγέλης Μαρινάκης", "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "MEGA",
+          "clientSlug": "mega",
+          "group": "Alter Ego Media",
+          "appGroup": null,
+          "owner": "Βαγγέλης Μαρινάκης (75%)",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [
-        {"outlet": "Ta Nea", "group": "Alter Ego Media", "type": "same group as client MEGA", "strength": "indirect"},
-        {"outlet": "To Vima", "group": "Alter Ego Media", "type": "same group as client MEGA", "strength": "indirect"},
-        {"outlet": "Proto Thema", "group": "Alter Ego Media", "type": "same group as client MEGA", "strength": "indirect"}
+        {
+          "outlet": "Ta Nea",
+          "group": "Alter Ego Media",
+          "type": "same group as client MEGA",
+          "strength": "indirect"
+        },
+        {
+          "outlet": "To Vima",
+          "group": "Alter Ego Media",
+          "type": "same group as client MEGA",
+          "strength": "indirect"
+        },
+        {
+          "outlet": "Proto Thema",
+          "group": "Alter Ego Media",
+          "type": "same group as client MEGA",
+          "strength": "indirect"
+        }
       ],
       "notes": "Independent company. MEGA is a client, not an owner. No ownership link to OPEN TV; OPEN's pollster is MRB.",
       "sources": [
@@ -39,20 +77,69 @@
       "legalName": "OPINION POLL ΕΡΕΥΝΕΣ-ΔΗΜΟΣΚΟΠΗΣΕΙΣ ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ",
       "esr": 49,
       "ownership": [
-        {"holder": "Μιχάλης Διαμαντής", "pct": 100, "basis": "ESR registry 2023 / GEMI"}
+        {
+          "holder": "Μιχάλης Διαμαντής",
+          "pct": 100,
+          "basis": "ESR registry 2023 / GEMI"
+        }
       ],
       "keyPeople": [
-        {"name": "Μιχάλης Διαμαντής", "role": "Ιδιοκτήτης / νόμιμος εκπρόσωπος"}
+        {
+          "name": "Μιχάλης Διαμαντής",
+          "role": "Ιδιοκτήτης / νόμιμος εκπρόσωπος"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Action 24", "group": "Wide Media", "owner": "Μπάκος, Καϋμενάκης, Εξάρχου", "relation": "client", "inOurOutlets": false},
-        {"outlet": "THE TOC", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "toManifesto", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "Libre", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "Action 24",
+          "clientSlug": "action-24",
+          "group": "Wide Media",
+          "appGroup": "Συμφέροντα Μπάκου-Καϋμενάκη",
+          "owner": "Δημήτρης Μπάκος 40%, Γιάννης Καϋμενάκης 40%, Αλέξανδρος Εξάρχου 20%",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Libre",
+          "clientSlug": "libre",
+          "group": "S P COM ΙΚΕ",
+          "appGroup": null,
+          "owner": "Σεραφείμ Κοτρώτσος",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "THE TOC",
+          "clientSlug": "the-toc",
+          "group": "Attica Media Group",
+          "appGroup": null,
+          "owner": "Θεοχάρης Φιλιππόπουλος (Αττικές Εκδόσεις Α.Ε.)",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "toManifesto",
+          "clientSlug": "tomanifesto",
+          "group": "toManifesto",
+          "appGroup": null,
+          "owner": "Χάρης Παυλίδης, Αλέξανδρος Παπασταθόπουλος",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [
-        {"outlet": "Iefimerida", "group": "Wide Media", "type": "same group as client Action 24 (after Jan 2026)", "strength": "indirect"},
-        {"outlet": "Flash.gr", "group": "Wide Media", "type": "same group as client Action 24", "strength": "indirect"}
+        {
+          "outlet": "Iefimerida",
+          "group": "Wide Media",
+          "type": "same group as client Action 24 (after Jan 2026)",
+          "strength": "indirect"
+        },
+        {
+          "outlet": "Flash.gr",
+          "group": "Wide Media",
+          "type": "same group as client Action 24",
+          "strength": "indirect"
+        }
       ],
       "notes": "Owner is Michalis Diamantis. A 2026 e-Peiraias report traced public contracts to other Diamantis companies; that is a business/political connection, not an ownership link to any outlet.",
       "sources": [
@@ -66,16 +153,57 @@
       "legalName": "MRB ΕΛΛΑΣ ΓΡΑΦΕΙΟ ΕΡΕΥΝΑΣ ΑΓΟΡΑΣ Α.Ε.",
       "esr": 3,
       "ownership": [
-        {"period": "until Jan 2026", "holder": "RPC Group", "pct": 56, "basis": "ESR registry 2023", "detail": "RPC shareholders: Δημήτρης Μαύρος 52,23%, Γεώργιος Δ. Μαύρος 15,70%, Κατερίνα Δ. Μαύρου 15,70%, Αριάδνη Δ. Μαύρου 3,87%, LABINAH A/S 12,50%"},
-        {"period": "until Jan 2026", "holder": "WPP Holdings Italy SRL", "pct": 44, "basis": "ESR registry 2023", "detail": "100% WPP Holdings (Holland) B.V."},
-        {"period": "from Jan 2026", "holder": "Choose Ahead (όμιλος Choose του Γιάννη Δέτση)", "pct": null, "basis": "press / GEMI", "detail": "Acquisition announced 16.01.2026; exact final percentage not public in the sources checked"}
+        {
+          "period": "until Jan 2026",
+          "holder": "RPC Group",
+          "pct": 56,
+          "basis": "ESR registry 2023",
+          "detail": "RPC shareholders: Δημήτρης Μαύρος 52,23%, Γεώργιος Δ. Μαύρος 15,70%, Κατερίνα Δ. Μαύρου 15,70%, Αριάδνη Δ. Μαύρου 3,87%, LABINAH A/S 12,50%"
+        },
+        {
+          "period": "until Jan 2026",
+          "holder": "WPP Holdings Italy SRL",
+          "pct": 44,
+          "basis": "ESR registry 2023",
+          "detail": "100% WPP Holdings (Holland) B.V."
+        },
+        {
+          "period": "from Jan 2026",
+          "holder": "Choose Ahead (όμιλος Choose του Γιάννη Δέτση)",
+          "pct": null,
+          "basis": "press / GEMI",
+          "detail": "Acquisition announced 16.01.2026; exact final percentage not public in the sources checked"
+        }
       ],
       "keyPeople": [
-        {"name": "Δημήτρης Γ. Μαύρος", "role": "Συνιδρυτής, αναπληρωτής πρόεδρος (απεβίωσε Νοέμβριος 2026)"},
-        {"name": "Γιάννης Δέτσης", "role": "Πρόεδρος & CEO της Choose / Choose Ahead"}
+        {
+          "name": "Δημήτρης Γ. Μαύρος",
+          "role": "Συνιδρυτής, αναπληρωτής πρόεδρος (απεβίωσε Νοέμβριος 2026)"
+        },
+        {
+          "name": "Γιάννης Δέτσης",
+          "role": "Πρόεδρος & CEO της Choose / Choose Ahead"
+        }
       ],
       "mediaClients": [
-        {"outlet": "OPEN TV", "group": "Dimera Media Investments", "owner": "Ιβάν Σαββίδης", "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "OPEN TV",
+          "clientSlug": "open-tv",
+          "group": "Dimera Media Investments",
+          "appGroup": "Συμφέροντα Σαββίδη",
+          "owner": "Ιβάν Σαββίδης (Dimera Media Investments 99,01%)",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "ΤΑΣΕΙΣ",
+          "clientSlug": "taseis",
+          "group": "MRB",
+          "appGroup": null,
+          "owner": "MRB Hellas (the pollster's own barometer)",
+          "relation": "own barometer",
+          "inOurOutlets": false
+        }
       ],
       "connections": [],
       "notes": "MRB is the OPEN TV pollster. OPEN is not an owner of MRB. MRB was acquired by Choose (Detsis) in January 2026 while under judicial rehabilitation; the 2023 registry percentages are pre-acquisition. A sale of OPEN to Δημήτρης Μάρης was reported in January 2025 but completion was not confirmed.",
@@ -91,15 +219,56 @@
       "legalName": "ALCO Δημοσκοπήσεις - Έρευνα Αγοράς Ανώνυμη Εταιρεία",
       "esr": 12,
       "ownership": [
-        {"holder": "Κώστας Παναγόπουλος", "pct": 51, "basis": "ESR registry 2023"},
-        {"holder": "Νικόλαος Δημοσθένους", "pct": 31, "basis": "ESR registry 2023"},
-        {"holder": "Diluvion Trading Limited", "pct": 18, "basis": "ESR registry 2023"}
+        {
+          "holder": "Κώστας Παναγόπουλος",
+          "pct": 51,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Νικόλαος Δημοσθένους",
+          "pct": 31,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Diluvion Trading Limited",
+          "pct": 18,
+          "basis": "ESR registry 2023"
+        }
       ],
       "keyPeople": [
-        {"name": "Κώστας Παναγόπουλος", "role": "Διευθύνων Σύμβουλος"}
+        {
+          "name": "Κώστας Παναγόπουλος",
+          "role": "Διευθύνων Σύμβουλος"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Alpha", "group": "Vardinogiannis / Motor Oil", "owner": "Οικογένεια Βαρδινογιάννη", "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "Alpha",
+          "clientSlug": "alpha",
+          "group": "Vardinogiannis / Motor Oil",
+          "appGroup": "Όμιλος Βαρδινογιάννη",
+          "owner": "Οικογένεια Βαρδινογιάννη",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Flash.gr",
+          "clientSlug": "flash",
+          "group": "Wide Media",
+          "appGroup": "Συμφέροντα Μπάκου-Καϋμενάκη",
+          "owner": "Δημήτρης Μπάκος 40%, Γιάννης Καϋμενάκης 40%, Αλέξανδρος Εξάρχου 20%",
+          "relation": "client",
+          "inOurOutlets": true
+        },
+        {
+          "outlet": "Εφημερίδα των Συντακτών",
+          "clientSlug": "efsyn",
+          "group": "Naftemporiki Group",
+          "appGroup": "Συμφέροντα Μελισσανίδη",
+          "owner": "Οικογένεια Μελισσανίδη (51% from 2025-12-12); ΣΥΝΠΕ cooperative before",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [],
       "notes": "Alpha is not one of the ten prototype outlets. Alco polls are widely covered by Newsbomb and Proto Thema, but coverage is not a client relationship. The old industrial ALCO ΕΛΛΑΣ ΑΒΕΕ (Tzortzis) is a different company from the polling firm.",
@@ -116,19 +285,78 @@
       "esr": 6,
       "founded": 1999,
       "ownership": [
-        {"holder": "Advice Holdings Ιδιωτική Κεφαλαιουχική Εταιρία", "pct": 68, "basis": "ESR registry 2023"},
-        {"holder": "Πατρόκλος Κουδούνης", "pct": 32, "basis": "ESR registry 2023"}
+        {
+          "holder": "Advice Holdings Ιδιωτική Κεφαλαιουχική Εταιρία",
+          "pct": 68,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Πατρόκλος Κουδούνης",
+          "pct": 32,
+          "basis": "ESR registry 2023"
+        }
       ],
       "keyPeople": [
-        {"name": "Δημήτρης Τερζόγλου", "role": "Μόνος σύμβουλος - διαχειριστής (από 2023)"},
-        {"name": "Τάκης Θεοδωρικάκος", "role": "Πρώην πρόεδρος; νυν υπουργός"}
+        {
+          "name": "Δημήτρης Τερζόγλου",
+          "role": "Μόνος σύμβουλος - διαχειριστής (από 2023)"
+        },
+        {
+          "name": "Τάκης Θεοδωρικάκος",
+          "role": "Πρώην πρόεδρος; νυν υπουργός"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Iefimerida", "group": "Wide Media (από Ιαν. 2026)", "owner": "Μπάκος, Καϋμενάκης, Εξάρχου", "relation": "client", "inOurOutlets": true}
+        {
+          "outlet": "Flash.gr",
+          "clientSlug": "flash",
+          "group": "Wide Media",
+          "appGroup": "Συμφέροντα Μπάκου-Καϋμενάκη",
+          "owner": "Δημήτρης Μπάκος 40%, Γιάννης Καϋμενάκης 40%, Αλέξανδρος Εξάρχου 20%",
+          "relation": "client",
+          "inOurOutlets": true
+        },
+        {
+          "outlet": "Iefimerida",
+          "clientSlug": "iefimerida",
+          "group": "Wide Media (Intelext Ltd.)",
+          "appGroup": "Συμφέροντα Μπάκου-Καϋμενάκη",
+          "owner": "Δημήτρης Μπάκος 40%, Γιάννης Καϋμενάκης 40%, Αλέξανδρος Εξάρχου 20%",
+          "relation": "client",
+          "inOurOutlets": true
+        },
+        {
+          "outlet": "Παραπολιτικά",
+          "clientSlug": "parapolitika",
+          "group": "Next Step Media Group",
+          "appGroup": null,
+          "owner": "Γιάννης Κουρτάκης (majority); Wide Media 49% from Oct 2025",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Παραπολιτικά 90,1 FM",
+          "clientSlug": "parapolitika-901",
+          "group": "Next Step Media Group",
+          "appGroup": null,
+          "owner": "Γιάννης Κουρτάκης (majority); Wide Media 49% from Oct 2025",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [
-        {"outlet": "Iefimerida", "group": "Wide Media", "type": "direct client", "strength": "direct"},
-        {"outlet": "Flash.gr", "group": "Wide Media", "type": "same group as client Iefimerida (after Jan 2026)", "strength": "indirect"}
+        {
+          "outlet": "Iefimerida",
+          "group": "Wide Media",
+          "type": "direct client",
+          "strength": "direct"
+        },
+        {
+          "outlet": "Flash.gr",
+          "group": "Wide Media",
+          "type": "same group as client Iefimerida (after Jan 2026)",
+          "strength": "indirect"
+        }
       ],
       "notes": "The ultimate owners of Advice Holdings are not shown in the ESR export. Press reports connect the founding of GPO to Takis Theodorikakos and Christos Kalogritsas; that is a political/management connection, not proof of current ownership.",
       "sources": [
@@ -143,22 +371,74 @@
       "legalName": "ΜΑΡΚΕΤΙΝΓΚ ΕΡΕΥΝΑ ΕΠΙΚΟΙΝΩΝΙΑ Α.Ε. - MARC A.E.",
       "esr": 1,
       "ownership": [
-        {"holder": "Θωμάς Γεράκης", "pct": 51, "basis": "ESR registry 2023"},
-        {"holder": "Σοφία Τσιλιγιάννη", "pct": 49, "basis": "ESR registry 2023"}
+        {
+          "holder": "Θωμάς Γεράκης",
+          "pct": 51,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Σοφία Τσιλιγιάννη",
+          "pct": 49,
+          "basis": "ESR registry 2023"
+        }
       ],
       "keyPeople": [
-        {"name": "Θωμάς Γεράκης", "role": "Ιδιοκτήτης / επικεφαλής"}
+        {
+          "name": "Θωμάς Γεράκης",
+          "role": "Ιδιοκτήτης / επικεφαλής"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Πρώτο Θέμα", "group": "Alter Ego Media", "owner": "Βαγγέλης Μαρινάκης", "relation": "client", "inOurOutlets": true},
-        {"outlet": "ANT1", "group": "Antenna Group", "owner": "Οικογένεια Κυριακού", "relation": "client", "inOurOutlets": true}
+        {
+          "outlet": "ANT1",
+          "clientSlug": "ant1",
+          "group": "Antenna Group",
+          "appGroup": null,
+          "owner": "Οικογένεια Κυριακού (Θοδωρής Κυριακού)",
+          "relation": "client",
+          "inOurOutlets": true
+        },
+        {
+          "outlet": "Πρώτο Θέμα",
+          "clientSlug": "protothema",
+          "group": "Alter Ego Media",
+          "appGroup": null,
+          "owner": "Βαγγέλης Μαρινάκης (άμεσα και έμμεσα περίπου 74,6%)",
+          "relation": "client",
+          "inOurOutlets": true
+        }
       ],
       "connections": [
-        {"outlet": "Proto Thema", "group": "Alter Ego Media", "type": "direct client", "strength": "direct"},
-        {"outlet": "Ta Nea", "group": "Alter Ego Media", "type": "same group as client Proto Thema", "strength": "indirect"},
-        {"outlet": "To Vima", "group": "Alter Ego Media", "type": "same group as client Proto Thema", "strength": "indirect"},
-        {"outlet": "ANT1", "group": "Antenna Group", "type": "direct client", "strength": "direct"},
-        {"outlet": "In.gr", "group": "Antenna Group", "type": "same group as client ANT1", "strength": "indirect"}
+        {
+          "outlet": "Proto Thema",
+          "group": "Alter Ego Media",
+          "type": "direct client",
+          "strength": "direct"
+        },
+        {
+          "outlet": "Ta Nea",
+          "group": "Alter Ego Media",
+          "type": "same group as client Proto Thema",
+          "strength": "indirect"
+        },
+        {
+          "outlet": "To Vima",
+          "group": "Alter Ego Media",
+          "type": "same group as client Proto Thema",
+          "strength": "indirect"
+        },
+        {
+          "outlet": "ANT1",
+          "group": "Antenna Group",
+          "type": "direct client",
+          "strength": "direct"
+        },
+        {
+          "outlet": "In.gr",
+          "group": "Antenna Group",
+          "type": "same group as client ANT1",
+          "strength": "indirect"
+        }
       ],
       "notes": "Marc is the only pollster in the set with direct client relationships to two of the ten prototype outlets: Proto Thema and ANT1. No ownership link to either group.",
       "sources": [
@@ -172,16 +452,41 @@
       "legalName": "ΒΑΣΙΛΕΙΑΔΗΣ ΔΗΜΗΤΡΙΟΣ - INTERVIEW",
       "esr": 7,
       "ownership": [
-        {"holder": "Δημήτρης Βασιλειάδης", "pct": 100, "basis": "ESR registry 2023"}
+        {
+          "holder": "Δημήτρης Βασιλειάδης",
+          "pct": 100,
+          "basis": "ESR registry 2023"
+        }
       ],
       "keyPeople": [
-        {"name": "Δημήτρης Βασιλειάδης", "role": "Ιδιοκτήτης / νόμιμος εκπρόσωπος (registry)"},
-        {"name": "Στέργιος Καλόγηρος", "role": "Ιδιοκτήτης Vergina TV; press reports link him to the company"}
+        {
+          "name": "Δημήτρης Βασιλειάδης",
+          "role": "Ιδιοκτήτης / νόμιμος εκπρόσωπος (registry)"
+        },
+        {
+          "name": "Στέργιος Καλόγηρος",
+          "role": "Ιδιοκτήτης Vergina TV; press reports link him to the company"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Politic.gr", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "POLITICAL", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "Vergina TV", "group": "independent", "owner": "Στέργιος Καλόγηρος", "relation": "client / linked", "inOurOutlets": false}
+        {
+          "outlet": "POLITICAL",
+          "clientSlug": "political",
+          "group": "Political Media Group",
+          "appGroup": null,
+          "owner": "Νικόλαος Γ. Καραμανλής, Γιώργος Ν. Καραμανλής",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Politic.gr",
+          "clientSlug": "politic-gr",
+          "group": "Politic Media Group",
+          "appGroup": null,
+          "owner": "Γιώργος Αντίνου, Σωκράτης Ταουλτσίδης",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [],
       "notes": "Ownership/control is disputed in the 2026 press: the ESR export lists Vasileiadis 100%, while in.gr/efsyn report that the company belongs to a close associate of Stergios Kalogiros (Vergina TV). The company faced an ESR complaint in September 2026 over a poll published before fieldwork ended. Treat the ownership as contested.",
@@ -199,20 +504,63 @@
       "esr": 56,
       "founded": 2014,
       "ownership": [
-        {"holder": "Αναστάσιος Αρανίτης", "pct": 97, "basis": "ESR registry 2023"},
-        {"holder": "Αντιγόνη Γιοκάρη", "pct": 3, "basis": "ESR registry 2023"}
+        {
+          "holder": "Αναστάσιος Αρανίτης",
+          "pct": 97,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Αντιγόνη Γιοκάρη",
+          "pct": 3,
+          "basis": "ESR registry 2023"
+        }
       ],
       "keyPeople": [
-        {"name": "Αναστάσιος Αρανίτης", "role": "Ιδιοκτήτης"},
-        {"name": "Άγγελος Σεριάτος", "role": "Επιστημονικός Διευθυντής"}
+        {
+          "name": "Αναστάσιος Αρανίτης",
+          "role": "Ιδιοκτήτης"
+        },
+        {
+          "name": "Άγγελος Σεριάτος",
+          "role": "Επιστημονικός Διευθυντής"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Attica TV", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "Εφημερίδα των Συντακτών", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "Newsbomb", "group": "DPG Digital Media", "owner": "Δημήτρης Γιαννακόπουλος", "relation": "client (one poll)", "inOurOutlets": true}
+        {
+          "outlet": "Attica TV",
+          "clientSlug": "attica-tv",
+          "group": "Δήμος Ασπροπύργου",
+          "appGroup": null,
+          "owner": "Δημοτική Επιχείρηση Τηλεόρασης Δήμου Ασπροπύργου",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Αυτοχρηματοδοτούμενη",
+          "clientSlug": "autochrimatodotoumeni",
+          "group": null,
+          "appGroup": null,
+          "owner": null,
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Εφημερίδα των Συντακτών",
+          "clientSlug": "efsyn",
+          "group": "Naftemporiki Group",
+          "appGroup": "Συμφέροντα Μελισσανίδη",
+          "owner": "Οικογένεια Μελισσανίδη (51% from 2025-12-12); ΣΥΝΠΕ cooperative before",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [
-        {"outlet": "Newsbomb", "group": "DPG Digital Media", "type": "direct client (one poll)", "strength": "direct"}
+        {
+          "outlet": "Newsbomb",
+          "group": "DPG Digital Media",
+          "type": "direct client (one poll)",
+          "strength": "direct"
+        }
       ],
       "notes": "A 2024 powergame report alleged a relationship with Intrakat; it was not confirmed by the company and is not treated as ownership here. Newsbomb is the only one of the ten outlets with a direct Prorata commission in the data.",
       "sources": [
@@ -229,18 +577,45 @@
       "esr": 59,
       "founded": 2006,
       "ownership": [
-        {"holder": "Γεώργιος Αράπογλου", "pct": 90, "basis": "company site / GEMI"},
-        {"holder": "Σαράντης Δημητρίου", "pct": 10, "basis": "company site / GEMI"}
+        {
+          "holder": "Γεώργιος Αράπογλου",
+          "pct": 90,
+          "basis": "company site / GEMI"
+        },
+        {
+          "holder": "Σαράντης Δημητρίου",
+          "pct": 10,
+          "basis": "company site / GEMI"
+        }
       ],
       "keyPeople": [
-        {"name": "Γεώργιος Αράπογλου", "role": "Διευθύνων Σύμβουλος / συνιδρυτής"},
-        {"name": "Σαράντης Δημητρίου", "role": "Συνιδρυτής"}
+        {
+          "name": "Γεώργιος Αράπογλου",
+          "role": "Διευθύνων Σύμβουλος / συνιδρυτής"
+        },
+        {
+          "name": "Σαράντης Δημητρίου",
+          "role": "Συνιδρυτής"
+        }
       ],
       "mediaClients": [
-        {"outlet": "ΣΚΑΪ", "group": "Alafouzos / SKAI", "owner": "Γιάννης Αλαφούζος", "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "ΣΚΑΪ",
+          "clientSlug": "skai",
+          "group": "Καθημερινή / SKAI Group",
+          "appGroup": "Όμιλος ΣΚΑΪ",
+          "owner": "Οικογένεια Αλαφούζου (Γιάννης Αλαφούζος)",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [
-        {"outlet": "Kathimerini", "group": "Alafouzos / SKAI", "type": "same group as client ΣΚΑΪ", "strength": "indirect"}
+        {
+          "outlet": "Kathimerini",
+          "group": "Alafouzos / SKAI",
+          "type": "same group as client ΣΚΑΪ",
+          "strength": "indirect"
+        }
       ],
       "notes": "Independent company; the founders are the shareholders. ΣΚΑΪ is a client; Kathimerini is in the same Alafouzos group.",
       "sources": [
@@ -255,15 +630,56 @@
       "legalName": "RealPolls (realpolls.gr / realpolls.eu)",
       "esr": null,
       "ownership": [
-        {"holder": "Πέτρος Αλληλώμης", "pct": null, "basis": "press reports", "detail": "Owner/representative; the company is not in the 2023 ESR shareholder export used above"}
+        {
+          "holder": "Πέτρος Αλληλώμης",
+          "pct": null,
+          "basis": "press reports",
+          "detail": "Owner/representative; the company is not in the 2023 ESR shareholder export used above"
+        }
       ],
       "keyPeople": [
-        {"name": "Πέτρος Αλληλώμης", "role": "Ιδιοκτήτης / τεχνικός σύμβουλος"}
+        {
+          "name": "Πέτρος Αλληλώμης",
+          "role": "Ιδιοκτήτης / τεχνικός σύμβουλος"
+        }
       ],
       "mediaClients": [
-        {"outlet": "Documento", "group": "Documento Media", "owner": "Κώστας Βαξεβάνης", "relation": "client", "inOurOutlets": false},
-        {"outlet": "Star", "group": "Vardinogiannis / New Television", "owner": "Οικογένεια Βαρδινογιάννη", "relation": "client", "inOurOutlets": false},
-        {"outlet": "Protagon", "group": "independent", "owner": "Χρήστος Μεμής", "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "Alpha",
+          "clientSlug": "alpha",
+          "group": "Vardinogiannis / Motor Oil",
+          "appGroup": "Όμιλος Βαρδινογιάννη",
+          "owner": "Οικογένεια Βαρδινογιάννη",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Documento",
+          "clientSlug": "documento",
+          "group": "Documento Media",
+          "appGroup": null,
+          "owner": "Κώστας Βαξεβάνης",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Protagon",
+          "clientSlug": "protagon",
+          "group": "Όμιλος ΣΚΑΪ",
+          "appGroup": "Όμιλος ΣΚΑΪ",
+          "owner": "Γιάννης Αλαφούζος (100% from 2026-11-03); Χρήστος Μεμής before",
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "Star",
+          "clientSlug": "star",
+          "group": "Vardinogiannis / New Television",
+          "appGroup": "Όμιλος Βαρδινογιάννη",
+          "owner": "Οικογένεια Βαρδινογιάννη",
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [],
       "notes": "Real Polls is not in the 2023 ESR shareholder export. Press reports identify Petros Allilomis as owner/representative and note his past role in the Tsipras office. Its clients are not among the ten prototype outlets.",
@@ -279,16 +695,49 @@
       "esr": 11,
       "founded": 2007,
       "ownership": [
-        {"holder": "Αναστασία Τσαβαρίδου", "pct": 17.33, "basis": "ESR registry 2023"},
-        {"holder": "Κοινωνία Α Κληρονόμων (εκπρ. Σοφία Τολίκα)", "pct": 13.33, "basis": "ESR registry 2023"},
-        {"holder": "Αριστοτέλης Τεμεκενίδης", "pct": 17.33, "basis": "ESR registry 2023"},
-        {"holder": "Πασχάλης-Αλέξανδρος Τεμεκενίδης", "pct": 26, "basis": "ESR registry 2023"},
-        {"holder": "Ελισάβετ Ιωάννου", "pct": null, "basis": "ESR registry 2023", "detail": "remaining share"}
+        {
+          "holder": "Αναστασία Τσαβαρίδου",
+          "pct": 17.33,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Κοινωνία Α Κληρονόμων (εκπρ. Σοφία Τολίκα)",
+          "pct": 13.33,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Αριστοτέλης Τεμεκενίδης",
+          "pct": 17.33,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Πασχάλης-Αλέξανδρος Τεμεκενίδης",
+          "pct": 26,
+          "basis": "ESR registry 2023"
+        },
+        {
+          "holder": "Ελισάβετ Ιωάννου",
+          "pct": null,
+          "basis": "ESR registry 2023",
+          "detail": "remaining share"
+        }
       ],
       "keyPeople": [],
       "mediaClients": [
-        {"outlet": "Ελεύθερος Τύπος", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false},
-        {"outlet": "TheOpinion", "group": "independent", "owner": null, "relation": "client", "inOurOutlets": false}
+        {
+          "outlet": "Ελεύθερος Τύπος",
+          "group": "independent",
+          "owner": null,
+          "relation": "client",
+          "inOurOutlets": false
+        },
+        {
+          "outlet": "TheOpinion",
+          "group": "independent",
+          "owner": null,
+          "relation": "client",
+          "inOurOutlets": false
+        }
       ],
       "connections": [],
       "notes": "Family/shareholder structure from the ESR export; Palmos is not one of the pollsters in the JSON files yet. It is listed here because it is a major Thessaloniki pollster.",
@@ -303,8 +752,18 @@
       "legalName": "RASS Α.Ε. ΠΑΡΟΧΗΣ ΣΥΜΒΟΥΛΕΥΤΙΚΩΝ ΚΑΙ ΜΕΛΕΤΗΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ",
       "esr": 10,
       "ownership": [
-        {"holder": "Alter System Inc", "pct": 55, "basis": "ESR registry 2023", "detail": "100% Χριστίνα Αρβανιτοπούλου"},
-        {"holder": "E.B.C. Α.Ε. Συμμετοχών και Επενδύσεων", "pct": 45, "basis": "ESR registry 2023", "detail": "Χριστίνα Αρβανιτοπούλου 25,28%, Ελένη Θεοδωρίκα 37,36%, Βαρβάρα Θεοδωρίκα 37,36%"}
+        {
+          "holder": "Alter System Inc",
+          "pct": 55,
+          "basis": "ESR registry 2023",
+          "detail": "100% Χριστίνα Αρβανιτοπούλου"
+        },
+        {
+          "holder": "E.B.C. Α.Ε. Συμμετοχών και Επενδύσεων",
+          "pct": 45,
+          "basis": "ESR registry 2023",
+          "detail": "Χριστίνα Αρβανιτοπούλου 25,28%, Ελένη Θεοδωρίκα 37,36%, Βαρβάρα Θεοδωρίκα 37,36%"
+        }
       ],
       "keyPeople": [],
       "mediaClients": [],
