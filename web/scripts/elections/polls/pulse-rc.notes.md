@@ -17,7 +17,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, second pass.
 
 ## Gaps
 
-- Nov 2025 (pulserc 1444), Dec 2025 (1453), Jan 2026 (1459), May 2026 (1531) and the second May/June 2026 release (1535 is the 27-31 May one) are still missing.
+- Nov 2025 (pulserc 1444), Dec 2025 (1453), Jan 2026 (1459) and May 2026 (1531) are still missing.
   - Nov 2025, Dec 2025 and May 2026 posts do not print the fieldwork dates/sample, and their SKAI articles could not be resolved to a full deck.
   - Jan 2026: the Pulse post prints 16-19 Jan 2026, n=1,123, but the SKAI link now serves the March 2026 article; the January deck images were not found.
   - The 2 April leads are the 29-31 March release (pulserc 1516), now recorded.
