@@ -13,14 +13,38 @@ The nine background agents from the previous attempt failed, but their JSON file
 | MRB | 15 | 2024-01-24 → 2026-11-27 | OPEN TV; own ΤΑΣΕΙΣ | seven later releases; 2023 and parts of 2024–2026 still missing |
 | Alco | 32 | 2023-09-28 → 2026-11-17 | Alpha, Flash.gr, ΕφΣυν | complete as published |
 | GPO | 23 | 2024-01-11 → 2026-10-19 | Παραπολιτικά, Flash.gr, iefimerida | June 2026 added; 2023 and parts of 2024–2026 still missing |
-| Marc | 9 | 2023-11-16 → 2024-10-26 | Πρώτο Θέμα, ANT1 | October 2024 added; later releases lack a printed ταυτότητα |
+| Marc | 18 | 2023-11-16 → 2026-11-12 | Πρώτο Θέμα, ANT1 | nine later releases added; five releases still lack a printed ταυτότητα |
 | Interview | 55 | 2023-12-08 → 2026-11-22 | Politic.gr, POLITICAL | Dec 2026 lead pending |
 | Prorata | 16 | 2023-11-20 → 2026-12-02 | self-funded, Attica TV, ΕφΣυν | as published; 9 intention-only |
 | Pulse RC | 28 | 2023-09-27 → 2026-11-14 | ΣΚΑΪ | January and seven later 2026 releases added; Nov/Dec 2025 and May 2026 still missing |
 | Real Polls | 21 | 2023-11-29 → 2026-11-09 | Documento, Star, Protagon, ALPHA | November 2024 added; some polls have only one side of the pair |
-| **Total** | **264** | 2023-09-26 → 2026-12-02 | | 10 pollsters |
+| **Total** | **273** | 2023-09-26 → 2026-12-02 | | 10 pollsters |
 
 Counts are records, not distinct polls: Metron, Opinion Poll, MRB, Prorata and Pulse have separate records for European and parliamentary questions from the same fieldwork.
+
+## Marc continuation (+9, third pass)
+
+Nine Marc records added from full Marc presentations, each with a printed ταυτότητα:
+
+- 2025-01-13, n=1,198 — 7-10 Jan 2025, CATI, ±2.8%. Intention and estimate.
+- 2025-10-20, n=1,107 — 13-17 Oct 2025, CATI, ±2.9%. Intention and estimate.
+- 2026-06-30, n=1,239 — 23-28 June 2026, CATI, ±2.8%. Intention and estimate.
+- 2026-09-17, n=1,272 — 14-16 Sept 2026, CATI, ±2.8%. Intention and estimate.
+- 2026-10-15, n=1,209 — 12-14 Oct 2026, CATI+CAWI, ±2.8%. The estimate is printed as a range; the middle value is stored.
+- 2026-11-12, n=1,218 — 9-11 Nov 2026, CATI+CAWI, ±2.8%. Intention and estimate.
+- 2025-11-30, n=1,252 — 18-26 Nov 2025, CATI+CAWI, ±2.9%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/18/22.
+- 2026-02-22, n=1,314 — 9-18 Feb 2026, CATI+CAWI, ±2.7%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/16/20.
+- 2026-05-03, n=1,141 — 23-28 April 2026, CATI+CAWI, ±2.9%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/24/26.
+
+The earlier pass checked the client chart galleries (Iefimerida, Flash.gr, Naftemporiki) but not Enikos, which carries the complete Marc/ANT1 slide set, including the identity page (`dimoskopisi-marc.jpg`, `00-tautotita-1.png`, `dimoskopisi-marc-tautotita.png`, `1_tautotita.png`, `02-tautotita-dhmoskophsh.png`, `00-tautotita-v2-0-00-02-00.png`). Proto Thema also hosts Marc's own Πρώτο Θέμα PDFs with the identity printed on p.2. Marc is now at 18 records. The 2024-12-02, 2025-04-02/03, 2025-05-17, 2026-06-06 and 2026-07-25 releases remain gaps: no printed ταυτότητα was found.
+
+Other leads checked in this pass:
+
+- **GPO 2026-09-07/08, Star Channel.** Star.gr carries the GPO/Star intention and estimate charts, but the gallery has no printed ταυτότητα (dates, sample, method). GPO remains at 23 records.
+- **MRB 2024-12-18 and 2026-05-07.** Each still has only one complete side of the pair; they are left out rather than stored as one-sided records. MRB remains at 15.
+- **Pulse.** No deck with a printed ταυτότητα was found for Nov/Dec 2025 or May 2026. Pulse remains at 28.
+- **Interview.** The 2026-12-08 release is still not on `ereynes-2026`; the newest presentation PDF is November 2026. The three 2023 leads are a party-primary and two local races. Interview remains at 55.
+- **Prorata, Opinion Poll, Real Polls.** The remaining leads are local, party-primary or thematic surveys, not national vote-intention records. Counts remain 16, 30 and 21.
 
 ## GPO continuation (same day)
 
@@ -37,7 +61,7 @@ Eight GPO records added from GPO-branded charts on the Parapolitika article page
 
 The June 2025 PDF's p.23 intention chart was also read, so `gpo-2025-06-13` now has both intention and estimate instead of estimate only.
 
-GPO had 22 records after the GPO pass. At that point coverage was 245 of 246 records with 2,499 article links; `real-polls-2023-11-29` was the only uncovered record. Leads were 240: MRB 76, Marc 61, GPO 50, Pulse 39, Prorata 6, Interview 3, Real Polls 3, Opinion Poll 2. The continuations below lower the leads to 146.
+GPO had 22 records after the GPO pass. At that point coverage was 245 of 246 records with 2,499 article links; `real-polls-2023-11-29` was the only uncovered record. Leads were 240: MRB 76, Marc 61, GPO 50, Pulse 39, Prorata 6, Interview 3, Real Polls 3, Opinion Poll 2. The continuations below, including the Marc pass, lower the leads to 102.
 
 ## Interview continuation (same day)
 
@@ -127,9 +151,9 @@ Found but not recorded, with reasons in `mrb.notes.md`:
 ## Checks
 
 - Every JSON file validates with `python3 -I`. No duplicate ids, sorted by `fieldworkEnd`, required fields present.
-- 264 records: every stored intention and estimate is 99.5-101.0, except the known Opinion Poll Jan 2024 estimate (98.5 as printed) and the MRB Feb 2024 European estimate (not stored; the printed top-six sum is 82.7). The GPO April 2025 intention bars sum to 101.0, the GPO June 2026 intention to 100.5, the GPO September 2026 intention to 100.3, the Interview October 2026 intention to 99.6, the Pulse November 2026 estimate to 99.5 and the Real Polls November 2024 estimate to 99.7, all as printed.
-- Coverage: 263 of 264 records, 2,638 article links. `real-polls-2023-11-29` is still the only uncovered record.
-- Leads: 146 articles, Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Alco, Metron and Pulse have none.
+- 273 records: every stored intention and estimate is 99.5-101.0, except the known Opinion Poll Jan 2024 estimate (98.5 as printed) and the MRB Feb 2024 European estimate (not stored; the printed top-six sum is 82.7). The GPO April 2025 intention bars sum to 101.0, the GPO June 2026 intention to 100.5, the GPO September 2026 intention to 100.3, the Interview October 2026 intention to 99.6, the Pulse November 2026 estimate to 99.5 and the Real Polls November 2024 estimate to 99.7, all as printed.
+- Coverage: 271 of 273 records, 2,701 article links. `real-polls-2023-11-29` and `marc-2026-02-22` are uncovered; the latter because the Proto Thema article is outside the 8-outlet corpus, not because the record lacks a document.
+- Leads: 102 articles, GPO 46, MRB 34, Marc 9, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Alco, Metron and Pulse have none.
 - Spot checks against PDFs still stand for Opinion Poll Nov 2026, Opinion Poll Oct 2025 and Metron Nov 2026.
 - MRB values were read from the slide images and cross-checked against the printed previous-measurement rows (the grey boxes sum to the previous poll's figures).
 
@@ -145,7 +169,7 @@ Found but not recorded, with reasons in `mrb.notes.md`:
 - **Published dates:** for Opinion Poll this is the site upload date; for MRB it is the broadcast date.
 - **MRB 2025–2026 split charts:** the first image has the seven largest parties; the second has the remainder plus `undecided`/`blank_invalid`. The current fieldwork dates are often not printed on the vote slides; they are the previous-measurement line of the next release or the dates printed in the client coverage.
 - **Pulse 2026 split charts:** the large lower bar is the current measurement and the small upper box is the previous measurement. This is the reverse of the MRB convention.
-- **Marc October 2024:** the Iefimerida gallery carries the printed ταυτότητα alongside the split vote charts; later Marc decks do not.
+- **Marc October 2024:** the Iefimerida gallery carries the printed ταυτότητα alongside the split vote charts. The 2025-2026 Marc/ANT1 decks on Enikos and the Πρώτο Θέμα PDFs on Proto Thema also carry an identity page, which is how the nine later records were added.
 
 
 ## Ownership and connections (second enrichment pass)
@@ -173,15 +197,15 @@ Folder: `web/scripts/elections/polls/outlet-articles/`. Counts and method in its
 - **2,944 poll-related articles** from 8 of the 10 outlets, 2023-06-26 → 2026-12-08.
 - Iefimerida 650, Flash.gr 449, In.gr 477, Ta Nea 371, To Vima 378, Naftemporiki 559, Proto Thema 31, Newsbomb 29.
 - **1,371** mention a pollster in the title/excerpt; **1,655** have a Greek-scope title.
-- `coverage.json` matches 263 of 264 poll records to at least one article (2,638 article links).
-- `leads.json` has **146** articles that name a pollster but do not match an existing poll record. The biggest lead sets: Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Alco, Metron and Pulse have no leads left. This is where the missing polls are.
+- `coverage.json` matches 271 of 273 poll records to at least one article (2,701 article links).
+- `leads.json` has **102** articles that name a pollster but do not match an existing poll record. The biggest lead sets: GPO 46, MRB 34, Marc 9, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Alco, Metron and Pulse have no leads left. This is where the missing polls are.
 - Kathimerini (403) and ANT1/antenna.gr (no usable poll tag) are not scraped yet.
 - **GPO document discovery:** `lead-documents-gpo.json` follows the 157 GPO leads. 82 articles contain at least one GPO chart image (314 images total) and 5 contain a PDF. Three GPO PDFs were downloaded: October 2023 (iefimerida), March 2025 (Flash.gr, fieldwork 6-10 Mar, n=1,100) and June 2025 (Parapolitika FM, n=1,000). The March and June PDFs are text tables; October 2023 is image-only. This is the route to filling the 2023-2025 GPO gap.
 
 ## Next candidates
 
-- **Use the leads first.** `leads.json` now has 146 articles. Marc is the biggest set (53), then GPO (46), MRB (34), Prorata (6), Interview (3), Opinion Poll (2) and Real Polls (2). Open the article, find the pollster's PDF/image with a printed ταυτότητα, extract the figures, then add the record.
-- **Marc:** the 53 leads are the Dec 2024 → Nov 2026 releases. The charts are complete on Iefimerida/Flash.gr/Naftemporiki, but no printed ταυτότητα was found. The Dec 2024–Nov 2025 releases may have one on a client page not checked yet; the Sept 2026 deck is the best next candidate.
+- **Use the leads first.** `leads.json` now has 102 articles. GPO is the biggest set (46), then MRB (34), Marc (9), Prorata (6), Interview (3), Opinion Poll (2) and Real Polls (2). Open the article, find the pollster's PDF/image with a printed ταυτότητα, extract the figures, then add the record.
+- **Marc:** the 9 remaining leads are 2025-04-02/03 and 2025-05-17, plus one Newsbomb round-up. The Enikos/Proto Thema route cleared Jan 2025, Oct 2025, Nov 2025, April–June 2026 and Sept–Nov 2026; check the remaining client galleries for a printed ταυτότητα.
 - **GPO:** the remaining 46 leads point at 2023, September–December 2024, June–August and November 2025, and May/August–December 2026. The June 2026 release is now in.
 - **MRB:** the 34 leads are mostly the 2023, early-2024 and 2025-2026 thematic releases. The 2024-12-18 intention first half and the 2026-05-07 estimate second half are the nearest full records.
 - **Pulse:** all leads are cleared. The remaining gaps are Nov/Dec 2025 and May 2026, whose posts do not print dates/sample.
@@ -196,6 +220,13 @@ Next session: `docs/prompts/2026-12-08-elections-polls/handoff.md`.
 
 ## Committed
 
+- `52dde03` — the February 2026 Marc poll from Proto Thema.
+- `f8766d5` — refreshed coverage and leads after the February add.
+- `33653aa` — two Marc/Πρώτο Θέμα PDFs from Proto Thema: 2025-11-30 and 2026-05-03.
+- `58bfb9f` — refreshed coverage and leads after the Proto Thema adds.
+- `496f05c` — six Marc records with printed identities from the Enikos deck.
+- `944763e` — refreshed coverage and leads after the Marc adds.
+- `f5c3a39` — lead-check notes for GPO, MRB, Pulse, Prorata, Opinion Poll, Real Polls and Interview.
 - `5eab031` — first poll pass, ownership map and outlet coverage.
 - `a043952` — Alco completion and the first eight GPO polls.
 - `38f97e7` — this GPO pass: eight more GPO records, the June 2025 intention table, and refreshed coverage/leads.
