@@ -4,9 +4,9 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Result
 
-- 17 records: 13 parliamentary and 4 European polls, 2023-11-16 → 2026-11-12.
-- Clients: Πρώτο Θέμα, ANT1. Source tiers: 8 `pollster-site` (marc.gr PDFs) and 9 `pollster-document` (the October 2024 deck hosted by Iefimerida; the January 2025, October 2025, June 2026, September 2026, October 2026 and November 2026 decks hosted by Enikos; the November 2025 and April 2026 PDFs hosted by Proto Thema).
-- The eight new records come from full Marc presentations: six ANT1 decks on Enikos and two Πρώτο Θέμα PDFs on Proto Thema. All carry the printed ταυτότητα.
+- 18 records: 14 parliamentary and 4 European polls, 2023-11-16 → 2026-11-12.
+- Clients: Πρώτο Θέμα, ANT1. Source tiers: 8 `pollster-site` (marc.gr PDFs) and 10 `pollster-document` (the October 2024 deck hosted by Iefimerida; the January 2025, October 2025, June 2026, September 2026, October 2026 and November 2026 decks hosted by Enikos; the November 2025, February 2026 and April 2026 PDFs hosted by Proto Thema).
+- The nine new records come from full Marc presentations: six ANT1 decks on Enikos and three Πρώτο Θέμα PDFs on Proto Thema. All carry the printed ταυτότητα.
 
 ## How the later Marc releases were found
 
@@ -20,6 +20,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
   - 2026-11-12 — `00-tautotita-v2-0-00-02-00.png`: n=1,218, 9-11 Nov 2026, CATI+CAWI, ±2.8%.
 - Proto Thema also hosts Marc's own PDFs for the Πρώτο Θέμα series:
   - 2025-11-30 — `proto-thema-dimoskopisi.pdf`, p.2: n=1,252, 18-26 Nov 2025, CATI+CAWI, ±2.9%.
+  - 2026-02-22 — `πρωτο_θεμα_φεβ_2026.pdf`, p.2: n=1,314, 9-18 Feb 2026, CATI+CAWI, ±2.7%.
   - 2026-05-03 — `πανελλαδικη_πρωτο_θεμα_28_april_2026.pdf`, p.2: n=1,141, 23-28 April 2026, CATI+CAWI, ±2.9%.
 - The vote charts sit in the same galleries: intention in 2-4 images and estimate in 2-3 images or one range table. The October 2026 estimate prints a range (ΑΠΟ / ΜΕΣΗ ΤΙΜΗ / ΕΩΣ); the middle value is stored.
 
@@ -50,7 +51,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Sum checks
 
-- All 17 records pass: every stored intention and estimate sums to 100.0.
+- All 18 records pass: every stored intention and estimate sums to 100.0.
 - The October 2026 estimate stores the printed middle value of each range and sums to 100.0.
 
 ## New keys
@@ -62,5 +63,5 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 ## Effort
 
 - 9 PDFs parsed with `pdftotext -layout`; the October 2024 deck read from 6 chart images and the ταυτότητα image.
-- The eight new decks: six read from 36 vote-chart images and 6 ταυτότητα images in the Enikos galleries; two parsed with `pdftotext -layout` from the Proto Thema PDFs.
+- The nine new decks: six read from 36 vote-chart images and 6 ταυτότητα images in the Enikos galleries; three parsed with `pdftotext -layout` from the Proto Thema PDFs.
 - About 25 client articles checked for a printed ταυτότητα in the remaining releases; only the Enikos ANT1 galleries carried one.
