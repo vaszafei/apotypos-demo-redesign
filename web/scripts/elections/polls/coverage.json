@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "note": "Articles from the 8 scraped outlets matched to poll records by pollster mention and publication date within 3 days before / 60 days after fieldwork end.",
-  "pollsWithCoverage": 260,
+  "pollsWithCoverage": 263,
   "coverage": [
     {
       "pollId": "metron-analysis-2023-09-26",
@@ -5451,6 +5451,25 @@
           "date": "2024-12-16",
           "title": "Δημοσκόπηση Opinion Poll: Προβάδισμα 11,2 μονάδων της ΝΔ – Πληγώνει την Κυβέρνηση η ακρίβεια",
           "url": "https://www.tovima.gr/2024/12/16/politics/dimoskopisi-opinion-poll-provadisma-112-monadon-tis-nd-pligonei-tin-kyvernisi-i-akriveia/"
+        }
+      ]
+    },
+    {
+      "pollId": "real-polls-2024-11-13",
+      "pollster": "Real Polls",
+      "fieldworkEnd": "2024-11-13",
+      "articles": [
+        {
+          "outlet": "Iefimerida",
+          "date": "2024-11-13",
+          "title": "Δημοσκόπηση Real Polls: Καταποντισμός για ΣΥΡΙΖΑ, όγδοο κόμμα με 3,6% -Τον ξεπερνά το νέο κόμμα Κασσελάκη",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-real-ogdoos-syriza-xeperna-o-kasselakis"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2024-12-11",
+          "title": "Δημοσκόπηση Realpolls: Προβάδισμα 13 μονάδων της ΝΔ -Στο 13,4% το ΠΑΣΟΚ, ισοψηφία τριών κομμάτων για την τρίτη θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-realpolls-nd-pasok-triti-thesi"
         }
       ]
     },
@@ -12098,6 +12117,55 @@
       ]
     },
     {
+      "pollId": "pulse-rc-2026-01-19",
+      "pollster": "Pulse RC",
+      "fieldworkEnd": "2026-01-19",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-21",
+          "title": "Δημοσκόπηση Pulse: Mε 16,5% προηγείται η ΝΔ-Προσμονή στην κεντροαριστερά για Καρυστιανού και Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-pulse-bsqjc-1044138"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-21",
+          "title": "Δημοσκόπηση Pulse: Μπροστά με 16,5 μονάδες η ΝΔ -Από πού αντλεί ψήφους η Καρυστιανού, χαμηλά Τσίπρας-Σαμαράς",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-mprosta-nd-165"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-21",
+          "title": "Δημοσκόπηση Pulse: Πώς επηρεάζει το πολιτικό σκηνικό το «κόμμα Καρυστιανού» – Προβάδισμα ΝΔ με 16,5 μονάδες",
+          "url": "https://www.tanea.gr/2026/01/21/politics/dimoskopisi-pulse-pos-epireazei-to-politiko-skiniko-to-komma-karystianou-provadisma-nd-me-165-monades/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-21",
+          "title": "Δημοσκόπηση Pulse: Ενισχύεται η ΝΔ, απώλειες για την αντιπολίτευση",
+          "url": "https://www.tovima.gr/2026/01/21/politics/dimoskopisi-pulse-enisxyetai-i-nd-apoleies-gia-tin-antipoliteysi/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-03-11",
+          "title": "Δημοσκόπηση Pulse: Στο 31,5% η ΝΔ, «θετική» ψήφος για τις κινήσεις προστασίας της Κύπρου",
+          "url": "https://www.flash.gr/dimoskopisi-pulse-sto-9-5-i-nd-apo-pasok-thetiki-psifos-gia-tis-kiniseis-prostasias-tis-kyproy-1052392"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-03-11",
+          "title": "Δημοσκόπηση Pulse: Ανεβάζει τα ποσοστά της η ΝΔ -Πτώση 5 μονάδων για την Καρυστιανού, τι ανησυχεί τους πολίτες για τη Μέση Ανατολή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-anebazei-ta-pososta-tis-i-nd"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-03-11",
+          "title": "Δημοσκόπηση Pulse: Ποια είναι η διαφορά της ΝΔ από το ΠΑΣΟΚ – Ανατροπή ξανά στην 3η θέση",
+          "url": "https://www.tanea.gr/2026/03/11/politics/pulse-stis-145-monades-mprosta-i-nd-apo-to-pasok-i-pleysi-eleytherias-trito-komma-ksana/"
+        }
+      ]
+    },
+    {
       "pollId": "metron-analysis-2026-01-20",
       "pollster": "Metron Analysis",
       "fieldworkEnd": "2026-01-20",
@@ -15271,6 +15339,55 @@
           "date": "2026-06-24",
           "title": "Δημοσκόπηση Real Polls: Μονοψήφια η διαφορά ΝΔ – ΕΛΑΣ, 3η η Ελπίδα, 4ο το ΠαΣοΚ",
           "url": "https://www.tovima.gr/2026/06/24/politics/dimoskopisi-real-polls-monopsifia-i-diafora-nd-elas-3i-i-elpida-4o-to-pasok/"
+        }
+      ]
+    },
+    {
+      "pollId": "gpo-2026-06-25",
+      "pollster": "GPO",
+      "fieldworkEnd": "2026-06-25",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-27",
+          "title": "Δημοσκόπηση GPO: Άνοδος για ΝΔ στο 29,4% και 2η η ΕΛΑΣ του Τσίπρα – Υποχωρούν ΠΑΣΟΚ και Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-gpo-anodos-gia-nd-sto-29-4-kai-2i-i-elas-toy-tsipra-ypochoroyn-pasok-kai-karystianoy-1069152"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-27",
+          "title": "Δημοσκόπηση GPO: Ανοδικά η ΝΔ στο 29,4%, ενισχύεται η ΕΛΑΣ του Τσίπρα -Χάνουν έδαφος ΠΑΣΟΚ και Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-anodika-i-nd-sto-294-enishyetai-i-elas-toy-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-27",
+          "title": "Δημοσκόπηση GPO: Ανεβαίνει στο 29,4% η ΝΔ, κέρδη και για τον Τσίπρα, πέφτει το ΠΑΣΟΚ, ξεφούσκωσε η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2129988/dimoskopisi-gpo-anevainei-sto-294-i-nd-kerdi-kai-gia-ton-tsipra-peftei-to-pasok-xefoyskose-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-06-27",
+          "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ με 29,4%, δεύτερος ο Τσίπρας – Πτώση για ΠΑΣΟΚ και Καρυστιανού",
+          "url": "https://www.tanea.gr/2026/06/27/politics/dimoskopisi-gpo-mprosta-i-nd-me-294-deyteros-o-tsipras-ptosi-gia-pasok-kai-karystianou/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-13",
+          "title": "Δημοσκόπηση GPO για το iefimerida: Πρώτη σταθερά η ΝΔ με 29,3% -Δεύτερη η ΕΛΑΣ, ΠΑΣΟΚ και Καρυστιανού σε πτωτική πορεία",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-gia-iefimerida-12-7-26"
+        },
+        {
+          "outlet": "Newsbomb",
+          "date": "2026-07-13",
+          "title": "Δημοσκόπηση GPO: Σταθερά μεγάλο προβάδισμα για τη ΝΔ– Βραχνάς η ακρίβεια, πώς θα ψηφίσουν οι πολίτες",
+          "url": "https://www.newsbomb.gr/politikh/story/1749363/dimoskopisi-gpo-stathera-megalo-provadisma-gia-ti-nd-vraxnas-i-akriveia-pos-tha-psifisoun-oi-polites"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-14",
+          "title": "GPO: Το Β' μέρος της δημοσκόπησης για το iefimerida: Ποιους θεωρούν οι πολίτες συμμάχους της Ελλάδας και ποιους εχθρούς",
+          "url": "https://www.iefimerida.gr/politiki/gpo-b-meros-tis-dimoskopisis-gia-iefimerida-symmahoi-elladas"
         }
       ]
     },

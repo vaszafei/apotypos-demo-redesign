@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "note": "Articles that name a pollster but do not match an existing poll record within the 60-day window. They are leads to missing polls, not verified records.",
-  "count": 155,
+  "count": 146,
   "leads": [
     {
       "pollster": "gpo",
@@ -268,34 +268,6 @@
       "date": "2025-01-23",
       "title": "Δημοσκόπηση GPO: Προβάδισμα 10,1 μονάδων για ΝΔ -Ακόμη και αν συνεργαστούν στην Κεντροαριστερά, δεν κερδίζουν Μητσοτάκη",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-kentroaristera"
-    },
-    {
-      "pollster": "gpo",
-      "outlet": "Flash.gr",
-      "date": "2026-06-27",
-      "title": "Δημοσκόπηση GPO: Άνοδος για ΝΔ στο 29,4% και 2η η ΕΛΑΣ του Τσίπρα – Υποχωρούν ΠΑΣΟΚ και Καρυστιανού",
-      "url": "https://www.flash.gr/dimoskopisi-gpo-anodos-gia-nd-sto-29-4-kai-2i-i-elas-toy-tsipra-ypochoroyn-pasok-kai-karystianoy-1069152"
-    },
-    {
-      "pollster": "gpo",
-      "outlet": "Iefimerida",
-      "date": "2026-06-27",
-      "title": "Δημοσκόπηση GPO: Ανοδικά η ΝΔ στο 29,4%, ενισχύεται η ΕΛΑΣ του Τσίπρα -Χάνουν έδαφος ΠΑΣΟΚ και Καρυστιανού",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-anodika-i-nd-sto-294-enishyetai-i-elas-toy-tsipra"
-    },
-    {
-      "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2026-06-27",
-      "title": "Δημοσκόπηση GPO: Ανεβαίνει στο 29,4% η ΝΔ, κέρδη και για τον Τσίπρα, πέφτει το ΠΑΣΟΚ, ξεφούσκωσε η Καρυστιανού",
-      "url": "https://www.naftemporiki.gr/politics/2129988/dimoskopisi-gpo-anevainei-sto-294-i-nd-kerdi-kai-gia-ton-tsipra-peftei-to-pasok-xefoyskose-i-karystianoy/"
-    },
-    {
-      "pollster": "gpo",
-      "outlet": "Ta Nea",
-      "date": "2026-06-27",
-      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ με 29,4%, δεύτερος ο Τσίπρας – Πτώση για ΠΑΣΟΚ και Καρυστιανού",
-      "url": "https://www.tanea.gr/2026/06/27/politics/dimoskopisi-gpo-mprosta-i-nd-me-294-deyteros-o-tsipras-ptosi-gia-pasok-kai-karystianou/"
     },
     {
       "pollster": "gpo",
@@ -1040,34 +1012,6 @@
       "url": "https://www.naftemporiki.gr/politics/2044262/i-proti-dimoskopisi-tis-prorata-gia-tin-epistrofi-tsipra-sti-naytemporiki-tv-ti-pisteyoyn-oi-polites-gia-to-neo-komma-posoi-tha-to-psifizan/"
     },
     {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-01-21",
-      "title": "Δημοσκόπηση Pulse: Mε 16,5% προηγείται η ΝΔ-Προσμονή στην κεντροαριστερά για Καρυστιανού και Τσίπρα",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-bsqjc-1044138"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-01-21",
-      "title": "Δημοσκόπηση Pulse: Μπροστά με 16,5 μονάδες η ΝΔ -Από πού αντλεί ψήφους η Καρυστιανού, χαμηλά Τσίπρας-Σαμαράς",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-mprosta-nd-165"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-01-21",
-      "title": "Δημοσκόπηση Pulse: Πώς επηρεάζει το πολιτικό σκηνικό το «κόμμα Καρυστιανού» – Προβάδισμα ΝΔ με 16,5 μονάδες",
-      "url": "https://www.tanea.gr/2026/01/21/politics/dimoskopisi-pulse-pos-epireazei-to-politiko-skiniko-to-komma-karystianou-provadisma-nd-me-165-monades/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-01-21",
-      "title": "Δημοσκόπηση Pulse: Ενισχύεται η ΝΔ, απώλειες για την αντιπολίτευση",
-      "url": "https://www.tovima.gr/2026/01/21/politics/dimoskopisi-pulse-enisxyetai-i-nd-apoleies-gia-tin-antipoliteysi/"
-    },
-    {
       "pollster": "real-polls",
       "outlet": "Naftemporiki",
       "date": "2023-10-13",
@@ -1080,13 +1024,6 @@
       "date": "2024-09-13",
       "title": "Δημοσκόπηση Realpolls: Θρίλερ Ανδρουλάκη-Δούκα για την ηγεσία του ΠΑΣΟΚ -Τα ποσοστά των υποψηφίων",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pasok-doykas-androylakis"
-    },
-    {
-      "pollster": "real-polls",
-      "outlet": "Iefimerida",
-      "date": "2024-11-13",
-      "title": "Δημοσκόπηση Real Polls: Καταποντισμός για ΣΥΡΙΖΑ, όγδοο κόμμα με 3,6% -Τον ξεπερνά το νέο κόμμα Κασσελάκη",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-real-ogdoos-syriza-xeperna-o-kasselakis"
     }
   ]
 }
