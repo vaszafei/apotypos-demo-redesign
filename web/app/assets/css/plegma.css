@@ -876,7 +876,12 @@
 .un-il-map > svg.is-zoomed { cursor: grab; }
 .un-il-map > svg.is-zoomed:active { cursor: grabbing; }
 .un-il-land { transition: opacity 0.45s; }
-.un-il-arc { transition: opacity 0.2s; }
+.un-il-land.is-switching path { transition: stroke 0.6s, stroke-opacity 0.6s, stroke-width 0.6s; }
+.un-il-arc { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.45s ease-in, opacity 0.3s; }
+.un-il-arc.is-on { stroke-dashoffset: 0; transition: stroke-dashoffset 0.8s ease-out, opacity 0.3s; }
+.un-il-arc-dot { transition: opacity 0.35s; }
+.un-il-name { transition: opacity 0.45s; }
+@media (prefers-reduced-motion: reduce) { .un-il-land.is-switching path, .un-il-arc, .un-il-arc.is-on, .un-il-arc-dot, .un-il-name { transition: none; } }
 .un-il-hit { fill: transparent; cursor: pointer; }
 .un-il-region { cursor: default; }
 /* The button of the layer is the one of the overview (a rectangle of 6 px, black while it is on). */

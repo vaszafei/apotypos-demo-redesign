@@ -6,7 +6,8 @@ import type { Tip } from '~/stores/tooltip'
 // Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη, from its data: the earth as a lattice of dots in 75% of the body, and a column of rings and lists in the other 25%. A country is its own land, tinted by the share of its speech
 // on the topic (stronger = deeper), so there is no dot for each country: a dot appears only where a country is too small to have land and on a zoom into a region. A pointer on a country reads its speech,
 // a click on the name of a region goes into it, the wheel zooms in and out at the pointer and a drag moves the map, the button changes the layer (the topic, or the attacks on Israel), and a day of the
-// chart under the map lights who spoke that day.
+// chart under the map lights who spoke that day. The change of layer has an order: going to the attacks the land recolours first and the arcs draw in after, from the nearest to the farthest, and the names come last; going back the arcs
+// leave first, then the land recolours and the names come.
 const props = defineProps<{ rows: UnSpeech[] }>()
 const { t, locale } = useI18n()
 const route = useRoute()
@@ -20,6 +21,31 @@ const page = computed(() => unIsraelPage(props.rows))
 const W = unMap
 const WORLD = W.view
 const layer = computed(() => (route.query.layer === 'attacks' ? 'attacks' : 'topic'))
+// What is drawn lags behind the layer asked for: `landLayer` (the colors of the land and the dots), `drawn` (the arcs) and `labelsOn` (the names of the attackers), each after the one before it.
+const landLayer = ref<'topic' | 'attacks'>(layer.value)
+const drawn = ref(layer.value === 'attacks')
+const labelsOn = ref(layer.value === 'attacks')
+const switching = ref(false)
+let timers: ReturnType<typeof setTimeout>[] = []
+const later = (fn: () => void, ms: number) => { timers.push(setTimeout(fn, ms)) }
+const clearTimers = () => { timers.forEach(clearTimeout); timers = [] }
+const ARC_AT = 650
+const ARC_SPREAD = 900
+watch(layer, (l) => {
+  clearTimers()
+  const quick = matchMedia('(prefers-reduced-motion: reduce)').matches
+  switching.value = !quick
+  later(() => { switching.value = false }, 2600)
+  if (l === 'attacks') {
+    landLayer.value = 'attacks'; drawn.value = false; labelsOn.value = false
+    later(() => { drawn.value = true }, quick ? 0 : ARC_AT)
+    later(() => { labelsOn.value = true }, quick ? 0 : ARC_AT + ARC_SPREAD + 750)
+  } else {
+    drawn.value = false; labelsOn.value = false
+    later(() => { landLayer.value = 'topic' }, quick ? 0 : 500)
+  }
+})
+onBeforeUnmount(clearTimers)
 const zoom = computed(() => (UN_MAP_ZOOMS.includes(route.query.zoom as string) ? (route.query.zoom as string) : null))
 const nav = (q: Record<string, string | undefined>) => router.replace({ query: { ...route.query, ...q } })
 const countryName = (c: string) => (locale.value === 'el' ? UN_COUNTRY_EL[c] ?? c : c)
@@ -133,7 +159,10 @@ const relaxed = computed<Dot[]>(() => {
 const dots = computed(() => relaxed.value.filter(d => d.r.share && (zoom.value ? inBox(d, boxOf(zoom.value)) : tiny(d))))
 const attackers = computed(() => relaxed.value.filter(d => d.r.il))
 const arcFrom = (d: Dot) => { const mx = (d.x + IL.x) / 2, my = (d.y + IL.y) / 2; const dist = Math.hypot(IL.x - d.x, IL.y - d.y); return `M${d.x.toFixed(1)} ${d.y.toFixed(1)} Q${mx.toFixed(1)} ${(my - dist * 0.22).toFixed(1)} ${IL.x} ${IL.y}` }
-const arcShown = (d: Dot) => layer.value === 'attacks' || hovered.value === d.r.country
+const arcOn = (d: Dot) => (layer.value === 'attacks' && drawn.value) || hovered.value === d.r.country
+// The arcs draw in from the nearest to Israel to the farthest, spread over ARC_SPREAD ms; one that a pointer asks for comes at once.
+const arcRank = computed(() => new Map([...attackers.value].sort((a, b) => Math.hypot(a.x - IL.x, a.y - IL.y) - Math.hypot(b.x - IL.x, b.y - IL.y)).map((d, i, all) => [d.r.country, i / Math.max(1, all.length - 1)])))
+const arcDelay = (d: Dot) => (layer.value === 'attacks' && drawn.value && hovered.value !== d.r.country ? Math.round((arcRank.value.get(d.r.country) ?? 0) * ARC_SPREAD) : 0)
 const arcOpacity = (d: Dot) => (hovered.value ? (hovered.value === d.r.country ? 0.95 : 0.08) : dayOn.value !== null || regionOn.value ? (lit(d.r) ? 0.7 : 0.06) : 0.5)
 
 // The land: a path of dots for each country, from the lattice that fits the zoom: the world's, or zoomed in the finer or the deep one (only their tiles in view).
@@ -155,12 +184,14 @@ const land = computed(() => {
 })
 const depth = (d: Dot | undefined) => (d?.r.share ? 0.4 + Math.min(0.56, d.r.share * 1.6) : 0)
 const landStyle = (d: Dot | undefined) => {
-  const attack = layer.value === 'attacks'
+  const attack = landLayer.value === 'attacks'
   if (!d?.r.share) return { c: 'var(--ink)', o: attack ? 0.12 : 0.24, w: 0.52 }
   const on = lit(d.r)
   if (attack) return d.r.il ? { c: 'var(--stance-critical)', o: on ? 0.85 : 0.15, w: 0.74 } : { c: unRegionColor(d.r.region), o: (on ? 0.5 : 0.1) * depth(d) / 0.9, w: 0.64 }
   return { c: unRegionColor(d.r.region), o: on ? depth(d) : 0.1, w: 0.62 + Math.min(0.28, d.r.share * 0.7) }
 }
+// The names of a layer come when its land and its arcs are there.
+const namesOn = computed(() => landLayer.value === layer.value && (layer.value === 'topic' || labelsOn.value))
 const hoverLand = computed(() => { const a3 = hovered.value ? base.value.find(d => d.r.country === hovered.value)?.a3 : null; return a3 ? land.value.filter(c => c.a3 === a3) : [] })
 const hoverDot = computed(() => (hovered.value ? relaxed.value.find(d => d.r.country === hovered.value) ?? null : null))
 
@@ -274,7 +305,7 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
           ref="svgEl" :viewBox="`${view.x} ${view.y} ${view.w} ${view.h}`" :class="{ 'is-zoomed': scale > 1.001 }" :style="{ aspectRatio: `${view.w} / ${view.h}`, maxHeight: `${MAX_HEIGHT}px` }" role="img" :aria-label="t('unil.map.aria')"
           @wheel="onWheel" @pointerdown="onDown" @pointermove="onMove" @pointerup="onUp" @pointercancel="onUp" @click.capture="onClickCapture"
         >
-          <g fill="none" stroke-linecap="round" class="un-il-land">
+          <g fill="none" stroke-linecap="round" class="un-il-land" :class="{ 'is-switching': switching }">
             <path v-for="c in land" :key="c.key" :d="c.d" :stroke="landStyle(c.dot).c" :stroke-width="landStyle(c.dot).w * c.p" :stroke-opacity="landStyle(c.dot).o" />
           </g>
           <g fill="none" stroke-linecap="round">
@@ -283,14 +314,14 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
           </g>
           <g fill="none">
             <template v-for="d in attackers" :key="`a${d.r.country}`">
-              <path v-if="arcShown(d)" :d="arcFrom(d)" class="un-il-arc" stroke="var(--stance-critical)" :stroke-width="(0.9 + d.r.il * 0.55) * px" :opacity="arcOpacity(d)" pointer-events="none" />
-              <circle v-if="arcShown(d)" :cx="d.x" :cy="d.y" :r="2.6 * px" fill="var(--stance-critical)" :opacity="arcOpacity(d)" pointer-events="none" />
+              <path class="un-il-arc" :class="{ 'is-on': arcOn(d) }" pathLength="1" :d="arcFrom(d)" stroke="var(--stance-critical)" :stroke-width="(0.9 + d.r.il * 0.55) * px" :style="{ opacity: arcOn(d) ? arcOpacity(d) : 0, transitionDelay: `${arcDelay(d)}ms` }" pointer-events="none" />
+              <circle class="un-il-arc-dot" :cx="d.x" :cy="d.y" :r="2.6 * px" fill="var(--stance-critical)" :style="{ opacity: arcOn(d) ? arcOpacity(d) : 0, transitionDelay: `${arcDelay(d)}ms` }" pointer-events="none" />
             </template>
           </g>
           <g>
             <template v-for="d in dots" :key="d.r.country">
               <line v-if="d.x !== d.ox || d.y !== d.oy" :x1="d.ox" :y1="d.oy" :x2="d.x" :y2="d.y" stroke="var(--ink)" :stroke-width="px" opacity="0.4" />
-              <circle :cx="d.x" :cy="d.y" :r="d.rr * px" :fill="d.r.main ? unRegionColor(d.r.region) : 'var(--surface-page)'" :stroke="layer === 'attacks' && d.r.il ? 'var(--stance-critical)' : unRegionColor(d.r.region)" :stroke-width="1.5 * px" :opacity="!lit(d.r) ? 0.12 : layer === 'attacks' ? (d.r.il ? 1 : 0.4) : 1" />
+              <circle :cx="d.x" :cy="d.y" :r="d.rr * px" :fill="d.r.main ? unRegionColor(d.r.region) : 'var(--surface-page)'" :stroke="landLayer === 'attacks' && d.r.il ? 'var(--stance-critical)' : unRegionColor(d.r.region)" :stroke-width="1.5 * px" :opacity="!lit(d.r) ? 0.12 : landLayer === 'attacks' ? (d.r.il ? 1 : 0.4) : 1" />
               <circle v-if="d.r.r.greece.n && layer === 'topic' && lit(d.r)" :cx="d.x" :cy="d.y" :r="(d.rr + 3.5) * px" fill="none" stroke="var(--ink)" :stroke-width="px" :stroke-dasharray="`${2 * px} ${2 * px}`" />
               <circle class="un-il-hit" :cx="d.x" :cy="d.y" :r="Math.max(d.rr, 6) * px" @pointermove="e => enter(d, e)" @pointerleave="leave" @click="e => pin(d, e)" />
             </template>
@@ -298,7 +329,7 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
             <circle class="un-il-hit" :cx="IL.x" :cy="IL.y" :r="9 * px" @pointermove="e => show(ilTip, e)" @pointerleave="tooltip.hide()" />
           </g>
           <g pointer-events="none">
-            <text v-for="n in names" :key="n.key" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px`, opacity: hovered && hovered !== n.key ? 0.25 : 1 }" :x="n.x" :y="n.y" :text-anchor="n.end ? 'end' : 'start'">{{ n.text }}</text>
+            <text v-for="n in names" :key="n.key" class="un-label un-il-name" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px`, opacity: !namesOn ? 0 : hovered && hovered !== n.key ? 0.25 : 1 }" :x="n.x" :y="n.y" :text-anchor="n.end ? 'end' : 'start'">{{ n.text }}</text>
             <text v-if="hoverDot && !names.some(n => n.key === hoverDot!.r.country)" class="un-label" :style="{ fontSize: `${11.5 * px}px`, strokeWidth: `${3 * px}px` }" :x="hoverDot.x + (hoverDot.rr + 5) * px" :y="hoverDot.y + 4 * px">{{ countryName(hoverDot.r.country) }}</text>
           </g>
           <g v-if="!zoom && scale < NAMES_AT">
