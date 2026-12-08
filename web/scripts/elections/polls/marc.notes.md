@@ -35,7 +35,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 - **Jun 2023:** the two June 2023 ANT1 files are before the window (fieldwork 13 and 22 June).
 - **Sep-Oct 2023, Feb 2024 (national):** not on marc.gr.
 - **2024-12-02:** only TV graphics on Enikos/Flash.gr; no printed ταυτότητα found.
-- **2025-04-02/03, 2025-05-17:** charts and article text, but no printed ταυτότητα in the Enikos galleries or the eight scraped outlets. Re-checked 2026-12-08 on the Iefimerida articles of 2025-04-02 (`dimoskopisi-marc-nd-pasok-zoi`: `ektimisi.jpg`, `prothesi.jpg.png`, `antipoliteysi.png`) and 2025-04-03 (`dimoskopisi-marc-kritiria-psifoy-ellinon-nd`: `marc1`-`marc910`): all are ANT1/Marc TV graphics (source line «ΠΗΓΗ: ΑΝΤ1/MARC», the previous measurement printed as 13/01/25), with no dates, sample or method. The 2025-04-02 Enikos gallery has only ANT1 TV graphics.
+- **2025-04-02/03 (added 2026-12-08 as an estimate-only record, `marc-2025-04-01`; dates and n=1,139 from the Wikipedia table, see the record) and 2025-05-17:** charts and article text, but no printed ταυτότητα in the Enikos galleries or the eight scraped outlets. Re-checked 2026-12-08 on the Iefimerida articles of 2025-04-02 (`dimoskopisi-marc-nd-pasok-zoi`: `ektimisi.jpg`, `prothesi.jpg.png`, `antipoliteysi.png`) and 2025-04-03 (`dimoskopisi-marc-kritiria-psifoy-ellinon-nd`: `marc1`-`marc910`): all are ANT1/Marc TV graphics (source line «ΠΗΓΗ: ΑΝΤ1/MARC», the previous measurement printed as 13/01/25), with no dates, sample or method. The 2025-04-02 Enikos gallery has only ANT1 TV graphics.
 - **2025-09-13 (double poll before/after the TIF):** referenced on Proto Thema, but no identity PDF or printed ταυτότητα was found on the page checked. Not added.
 - **2026-06-06, 2026-07-25:** charts on Flash.gr/Iefimerida/Naftemporiki; no printed ταυτότητα found. The 2026-07-25 Enikos article gives dates and N in its text, but not on a pollster slide, so it stays a lead.
 - **2026-11-12:** recorded. The B' μέρος article (2026-11-13) is a separate thematic release, not a second vote record.
@@ -66,3 +66,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 - 9 PDFs parsed with `pdftotext -layout`; the October 2024 deck read from 6 chart images and the ταυτότητα image.
 - The nine new decks: six read from 36 vote-chart images and 6 ταυτότητα images in the Enikos galleries; three parsed with `pdftotext -layout` from the Proto Thema PDFs.
 - About 25 client articles checked for a printed ταυτότητα in the remaining releases; only the Enikos ANT1 galleries carried one.
+
+## Correction (2026-12-08)
+
+- `marc-2025-01-13`: the intention values of Ελληνική Λύση and ΚΚΕ were stored swapped (EL 7.0 / KKE 6.0); the slide d7 prints KKE 7.0 and Ελληνική Λύση 6.0. Fixed. Other records were not re-read for the same slip.
