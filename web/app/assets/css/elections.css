@@ -13,6 +13,7 @@
 .elw .elw-side { gap: 2px; }
 .elw .elw-side > * { flex: none; }
 .elw .elw-side .plegma-view-title:not(:first-child) { margin-top: var(--space-3); }
+.elw-result-pct { font-size: 10.5px; font-weight: 700; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
 .elw-poll-names line { stroke: var(--ink); stroke-width: 1; opacity: 0.35; }
 .elw-poll-names text { font-size: 10.5px; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
 .elw .elw-bar { grid-area: bar; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); pointer-events: auto; }

@@ -147,6 +147,9 @@ const names = computed(() => {
 })
 
 const inWin = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
+// MOCK: ?res=dots|ticks|flags draws the results on the election lines
+const res = computed(() => String(useRoute().query.res ?? 'ticks'))
+const marks = computed(() => inWin.value.flatMap(e => spread(props.picked.flatMap(k => e.results[k] === undefined ? [] : [{ id: `${e.id}:${k}`, px: x(elwDay(e.date)), py: y(e.results[k]!), ty: y(e.results[k]!), key: k, v: e.results[k]! }]).sort((a, b) => a.py - b.py), 11.5)))
 function sideOf(e: ElwElection) {
   const next = props.data.elections[props.data.elections.indexOf(e) + 1]
   return next && x(elwDay(next.date)) - x(elwDay(e.date)) < 150 ? 'end' : 'start'
@@ -214,6 +217,14 @@ const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
           </g>
           <g clip-path="url(#elw-plot)" class="elw-dots">
             <circle v-for="s in dots" :key="s.id" :cx="s.px" :cy="s.py" :r="hover?.id === s.id ? 6 : isLit(s.poll) ? 4.6 : 3.6" :fill="elwColor(s.key)" :opacity="fade(s.poll)" :stroke="isLit(s.poll) ? 'var(--ink)' : 'var(--surface-page)'" />
+          </g>
+          <g v-if="res !== 'off'" class="elw-results">
+            <template v-for="m in marks" :key="m.id">
+              <circle v-if="res === 'dots'" :cx="m.px" :cy="m.py" r="5.5" :fill="elwColor(m.key)" stroke="var(--ink)" stroke-width="1.5" />
+              <line v-else-if="res === 'ticks'" :x1="m.px - 9" :x2="m.px + 9" :y1="m.py" :y2="m.py" :stroke="elwColor(m.key)" stroke-width="3.5" stroke-linecap="round" />
+              <line v-else-if="res === 'flags'" :x1="m.px" :x2="m.px + 34" :y1="m.py" :y2="m.py" :stroke="elwColor(m.key)" stroke-width="3" stroke-linecap="round" />
+              <text class="elw-result-pct" :x="m.px + (res === 'flags' ? 39 : res === 'dots' ? 10 : 13)" :y="m.ty + 3.5" :fill="elwColor(m.key)">{{ fmtDec(m.v) }}</text>
+            </template>
           </g>
           <g class="elw-house-names">
             <text v-for="n in names" :key="n.key" :x="M.l + CW + 12" :y="n.ty + 4" :fill="elwColor(n.key)">{{ t(`elw.party.${n.key}`) }} {{ fmtDec(n.v) }}</text>
