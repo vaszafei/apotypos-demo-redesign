@@ -95,7 +95,7 @@ const polls = records.map((p) => {
     n: p.sample ?? null,
     scope: p.question === 'european' ? 'european' : 'parliament',
     e: p.estimate ? Object.fromEntries(Object.entries(p.estimate).map(([k, v]) => [k, r1(v)])) : null,
-    i: !p.estimate && intention ? validShare(intention) : null,
+    i: intention ? validShare(intention) : null,
     // The share of the sample that did not name a party (undecided, blank, abstain), when the chart prints it.
     u: intention && gone ? r1(gone) : null,
     url: p.sourceUrl ?? null
@@ -103,7 +103,7 @@ const polls = records.map((p) => {
 }).filter((p) => p.e || p.i)
 
 const count = {}
-for (const p of polls) for (const k of Object.keys(p.e ?? p.i)) count[k] = (count[k] ?? 0) + 1
+for (const p of polls) for (const k of new Set([...Object.keys(p.e ?? {}), ...Object.keys(p.i ?? {})])) count[k] = (count[k] ?? 0) + 1
 const parties = Object.entries(count).filter(([k, n]) => n >= MIN_VALUES && k !== 'other').sort((a, b) => b[1] - a[1]).map(([key, n]) => ({
   key,
   n,
@@ -116,4 +116,4 @@ const body = { elections, parties, pollsters, polls }
 writeFileSync(out, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsWorld"]=${JSON.stringify(body)};\n`)
 const outMap = here('../../../docs/redesign/prototypes/data/electionsMap.js')
 writeFileSync(outMap, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsMap"]=${JSON.stringify({ districts, towns })};\n`)
-console.log(`${elections.length} elections, ${polls.length} polls (${polls.filter((p) => p.e).length} with an estimate), ${parties.length} parties, ${pollsters.length} pollsters -> ${out}`)
+console.log(`${elections.length} elections, ${polls.length} polls (${polls.filter((p) => p.e).length} with an estimate, ${polls.filter((p) => p.i).length} with an intention), ${parties.length} parties, ${pollsters.length} pollsters -> ${out}`)

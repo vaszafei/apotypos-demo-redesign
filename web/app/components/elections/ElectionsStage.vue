@@ -15,7 +15,8 @@ const ordered = computed(() => props.data.parties.map(p => p.key).filter(k => pi
 const names = computed(() => props.data.pollsters.map(h => h.name))
 const askedHouses = typeof route.query.companies === 'string' ? route.query.companies.split(',').filter(n => names.value.includes(n)) : []
 const houses = ref(new Set<string>(askedHouses.length ? askedHouses : names.value))
-const ofKind = computed(() => ({ ...props.data, polls: props.data.polls.filter(p => elwIsEstimate(p) === (kind.value === 'estimate') && houses.value.has(p.pollster)) }))
+// A poll can print both (the estimate and the intention): each tab takes the polls that have its figure and shows that figure alone.
+const ofKind = computed(() => ({ ...props.data, polls: props.data.polls.filter(p => houses.value.has(p.pollster) && (kind.value === 'estimate' ? p.e : p.i)).map(p => (kind.value === 'estimate' ? { ...p, i: null } : { ...p, e: null })) }))
 watch([kind, picked, houses], () => router.replace({ query: { ...route.query, kind: kind.value === 'estimate' ? undefined : kind.value, parties: ordered.value.join(',') || undefined, companies: houses.value.size === names.value.length ? undefined : [...houses.value].join(',') || undefined } }))
 </script>
 
