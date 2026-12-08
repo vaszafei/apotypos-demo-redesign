@@ -171,10 +171,9 @@ export interface UnLabel { x: number, y: number, text: string, small?: boolean, 
 export interface UnNode { x: number, y: number, r: number, color: string, country?: string, topic?: string }
 export interface UnLayout { pos: Map<string, UnPlace>, edges: UnEdge[], labels: UnLabel[], hall: boolean, nodes?: UnNode[], view?: { x: number, y: number, w: number, h: number } }
 
-// A dot is 2.6 px and grows with its speaking time (square root), or on the Israel–Palestine view with its minutes on the topic.
-export const unRadius = (c: UnCountry, topic: boolean, maxMinutes: number) =>
-  topic ? (c.israelMinutes > 0 ? 2.6 + Math.sqrt(c.israelMinutes / maxMinutes) * 8 : 1.8) : 2.6 + Math.sqrt(c.seconds / 60) * 0.6
-export const unOpacity = (c: UnCountry, topic: boolean) => (topic ? (c.israelMinutes > 0 ? 0.9 : 0.22) : 0.85)
+// A dot is 2.6 px and grows with its speaking time (square root).
+export const unRadius = (c: UnCountry) => 2.6 + Math.sqrt(c.seconds / 60) * 0.6
+export const unOpacity = () => 0.85
 
 const curve = (a: { x: number, y: number }, b: { x: number, y: number }, pull: { x: number, y: number }) => {
   const mx = (a.x + b.x) / 2
@@ -414,24 +413,6 @@ export const unGreeceLayout = (i: UnLayoutInput): UnLayout => {
       if (flag && named !== c.name && i.seats.has(named)) edges.push({ d: curve(s, seatOf(i.seats, named), GREECE_PULL), w: 1.6, color: TONE_COLOR[c.greece.tone] ?? 'var(--bar-muted)', o: 0.8 })
     }
   }
-  return { pos, edges, labels, hall: true }
-}
-
-// Παλαιστίνη–Ισραήλ: the hall stays, Israel is the large dot, the others fade and whoever attacked it grows with its attacks, a curve to its seat.
-export const unIsraelLayout = (i: UnLayoutInput): UnLayout => {
-  const israel = i.seats.get('Israel')
-  const pos = new Map<string, UnPlace>([...i.seats].map(([name, s]) => [name, { x: s.x, y: s.y, o: 0.14 }]))
-  if (!israel) return { pos, edges: [], labels: [], hall: true }
-  pos.set('Israel', { x: israel.x, y: israel.y, r: 9, o: 1 })
-  const labels: UnLabel[] = [{ x: israel.x + 11, y: israel.y + 4, text: i.nameOf('Israel') }]
-  const edges: UnEdge[] = []
-  const attackers = i.countries.filter(c => c.attacksOnIsrael > 0 && c.name !== 'Israel').sort((a, b) => b.attacksOnIsrael - a.attacksOnIsrael)
-  attackers.forEach((c, k) => {
-    const s = seatOf(i.seats, c.name)
-    pos.set(c.name, { x: s.x, y: s.y, r: 3.6 + Math.sqrt(c.attacksOnIsrael) * 2.4, o: 0.95 })
-    edges.push({ d: curve(s, israel, { x: HALL.x, y: HALL.y - 200 }), w: 0.8 + c.attacksOnIsrael * 0.35, color: 'var(--stance-critical)', o: 0.6 })
-    if (k < 4) labels.push({ x: s.x + 9, y: s.y - 8, text: `${i.nameOf(c.name)} ${c.attacksOnIsrael}` })
-  })
   return { pos, edges, labels, hall: true }
 }
 
