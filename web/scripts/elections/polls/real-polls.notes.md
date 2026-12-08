@@ -4,13 +4,17 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 ## Result
 
-- 20 national polls, 2023-11-29 → 2026-11-09.
-- Clients: Documento, Star, Protagon. Source tier: `pollster-site` (`realpolls.gr/surveys/...` pages).
+- 21 national polls, 2023-11-29 → 2026-11-09.
+- Clients: Documento, Star, Protagon, ALPHA. Source tiers: 20 `pollster-site` (`realpolls.gr/surveys/...` pages) and 1 `pollster-document` (the November 2024 ALPHA deck hosted by Iefimerida).
 - The series becomes weekly for Protagon in 2025-2026. Real Polls often publishes only one side of the pair: the intention chart on the page, or the LightGBM estimate chart in the Protagon article.
+
+## Added in the second pass
+
+- **2024-11-13, n=1,759, ALPHA.** Full Real Polls deck on Iefimerida: intention `real-poll3.png`, estimate `real-poll1.png`, printed ταυτότητα `real-poll8.png` (12-13 Nov 2024, telephone interviews, ±3%). The estimate bars sum to 99.7 as printed.
 
 ## Gaps
 
-- 2024: January-November. Only the December Star poll is in the file.
+- 2024: January-October. November (ALPHA) and December (Star) are in the file.
 - 2025: January, August. The Protagon series starts in February 2025.
 - 2026: July-August, October, December.
 - For 2026 the intention chart is in the Protagon article, which was Cloudflare-blocked; only the estimate is stored for those polls. For 2025 the estimate chart is in the Protagon article; only the intention is stored.
@@ -25,7 +29,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 ## Sum checks
 
-- Every stored intention and estimate sums to 99.8-100.2.
+- Every stored intention and estimate sums to 99.7-100.2.
 
 ## New keys
 
@@ -33,5 +37,5 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 ## Effort
 
-- 20 pages, about 15-20 values per poll; the charts were read by eye.
+- 21 releases, about 15-20 values per poll; the charts were read by eye. The November 2024 deck was read from the Iefimerida gallery (intention, estimate, ταυτότητα).
 - Wall-clock effort was not logged by the failed agent; the count and checks above are from the output file.
