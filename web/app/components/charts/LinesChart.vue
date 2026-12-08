@@ -8,8 +8,9 @@ import type { Tip } from '~/stores/tooltip'
 // opacity: the opacity of the lines (1 by default). lit: the key of a line that comes forward (thicker, on top) while the others step back.
 // roomy: more room for the names at the line ends (wider, further apart). With `lit` the name of that line is written in ink and bold, the others step back.
 // plain: one line that the title of the card already names, so no name at its end and no legend. sqrt: the vertical axis is the square root of the value. hrefOf: the page of a line (the topic page by default).
+// at: the place of each point on the axis (a number that grows, as a day count), when the points are not evenly spaced; tickLabel: the text under a point (a date by default); with `at` the labels that would touch the one before are left out.
 // tipOf: what the tooltip of a day reads, instead of the values of the lines. The day under the pointer is emitted as `hover` (null when the pointer leaves).
-const props = defineProps<{ dates: string[], series: Series[], caption: string, band?: { from: number, to: number }, tall?: number, sparse?: boolean, sqrt?: boolean, plain?: boolean, opacity?: number, lit?: string | null, roomy?: boolean, hrefOf?: (s: Series) => string, tipOf?: (i: number) => Tip }>()
+const props = defineProps<{ dates: string[], series: Series[], caption: string, band?: { from: number, to: number }, tall?: number, sparse?: boolean, sqrt?: boolean, plain?: boolean, opacity?: number, lit?: string | null, roomy?: boolean, hrefOf?: (s: Series) => string, tipOf?: (i: number) => Tip, at?: number[], tickLabel?: (d: string) => string }>()
 const emit = defineEmits<{ hover: [i: number | null] }>()
 const linkOf = (s: Series) => (props.hrefOf ? props.hrefOf(s) : topicHref(s.key))
 const tooltip = useTooltipStore()
@@ -28,7 +29,7 @@ const plotH = computed(() => height.value - pad.value.top - pad.value.bottom)
 const peak = computed(() => Math.max(...props.series.flatMap(s => s.values), 1))
 const tickStep = computed(() => niceStep(peak.value / (height.value < 300 ? 4 : 6)))
 const yMax = computed(() => Math.ceil(peak.value / tickStep.value) * tickStep.value)
-const X = (i: number) => pad.value.left + (i / Math.max(n.value - 1, 1)) * plotW.value
+const X = (i: number) => pad.value.left + (props.at && props.at.length === n.value && n.value > 1 ? (props.at[i]! - props.at[0]!) / Math.max(1, props.at[n.value - 1]! - props.at[0]!) : i / Math.max(n.value - 1, 1)) * plotW.value
 const f = (v: number) => (props.sqrt ? Math.sqrt(v) : v)
 const Y = (v: number) => pad.value.top + plotH.value - (f(v) / f(yMax.value)) * plotH.value
 
@@ -43,6 +44,11 @@ const ticks = computed(() => {
   return t
 })
 const xTicks = computed(() => {
+  if (props.at) {
+    const out: { d: string, i: number }[] = []
+    for (let i = 0; i < n.value; i++) if (!out.length || X(i) - X(out[out.length - 1]!.i) >= 64) out.push({ d: props.dates[i]!, i })
+    return out
+  }
   const step = plotW.value / Math.max(n.value - 1, 1)
   const fit = Math.max(1, Math.ceil(72 / step))
   const every = fit > 7 ? Math.ceil(fit / 7) * 7 : fit
@@ -89,7 +95,8 @@ const cut = (s: string) => (s.length > maxChars.value ? `${s.slice(0, maxChars.v
 const hover = ref<number | null>(null)
 const read = (e: PointerEvent) => {
   const box = (e.currentTarget as SVGElement).ownerSVGElement!.getBoundingClientRect()
-  const i = Math.max(0, Math.min(n.value - 1, Math.round(((e.clientX - box.left - pad.value.left) / plotW.value) * (n.value - 1))))
+  const mx = e.clientX - box.left
+  const i = props.at ? props.dates.reduce((best, _, k) => (Math.abs(X(k) - mx) < Math.abs(X(best) - mx) ? k : best), 0) : Math.max(0, Math.min(n.value - 1, Math.round(((mx - pad.value.left) / plotW.value) * (n.value - 1))))
   if (hover.value !== i) emit('hover', i)
   hover.value = i
   if (props.tipOf) { tooltip.show(props.tipOf(i), e); return }
@@ -112,7 +119,7 @@ const leave = () => { hover.value = null; tooltip.hide(); emit('hover', null) }
         <line class="grid-line" :x1="pad.left" :x2="width - pad.right" :y1="Y(v)" :y2="Y(v)" />
         <text :x="pad.left - 6" :y="Y(v) + 4" text-anchor="end">{{ fmtInt(v) }}</text>
       </template>
-      <text v-for="t in xTicks" :key="t.d" :x="X(t.i)" :y="height - 6" text-anchor="middle">{{ fmtDay(t.d) }}</text>
+      <text v-for="t in xTicks" :key="t.d" :x="X(t.i)" :y="height - 6" text-anchor="middle">{{ tickLabel ? tickLabel(t.d) : fmtDay(t.d) }}</text>
       <rect v-if="bandBox" class="line-band" :x="bandBox.x" :y="pad.top" :width="bandBox.width" :height="plotH" />
       <path v-for="p in paths" :key="p.s.key" class="line-series" :d="p.d" :stroke="p.s.color" stroke-width="1.5" :style="lit && p.s.key === lit ? 'stroke-width: 2.8px' : undefined" :stroke-opacity="lit ? (p.s.key === lit ? 1 : 0.18) : opacity ?? 1" pathLength="1" />
       <template v-for="m in ends" :key="m.s.key">

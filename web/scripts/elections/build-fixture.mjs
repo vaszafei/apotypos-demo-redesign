@@ -10,7 +10,7 @@ const pollDir = process.env.POLLS_DIR ? `${process.env.POLLS_DIR}/` : here('poll
 const out = here('../../../docs/redesign/prototypes/data/electionsWorld.js')
 
 // The id of a party in the Ministry files -> the key of the poll files. A party that no poll names is left to `other`.
-const PARTY = { 2: 'nd', 4: 'syriza', 106: 'pasok', 3: 'kke', 108: 'el', 131: 'niki', 123: 'plefsi', 122: 'mera25', 157: 'spartiates', 166: 'nea_aristera', 158: 'fl', 164: 'dimokrates', 163: 'patriotes', 169: 'kosmos' }
+const PARTY = { 2: 'nd', 4: 'syriza', 106: 'pasok', 3: 'kke', 108: 'el', 131: 'niki', 123: 'plefsi', 122: 'mera25', 157: 'spartiates', 166: 'nea_aristera', 158: 'fl', 164: 'dimokrates', 163: 'patriotes', 169: 'kosmos', 41: 'xa', 57: 'anel', 75: 'potami', 15: 'ek', 44: 'antarsya', 28: 'oikologoi' }
 // What a poll prints that is not a party: it is not part of the valid vote.
 const NOT_VOTE = new Set(['undecided', 'blank_invalid', 'abstain', 'no_answer'])
 const MIN_VALUES = 5
@@ -23,7 +23,7 @@ const shares = (parties) => {
   results.other = r1(100 - Object.values(results).reduce((s, v) => s + v, 0))
   return results
 }
-const raws = readdirSync(rawDir).filter((f) => f.endsWith('.json')).sort().map((file) => JSON.parse(readFileSync(`${rawDir}${file}`, 'utf8')))
+const raws = readdirSync(rawDir).filter((f) => f.endsWith('.json')).map((file) => JSON.parse(readFileSync(`${rawDir}${file}`, 'utf8'))).sort((a, b) => a.election.date.localeCompare(b.election.date))
 const elections = raws.map((d) => {
   const res = d.national.result
   // The seats: those of the districts and of the whole country (the 12 of the state list in a parliamentary election, all 21 in the European).
@@ -40,8 +40,8 @@ const votes = (parties, valid) => {
   return v
 }
 const asList = (prev) => Object.entries(prev ?? {}).map(([id, x]) => ({ PARTY_ID: +id, VOTES: x.PVOTES }))
-// The election each one of the Ministry's files compares with (its `prev`): the national election of 2019, May 2023 and the European election of 2019.
-const PREV = { 'gr-national-2023-05': 'national-2019', 'gr-national-2023-06': 'gr-national-2023-05', 'gr-european-2024-06': 'european-2019' }
+// The election each one of the Ministry's files compares with (its `prev`): an election of the set, or the one before the first (the national election of 2015, the European election of 2014).
+const PREV = { 'gr-european-2019-05': 'european-2014', 'gr-national-2019-07': 'national-2015', 'gr-national-2023-05': 'gr-national-2019-07', 'gr-national-2023-06': 'gr-national-2023-05', 'gr-european-2024-06': 'gr-european-2019-05' }
 for (const e of elections) {
   const d = raws.find(r => r.election.id === e.id)
   e.prev = PREV[e.id]
@@ -56,6 +56,7 @@ for (const d of raws) {
   for (const [id, x] of Object.entries(d.districts)) {
     const r = x.result, m = x.meta
     const row = districts[id] ??= { name: m.Descr, area: m.ElectionAreaGr ?? null, region: m.SNOM_ID || null, nomos: m.NOMOS_ID || null, population: m.Population || null, seats: m.Edres ?? null, towns: Object.entries(d.municipalities).filter(([, t]) => t.district === id).length, e: {} }
+    row.name = m.Descr
     row.e[d.election.id] = { valid: r.Egkyra, reg: r.Gramenoi, blank: r.Leyka, invalid: r.Akyra, v: votes(r.party, r.Egkyra), pvalid: m.PEgkyra, pv: votes(asList(m.prev), m.PEgkyra) }
   }
 }
@@ -63,6 +64,7 @@ const towns = {}
 for (const d of raws) {
   for (const [id, t] of Object.entries(d.municipalities)) {
     const row = towns[id] ??= { name: t.name, district: t.district, e: {} }
+    row.name = t.name; row.district = t.district
     row.e[d.election.id] = { valid: t.result.Egkyra, reg: t.result.Gramenoi, v: votes(t.result.party, t.result.Egkyra) }
   }
 }

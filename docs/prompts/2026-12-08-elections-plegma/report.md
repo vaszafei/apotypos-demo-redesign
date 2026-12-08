@@ -53,3 +53,11 @@ Branch `claude/elections-plegma`, off `main` (`a7ebc68`). The poll data commits 
 - **Regions** are the `SNOM_ID` of the Ministry's files (13 values, 59 districts grouped as 5/8/4/4/4/4/3/5/8/5/3/2/4); the 13 names are mine, in the messages.
 - Fixtures: `electionsWorld` (elections with national votes and previous votes, polls) and a new `electionsMap` (60 districts, 332 municipalities; 283 KB) built by the same script.
 - Seen and not fixed: a region zoom takes the Piraeus district with its islands, so Attica's view is wider than Attica; district names collide in the Athens basin; the chart shows three points only (the archive holds three elections; the Ministry's pages also have 2019 and earlier).
+
+## Update 3: the 2019 elections (local)
+
+- Fetched with `fetch.mjs` (two entries added) from the Ministry's archive `ekloges-prev.singularlogic.eu/2019/{e,v}/`: the European election of 26 May 2019 (60 districts incl. abroad, 332 municipalities) and the national election of 7 Jul 2019 (59 districts, 332 municipalities). The new raw files and the `fetch.mjs` change are **uncommitted in the main tree** (`claude/analyses-restyle`), where the other raw files are; this branch only has the fixtures built from them.
+- Checked: national 2019 ND 39.9%, ΣΥΡΙΖΑ 31.5%, seats 300; EU 2019 ND 33.1%, ΣΥΡΙΖΑ 23.8%, 21 seats; for all five elections the districts add up to the national valid votes except the vote abroad (0 in July 2019, 11,282 to 35,986 in the others).
+- The archive has nothing earlier: 2012, 2014 and 2015 return 404 on every URL I tried (`/2015/jan/v`, `/2015/sep/v`, `/2014/e`, `/2012/may/v` and variants). The Ministry's previous-election base in the 2019 files gives the change from September 2015 and from the European election of 2014 (national only, not the districts of those elections).
+- Επισκόπηση now has five elections in its control and in the chart under the map. `LinesChart` got `at` (the place of each point, so the axis is time) and `tickLabel` (month and year); points closer than 64 px drop their label. New parties of 2019 (Golden Dawn, ΑΝΕΛ, Ποτάμι, Ένωση Κεντρώων, Οικολόγοι) have names and `--party-*` colors, chosen by eye.
+- The Δημοσκοπήσεις page keeps the elections from 2023 only (the polls start then).

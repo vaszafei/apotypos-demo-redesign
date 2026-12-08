@@ -176,7 +176,7 @@
   /* Parties (Εκλογές). */
   --party-nd: #1e6fd9; --party-syriza: #e23b6d; --party-pasok: #1aa64b; --party-kke: #d11d1d; --party-el: #243b6b;
   --party-plefsi: #7c3aed; --party-near: #c2790b; --party-fl: #be185d; --party-mera25: #0891b2; --party-niki: #4d7c0f;
-  --party-elas: #f06c00; --party-elpida: #14b8a6; --party-spartiates: #7a5a2e; --party-kidi: #64748b; --party-symmachia_ellinon: #4338ca; --party-dimokrates: #a78bfa; --party-patriotes: #854d0e; --party-kosmos: #0369a1; --party-antarsya: #9f1239;
+  --party-elas: #f06c00; --party-elpida: #14b8a6; --party-spartiates: #7a5a2e; --party-kidi: #64748b; --party-symmachia_ellinon: #4338ca; --party-dimokrates: #a78bfa; --party-patriotes: #854d0e; --party-kosmos: #0369a1; --party-antarsya: #9f1239; --party-xa: #475569; --party-anel: #0ea5e9; --party-potami: #a16207; --party-ek: #f59e0b; --party-oikologoi: #65a30d;
 
   /* Sequential: one hue ramp in 7 steps for matrices and heatmaps (Dash.seq). The hue is the data series. Each step has its text color, 4.5 to 1 or more. */
   --seq-1: #e8f2f5; --seq-text-1: #1f1f1f; --seq-2: #cde3e9; --seq-text-2: #1f1f1f; --seq-3: #add1db; --seq-text-3: #1f1f1f; --seq-4: #88bcca; --seq-text-4: #1f1f1f;

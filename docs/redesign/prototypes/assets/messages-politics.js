@@ -1590,3 +1590,35 @@ Object.assign(window.MESSAGES.en, {
   'elw.prev.gr-national-2023-05': 'Parliamentary May 2023',
   'elw.prev.european-2019': 'European 2019',
 })
+
+// The elections before the archive of 2023
+Object.assign(window.MESSAGES.el, {
+  'elw.prev.national-2015': 'Βουλευτικές 2015',
+  'elw.prev.european-2014': 'Ευρωπαϊκές 2014',
+  'elw.prev.gr-national-2019-07': 'Βουλευτικές 2019',
+  'elw.prev.gr-european-2019-05': 'Ευρωπαϊκές 2019'
+})
+
+Object.assign(window.MESSAGES.en, {
+  'elw.prev.national-2015': 'Parliamentary 2015',
+  'elw.prev.european-2014': 'European 2014',
+  'elw.prev.gr-national-2019-07': 'Parliamentary 2019',
+  'elw.prev.gr-european-2019-05': 'European 2019'
+})
+
+// The parties of 2019
+Object.assign(window.MESSAGES.el, {
+  'elw.party.xa': 'Χρυσή Αυγή',
+  'elw.party.anel': 'ΑΝΕΛ',
+  'elw.party.potami': 'Ποτάμι',
+  'elw.party.ek': 'Ένωση Κεντρώων',
+  'elw.party.oikologoi': 'Οικολόγοι Πράσινοι'
+})
+
+Object.assign(window.MESSAGES.en, {
+  'elw.party.xa': 'Golden Dawn',
+  'elw.party.anel': 'ANEL',
+  'elw.party.potami': 'To Potami',
+  'elw.party.ek': 'Union of Centrists',
+  'elw.party.oikologoi': 'Ecologist Greens'
+})

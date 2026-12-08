@@ -262,14 +262,17 @@ const series = computed<Series[]>(() => {
     if (f.kind === 'district') return props.map.districts[f.id]?.e[e.id]
     return elwSum(Object.values(props.map.districts).filter(d => d.region === Number(f.id) && d.e[e.id]).map(d => d.e[e.id]!))
   })
-  const keys = props.data.parties.map(p => p.key).filter(k => at.some(a => a && elwPct(a.v, a.valid, k) >= 4.5))
+  const all = [...new Set(at.flatMap(a => (a ? Object.keys(a.v) : [])))].filter(k => k !== 'other')
+  const keys = all.filter(k => at.some(a => a && elwPct(a.v, a.valid, k) >= 4.5)).sort((a, b) => Math.max(...at.map(x => (x ? elwPct(x.v, x.valid, b) : 0))) - Math.max(...at.map(x => (x ? elwPct(x.v, x.valid, a) : 0))))
   return keys.map(k => ({ key: k, name: t(`elw.party.${k}`), color: elwColor(k), values: at.map(a => (a ? Math.round(elwPct(a.v, a.valid, k) * 10) / 10 : 0)) }))
 })
 const dates = computed(() => elections.value.map(e => e.date))
+const days = computed(() => dates.value.map(elwDay))
+const tickLabel = (d: string) => new Intl.DateTimeFormat(locale.value, { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(Date.parse(`${d}T00:00:00Z`))
 const chartTall = computed(() => Math.round(Math.min(300, Math.max(150, winH.value * 0.17))))
 const chartTip = (i: number): Tip => {
   const e = elections.value[i]!
-  return { title: `${t(`elw.election.${e.type}`)} · ${fmtDate(e.date)}`, rows: series.value.map(s => ({ label: s.name, value: pct(s.values[i]!), color: s.color, v: s.values[i]! })).sort((a, b) => b.v - a.v).map(({ label, value, color }) => ({ label, value, color })), note: scope.value.id === 'gr' ? t('elw.map.chart.country') : scope.value.name }
+  return { title: `${t(`elw.election.${e.type}`)} · ${fmtDate(e.date)}`, rows: series.value.filter(s => s.values[i]! > 0).map(s => ({ label: s.name, value: pct(s.values[i]!), color: s.color, v: s.values[i]! })).sort((a, b) => b.v - a.v).map(({ label, value, color }) => ({ label, value, color })), note: scope.value.id === 'gr' ? t('elw.map.chart.country') : scope.value.name }
 }
 </script>
 
@@ -303,7 +306,7 @@ const chartTip = (i: number): Tip => {
         <p class="elw-note">{{ t(`elw.map.note.${layer}`, { party: t(`elw.party.${party}`), prev: prevName(election) }) }}</p>
         <section class="elw-map-chart">
           <h3 class="plegma-view-title">{{ t('elw.map.chart.title') }} · {{ scope.id === 'gr' ? t('elw.map.country') : scope.name }}</h3>
-          <LinesChart :dates="dates" :series="series" :caption="t('elw.map.chart.title')" :tall="chartTall" :tip-of="chartTip" @hover="i => (preview = i)" />
+          <LinesChart :dates="dates" :at="days" :tick-label="tickLabel" :series="series" :caption="t('elw.map.chart.title')" :tall="chartTall" :tip-of="chartTip" @hover="i => (preview = i)" />
         </section>
       </div>
       <aside class="elw-map-side">
