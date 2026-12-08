@@ -1,10 +1,10 @@
 import { useElementSize } from '@vueuse/core'
 
-// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days (at most two months) on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
+// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days (at most four months) on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
 // (it stays where it is when the view changes). `M` are the margins of the chart; the strip of all the years stands in the bottom margin.
 export const ELW_FULL = { from: elwDay('2019-03-01'), to: elwDay('2027-06-01') }
 export const ELW_STRIP = { top: 46, h: 22 }
-export const ELW_MAX_SPAN = 61
+export const ELW_MAX_SPAN = 122
 const MIN_SPAN = 14
 
 export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void, initial: { from: number, to: number }) => {
@@ -77,7 +77,7 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
   const dayName = (day: number) => new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(day * 86400000)
   const ticks = computed(() => {
     const out: { day: number, label: string, year: boolean }[] = []
-    if (span.value <= 100) {
+    if (span.value <= 130) {
       const every = CW.value / (span.value / 7) < 62 ? 14 : 7
       for (let day = Math.ceil(view.value.from); day <= view.value.to; day++) if (day % every === 4) out.push({ day, label: dayName(day), year: false })
       return out

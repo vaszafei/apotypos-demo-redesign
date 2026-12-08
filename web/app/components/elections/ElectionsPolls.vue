@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ELW_MAX_SPAN } from '~/composables/useElectionsWindow'
 import type { Tip } from '~/stores/tooltip'
-// Εκλογές › Δημοσκοπήσεις: one chart, the date on the axis (a window of two months at most, dragged and zoomed, with the strip of all the years under it) and the share on the other. Every poll of the kind of the tab is a dot for each party, in the color
-// of the party; there are no lines between them. The name of each party stands at the right, at the median of its polls in the window. A line for every election in the window (the votes of the parties are in its tooltip).
+// Εκλογές › Δημοσκοπήσεις: one chart, the date on the axis (a window of four months at most, dragged and zoomed, with the strip of all the years under it) and the share on the other. Every poll of the kind of the tab is a dot for each party, in the color
+// of the party, and a smooth line of each color goes through the dots of each company. The name of each party stands at the right, at the median of its polls in the window. A line for every election in the window (the votes of the parties are in its tooltip).
 // Pointing at a dot (or a company of the list) lights the dots of that company.
 const props = defineProps<{ data: ElwData, picked: string[] }>()
 const { t } = useI18n()
@@ -13,7 +13,7 @@ const IN = { t: 12, b: 8 }
 interface Spot { id: string, px: number, py: number, key: string, poll: ElwPoll }
 const hover = ref<Spot | null>(null)
 const focus = ref<string | null>(null)
-// The window opens on the last two months (a company polls about once a month; all of them together every three days); the strip below goes to the earlier ones.
+// The window opens on the last four months (a company polls about once a month; all of them together every three days); the strip below goes to the earlier ones.
 const lastPoll = props.data.polls.reduce((m, p) => Math.max(m, elwDay(p.to)), 0)
 const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null }, { from: lastPoll + 10 - ELW_MAX_SPAN, to: lastPoll + 10 })
 const { box, svgEl, W, H, CW, x, inside, dragging, ticks, electionLabel } = win
@@ -54,6 +54,11 @@ const names = computed(() => {
   }
   return list
 })
+// A smooth line for every company and party, through all its polls (the part of it in the window shows).
+const lines = computed(() => props.data.pollsters.flatMap(h => props.picked.flatMap((key) => {
+  const series = elwSeries(props.data.polls.filter(p => p.pollster === h.name), key)
+  return series.length > 1 ? [{ id: `${h.name}:${key}`, name: h.name, key, d: elwSmooth(series.map(s => ({ x: x(s.day), y: y(s.v) }))) }] : []
+})))
 const companies = computed(() => props.data.pollsters.map(h => ({ name: h.name, n: seen.value.filter(p => p.pollster === h.name).length })).filter(h => h.n > 0))
 
 const inWin = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
@@ -113,6 +118,7 @@ const fade = (name: string) => (focus.value && focus.value !== name ? 0.1 : 0.9)
             <line :x1="x(elwDay(e.date))" :x2="x(elwDay(e.date))" :y1="0" :y2="H" />
           </g>
           <g clip-path="url(#elw-plot)" class="elw-dots">
+            <path v-for="l in lines" :key="l.id" class="elw-house-line" :d="l.d" :stroke="elwColor(l.key)" :opacity="focus === l.name ? 1 : focus ? 0.07 : 0.55" :class="{ 'is-focus': focus === l.name }" />
             <circle v-for="s in dots" :key="s.id" :cx="s.px" :cy="s.py" :r="hover?.id === s.id ? 6 : focus === s.poll.pollster ? 4.6 : 3.6" :fill="elwColor(s.key)" :opacity="fade(s.poll.pollster)" :stroke="focus === s.poll.pollster ? 'var(--ink)' : 'var(--surface-page)'" />
           </g>
           <g class="elw-house-names">

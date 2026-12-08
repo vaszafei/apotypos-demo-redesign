@@ -29,6 +29,24 @@ export const elwTrend = (series: { day: number, v: number }[], from: number, to:
   return out
 }
 
+// A smooth line through points that go from left to right (a cubic curve that never goes past the points, so a bend is not a value that was not polled); a point at the same place as the one before it is left out.
+export const elwSmooth = (points: { x: number, y: number }[]) => {
+  const p = points.filter((q, i) => i === 0 || q.x - points[i - 1]!.x >= 0.5)
+  if (!p.length) return ''
+  const f = (v: number) => v.toFixed(1)
+  if (p.length === 1) return `M${f(p[0]!.x)} ${f(p[0]!.y)}`
+  const dx = p.slice(1).map((q, i) => q.x - p[i]!.x)
+  const m = p.slice(1).map((q, i) => (q.y - p[i]!.y) / dx[i]!)
+  const t = p.map((_, i) => {
+    if (i === 0) return m[0]!
+    if (i === p.length - 1) return m[i - 1]!
+    const a = m[i - 1]!
+    const b = m[i]!
+    return a * b <= 0 ? 0 : 3 * (dx[i - 1]! + dx[i]!) / ((2 * dx[i]! + dx[i - 1]!) / a + (dx[i]! + 2 * dx[i - 1]!) / b)
+  })
+  return p.slice(1).reduce((d, q, i) => `${d}C${f(p[i]!.x + dx[i]! / 3)} ${f(p[i]!.y + t[i]! * dx[i]! / 3)} ${f(q.x - dx[i]! / 3)} ${f(q.y - t[i + 1]! * dx[i]! / 3)} ${f(q.x)} ${f(q.y)}`, `M${f(p[0]!.x)} ${f(p[0]!.y)}`)
+}
+
 // The step of a scale from 0 to `max`: 5 up to 30 %, 10 above.
 export const elwTicks = (max: number) => { const step = max > 30 ? 10 : 5; return Array.from({ length: Math.floor(max / step) + 1 }, (_, i) => i * step) }
 
