@@ -9,7 +9,7 @@ resume_focus: "Continue adding poll records: GPO 2023–2026, then Interview/Pul
 repository: "github.com/vaszafei/apotypos-demo-redesign"
 repo_root_sha: "7e07496eb580d9bb6dcf0c9d72f5c103f293bd53"
 branch: "claude/analyses-restyle"
-head: "53926a2"
+head: "a043952"
 ---
 
 # Εκλογές: polls, ownership, outlet coverage
@@ -88,7 +88,7 @@ The eight GPO records come from GPO-branded chart/table images plus GPO's printe
 - **Coverage:** 210 of 211 records, 2,024 article links. The only record without coverage is `real-polls-2023-11-29`.
 - **Leads:** 359. GPO 84, Interview 88, MRB 76, Marc 61, Pulse 39. Alco has zero leads.
 - **Checks:** all JSON validates; every intention/estimate sums 99.5–101.0 (the GPO April 2025 intention chart sums to 101.0 as printed).
-- **Committed:** this continuation is in `53926a2` on `claude/analyses-restyle`.
+- **Committed:** this continuation is in `a043952` on `claude/analyses-restyle`.
 
 ## Files
 
@@ -129,7 +129,7 @@ web/scripts/elections/polls/
     README.md
 ```
 
-The first pass is committed in `5eab031`. This continuation (the 16 Alco 2025–2026 records, the 8 GPO 2024–2026 records, notes, coverage and leads) is committed in `53926a2` on the same branch.
+The first pass is committed in `5eab031`. This continuation (the 16 Alco 2025–2026 records, the 8 GPO 2024–2026 records, notes, coverage and leads) is committed in `a043952` on the same branch.
 
 ## Important data caveats
 
@@ -163,7 +163,7 @@ Alco is complete as published (32 records, 2023-09-28 → 2026-11-17). No furthe
 4. **Complete the outlet scrape:** Kathimerini (403; `webfetch` can reach the tag page, scripted requests cannot) and ANT1/antenna.gr (no usable poll tag).
 5. **Then build the page layer:** compact fixture from results + polls; two-layer ownership/commission graph; coverage overlay; 2–3 Εκλογές mocks.
 
-Commit/PR status: the first pass is `5eab031`; this continuation is `53926a2` on `claude/analyses-restyle`.
+Commit/PR status: the first pass is `5eab031`; this continuation is `a043952` on `claude/analyses-restyle`.
 
 ## How to resume
 
