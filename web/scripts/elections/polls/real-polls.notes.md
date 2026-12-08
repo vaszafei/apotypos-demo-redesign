@@ -36,7 +36,7 @@ The Protagon article linked from each `realpolls.gr/surveys/...` page carries th
 - Real Polls' page often embeds a photo of the pollster's chart, not a PDF. Party labels are logos or text; order read by eye.
 - `Λευκό` alone is `blank_invalid`; `Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω` is `abstain`; `Δεν έχω αποφασίσει` is `undecided`; `Δεν γνωρίζω/Δεν απαντώ` is `no_answer`.
 - The 2023-11-29 page lists the party figures as "πρόβλεψη αποτελέσματος" and then adds non-party answers from an intention set; the party figures sum to 99.9, so they are stored as `estimate`.
-- Some fieldwork dates/samples are printed only in the linked article, not on realpolls.gr; those are noted per record.
+- `method`: only the 2023-11-29 page and the 2024-11-13 ταυτότητα print a method (telephone, mobile messages, random sampling), stored as `CATI`. The other 19 realpolls.gr pages and their chart images print none, so `method` stays null; checked 2026-12-08. Every record has `sample` and both fieldwork dates.
 
 ## Sum checks
 

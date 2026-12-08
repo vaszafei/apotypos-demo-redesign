@@ -11,7 +11,7 @@
       "fieldworkEnd": "2023-11-29",
       "published": "2023-12-04",
       "sample": 1772,
-      "method": null,
+      "method": "CATI",
       "scope": "national",
       "sourceTier": "pollster-site",
       "sourceUrl": "https://realpolls.gr/surveys/demoskopese-real-polls-gia-to-documento",
