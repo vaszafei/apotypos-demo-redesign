@@ -103,7 +103,12 @@ b.elw-dot { margin-left: 2px; }
 .elw-mini-year { stroke: var(--border); }
 .elw-mini-election { stroke: var(--ink); stroke-width: 1.4; opacity: 0.7; }
 .elw-mini-window { fill: var(--card-tint); fill-opacity: 0.55; stroke: var(--ink); stroke-opacity: 0.55; cursor: grab; }
-.elw-lane-count { font-size: 11px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
-.elw-lane.is-hover .elw-lane-name { font-weight: 700; }
-.elw-polls circle.is-hover, .elw-polls rect.is-hover { stroke-width: 2; }
-.elw .is-dim { opacity: 0.35; transition: opacity 120ms; }
+.elw-chart-title { font-size: 13px; font-weight: 700; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
+.elw-chart-rule { stroke: var(--border); }
+.elw-house { transition: opacity 120ms; }
+.elw-house-line { fill: none; stroke-width: 1.3; opacity: 0.6; stroke-linejoin: round; }
+.elw-house-line.is-focus { stroke-width: 2.2; opacity: 1; }
+.elw-house circle, .elw-house rect { stroke-width: 1.4; }
+.elw-house-names text { font-size: 11.5px; font-weight: 500; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
+.elw-house-names g { transition: opacity 120ms; }
+.elw-lead { fill: none; stroke-width: 0.8; opacity: 0.45; }
