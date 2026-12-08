@@ -15,6 +15,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 - **Alpha September and October 2026, all 2026 Flash.gr polls, and EfSyn July 2026:** the chart prints only valid-vote percentages, with no total-sample base. `intention` is the valid-vote distribution and has no `blank_invalid`/`abstain` keys. The notes of each record state this.
 - **June 2026 Alpha:** the two-number format returns; the chart drops the ΝΕΑ ΑΡΙΣΤΕΡΑ bar and adds ΕΛΠΙΔΑ and ΕΛ.Α.Σ.
 
+## One-sided records check (2026-12-08)
+
+All 32 Alco releases print a single «Πρόθεση Ψήφου επι των Εγκύρων» chart and no εκτίμηση chart or table. The missing side is not printed in these releases, so no record was completed.
+
 ## Gaps
 
 - Every release on the live portfolio and the archived EfSyn page is now extracted.

@@ -9,6 +9,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 - 7 polls have an estimate; 9 print intention only (or no estimate).
 - The series is not monthly: it appears when a client or the pollster publishes a ΣΦΥΓΜΟΣ wave.
 
+## One-sided records check (2026-12-08)
+
+The eight intention-only waves were re-checked in their PDFs. Each PDF prints the ΣΦΥΓΜΟΣ intention pages only; no εκτίμηση table is printed in the same report. No record was completed.
+
 ## Gaps
 
 - 2023: December.

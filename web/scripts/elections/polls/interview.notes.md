@@ -18,6 +18,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 The 2026 decks from May onward print intention only; `estimate` is null for those. The January–April 2026 decks print both.
 
+## One-sided records check (2026-12-08)
+
+Every one-sided record was re-checked against its own PDF. The 17 polls from December 2023 to February 2025 print the national estimate only as an Από–Έως range, so no point estimate can be stored. The 14 polls from 20 April 2026 onward print no estimate page at all. The January–April 2026 decks already have both sides. No paired figures were found in any of the 54 PDFs; the missing side is not printed in these releases, so no record was completed.
+
 ## Gaps
 
 - **Sep–Oct 2023, Jul 2024, Jul 2025:** no PDF found in the yearly presentation pages; the lead articles for those months are regional or thematic, not national vote releases.

@@ -23,6 +23,10 @@ Nine records from Parapolitika/Iefimerida chart images plus a printed ταυτό
 - **2026-06-25, parliament, n=1,000.** GPO/Parapolitika chart hosted by Iefimerida (also on Flash.gr as a screenshot). The printed ταυτότητα reads 23-25 June 2026, n=1,000, 65% CATI / 35% online, ±2.95%. Intention and estimate.
 - **2026-09-16, parliament, n=1,000.** Ταυτότητα image in the 2026-09-21 article. Intention and estimate.
 
+## One-sided records check (2026-12-08)
+
+The eight intention-only records (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-29, 2025-02-14, 2025-03-10, 2025-04-04 and 2025-04-30) were re-checked in their own images/PDFs. Each release prints the πρόθεση chart without an εκτίμηση table; no paired estimate page was found in the Parapolitika gallery or the client article. No record was completed. The March 2025 PDF and the 2025-04-30 chart print intention only.
+
 ## Gaps
 
 - **2023:** the October 2023 PDF is image-only and has no ταυτότητα page. The November and December 2023 chart images are readable, but no pollster-printed sample was found. They are not records yet.
