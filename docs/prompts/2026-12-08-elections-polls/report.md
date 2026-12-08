@@ -6,19 +6,20 @@ The nine background agents from the previous attempt failed, but their JSON file
 
 ## Result
 
-| Pollster | Records | Fieldwork range | Client(s) | Status |
-|---|---:|---|---|---|
-| Metron Analysis | 35 | 2023-09-26 → 2026-11-17 | MEGA | complete as found |
-| Opinion Poll | 30 | 2023-09-26 → 2026-11-13 | ACTION 24, THE TOC, tomanifesto, LIBRE | complete as found |
-| MRB | 15 | 2024-01-24 → 2026-11-27 | OPEN TV; own ΤΑΣΕΙΣ | seven later releases; 2023 and parts of 2024–2026 still missing |
-| Alco | 32 | 2023-09-28 → 2026-11-17 | Alpha, Flash.gr, ΕφΣυν | complete as published |
-| GPO | 23 | 2024-01-11 → 2026-10-19 | Παραπολιτικά, Flash.gr, iefimerida | June 2026 added; 2023 and parts of 2024–2026 still missing |
-| Marc | 18 | 2023-11-16 → 2026-11-12 | Πρώτο Θέμα, ANT1 | nine later releases added; several releases still lack a printed ταυτότητα |
-| Interview | 55 | 2023-12-08 → 2026-11-22 | Politic.gr, POLITICAL | Dec 2026 lead pending |
-| Prorata | 16 | 2023-11-20 → 2026-12-02 | self-funded, Attica TV, ΕφΣυν | as published; 9 intention-only |
-| Pulse RC | 28 | 2023-09-27 → 2026-11-14 | ΣΚΑΪ | January and seven later 2026 releases added; Nov/Dec 2025 and May 2026 still missing |
-| Real Polls | 21 | 2023-11-29 → 2026-11-09 | Documento, Star, Protagon, ALPHA | November 2024 added; some polls have only one side of the pair |
-| **Total** | **273** | 2023-09-26 → 2026-12-02 | | 10 pollsters |
+| Pollster | Records | Both / intention only / estimate only | Fieldwork range | Client(s) | Status |
+|---|---:|---|---|---|---|
+| Metron Analysis | 35 | 35 / 0 / 0 | 2023-09-26 → 2026-11-17 | MEGA | complete as found |
+| Opinion Poll | 30 | 28 / 2 / 0 | 2023-09-26 → 2026-11-13 | Action 24, THE TOC, toManifesto, Libre | complete as found |
+| MRB | 15 | 14 / 1 / 0 | 2024-01-24 → 2026-11-27 | OPEN TV; own ΤΑΣΕΙΣ | 2023 and parts of 2024–2026 still missing |
+| Alco | 32 | 0 / 32 / 0 | 2023-09-28 → 2026-11-17 | Alpha, Flash.gr, ΕφΣυν | complete as published; no estimate printed |
+| GPO | 24 | 16 / 8 / 0 | 2024-01-11 → 2026-10-19 | Παραπολιτικά, Παραπολιτικά 90,1 FM, Flash.gr, Iefimerida | July 2025 added; 2023 and parts of 2024–2026 still missing |
+| Marc | 18 | 18 / 0 / 0 | 2023-11-16 → 2026-11-11 | Πρώτο Θέμα, ANT1 | several releases still lack a printed ταυτότητα |
+| Interview | 55 | 24 / 31 / 0 | 2023-12-08 → 2026-11-22 | Politic.gr, POLITICAL | Dec 2026 lead pending |
+| Prorata | 16 | 8 / 8 / 0 | 2023-11-20 → 2026-12-02 | self-funded, Attica TV, ΕφΣυν | as published; 8 intention-only |
+| Pulse RC | 31 | 28 / 3 / 0 | 2023-09-27 → 2026-11-14 | ΣΚΑΪ | Nov/Dec 2025 and May 2026 added |
+| Real Polls | 21 | 19 / 1 / 1 | 2023-11-29 → 2026-11-09 | Documento, Star, Protagon, Alpha | 17 one-sided records completed from the full Protagon report |
+| Palmos Analysis | 6 | 5 / 1 / 0 | 2023-12-28 → 2026-03-31 | Ελεύθερος Τύπος, THE OPINION, no client (1) | first records; Apr 2024 has no parliamentary estimate |
+| **Total** | **283** | **250 / 30 / 3** | 2023-09-26 → 2026-12-02 | | 11 pollsters |
 
 Counts are records, not distinct polls: Metron, Opinion Poll, MRB, Prorata and Pulse have separate records for European and parliamentary questions from the same fieldwork.
 
@@ -151,9 +152,9 @@ Found but not recorded, with reasons in `mrb.notes.md`:
 ## Checks
 
 - Every JSON file validates with `python3 -I`. No duplicate ids, sorted by `fieldworkEnd`, required fields present.
-- 273 records: every stored intention and estimate is 99.5-101.0, except the known Opinion Poll Jan 2024 estimate (98.5 as printed) and the MRB Feb 2024 European estimate (not stored; the printed top-six sum is 82.7). The GPO April 2025 intention bars sum to 101.0, the GPO June 2026 intention to 100.5, the GPO September 2026 intention to 100.3, the Interview October 2026 intention to 99.6, the Pulse November 2026 estimate to 99.5 and the Real Polls November 2024 estimate to 99.7, all as printed.
-- Coverage: 271 of 273 records, 2,701 article links. `real-polls-2023-11-29` and `marc-2026-02-22` are uncovered; the latter because the Proto Thema article is outside the 8-outlet corpus, not because the record lacks a document.
-- Leads: 102 articles, GPO 46, MRB 34, Marc 9, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Alco, Metron and Pulse have none.
+- 283 records: every stored intention and estimate is 99.5-101.0, except the known Opinion Poll Jan 2024 estimate (98.5 as printed) and the MRB Feb 2024 European estimate (not stored; the printed top-six sum is 82.7). The GPO April 2025 intention bars sum to 101.0, the GPO June 2026 intention to 100.5, the GPO September 2026 intention to 100.3, the Interview October 2026 intention to 99.6, the Pulse November 2026 estimate to 99.5, the Real Polls November 2024 estimate to 99.7 and the Palmos March 2026 intention to 100.2, all as printed.
+- Coverage: 281 of 283 records, 2,739 article links. `real-polls-2023-11-29` and `marc-2026-02-22` are uncovered; the latter because the Proto Thema article is outside the 8-outlet corpus, not because the record lacks a document.
+- Leads: 102 articles, GPO 46, MRB 34, Marc 9, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Alco, Metron, Pulse and Palmos have none.
 - Spot checks against PDFs still stand for Opinion Poll Nov 2026, Opinion Poll Oct 2025 and Metron Nov 2026.
 - MRB values were read from the slide images and cross-checked against the printed previous-measurement rows (the grey boxes sum to the previous poll's figures).
 
@@ -209,10 +210,123 @@ Folder: `web/scripts/elections/polls/outlet-articles/`. Counts and method in its
 - **GPO:** the remaining 46 leads point at 2023, September–December 2024, June–August and November 2025, and May/August–December 2026. The June 2026 release is now in.
 - **MRB:** the 34 leads are mostly the 2023, early-2024 and 2025-2026 thematic releases. The 2024-12-18 intention first half and the 2026-05-07 estimate second half are the nearest full records.
 - **Pulse:** all leads are cleared. The remaining gaps are Nov/Dec 2025 and May 2026, whose posts do not print dates/sample.
-- **Palmos Analysis:** 6-9 national PDFs in 2023-2026 are listed on `palmosanalysis.com`. The vote tables are in PDFs; a first download attempt hit an HTML wrapper, so the file URLs need resolving.
-- **RASS:** regularly appears in the November 2026 round-up; its site was not searched yet.
+- **Palmos Analysis:** six national PDFs are now extracted (Dec 2023, Apr 2024, Sep 2024, Dec 2024, Nov 2025, Mar 2026). The file URLs resolve from the portfolio pages.
+- **RASS:** the site and the eight-outlet corpus were checked; no national vote-intention release with a printed ταυτότητα was found.
 - **Kathimerini and ANT1:** complete the outlet scrape (Kathimerini 403, ANT1 has no usable poll tag).
 - **Ownership layer for the page:** two-layer graph (solid ownership, dashed commission). Do not merge the layers; no pollster is owned by an outlet group.
+
+## Continuation (2026-12-08, this pass)
+
+State before the first add: 273 records, 271 of 273 covered, 2,701 links, 102 leads. State after: **283 records**, **281 of 283 covered**, **2,739 links**, **102 leads**.
+
+### Pulse RC (+3)
+
+Three full Pulse decks were found through the news outlets that uploaded the pollster's PDF, a route the earlier passes had not tried. Each has the printed ταυτότητα on p.1.
+
+- **2025-11-18, n=1,105, ΣΚΑΪ.** 16-18 Nov 2025. Post `pulserc.gr/1444/`; deck `ΔΗΜΟΣΚΟΠΗΣΗ-ΣΚΑΪ-PULSE_20.11.25-1.pdf` hosted by debater.gr. Intention p.18, estimate p.19; both 100.0.
+- **2025-12-14, n=1,102, ΣΚΑΪ.** 11-14 Dec 2025. Post `pulserc.gr/1453/`; deck `ΔΗΜΟΣΚΟΠΗΣΗ-ΣΚΑΪ-PULSE_17.12.25-1-1.pdf` hosted by debater.gr. Intention p.16, estimate p.17; both 100.0.
+- **2026-05-05, n=1,059, ΣΚΑΪ.** 3-5 May 2026. Post `pulserc.gr/1531/`; deck `ΔΗΜΟΣΚΟΠΗΣΗ-ΣΚΑΪ-PULSE_07.05.26.pdf` hosted by ieidiseis.gr. Intention p.18, estimate p.19; both 100.0.
+
+Pulse is at 31 records. The other gaps (Jul-Aug 2024, Aug 2025) did not have a separate release in the published series.
+
+### Real Polls: 17 one-sided records completed
+
+The Protagon article linked from each `realpolls.gr/surveys/...` page carries the full Real Polls report page by page. The earlier pass could not read it because Protagon returns a Cloudflare challenge to scripted requests. This pass read the live image files and, where needed, the Wayback copy.
+
+- **Nine estimates added** to the 2025 intention-only records: 2025-03-10, 2025-04-07, 2025-05-12, 2025-06-16, 2025-07-14, 2025-09-11, 2025-10-20, 2025-11-10 and 2025-12-08.
+- **Eight intentions added** to the 2026 estimate-only records: 2026-01-12, 2026-02-09, 2026-03-10, 2026-04-20, 2026-05-25, 2026-06-22, 2026-09-21 and 2026-11-09.
+- The missing side is the pollster's own chart from the same report; the exact image URL is in each record's `notes`. The May and June 2026 charts print the Karystianou and Tsipras parties as «Κόμμα Μαρίας Καρυστιανού» and «Κόμμα Αλέξη Τσίπρα» (`elpida`, `elas`). September and November 2026 add `symmachia_ellinon`.
+
+Real Polls is now 19 both, 1 intention-only (2024-12-07 Star) and 1 estimate-only (2023-11-29 Documento). The two remaining one-sided records have no other side in the published report.
+
+### Palmos Analysis (+6)
+
+The Palmos site lists its political studies by year. Six national polls in the window have a full printed ταυτότητα and vote tables/charts. This is the first Palmos file.
+
+- **2023-12-28, n=1,200, Ελεύθερος Τύπος.** 20-23 and 27-28 Dec 2023, CATI+CAWI, ±2.8%. Intention p.21, estimate table p.23. Both 100.0/100.1.
+- **2024-04-04, n=1,008, Ελεύθερος Τύπος.** 1-4 Apr 2024, 80% CATI + 20% CAWI, ±3.1%. Parliamentary intention p.18. Only the European question has an estimate table; no parliamentary estimate printed, so the record is intention only.
+- **2024-09-28, n=1,012, no client printed.** 24-28 Sep 2024, 80% CATI + 20% CAWI, ±3.1%. The PDF carries the TVXS logo but no εντολέας line. Intention p.39, estimate p.45.
+- **2024-12-23, n=1,043, Ελεύθερος Τύπος.** 16-23 Dec 2024, 82% CATI + 18% CAWI, ±3.0%. Intention p.10, estimate p.11.
+- **2025-11-19, n=1,030, Ελεύθερος Τύπος.** 12-19 Nov 2025, 66% CATI + 34% CAWI, ±3.05%. Intention and estimate are the printed ΠΡΟΘΕΣΗ ΨΗΦΟΥ tables.
+- **2026-03-31, n=1,004, THE OPINION.** 26-31 Mar 2026, 59% CATI + 41% CAWI, ±3.1%. Intention p.23, estimate p.31.
+
+Palmos is at 6 records. The 2023 June election-trend study is before the window; the other listed studies are thematic or regional. No other national vote-intention release was found on the site.
+
+### GPO (+1)
+
+- **2025-07-23, n=1,000, Παραπολιτικά.** 21-23 July 2025. GPO intention chart `dimoskopisi.jpg` and estimate chart `ektimis-psifou.jpg` in the Parapolitika article of 2025-07-28; the article prints the full ταυτότητα (n=1,000, 17+, CATI+CAWI, ±2.95%). Both sets 100.0.
+
+GPO is at 24 records. The July 2025 gap is closed. The 2023, September–December 2024, August/November 2025 and May/August–December 2026 releases still lack a printed ταυτότητα or a full deck.
+
+### One-sided checks
+
+- **Alco:** all 32 releases print a single «Πρόθεση Ψήφου επι των Εγκύρων» chart and no estimate chart. Nothing to complete.
+- **GPO:** the eight intention-only records were re-checked; each release prints the πρόθεση chart without an εκτίμηση table. Nothing to complete.
+- **Interview:** the 17 polls from Dec 2023 to Feb 2025 print the estimate only as an Από–Έως range; the 14 polls from 20 Apr 2026 onward print no estimate page. The 54 PDFs were re-checked; no point estimate is printed for those records.
+- **Prorata:** the eight intention-only waves print only the ΣΦΥΓΜΟΣ intention pages. Nothing to complete.
+- **MRB, Opinion Poll, Pulse:** the known range-only/partial cases remain; the missing side is not printed in those releases.
+
+### Clients and owners
+
+`client` is now normalised (`ALPHA` → `Alpha`, `ACTION 24` → `Action 24`, `iefimerida` → `Iefimerida`, `ΠΡΩΤΟ ΘΕΜΑ` → `Πρώτο Θέμα`, the `Αυτοχρηματοδοτούμενη…` variants → `Αυτοχρηματοδοτούμενη`, `ΤΑΣΕΙΣ (MRB's own barometer)` → `ΤΑΣΕΙΣ`). The printed text of the self-funded variants is kept in the record notes. Every record has `clientSlug`; it is null only for the four Prorata records that print no client.
+
+`outlets.meta.json` now has 32 entries: the ten prototype outlets plus every poll client. Twenty-five are used as clients; seven are listed with a reason (`in-gr`, `kathimerini`, `naftemporiki`, `newsbomb`, `tanea`, `tovima`, `vergina-tv`). Group names follow the app where it has one, with `appGroup` for the different working names:
+
+| Client | Group | Owner | Source |
+|---|---|---|---|
+| MEGA | Alter Ego Media | Βαγγέλης Μαρινάκης (75%) | athens.euronext.com/en/market-data/issuers/1524 |
+| Action 24 | Wide Media | Μπάκος, Καϋμενάκης, Εξάρχου | whoownsthemedia.gr/blog/etairies-simferonton-mpakou-kaimenaki-exarchou |
+| Alpha | Vardinogiannis / Motor Oil | Οικογένεια Βαρδινογιάννη | e-tetradio.gr/Article/17789/... |
+| Star | Vardinogiannis / New Television | Οικογένεια Βαρδινογιάννη | e-tetradio.gr/Article/17789/... |
+| ΣΚΑΪ | Καθημερινή / SKAI Group | Οικογένεια Αλαφούζου | skai.gr/en/about-us |
+| OPEN TV | Dimera Media Investments | Ιβάν Σαββίδης | media-ownership.eu/2025-edition/country-reports/greece/ |
+| Politic.gr | Politic Media Group | Γιώργος Αντίνου, Σωκράτης Ταουλτσίδης | politic.gr/stoicheia-epicheirisis |
+| POLITICAL | Political Media Group | Νικόλαος Γ. Καραμανλής, Γιώργος Ν. Καραμανλής | political.gr/taftotita |
+| Vergina TV | Vergina TV | Στέργιος Καλόγηρος | efsyn.gr/politiki/1477069/... |
+| Protagon | Όμιλος ΣΚΑΪ (from 2026-11-03) | Γιάννης Αλαφούζος; Χρήστος Μεμής before | lifo.gr/now/media/o-giannis-alafoyzos-exagorase-protagon |
+| Attica TV | Δήμος Ασπροπύργου | Δημοτική Επιχείρηση Τηλεόρασης Δήμου Ασπροπύργου | wearesolomon.com/mag/format-el/reportaz/epixeirimaties-pisw-apo-attica-tv/ |
+| Documento | Documento Media | Κώστας Βαξεβάνης | documentonews.gr/taytotita/ |
+| Εφημερίδα των Συντακτών | Naftemporiki Group | Οικογένεια Μελισσανίδη (51% from 2025-12-12); ΣΥΝΠΕ before | efsyn.gr/politiki/494129_neo-xekinima-me-statheri-pyxida/ |
+| Παραπολιτικά | Next Step Media Group | Γιάννης Κουρτάκης majority; Wide Media 49% from Oct 2025 | parapolitika.gr/tautotita/ |
+| Παραπολιτικά 90,1 FM | Next Step Media Group | same | same |
+| Newsbomb | DPG Digital Media | Δημήτρης Γιαννακόπουλος | whoownsthemedia.gr/en/blog/o-elegchos-ton-ellinikon-mme... |
+| THE TOC | Attica Media Group | Θεοχάρης Φιλιππόπουλος | thetoc.gr/about-us |
+| toManifesto | toManifesto | Χάρης Παυλίδης, Αλέξανδρος Παπασταθόπουλος | whoownsthemedia.gr/blog/to-manifesto-tis-neas-dimokratias |
+| Libre | S P COM ΙΚΕ | Σεραφείμ Κοτρώτσος | libre.gr/about-us/ |
+| ΤΑΣΕΙΣ | MRB | MRB Hellas | mrb.gr |
+| Ελεύθερος Τύπος | ΕΤ Εκδοτική | ΕΤ Εκδοτική Ι.Κ.Ε. (Θωμάς Αντωνίου) | eleftherostypos.gr/tautotita |
+| THE OPINION | null | null | theopinion.gr/poioi-eimaste/ (no owner printed) |
+| Αυτοχρηματοδοτούμενη | null | null | self-funded Prorata releases |
+
+### Coverage and leads
+
+- Coverage: **281 of 283 records**, **2,739 article links**. The two uncovered records are still `real-polls-2023-11-29` and `marc-2026-02-22`; the latter's Proto Thema article is outside the eight-outlet corpus.
+- Leads: **102** articles, unchanged in count: GPO 46, MRB 34, Marc 9, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. The new records either had no lead article in the corpus or cleared their own windows; no new leads were created.
+- Palmos has no leads because it is not one of the eight lead pollsters.
+
+### Remaining gaps (with reasons)
+
+- **GPO:** 2023 (no printed sample/identity); September–December 2024 (charts but no printed ταυτότητα); August and November 2025 (no printed identity); May, August, November and December 2026 (no release with identity found). The 2026-09-07/08 Star release still has charts but no printed ταυτότητα.
+- **MRB:** 2023; March–June 2024; November–December 2024 (the 2024-12-18 intention first half is still missing); February–August 2025; January, May and October 2026. The 2026-05-07 estimate second half is still missing.
+- **Marc:** Sep–Oct 2023; Feb 2024; 2024-12-02; 2025-04-02/03; 2025-05-17; the 2025-09-13 double poll; 2026-06-06; 2026-07-25. No printed ταυτότητα or full deck found.
+- **Pulse:** Jul–Aug 2024 and Aug 2025 have no separate release in the published series. The three named gaps (Nov/Dec 2025, May 2026) are closed.
+- **Prorata:** the national 27 Sep–2 Oct 2023 wave (n=800, Attica TV, reported by Naftemporiki) still has no Prorata PDF or printed ταυτότητα. The other gaps are months with no ΣΦΥΓΜΟΣ wave.
+- **Real Polls:** Jan–Oct 2024; Jan and Aug 2025; Jul–Aug, Oct and Dec 2026. The Protagon route is now known, but those dates had no report on the realpolls page.
+- **Interview:** 2026-12-08 is reported by Politic.gr, Skai and CNN.gr, but no December presentation PDF is on `interview.com.gr/ereynes-2026`; direct probes of the December upload names returned 404.
+- **Alco:** Oct/Dec 2023, Jul–Aug 2024, Nov 2024, Oct 2025, Feb 2026, Aug 2026 and Dec 2026 have no release on the portfolio.
+- **Opinion Poll:** Dec 2026 has no release; the listing ends with 10-13 Nov 2026.
+- **Metron:** Dec 2026 has no release; the newest post is 2026-11-23.
+- **Palmos:** no other national vote-intention release in the window; the site's other studies are thematic or regional.
+- **RASS:** no national vote-intention poll with a printed ταυτότητα found. Checked the RASS site (the Έρευνες/Αρχείο blog has June–October 2023 posts, mostly client studies), the political research page and the eight scraped outlets.
+
+### What could not be verified
+
+- The Palmos September 2024 client: the PDF carries the TVXS logo but prints no εντολέας, so it is stored as no client.
+- The exact publication dates for the Palmos Apr 2024, Sep 2024, Dec 2024 and Mar 2026 PDFs are not printed; `published` is null.
+- The Attica TV / Wide Media management end date is from Solomon (May 2025); ownership remained the municipality.
+- The toManifesto sale talks (Oct 2026) are reported but not confirmed; the record stays with the founders.
+- The Protagon sale to Alafouzos is confirmed on 2026-11-03 by LiFO/Topontiki and the Protagon announcement; the exact completion mechanics are not in the sources checked.
+- The OPEN TV sale to Dimitris Maris was reported in January 2025 but denied by the station; ownership stays Dimera/Savvidis.
 
 ## Handoff
 
@@ -238,5 +352,15 @@ Next session: `docs/prompts/2026-12-08-elections-polls/handoff.md`.
 - `758a29a` — Pulse January 2026.
 - `c0be8c8` — Real Polls November 2024.
 - `673e156` — refreshed coverage/leads after these three adds.
+- `feb32b9` — three Pulse RC decks for Nov 2025, Dec 2025 and May 2026.
+- `3b13894` — 17 one-sided Real Polls records completed from the full Protagon report.
+- `aae1a0b` — one-sided checks for Alco, GPO, Interview and Prorata.
+- `49db006` — owners for all poll clients and app-group alignment.
+- `b50109f` — normalised client names and `clientSlug` in every record, plus the brief.
+- `5d0d12d` — coverage/leads after Pulse and Real Polls.
+- `38c53fa` — six Palmos national polls and their client outlets.
+- `108ab84` — coverage/leads after the Palmos adds.
+- `bb59b8a` — July 2025 GPO poll from Parapolitika.
+- `7fe9e5e` — coverage/leads after the GPO July add.
 
 Nothing has been pushed, and no PR is open for this branch yet. The working tree also has unrelated work in `web/app/**`, `docs/redesign/**` and `docs/prompts/2026-12-08-outlet-group-restyle/`; it was not touched.

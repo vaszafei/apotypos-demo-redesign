@@ -98,3 +98,23 @@ The ownership graph can be drawn in two layers:
 2. **Commission:** pollster → client outlet. Dashed lines.
 
 If the two layers are mixed, the page will imply that Metron is part of Alter Ego, which is false. The data supports the two-layer model.
+
+## Continuation (2026-12-08): client owners completed
+
+The structured map is now complete for every poll client in `outlets.meta.json` (32 entries: the ten prototype outlets plus every client). The client-owner table with sources is in `report.md`, section "Clients and owners".
+
+The changes inside the window that matter for the page:
+
+- **EfSyn:** ΣΥΝΠΕ cooperative → Melissanidis family / Naftemporiki group (51%). Preliminary agreement September 2025; final signature 2025-12-12.
+- **Parapolitika / Παραπολιτικά 90,1 FM:** Kourtakis majority; Wide Media acquired 49% in October 2025. The group is Next Step Media Group, not Wide Media.
+- **Protagon:** Christos Memis → Giannis Alafouzos / Όμιλος ΣΚΑΪ, 2026-11-03.
+- **Attica TV:** owner is the Municipality of Aspropyrgos. Wide Media managed the news programme until May 2025; B Spot took the time lease in 2026. This is management, not ownership.
+- **Politic.gr:** George Antinou and Sokratis Taoultsidis.
+- **POLITICAL:** Political Media Group, Nikolaos and George Karamanlis.
+- **THE TOC:** Attica Media Group, Theocharis Filippopoulos.
+- **toManifesto:** Haris Pavlidis and Alexandros Papastathopoulos. Alafouzos talks in October 2026 were not confirmed.
+- **Libre:** S P COM IKE, Serafeim Kotrotsos.
+- **Ελεύθερος Τύπος:** ΕΤ Ekdotiki I.K.E.; legal representative Thomas Antoniou.
+- **THE OPINION:** no owner or controlling company printed in the pages checked; stored as null with the reason.
+
+Palmos now has six records (Dec 2023, Apr 2024, Sep 2024, Dec 2024, Nov 2025, Mar 2026); the Palmos entry in `pollsters.meta.json` is no longer empty. RASS still has no records: no national vote-intention release with a printed ταυτότητα was found.

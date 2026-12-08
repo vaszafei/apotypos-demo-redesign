@@ -17,6 +17,10 @@ Generated 2026-12-08. Window: fieldwork from 2023-06-26 to 2026-12-08. Source: m
 - 33 are monthly Metron Forum releases for MEGA. The other 2 are the final Euro 2024 pre-election survey (28/05-05/06/2024, for MEGA) and the "Κομματικό Σύστημα" survey (13-23/09/2024).
 - **5 polls ask about the European Parliament election, not the parliamentary one**: Forum Feb, Mar, Apr and May 2024, plus the final Euro survey. Their PDFs have no parliamentary vote question. Each record says so in `notes`. Filter them out if you only want Βουλευτικές.
 
+## Newest-release check (2026-12-08)
+
+The WordPress REST API's newest post is 2026-11-23 (the 11-17 Nov 2026 poll, already recorded). No December 2026 release was published at the time of this pass.
+
 ## Gaps
 
 - No poll for July and August in 2023, 2024, 2025 or 2026. Metron Forum takes a summer break. The June 2024 Forum fieldwork ran until 01/07/2024.

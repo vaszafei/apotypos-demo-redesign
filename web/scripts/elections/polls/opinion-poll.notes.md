@@ -26,6 +26,10 @@ Source: only opinionpoll.gr (release pages and the PDFs they link to). No news s
 - Most releases also print an "Επί των εγκύρων" chart next to the raw one. It was not stored.
 - Estimate labels vary: "Εκτίμηση", "Εκτίμηση ψήφου", "Εκτίμηση (Σενάριο με αναλογική κατανομή των αναποφάσιστων)", "Προσέγγιση εκτίμησης ψήφου…", and from April 2026 "Εκτίμηση με πολυπαραγοντική κατανομή των αναποφασίστων". All of them are stored as `estimate`.
 
+## Newest-release check (2026-12-08)
+
+The research listing and sitemap end with the November 2026 Action 24 poll (10-13 Nov 2026), already recorded. No December 2026 release was published at the time of this pass.
+
 ## Gaps
 
 - Months with no national poll on the site: Jul–Aug 2023, Oct 2023, Jul–Aug 2024, Oct 2024, Feb 2025, Apr 2025, Aug 2025, Nov 2025, Feb 2026, Jul–Aug 2026, and Dec 2026 so far. The May 2026 fieldwork (27–29 May) is published as "ΙΟΥΝΙΟΣ 2026".

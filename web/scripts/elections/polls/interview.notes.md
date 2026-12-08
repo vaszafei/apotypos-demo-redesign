@@ -54,5 +54,5 @@ Every one-sided record was re-checked against its own PDF. The 17 polls from Dec
 ## Lead check (2026-12-08, third pass)
 
 - The three 2023 leads are a SYRIZA leadership survey, the Larissa mayoral race and the Thessaly regional race; all are party-primary or local, not national vote-intention records.
-- The 2026-12-08 national release is still not on `interview.com.gr/ereynes-2026`; the newest presentation PDF is November 2026. It remains a gap.
+- The 2026-12-08 national release is still not on `interview.com.gr/ereynes-2026`; the newest presentation PDF is November 2026. A direct probe of the December upload paths (`Παρουσίαση_POLITIC_GR_ΔΕΚΕΜΒΡΙΟΣ_2026.pdf` and the POLITICAL variants) returned 404. It remains a gap; the articles print the figures but no pollster PDF is published.
 - Count remains 55 records (2023-12-08 → 2026-11-22).

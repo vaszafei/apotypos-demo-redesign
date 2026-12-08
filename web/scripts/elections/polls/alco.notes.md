@@ -19,6 +19,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 All 32 Alco releases print a single «Πρόθεση Ψήφου επι των Εγκύρων» chart and no εκτίμηση chart or table. The missing side is not printed in these releases, so no record was completed.
 
+## Newest-release check (2026-12-08)
+
+The portfolio page's newest item is the Flash.gr November 2026 poll (17 Nov 2026), already recorded. No December 2026 release was published at the time of this pass.
+
 ## Gaps
 
 - Every release on the live portfolio and the archived EfSyn page is now extracted.
