@@ -64,3 +64,11 @@ The eight intention-only records (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-
 - **2026-09-07/08, Star Channel, n=1,200.** The GPO/Star vote charts are on Star.gr (`727489`): intention 25.8 / 13.5 / 10.8 / 7.6 / 7.4 and estimate 30.6 / 16.0 / 12.8 / 9.0 / 8.8. The gallery has no printed ταυτότητα (dates, sample, method); the article text and the aggregator give 7-8 Sept and n=1,200, but that is not a pollster-printed identity. Left as a lead.
 - The 2023-10/11/12, 2024-09/10/11, 2025-06/07/08/11 and 2026-01/05/08/11/12 leads were re-checked. No new GPO `tautotita` image or full deck was found; the readable charts without a sample stay gaps.
 - Count remains 23 records (2024-01-11 → 2026-10-19). The September 2026 record is the 14-16 Sept Parapolitika release, not the 7-8 Sept Star release.
+
+## Check of the 2026 gaps (2026-12-08, fifth pass)
+
+Searched for Star, Parapolitika and iefimerida GPO releases of May, June, September, November and December 2026. No new record: the figures exist, but no pollster-printed ταυτότητα (client, dates, sample, method) was found, and an aggregator page alone is not a source.
+
+- **2026-06-03, GPO for Star:** intention only on odigostoupoliti.eu (ND 25, ΕΛΑΣ 13.2, ΠΑΣΟΚ 10.8, Ελπίδα 9.2, 11.6 undecided). A Ta Nea article of 2026-06-03 reports it. No sample or fieldwork dates found. Not in `leads.json`.
+- **2026-09-09, GPO for Star:** intention on odigostoupoliti.eu (ND 25.8, ΕΛΑΣ 13.5, ΠΑΣΟΚ 10.8) and the 30.6 estimate in the iefimerida article already in the leads. No ταυτότητα found. The 2026-09-19 aggregator page repeats ND/ΕΛΑΣ but has ΠΑΣΟΚ 11.2: it is the 14-16 September Parapolitika poll already stored as `gpo-2026-09-16`.
+- **May 2026, November 2026, December 2026:** no GPO release found. A search snippet mentions a Parapolitika «November» survey (ND 29.1 estimate) with no year or fieldwork dates; not opened.
