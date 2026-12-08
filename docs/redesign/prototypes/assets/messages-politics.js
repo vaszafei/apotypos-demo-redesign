@@ -1352,7 +1352,7 @@ Object.assign(window.MESSAGES.en, {
 Object.assign(window.MESSAGES.el, {
   'elw.view.houses': 'Ανά εταιρεία',
   'elw.houses.thread': 'Οι δημοσκοπήσεις της ίδιας εταιρείας',
-  'elw.houses.hint': 'Ένα γράφημα για κάθε κόμμα, μια γραμμή για κάθε εταιρεία με το όνομά της στο τέλος. Σύρε για να κινηθείς στον χρόνο· η ροδέλα κάνει ζουμ.',
+  'elw.houses.hint': 'Ένα γράφημα για κάθε κόμμα, μια γραμμή για κάθε εταιρεία με το όνομά της στο τέλος. Σύρε για να κινηθείς στον χρόνο· Ctrl + ροδέλα για ζουμ· η ροδέλα κυλά τα κόμματα.',
   'elw.pick.button': 'Κόμματα',
   'elw.pick.count': '{n} κόμματα',
   'elw.pick.parties': 'Κόμματα',
@@ -1413,7 +1413,7 @@ Object.assign(window.MESSAGES.el, {
 Object.assign(window.MESSAGES.en, {
   'elw.view.houses': 'By pollster',
   'elw.houses.thread': 'The polls of the same pollster',
-  'elw.houses.hint': 'A chart for each party, a line for each pollster with its name at the end. Drag to move in time; the wheel zooms.',
+  'elw.houses.hint': 'A chart for each party, a line for each pollster with its name at the end. Drag to move in time; Ctrl + wheel zooms; the wheel scrolls the parties.',
   'elw.pick.button': 'Parties',
   'elw.pick.count': '{n} parties',
   'elw.pick.parties': 'Parties',

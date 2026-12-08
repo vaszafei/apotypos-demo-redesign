@@ -1,11 +1,11 @@
 import { useElementSize } from '@vueuse/core'
 
-// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days (at most three months) on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
+// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days (at most two months) on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
 // (it stays where it is when the view changes). `M` are the margins of the chart; the strip of all the years stands in the bottom margin.
 export const ELW_FULL = { from: elwDay('2019-03-01'), to: elwDay('2027-06-01') }
 export const ELW_STRIP = { top: 46, h: 22 }
-export const ELW_MAX_SPAN = 92
-const MIN_SPAN = 30
+export const ELW_MAX_SPAN = 61
+const MIN_SPAN = 14
 
 export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void, initial: { from: number, to: number }) => {
   const { t, locale } = useI18n()
@@ -32,8 +32,6 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
   let drag: { x: number, from: number, to: number, moved: boolean } | null = null
   const onDown = (e: PointerEvent) => {
     if (e.button !== 0) return
-    const r = svgEl.value!.getBoundingClientRect()
-    if (e.clientY - r.top > H.value - M.b + 6) return
     drag = { x: e.clientX, from: view.value.from, to: view.value.to, moved: false }
   }
   const dragMove = (e: PointerEvent) => {
@@ -46,27 +44,34 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
     return true
   }
   const up = () => { drag = null; dragging.value = false }
+  // The wheel scrolls the charts up and down as it does a page; with Ctrl (or a pinch) it zooms the window at the pointer, and a sideways wheel moves it in time.
   const onWheel = (e: WheelEvent) => {
-    e.preventDefault()
-    tooltip.hide()
     const r = svgEl.value!.getBoundingClientRect()
-    const at = view.value.from + (e.clientX - r.left - M.l) / PW.value * span.value
-    const k = Math.exp(e.deltaY * (e.ctrlKey ? 0.012 : 0.0016))
-    const s = Math.min(ELW_MAX_SPAN, Math.max(MIN_SPAN, span.value * k))
-    const f = at - (at - view.value.from) / span.value * s
-    clamp(f, f + s)
+    if (e.ctrlKey) {
+      e.preventDefault()
+      tooltip.hide()
+      const at = view.value.from + (e.clientX - r.left - M.l) / PW.value * span.value
+      const k = Math.exp(e.deltaY * 0.012)
+      const s = Math.min(ELW_MAX_SPAN, Math.max(MIN_SPAN, span.value * k))
+      const f = at - (at - view.value.from) / span.value * s
+      clamp(f, f + s)
+    } else if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+      e.preventDefault()
+      tooltip.hide()
+      const days = e.deltaX / PW.value * span.value
+      clamp(view.value.from + days, view.value.to + days)
+    }
   }
 
   // The strip of all the years: a press moves the window there, and a drag goes on moving it.
-  let strip = false
+  let strip: DOMRect | null = null
   const toStrip = (e: PointerEvent) => {
-    const r = svgEl.value!.getBoundingClientRect()
-    const day = ELW_FULL.from + (e.clientX - r.left - M.l) / PW.value * (ELW_FULL.to - ELW_FULL.from)
+    const day = ELW_FULL.from + (e.clientX - strip!.left - M.l) / PW.value * (ELW_FULL.to - ELW_FULL.from)
     clamp(day - span.value / 2, day + span.value / 2)
   }
-  const stripDown = (e: PointerEvent) => { strip = true; svgEl.value?.setPointerCapture(e.pointerId); tooltip.hide(); toStrip(e) }
+  const stripDown = (e: PointerEvent) => { const el = e.currentTarget as SVGGElement; strip = el.ownerSVGElement!.getBoundingClientRect(); el.setPointerCapture(e.pointerId); tooltip.hide(); toStrip(e) }
   const stripMove = (e: PointerEvent) => { if (strip) toStrip(e) }
-  const stripUp = () => { strip = false }
+  const stripUp = () => { strip = null }
 
   // The axis: a tick every six months of a wide window, every three of a middle one, every month of a narrow one and every week of the narrowest; the year at January.
   const monthName = (yr: number, m: number) => new Intl.DateTimeFormat(locale.value, { month: 'short', timeZone: 'UTC' }).format(Date.UTC(yr, m, 1))

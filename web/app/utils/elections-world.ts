@@ -32,7 +32,6 @@ export const elwTrend = (series: { day: number, v: number }[], from: number, to:
 // The step of a scale from 0 to `max`: 5 up to 30 %, 10 above.
 export const elwTicks = (max: number) => { const step = max > 30 ? 10 : 5; return Array.from({ length: Math.floor(max / step) + 1 }, (_, i) => i * step) }
 
-export const ELW_DEFAULT = ['nd', 'pasok', 'elas']
 
 // The votes of a place in an election (a district, a municipality or a sum of them): the valid, the registered, the blank and the invalid, the votes of each party and the rest as `other`,
 // and the same of the election the Ministry compares with (`pv`, `pvalid`: the national election of 2019, May 2023 or the European election of 2019).
