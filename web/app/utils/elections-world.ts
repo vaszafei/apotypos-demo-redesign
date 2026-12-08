@@ -84,3 +84,15 @@ export const elwSmooth = (points: { x: number, y: number }[]) => {
   })
   return p.slice(1).reduce((d, q, i) => `${d}C${f(p[i]!.x + dx[i]! / 3)} ${f(p[i]!.y + t[i]! * dx[i]! / 3)} ${f(q.x - dx[i]! / 3)} ${f(q.y - t[i + 1]! * dx[i]! / 3)} ${f(q.x)} ${f(q.y)}`, `M${f(p[0]!.x)} ${f(p[0]!.y)}`)
 }
+
+// The ownership group of the outlets that the polls were made for, where the groups of the app (whoownsthemedia.gr, ownership.json) say it: the outlets that the app follows (Alpha, Skai.gr, Iefimerida, Flash.gr, Parapolitika) and ANT1, the channel of Antenna Group.
+// The outlets that are not here have no group in our data (MEGA, ACTION 24 and OPEN are not in it yet).
+export const ELW_OUTLET_GROUP: Record<string, string> = {
+  'Alpha': 'Όμιλος Βαρδινογιάννη',
+  'ΣΚΑΪ': 'Όμιλος ΣΚΑΪ',
+  'iefimerida': 'Συμφέροντα Μπάκου-Καϋμενάκη',
+  'Flash.gr': 'Συμφέροντα Μπάκου-Καϋμενάκη',
+  'Παραπολιτικά': 'DPG Digital Media',
+  'ANT1': 'Antenna Group'
+}
+export const elwGroup = (p: ElwPoll) => ELW_OUTLET_GROUP[elwOutlet(p) ?? ''] ?? null
