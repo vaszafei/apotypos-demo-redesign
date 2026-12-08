@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "note": "Articles from the 8 scraped outlets matched to poll records by pollster mention and publication date within 3 days before / 60 days after fieldwork end.",
-  "pollsWithCoverage": 218,
+  "pollsWithCoverage": 245,
   "coverage": [
     {
       "pollId": "mrb-2024-01-24",
@@ -4227,6 +4227,2439 @@
           "date": "2025-11-11",
           "title": "Δημοσκόπηση Interview: Χάνει 4 περιφέρειες η Νέα Δημοκρατία – Κοντά στο 30% η… υποδοχή για το κόμμα του Αλέξη τσίπρα",
           "url": "https://www.tanea.gr/2025/11/11/politics/dimoskopisi-giati-xanei-4-perifereies-i-nea-dimokratia-konta-sto-30-i-ypodoxi-gia-to-komma-tou-aleksi-tsipra/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2025-10-08",
+      "pollster": "Interview",
+      "fieldworkEnd": "2025-10-08",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-10-08",
+          "title": "Δημοσκόπηση Interview: «Αέρας» 16,2 μονάδων η ΝΔ – Ποιοι μπαίνουν στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-aeras-16-2-monadon-i-nd-poioi-mpainoyn-sti-voyli-1026800"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-10-08",
+          "title": "Δημοσκόπηση Interview: Στο 31,5% η ΝΔ, προβάδισμα 16,2 μονάδων - 16% λέει «ναι» σε νέο κόμμα Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-315-komma-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-10-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,5% η ΝΔ  – 1 στους 5 θα ψήφιζε Τσίπρα, πώς θα άλλαζε τον χάρτη το κόμμα του",
+          "url": "https://www.naftemporiki.gr/politics/2017383/dimoskopisi-interview-sto-315-i-nd-1-stoys-5-tha-psifize-tsipra-pos-tha-allaze-ton-charti-ena-komma-toy/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, προηγείται με 13,3% του ΠΑΣΟΚ -«Εκλογές ξανά» σε περίπτωση μη αυτοδυναμίας",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-293-i-nd-proigeitai-me-133-toy-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 23,8% η Ν.Δ. στην πρόθεση ψήφου – Το «χάος» προηγείται στο δίλημμα «Μητσοτάκης ή χάος»",
+          "url": "https://www.naftemporiki.gr/politics/2026081/dimoskopisi-interview-sto-238-i-n-d-stin-prothesi-psifoy-to-chaos-proigeitai-sto-dilimma-mitsotakis-i-chaos/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 12 μονάδων για τη ΝΔ - Τα ποσοστά στις εκλογικές περιφέρειες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-12-monadon-gia-ti-nd-ta-pososta-stis-eklogikes-perifereies-1032592"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με προβάδισμα 12% -«Καμπανάκι» στις περιφέρειες, χάνει τέσσερις",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-proti-hanei-perifereies"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Στο 24% η ΝΔ αλλά χάνει 4 περιφέρειες από το ΠΑΣΟΚ – Ποσοστά – έκπληξη για Λατινοπούλου, Βαρουφάκη",
+          "url": "https://www.naftemporiki.gr/politics/2031925/dimoskopisi-interview-sto-24-i-nd-alla-chanei-4-perifereies-apo-to-pasok-pososta-ekplixi-gia-latinopoyloy-varoyfaki/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Χάνει 4 περιφέρειες η Νέα Δημοκρατία – Κοντά στο 30% η… υποδοχή για το κόμμα του Αλέξη τσίπρα",
+          "url": "https://www.tanea.gr/2025/11/11/politics/dimoskopisi-giati-xanei-4-perifereies-i-nea-dimokratia-konta-sto-30-i-ypodoxi-gia-to-komma-tou-aleksi-tsipra/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Αναποφάσιστοι και «κανένας» οι πρωταγωνιστές – Το ταβάνι για ΝΔ, ΠΑΣΟΚ και ποια κόμματα μπαίνουν Βουλή",
+          "url": "https://www.naftemporiki.gr/politics/2038087/dimoskopisi-interview-anapofasistoi-kai-kanenas-oi-protagonistes-to-tavani-gia-nd-pasok-kai-poia-kommata-mpainoyn-voyli/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Καθοριστικός παράγοντας οι αναποφάσιστοι, κόβουν το κρέας οι Έλληνες",
+          "url": "https://www.tovima.gr/2025/11/25/politics/dimoskopisi-interview-kathoristikos-paragontas-oi-anapofastistoi-kovoun-to-kreas-oi-ellines/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2025-10-28",
+      "pollster": "Interview",
+      "fieldworkEnd": "2025-10-28",
+      "articles": [
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, προηγείται με 13,3% του ΠΑΣΟΚ -«Εκλογές ξανά» σε περίπτωση μη αυτοδυναμίας",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-293-i-nd-proigeitai-me-133-toy-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 23,8% η Ν.Δ. στην πρόθεση ψήφου – Το «χάος» προηγείται στο δίλημμα «Μητσοτάκης ή χάος»",
+          "url": "https://www.naftemporiki.gr/politics/2026081/dimoskopisi-interview-sto-238-i-n-d-stin-prothesi-psifoy-to-chaos-proigeitai-sto-dilimma-mitsotakis-i-chaos/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 12 μονάδων για τη ΝΔ - Τα ποσοστά στις εκλογικές περιφέρειες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-12-monadon-gia-ti-nd-ta-pososta-stis-eklogikes-perifereies-1032592"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με προβάδισμα 12% -«Καμπανάκι» στις περιφέρειες, χάνει τέσσερις",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-proti-hanei-perifereies"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Στο 24% η ΝΔ αλλά χάνει 4 περιφέρειες από το ΠΑΣΟΚ – Ποσοστά – έκπληξη για Λατινοπούλου, Βαρουφάκη",
+          "url": "https://www.naftemporiki.gr/politics/2031925/dimoskopisi-interview-sto-24-i-nd-alla-chanei-4-perifereies-apo-to-pasok-pososta-ekplixi-gia-latinopoyloy-varoyfaki/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Χάνει 4 περιφέρειες η Νέα Δημοκρατία – Κοντά στο 30% η… υποδοχή για το κόμμα του Αλέξη τσίπρα",
+          "url": "https://www.tanea.gr/2025/11/11/politics/dimoskopisi-giati-xanei-4-perifereies-i-nea-dimokratia-konta-sto-30-i-ypodoxi-gia-to-komma-tou-aleksi-tsipra/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Αναποφάσιστοι και «κανένας» οι πρωταγωνιστές – Το ταβάνι για ΝΔ, ΠΑΣΟΚ και ποια κόμματα μπαίνουν Βουλή",
+          "url": "https://www.naftemporiki.gr/politics/2038087/dimoskopisi-interview-anapofasistoi-kai-kanenas-oi-protagonistes-to-tavani-gia-nd-pasok-kai-poia-kommata-mpainoyn-voyli/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Καθοριστικός παράγοντας οι αναποφάσιστοι, κόβουν το κρέας οι Έλληνες",
+          "url": "https://www.tovima.gr/2025/11/25/politics/dimoskopisi-interview-kathoristikos-paragontas-oi-anapofastistoi-kovoun-to-kreas-oi-ellines/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Στις 17 μονάδες η διαφορά της ΝΔ από το ΠΑΣΟΚ - «Ναι» ή «όχι» στα μπλόκα;",
+          "url": "https://www.flash.gr/dimoskopisi-interview-stis-17-monades-i-diafora-tis-nd-apo-to-pasok-nai-i-ochi-sta-mploka-1037401"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Σταθερά πάνω από το 30% η ΝΔ -Προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-pano-apo-30-i-nd"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Δίκιο στους αγρότες, διχάζουν τα μπλόκα",
+          "url": "https://www.tovima.gr/2025/12/09/society/dimoskopisi-interview-exoun-dikio-oi-agrotes-dixazoun-ta-mploka/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Πρωτιά για τη ΝΔ, έτος ΟΠΕΚΕΠΕ το 2025 - Πάνω από τον Τσίπρα η Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-protia-gia-ti-nd-etos-opekepe-to-2025-pano-apo-ton-tsipra-i-karystianoy-1039553"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Στις 15 μονάδες η διαφορά για τη ΝΔ -Οι πιο δραστήριοι υπουργοί, προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-ypoyrgoi-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Τι θα ψήφιζαν οι πολίτες στην εκπνοή του 2025 – Καρυστιανού, Κωνσταντοπούλου και Μητσοτάκης τα πρόσωπα της χρονιάς",
+          "url": "https://www.naftemporiki.gr/politics/2049811/dimoskopisi-interview-ti-tha-psifizan-oi-polites-stin-ekpnoi-toy-2025-karystianoy-konstantopoyloy-kai-mitsotakis-ta-prosopa-tis-chronias/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: ΝΔ πρώτη, Καρυστιανού ξεπερνά Τσίπρα – Τέμπη και ΟΠΕΚΕΠΕ κρίνουν την πολιτική ατζέντα",
+          "url": "https://www.tanea.gr/2025/12/22/politics/dimoskopisi-interview-nd-proti-karystianou-kseperna-tsipra-tempi-kai-opekepe-krinoun-tin-politiki-atzenta/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2025-11-10",
+      "pollster": "Interview",
+      "fieldworkEnd": "2025-11-10",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 12 μονάδων για τη ΝΔ - Τα ποσοστά στις εκλογικές περιφέρειες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-12-monadon-gia-ti-nd-ta-pososta-stis-eklogikes-perifereies-1032592"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με προβάδισμα 12% -«Καμπανάκι» στις περιφέρειες, χάνει τέσσερις",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-proti-hanei-perifereies"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Στο 24% η ΝΔ αλλά χάνει 4 περιφέρειες από το ΠΑΣΟΚ – Ποσοστά – έκπληξη για Λατινοπούλου, Βαρουφάκη",
+          "url": "https://www.naftemporiki.gr/politics/2031925/dimoskopisi-interview-sto-24-i-nd-alla-chanei-4-perifereies-apo-to-pasok-pososta-ekplixi-gia-latinopoyloy-varoyfaki/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-11-11",
+          "title": "Δημοσκόπηση Interview: Χάνει 4 περιφέρειες η Νέα Δημοκρατία – Κοντά στο 30% η… υποδοχή για το κόμμα του Αλέξη τσίπρα",
+          "url": "https://www.tanea.gr/2025/11/11/politics/dimoskopisi-giati-xanei-4-perifereies-i-nea-dimokratia-konta-sto-30-i-ypodoxi-gia-to-komma-tou-aleksi-tsipra/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Αναποφάσιστοι και «κανένας» οι πρωταγωνιστές – Το ταβάνι για ΝΔ, ΠΑΣΟΚ και ποια κόμματα μπαίνουν Βουλή",
+          "url": "https://www.naftemporiki.gr/politics/2038087/dimoskopisi-interview-anapofasistoi-kai-kanenas-oi-protagonistes-to-tavani-gia-nd-pasok-kai-poia-kommata-mpainoyn-voyli/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Καθοριστικός παράγοντας οι αναποφάσιστοι, κόβουν το κρέας οι Έλληνες",
+          "url": "https://www.tovima.gr/2025/11/25/politics/dimoskopisi-interview-kathoristikos-paragontas-oi-anapofastistoi-kovoun-to-kreas-oi-ellines/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Στις 17 μονάδες η διαφορά της ΝΔ από το ΠΑΣΟΚ - «Ναι» ή «όχι» στα μπλόκα;",
+          "url": "https://www.flash.gr/dimoskopisi-interview-stis-17-monades-i-diafora-tis-nd-apo-to-pasok-nai-i-ochi-sta-mploka-1037401"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Σταθερά πάνω από το 30% η ΝΔ -Προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-pano-apo-30-i-nd"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Δίκιο στους αγρότες, διχάζουν τα μπλόκα",
+          "url": "https://www.tovima.gr/2025/12/09/society/dimoskopisi-interview-exoun-dikio-oi-agrotes-dixazoun-ta-mploka/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Πρωτιά για τη ΝΔ, έτος ΟΠΕΚΕΠΕ το 2025 - Πάνω από τον Τσίπρα η Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-protia-gia-ti-nd-etos-opekepe-to-2025-pano-apo-ton-tsipra-i-karystianoy-1039553"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Στις 15 μονάδες η διαφορά για τη ΝΔ -Οι πιο δραστήριοι υπουργοί, προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-ypoyrgoi-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Τι θα ψήφιζαν οι πολίτες στην εκπνοή του 2025 – Καρυστιανού, Κωνσταντοπούλου και Μητσοτάκης τα πρόσωπα της χρονιάς",
+          "url": "https://www.naftemporiki.gr/politics/2049811/dimoskopisi-interview-ti-tha-psifizan-oi-polites-stin-ekpnoi-toy-2025-karystianoy-konstantopoyloy-kai-mitsotakis-ta-prosopa-tis-chronias/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: ΝΔ πρώτη, Καρυστιανού ξεπερνά Τσίπρα – Τέμπη και ΟΠΕΚΕΠΕ κρίνουν την πολιτική ατζέντα",
+          "url": "https://www.tanea.gr/2025/12/22/politics/dimoskopisi-interview-nd-proti-karystianou-kseperna-tsipra-tempi-kai-opekepe-krinoun-tin-politiki-atzenta/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2025-11-24",
+      "pollster": "Interview",
+      "fieldworkEnd": "2025-11-24",
+      "articles": [
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Αναποφάσιστοι και «κανένας» οι πρωταγωνιστές – Το ταβάνι για ΝΔ, ΠΑΣΟΚ και ποια κόμματα μπαίνουν Βουλή",
+          "url": "https://www.naftemporiki.gr/politics/2038087/dimoskopisi-interview-anapofasistoi-kai-kanenas-oi-protagonistes-to-tavani-gia-nd-pasok-kai-poia-kommata-mpainoyn-voyli/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-11-25",
+          "title": "Δημοσκόπηση Interview: Καθοριστικός παράγοντας οι αναποφάσιστοι, κόβουν το κρέας οι Έλληνες",
+          "url": "https://www.tovima.gr/2025/11/25/politics/dimoskopisi-interview-kathoristikos-paragontas-oi-anapofastistoi-kovoun-to-kreas-oi-ellines/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Στις 17 μονάδες η διαφορά της ΝΔ από το ΠΑΣΟΚ - «Ναι» ή «όχι» στα μπλόκα;",
+          "url": "https://www.flash.gr/dimoskopisi-interview-stis-17-monades-i-diafora-tis-nd-apo-to-pasok-nai-i-ochi-sta-mploka-1037401"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Σταθερά πάνω από το 30% η ΝΔ -Προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-pano-apo-30-i-nd"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Δίκιο στους αγρότες, διχάζουν τα μπλόκα",
+          "url": "https://www.tovima.gr/2025/12/09/society/dimoskopisi-interview-exoun-dikio-oi-agrotes-dixazoun-ta-mploka/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Πρωτιά για τη ΝΔ, έτος ΟΠΕΚΕΠΕ το 2025 - Πάνω από τον Τσίπρα η Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-protia-gia-ti-nd-etos-opekepe-to-2025-pano-apo-ton-tsipra-i-karystianoy-1039553"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Στις 15 μονάδες η διαφορά για τη ΝΔ -Οι πιο δραστήριοι υπουργοί, προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-ypoyrgoi-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Τι θα ψήφιζαν οι πολίτες στην εκπνοή του 2025 – Καρυστιανού, Κωνσταντοπούλου και Μητσοτάκης τα πρόσωπα της χρονιάς",
+          "url": "https://www.naftemporiki.gr/politics/2049811/dimoskopisi-interview-ti-tha-psifizan-oi-polites-stin-ekpnoi-toy-2025-karystianoy-konstantopoyloy-kai-mitsotakis-ta-prosopa-tis-chronias/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: ΝΔ πρώτη, Καρυστιανού ξεπερνά Τσίπρα – Τέμπη και ΟΠΕΚΕΠΕ κρίνουν την πολιτική ατζέντα",
+          "url": "https://www.tanea.gr/2025/12/22/politics/dimoskopisi-interview-nd-proti-karystianou-kseperna-tsipra-tempi-kai-opekepe-krinoun-tin-politiki-atzenta/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 32,4% η ΝΔ - Πώς «αλλάζει» ο πολιτικός χάρτης με Καρυστιανού και Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-32-4-i-nd-pos-allazei-o-politikos-chartis-me-karystianoy-kai-tsipra-1042610"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 23,9% η ΝΔ, δεύτερο το κόμμα Καρυστιανού -Μάχη ΠΑΣΟΚ και Τσίπρα για την 3η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-239-i-nd-deytero-komma-i-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Κυριαρχία για ΝΔ, «δεύτερη» η Καρυστιανού, ποιους «ροκανίζει» ο Τσίπρας",
+          "url": "https://www.naftemporiki.gr/politics/2057939/dimoskopisi-interview-kyriarchia-gia-nd-deyteri-i-karystianoy-poioys-rokanizei-o-tsipras/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Τρίτο το ΠΑΣΟΚ αν κατέβουν κόμματα Τσίπρα και Καρυστιανού στις εκλογές",
+          "url": "https://www.tanea.gr/2026/01/13/politics/dimoskopisi-interview-ti-pososta-tha-epairnan-endexomena-kommata-apo-tsipra-kai-karystianou-stis-ekloges/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Πώς Καρυστιανού και Τσίπρας αλλάζουν το πολιτικό σκηνικό – Από που παίρνουν ψήφους",
+          "url": "https://www.tovima.gr/2026/01/13/politics/dimoskopisi-interview-pos-karystianou-kai-tsipras-allazoun-to-politiko-skiniko-apo-pou-pairnoun-psifous/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2025-12-08",
+      "pollster": "Interview",
+      "fieldworkEnd": "2025-12-08",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Στις 17 μονάδες η διαφορά της ΝΔ από το ΠΑΣΟΚ - «Ναι» ή «όχι» στα μπλόκα;",
+          "url": "https://www.flash.gr/dimoskopisi-interview-stis-17-monades-i-diafora-tis-nd-apo-to-pasok-nai-i-ochi-sta-mploka-1037401"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Σταθερά πάνω από το 30% η ΝΔ -Προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-pano-apo-30-i-nd"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2025-12-09",
+          "title": "Δημοσκόπηση Interview: Δίκιο στους αγρότες, διχάζουν τα μπλόκα",
+          "url": "https://www.tovima.gr/2025/12/09/society/dimoskopisi-interview-exoun-dikio-oi-agrotes-dixazoun-ta-mploka/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Πρωτιά για τη ΝΔ, έτος ΟΠΕΚΕΠΕ το 2025 - Πάνω από τον Τσίπρα η Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-protia-gia-ti-nd-etos-opekepe-to-2025-pano-apo-ton-tsipra-i-karystianoy-1039553"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Στις 15 μονάδες η διαφορά για τη ΝΔ -Οι πιο δραστήριοι υπουργοί, προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-ypoyrgoi-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Τι θα ψήφιζαν οι πολίτες στην εκπνοή του 2025 – Καρυστιανού, Κωνσταντοπούλου και Μητσοτάκης τα πρόσωπα της χρονιάς",
+          "url": "https://www.naftemporiki.gr/politics/2049811/dimoskopisi-interview-ti-tha-psifizan-oi-polites-stin-ekpnoi-toy-2025-karystianoy-konstantopoyloy-kai-mitsotakis-ta-prosopa-tis-chronias/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: ΝΔ πρώτη, Καρυστιανού ξεπερνά Τσίπρα – Τέμπη και ΟΠΕΚΕΠΕ κρίνουν την πολιτική ατζέντα",
+          "url": "https://www.tanea.gr/2025/12/22/politics/dimoskopisi-interview-nd-proti-karystianou-kseperna-tsipra-tempi-kai-opekepe-krinoun-tin-politiki-atzenta/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 32,4% η ΝΔ - Πώς «αλλάζει» ο πολιτικός χάρτης με Καρυστιανού και Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-32-4-i-nd-pos-allazei-o-politikos-chartis-me-karystianoy-kai-tsipra-1042610"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 23,9% η ΝΔ, δεύτερο το κόμμα Καρυστιανού -Μάχη ΠΑΣΟΚ και Τσίπρα για την 3η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-239-i-nd-deytero-komma-i-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Κυριαρχία για ΝΔ, «δεύτερη» η Καρυστιανού, ποιους «ροκανίζει» ο Τσίπρας",
+          "url": "https://www.naftemporiki.gr/politics/2057939/dimoskopisi-interview-kyriarchia-gia-nd-deyteri-i-karystianoy-poioys-rokanizei-o-tsipras/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Τρίτο το ΠΑΣΟΚ αν κατέβουν κόμματα Τσίπρα και Καρυστιανού στις εκλογές",
+          "url": "https://www.tanea.gr/2026/01/13/politics/dimoskopisi-interview-ti-pososta-tha-epairnan-endexomena-kommata-apo-tsipra-kai-karystianou-stis-ekloges/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Πώς Καρυστιανού και Τσίπρας αλλάζουν το πολιτικό σκηνικό – Από που παίρνουν ψήφους",
+          "url": "https://www.tovima.gr/2026/01/13/politics/dimoskopisi-interview-pos-karystianou-kai-tsipras-allazoun-to-politiko-skiniko-apo-pou-pairnoun-psifous/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ, ΠΑΣΟΚ δεύτερο – Καρυστιανού μπροστά από Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-nd-pasok-deytero-karystianoy-mprosta-apo-tsipra-1044983"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Άνοδος με 32,3% η ΝΔ, δεύτερο το ΠΑΣΟΚ -Πτώση για Καρυστιανού, αλλά με προβάδισμα έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-323-i-nd-me-deyetro-pasok-ptosi-gia-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ενισχύει το προβάδισμά της η Ν.Δ. – Πόσο έπληξαν τη Μ. Καρυστιανού οι δηλώσεις για τις αμβλώσεις",
+          "url": "https://www.naftemporiki.gr/politics/2064323/dimoskopisi-interview-enischyei-to-provadisma-tis-i-n-d-poso-eplixan-ti-m-karystianoy-oi-diloseis-gia-tis-amvloseis/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ στο 32,3%, δεύτερο το ΠΑΣΟΚ με 15,2% – Η εικόνα των πολιτικών αρχηγών και τα ποσοστά τους",
+          "url": "https://www.tanea.gr/2026/01/27/politics/dimoskopisi-interview-provadisma-nd-sto-323-deytero-to-pasok-me-152-i-eikona-ton-politikon-arxigon-kai-ta-pososta-tous/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ανέτοιμη η Καρυστιανού για την πολιτική – Δεν αλλάζει το σκηνικό το κόμμα Τσίπρα",
+          "url": "https://www.tovima.gr/2026/01/27/politics/dimoskopisi-interview-anetoimi-i-karystianou-gia-tin-politiki-den-allazei-to-skiniko-to-komma-tsipra/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2025-12-19",
+      "pollster": "Interview",
+      "fieldworkEnd": "2025-12-19",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Πρωτιά για τη ΝΔ, έτος ΟΠΕΚΕΠΕ το 2025 - Πάνω από τον Τσίπρα η Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-protia-gia-ti-nd-etos-opekepe-to-2025-pano-apo-ton-tsipra-i-karystianoy-1039553"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Στις 15 μονάδες η διαφορά για τη ΝΔ -Οι πιο δραστήριοι υπουργοί, προβάδισμα Καρυστιανού έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-ypoyrgoi-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: Τι θα ψήφιζαν οι πολίτες στην εκπνοή του 2025 – Καρυστιανού, Κωνσταντοπούλου και Μητσοτάκης τα πρόσωπα της χρονιάς",
+          "url": "https://www.naftemporiki.gr/politics/2049811/dimoskopisi-interview-ti-tha-psifizan-oi-polites-stin-ekpnoi-toy-2025-karystianoy-konstantopoyloy-kai-mitsotakis-ta-prosopa-tis-chronias/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2025-12-22",
+          "title": "Δημοσκόπηση Interview: ΝΔ πρώτη, Καρυστιανού ξεπερνά Τσίπρα – Τέμπη και ΟΠΕΚΕΠΕ κρίνουν την πολιτική ατζέντα",
+          "url": "https://www.tanea.gr/2025/12/22/politics/dimoskopisi-interview-nd-proti-karystianou-kseperna-tsipra-tempi-kai-opekepe-krinoun-tin-politiki-atzenta/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 32,4% η ΝΔ - Πώς «αλλάζει» ο πολιτικός χάρτης με Καρυστιανού και Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-32-4-i-nd-pos-allazei-o-politikos-chartis-me-karystianoy-kai-tsipra-1042610"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 23,9% η ΝΔ, δεύτερο το κόμμα Καρυστιανού -Μάχη ΠΑΣΟΚ και Τσίπρα για την 3η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-239-i-nd-deytero-komma-i-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Κυριαρχία για ΝΔ, «δεύτερη» η Καρυστιανού, ποιους «ροκανίζει» ο Τσίπρας",
+          "url": "https://www.naftemporiki.gr/politics/2057939/dimoskopisi-interview-kyriarchia-gia-nd-deyteri-i-karystianoy-poioys-rokanizei-o-tsipras/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Τρίτο το ΠΑΣΟΚ αν κατέβουν κόμματα Τσίπρα και Καρυστιανού στις εκλογές",
+          "url": "https://www.tanea.gr/2026/01/13/politics/dimoskopisi-interview-ti-pososta-tha-epairnan-endexomena-kommata-apo-tsipra-kai-karystianou-stis-ekloges/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Πώς Καρυστιανού και Τσίπρας αλλάζουν το πολιτικό σκηνικό – Από που παίρνουν ψήφους",
+          "url": "https://www.tovima.gr/2026/01/13/politics/dimoskopisi-interview-pos-karystianou-kai-tsipras-allazoun-to-politiko-skiniko-apo-pou-pairnoun-psifous/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ, ΠΑΣΟΚ δεύτερο – Καρυστιανού μπροστά από Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-nd-pasok-deytero-karystianoy-mprosta-apo-tsipra-1044983"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Άνοδος με 32,3% η ΝΔ, δεύτερο το ΠΑΣΟΚ -Πτώση για Καρυστιανού, αλλά με προβάδισμα έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-323-i-nd-me-deyetro-pasok-ptosi-gia-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ενισχύει το προβάδισμά της η Ν.Δ. – Πόσο έπληξαν τη Μ. Καρυστιανού οι δηλώσεις για τις αμβλώσεις",
+          "url": "https://www.naftemporiki.gr/politics/2064323/dimoskopisi-interview-enischyei-to-provadisma-tis-i-n-d-poso-eplixan-ti-m-karystianoy-oi-diloseis-gia-tis-amvloseis/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ στο 32,3%, δεύτερο το ΠΑΣΟΚ με 15,2% – Η εικόνα των πολιτικών αρχηγών και τα ποσοστά τους",
+          "url": "https://www.tanea.gr/2026/01/27/politics/dimoskopisi-interview-provadisma-nd-sto-323-deytero-to-pasok-me-152-i-eikona-ton-politikon-arxigon-kai-ta-pososta-tous/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ανέτοιμη η Καρυστιανού για την πολιτική – Δεν αλλάζει το σκηνικό το κόμμα Τσίπρα",
+          "url": "https://www.tovima.gr/2026/01/27/politics/dimoskopisi-interview-anetoimi-i-karystianou-gia-tin-politiki-den-allazei-to-skiniko-to-komma-tsipra/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Πόσοι θα ψήφιζαν κόμμα Ντε Γκρες",
+          "url": "https://www.naftemporiki.gr/politics/2070534/interview-posoi-tha-psifizan-komma-nte-gkres/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ προηγείται με 17,9 μονάδες – Τι ποσοστό συγκεντρώνει ένα κόμμα Ντε Γκρες",
+          "url": "https://www.tanea.gr/2026/02/09/politics/dimoskopisi-interview-i-nd-proigeitai-me-179-monades-ti-pososto-sygkentronei-o-ena-komma-n/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: «Χάνουν» έδαφος Τσίπρας, Καρυστιανού - Τι απαντούν για Παύλο Ντε Γκρες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-i-nd-me-diafora-18-monadon-chanoyn-edafos-tsipras-karystianoy-1047335"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 31,9% -Μείωση ποσοστών για Καρυστιανού, στάσιμος ο Τσίπρας, «όχι» σε εμπλοκή του Ντε Γκρες",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-319-meiosi-pososton-gia-karystianoy"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Οπισθοχώρηση Καρυστιανού – Τι λένε οι πολίτες για Τσίπρα και Παύλο Ντε Γκρες",
+          "url": "https://www.tovima.gr/2026/02/10/politics/dimoskopisi-interview-opisthoxorisi-karystianou-ti-lene-oi-polites-gia-tsipra-kai-paylo-nte-gkres/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-01-12",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-01-12",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 32,4% η ΝΔ - Πώς «αλλάζει» ο πολιτικός χάρτης με Καρυστιανού και Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-32-4-i-nd-pos-allazei-o-politikos-chartis-me-karystianoy-kai-tsipra-1042610"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Στο 23,9% η ΝΔ, δεύτερο το κόμμα Καρυστιανού -Μάχη ΠΑΣΟΚ και Τσίπρα για την 3η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-239-i-nd-deytero-komma-i-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Κυριαρχία για ΝΔ, «δεύτερη» η Καρυστιανού, ποιους «ροκανίζει» ο Τσίπρας",
+          "url": "https://www.naftemporiki.gr/politics/2057939/dimoskopisi-interview-kyriarchia-gia-nd-deyteri-i-karystianoy-poioys-rokanizei-o-tsipras/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Τρίτο το ΠΑΣΟΚ αν κατέβουν κόμματα Τσίπρα και Καρυστιανού στις εκλογές",
+          "url": "https://www.tanea.gr/2026/01/13/politics/dimoskopisi-interview-ti-pososta-tha-epairnan-endexomena-kommata-apo-tsipra-kai-karystianou-stis-ekloges/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-13",
+          "title": "Δημοσκόπηση Interview: Πώς Καρυστιανού και Τσίπρας αλλάζουν το πολιτικό σκηνικό – Από που παίρνουν ψήφους",
+          "url": "https://www.tovima.gr/2026/01/13/politics/dimoskopisi-interview-pos-karystianou-kai-tsipras-allazoun-to-politiko-skiniko-apo-pou-pairnoun-psifous/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ, ΠΑΣΟΚ δεύτερο – Καρυστιανού μπροστά από Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-nd-pasok-deytero-karystianoy-mprosta-apo-tsipra-1044983"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Άνοδος με 32,3% η ΝΔ, δεύτερο το ΠΑΣΟΚ -Πτώση για Καρυστιανού, αλλά με προβάδισμα έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-323-i-nd-me-deyetro-pasok-ptosi-gia-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ενισχύει το προβάδισμά της η Ν.Δ. – Πόσο έπληξαν τη Μ. Καρυστιανού οι δηλώσεις για τις αμβλώσεις",
+          "url": "https://www.naftemporiki.gr/politics/2064323/dimoskopisi-interview-enischyei-to-provadisma-tis-i-n-d-poso-eplixan-ti-m-karystianoy-oi-diloseis-gia-tis-amvloseis/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ στο 32,3%, δεύτερο το ΠΑΣΟΚ με 15,2% – Η εικόνα των πολιτικών αρχηγών και τα ποσοστά τους",
+          "url": "https://www.tanea.gr/2026/01/27/politics/dimoskopisi-interview-provadisma-nd-sto-323-deytero-to-pasok-me-152-i-eikona-ton-politikon-arxigon-kai-ta-pososta-tous/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ανέτοιμη η Καρυστιανού για την πολιτική – Δεν αλλάζει το σκηνικό το κόμμα Τσίπρα",
+          "url": "https://www.tovima.gr/2026/01/27/politics/dimoskopisi-interview-anetoimi-i-karystianou-gia-tin-politiki-den-allazei-to-skiniko-to-komma-tsipra/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Πόσοι θα ψήφιζαν κόμμα Ντε Γκρες",
+          "url": "https://www.naftemporiki.gr/politics/2070534/interview-posoi-tha-psifizan-komma-nte-gkres/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ προηγείται με 17,9 μονάδες – Τι ποσοστό συγκεντρώνει ένα κόμμα Ντε Γκρες",
+          "url": "https://www.tanea.gr/2026/02/09/politics/dimoskopisi-interview-i-nd-proigeitai-me-179-monades-ti-pososto-sygkentronei-o-ena-komma-n/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: «Χάνουν» έδαφος Τσίπρας, Καρυστιανού - Τι απαντούν για Παύλο Ντε Γκρες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-i-nd-me-diafora-18-monadon-chanoyn-edafos-tsipras-karystianoy-1047335"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 31,9% -Μείωση ποσοστών για Καρυστιανού, στάσιμος ο Τσίπρας, «όχι» σε εμπλοκή του Ντε Γκρες",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-319-meiosi-pososton-gia-karystianoy"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Οπισθοχώρηση Καρυστιανού – Τι λένε οι πολίτες για Τσίπρα και Παύλο Ντε Γκρες",
+          "url": "https://www.tovima.gr/2026/02/10/politics/dimoskopisi-interview-opisthoxorisi-karystianou-ti-lene-oi-polites-gia-tsipra-kai-paylo-nte-gkres/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ - Χαμηλές πτήσεις για ΠΑΣΟΚ - Πού κινούνται Τσίπρας, Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-6-i-nd-chamiles-ptiseis-gia-pasok-poy-kinoyntai-tsipras-karystianoy-1049702"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ στην εκτίμηση ψήφου -Και τρίτη θητεία «βλέπει» η πλειοψηφία",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-triti-thiteia"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Τρίτη θητεία Ν.Δ. «βλέπει» το 53% – Πόσοι θα ψήφιζαν Τσίπρα και Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2076348/dimoskopisi-interview-triti-thiteia-n-d-vlepei-to-53-posoi-tha-psifizan-tsipra-kai-karystianoy/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Στο 34,1% η ΝΔ, πίσω με 18,7 μονάδες το ΠΑΣΟΚ - Τα ποσοστά Καρυστιανού,Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-34-1-i-nd-piso-me-18-7-monades-to-pasok-ta-pososta-karystianoy-tsipra-1052127"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ στο 34,1%, με το ΠΑΣΟΚ 18,7 μονάδες πίσω -Το 75% λέει «ναι» στη βοήθεια στην Κύπρο",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-i-nd-sto-341-me-pasok-na-brisketai-187-monades-piso"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Ανεβαίνει στο 34,1% η Ν.Δ. στην εκτίμηση αποτελέσματος – Διάχυτη ανησυχία για τις επιπτώσεις του πολέμου",
+          "url": "https://www.naftemporiki.gr/politics/2083446/dimoskopisi-interview-anevainei-sto-341-i-n-d-stin-ektimisi-apotelesmatos-diachyti-anisychia-gia-tis-epiptoseis-toy-polemoy/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-01-26",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-01-26",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ, ΠΑΣΟΚ δεύτερο – Καρυστιανού μπροστά από Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-provadisma-nd-pasok-deytero-karystianoy-mprosta-apo-tsipra-1044983"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Άνοδος με 32,3% η ΝΔ, δεύτερο το ΠΑΣΟΚ -Πτώση για Καρυστιανού, αλλά με προβάδισμα έναντι Τσίπρα",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-323-i-nd-me-deyetro-pasok-ptosi-gia-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ενισχύει το προβάδισμά της η Ν.Δ. – Πόσο έπληξαν τη Μ. Καρυστιανού οι δηλώσεις για τις αμβλώσεις",
+          "url": "https://www.naftemporiki.gr/politics/2064323/dimoskopisi-interview-enischyei-to-provadisma-tis-i-n-d-poso-eplixan-ti-m-karystianoy-oi-diloseis-gia-tis-amvloseis/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ στο 32,3%, δεύτερο το ΠΑΣΟΚ με 15,2% – Η εικόνα των πολιτικών αρχηγών και τα ποσοστά τους",
+          "url": "https://www.tanea.gr/2026/01/27/politics/dimoskopisi-interview-provadisma-nd-sto-323-deytero-to-pasok-me-152-i-eikona-ton-politikon-arxigon-kai-ta-pososta-tous/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-01-27",
+          "title": "Δημοσκόπηση Interview: Ανέτοιμη η Καρυστιανού για την πολιτική – Δεν αλλάζει το σκηνικό το κόμμα Τσίπρα",
+          "url": "https://www.tovima.gr/2026/01/27/politics/dimoskopisi-interview-anetoimi-i-karystianou-gia-tin-politiki-den-allazei-to-skiniko-to-komma-tsipra/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Πόσοι θα ψήφιζαν κόμμα Ντε Γκρες",
+          "url": "https://www.naftemporiki.gr/politics/2070534/interview-posoi-tha-psifizan-komma-nte-gkres/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ προηγείται με 17,9 μονάδες – Τι ποσοστό συγκεντρώνει ένα κόμμα Ντε Γκρες",
+          "url": "https://www.tanea.gr/2026/02/09/politics/dimoskopisi-interview-i-nd-proigeitai-me-179-monades-ti-pososto-sygkentronei-o-ena-komma-n/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: «Χάνουν» έδαφος Τσίπρας, Καρυστιανού - Τι απαντούν για Παύλο Ντε Γκρες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-i-nd-me-diafora-18-monadon-chanoyn-edafos-tsipras-karystianoy-1047335"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 31,9% -Μείωση ποσοστών για Καρυστιανού, στάσιμος ο Τσίπρας, «όχι» σε εμπλοκή του Ντε Γκρες",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-319-meiosi-pososton-gia-karystianoy"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Οπισθοχώρηση Καρυστιανού – Τι λένε οι πολίτες για Τσίπρα και Παύλο Ντε Γκρες",
+          "url": "https://www.tovima.gr/2026/02/10/politics/dimoskopisi-interview-opisthoxorisi-karystianou-ti-lene-oi-polites-gia-tsipra-kai-paylo-nte-gkres/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ - Χαμηλές πτήσεις για ΠΑΣΟΚ - Πού κινούνται Τσίπρας, Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-6-i-nd-chamiles-ptiseis-gia-pasok-poy-kinoyntai-tsipras-karystianoy-1049702"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ στην εκτίμηση ψήφου -Και τρίτη θητεία «βλέπει» η πλειοψηφία",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-triti-thiteia"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Τρίτη θητεία Ν.Δ. «βλέπει» το 53% – Πόσοι θα ψήφιζαν Τσίπρα και Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2076348/dimoskopisi-interview-triti-thiteia-n-d-vlepei-to-53-posoi-tha-psifizan-tsipra-kai-karystianoy/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Στο 34,1% η ΝΔ, πίσω με 18,7 μονάδες το ΠΑΣΟΚ - Τα ποσοστά Καρυστιανού,Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-34-1-i-nd-piso-me-18-7-monades-to-pasok-ta-pososta-karystianoy-tsipra-1052127"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ στο 34,1%, με το ΠΑΣΟΚ 18,7 μονάδες πίσω -Το 75% λέει «ναι» στη βοήθεια στην Κύπρο",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-i-nd-sto-341-me-pasok-na-brisketai-187-monades-piso"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Ανεβαίνει στο 34,1% η Ν.Δ. στην εκτίμηση αποτελέσματος – Διάχυτη ανησυχία για τις επιπτώσεις του πολέμου",
+          "url": "https://www.naftemporiki.gr/politics/2083446/dimoskopisi-interview-anevainei-sto-341-i-n-d-stin-ektimisi-apotelesmatos-diachyti-anisychia-gia-tis-epiptoseis-toy-polemoy/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-23",
+          "title": "Δημοσκόπηση Interview: Ενισχυμένη η ΝΔ – Πίεση από την ακρίβεια, «φρένο» σε αυτοκίνητα, θέρμανση, διασκέδαση",
+          "url": "https://www.naftemporiki.gr/politics/2089087/dimoskopisi-interview-enischymeni-i-nd-piesi-apo-tin-akriveia-freno-se-aytokinita-thermansi-diaskedasi/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-02-09",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-02-09",
+      "articles": [
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Πόσοι θα ψήφιζαν κόμμα Ντε Γκρες",
+          "url": "https://www.naftemporiki.gr/politics/2070534/interview-posoi-tha-psifizan-komma-nte-gkres/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-02-09",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ προηγείται με 17,9 μονάδες – Τι ποσοστό συγκεντρώνει ένα κόμμα Ντε Γκρες",
+          "url": "https://www.tanea.gr/2026/02/09/politics/dimoskopisi-interview-i-nd-proigeitai-me-179-monades-ti-pososto-sygkentronei-o-ena-komma-n/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: «Χάνουν» έδαφος Τσίπρας, Καρυστιανού - Τι απαντούν για Παύλο Ντε Γκρες",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-i-nd-me-diafora-18-monadon-chanoyn-edafos-tsipras-karystianoy-1047335"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 31,9% -Μείωση ποσοστών για Καρυστιανού, στάσιμος ο Τσίπρας, «όχι» σε εμπλοκή του Ντε Γκρες",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-319-meiosi-pososton-gia-karystianoy"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-02-10",
+          "title": "Δημοσκόπηση Interview: Οπισθοχώρηση Καρυστιανού – Τι λένε οι πολίτες για Τσίπρα και Παύλο Ντε Γκρες",
+          "url": "https://www.tovima.gr/2026/02/10/politics/dimoskopisi-interview-opisthoxorisi-karystianou-ti-lene-oi-polites-gia-tsipra-kai-paylo-nte-gkres/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ - Χαμηλές πτήσεις για ΠΑΣΟΚ - Πού κινούνται Τσίπρας, Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-6-i-nd-chamiles-ptiseis-gia-pasok-poy-kinoyntai-tsipras-karystianoy-1049702"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ στην εκτίμηση ψήφου -Και τρίτη θητεία «βλέπει» η πλειοψηφία",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-triti-thiteia"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Τρίτη θητεία Ν.Δ. «βλέπει» το 53% – Πόσοι θα ψήφιζαν Τσίπρα και Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2076348/dimoskopisi-interview-triti-thiteia-n-d-vlepei-to-53-posoi-tha-psifizan-tsipra-kai-karystianoy/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Στο 34,1% η ΝΔ, πίσω με 18,7 μονάδες το ΠΑΣΟΚ - Τα ποσοστά Καρυστιανού,Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-34-1-i-nd-piso-me-18-7-monades-to-pasok-ta-pososta-karystianoy-tsipra-1052127"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ στο 34,1%, με το ΠΑΣΟΚ 18,7 μονάδες πίσω -Το 75% λέει «ναι» στη βοήθεια στην Κύπρο",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-i-nd-sto-341-me-pasok-na-brisketai-187-monades-piso"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Ανεβαίνει στο 34,1% η Ν.Δ. στην εκτίμηση αποτελέσματος – Διάχυτη ανησυχία για τις επιπτώσεις του πολέμου",
+          "url": "https://www.naftemporiki.gr/politics/2083446/dimoskopisi-interview-anevainei-sto-341-i-n-d-stin-ektimisi-apotelesmatos-diachyti-anisychia-gia-tis-epiptoseis-toy-polemoy/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-23",
+          "title": "Δημοσκόπηση Interview: Ενισχυμένη η ΝΔ – Πίεση από την ακρίβεια, «φρένο» σε αυτοκίνητα, θέρμανση, διασκέδαση",
+          "url": "https://www.naftemporiki.gr/politics/2089087/dimoskopisi-interview-enischymeni-i-nd-piesi-apo-tin-akriveia-freno-se-aytokinita-thermansi-diaskedasi/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: Στο 33% η ΝΔ, στις 17 μονάδες η διαφορά -Ανοδος για το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-33-i-nd-stis-17-monades-i-diafora-me-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: «Διχασμένοι» οι πολίτες με το ενδεχόμενο πρόωρων εκλογών – Κάμψη στο ποσοστό της ΝΔ",
+          "url": "https://www.naftemporiki.gr/politics/2095606/dimoskopisi-interview-dichasmenoi-oi-polites-me-to-endechomeno-prooron-eklogon-kampsi-sto-pososto-tis-nd/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-02-23",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-02-23",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ - Χαμηλές πτήσεις για ΠΑΣΟΚ - Πού κινούνται Τσίπρας, Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-6-i-nd-chamiles-ptiseis-gia-pasok-poy-kinoyntai-tsipras-karystianoy-1049702"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Στο 31,6% η ΝΔ στην εκτίμηση ψήφου -Και τρίτη θητεία «βλέπει» η πλειοψηφία",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-nd-triti-thiteia"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-02-24",
+          "title": "Δημοσκόπηση Interview: Τρίτη θητεία Ν.Δ. «βλέπει» το 53% – Πόσοι θα ψήφιζαν Τσίπρα και Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2076348/dimoskopisi-interview-triti-thiteia-n-d-vlepei-to-53-posoi-tha-psifizan-tsipra-kai-karystianoy/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Στο 34,1% η ΝΔ, πίσω με 18,7 μονάδες το ΠΑΣΟΚ - Τα ποσοστά Καρυστιανού,Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-34-1-i-nd-piso-me-18-7-monades-to-pasok-ta-pososta-karystianoy-tsipra-1052127"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ στο 34,1%, με το ΠΑΣΟΚ 18,7 μονάδες πίσω -Το 75% λέει «ναι» στη βοήθεια στην Κύπρο",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-i-nd-sto-341-me-pasok-na-brisketai-187-monades-piso"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Ανεβαίνει στο 34,1% η Ν.Δ. στην εκτίμηση αποτελέσματος – Διάχυτη ανησυχία για τις επιπτώσεις του πολέμου",
+          "url": "https://www.naftemporiki.gr/politics/2083446/dimoskopisi-interview-anevainei-sto-341-i-n-d-stin-ektimisi-apotelesmatos-diachyti-anisychia-gia-tis-epiptoseis-toy-polemoy/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-23",
+          "title": "Δημοσκόπηση Interview: Ενισχυμένη η ΝΔ – Πίεση από την ακρίβεια, «φρένο» σε αυτοκίνητα, θέρμανση, διασκέδαση",
+          "url": "https://www.naftemporiki.gr/politics/2089087/dimoskopisi-interview-enischymeni-i-nd-piesi-apo-tin-akriveia-freno-se-aytokinita-thermansi-diaskedasi/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: Στο 33% η ΝΔ, στις 17 μονάδες η διαφορά -Ανοδος για το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-33-i-nd-stis-17-monades-i-diafora-me-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: «Διχασμένοι» οι πολίτες με το ενδεχόμενο πρόωρων εκλογών – Κάμψη στο ποσοστό της ΝΔ",
+          "url": "https://www.naftemporiki.gr/politics/2095606/dimoskopisi-interview-dichasmenoi-oi-polites-me-to-endechomeno-prooron-eklogon-kampsi-sto-pososto-tis-nd/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 12,2% – Τρίτη η Καρυστιανού, «ναι» σε πρόωρες εκλογές το 56%",
+          "url": "https://www.flash.gr/dimoskopisi-interview-mprosta-i-nd-me-12-2-triti-i-karystianoy-nai-se-proores-ekloges-to-56-1058569"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα για τη ΝΔ με 12,2% -Σταθερά δεύτερο το ΠΑΣΟΚ, τρίτο το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-probadisma-gia-tin-nd-trito-komma-maria-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Το 56% θέλει πρόωρες εκλογές – Στο 25,7% η ΝΔ, τρίτη δύναμη η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2100629/dimoskopisi-interview-to-56-thelei-proores-ekloges-sto-257-i-nd-triti-dynami-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού- Πτώση για τη ΝΔ",
+          "url": "https://www.tanea.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystiano-ptosi-gia-ti-nd/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού, «διαλύει» τη Κωνσταντοπούλου – Πώς αλλάζουν οι ισορροπίες",
+          "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystianou-dialyei-ti-konstantopoulou-pos-allazoun-oi-isorropies/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-03-09",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-03-09",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Στο 34,1% η ΝΔ, πίσω με 18,7 μονάδες το ΠΑΣΟΚ - Τα ποσοστά Καρυστιανού,Τσίπρα",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-34-1-i-nd-piso-me-18-7-monades-to-pasok-ta-pososta-karystianoy-tsipra-1052127"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ στο 34,1%, με το ΠΑΣΟΚ 18,7 μονάδες πίσω -Το 75% λέει «ναι» στη βοήθεια στην Κύπρο",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-i-nd-sto-341-me-pasok-na-brisketai-187-monades-piso"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-10",
+          "title": "Δημοσκόπηση Interview: Ανεβαίνει στο 34,1% η Ν.Δ. στην εκτίμηση αποτελέσματος – Διάχυτη ανησυχία για τις επιπτώσεις του πολέμου",
+          "url": "https://www.naftemporiki.gr/politics/2083446/dimoskopisi-interview-anevainei-sto-341-i-n-d-stin-ektimisi-apotelesmatos-diachyti-anisychia-gia-tis-epiptoseis-toy-polemoy/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-23",
+          "title": "Δημοσκόπηση Interview: Ενισχυμένη η ΝΔ – Πίεση από την ακρίβεια, «φρένο» σε αυτοκίνητα, θέρμανση, διασκέδαση",
+          "url": "https://www.naftemporiki.gr/politics/2089087/dimoskopisi-interview-enischymeni-i-nd-piesi-apo-tin-akriveia-freno-se-aytokinita-thermansi-diaskedasi/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: Στο 33% η ΝΔ, στις 17 μονάδες η διαφορά -Ανοδος για το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-33-i-nd-stis-17-monades-i-diafora-me-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: «Διχασμένοι» οι πολίτες με το ενδεχόμενο πρόωρων εκλογών – Κάμψη στο ποσοστό της ΝΔ",
+          "url": "https://www.naftemporiki.gr/politics/2095606/dimoskopisi-interview-dichasmenoi-oi-polites-me-to-endechomeno-prooron-eklogon-kampsi-sto-pososto-tis-nd/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 12,2% – Τρίτη η Καρυστιανού, «ναι» σε πρόωρες εκλογές το 56%",
+          "url": "https://www.flash.gr/dimoskopisi-interview-mprosta-i-nd-me-12-2-triti-i-karystianoy-nai-se-proores-ekloges-to-56-1058569"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα για τη ΝΔ με 12,2% -Σταθερά δεύτερο το ΠΑΣΟΚ, τρίτο το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-probadisma-gia-tin-nd-trito-komma-maria-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Το 56% θέλει πρόωρες εκλογές – Στο 25,7% η ΝΔ, τρίτη δύναμη η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2100629/dimoskopisi-interview-to-56-thelei-proores-ekloges-sto-257-i-nd-triti-dynami-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού- Πτώση για τη ΝΔ",
+          "url": "https://www.tanea.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystiano-ptosi-gia-ti-nd/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού, «διαλύει» τη Κωνσταντοπούλου – Πώς αλλάζουν οι ισορροπίες",
+          "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystianou-dialyei-ti-konstantopoulou-pos-allazoun-oi-isorropies/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-03-22",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-03-22",
+      "articles": [
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-03-23",
+          "title": "Δημοσκόπηση Interview: Ενισχυμένη η ΝΔ – Πίεση από την ακρίβεια, «φρένο» σε αυτοκίνητα, θέρμανση, διασκέδαση",
+          "url": "https://www.naftemporiki.gr/politics/2089087/dimoskopisi-interview-enischymeni-i-nd-piesi-apo-tin-akriveia-freno-se-aytokinita-thermansi-diaskedasi/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: Στο 33% η ΝΔ, στις 17 μονάδες η διαφορά -Ανοδος για το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-33-i-nd-stis-17-monades-i-diafora-me-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: «Διχασμένοι» οι πολίτες με το ενδεχόμενο πρόωρων εκλογών – Κάμψη στο ποσοστό της ΝΔ",
+          "url": "https://www.naftemporiki.gr/politics/2095606/dimoskopisi-interview-dichasmenoi-oi-polites-me-to-endechomeno-prooron-eklogon-kampsi-sto-pososto-tis-nd/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 12,2% – Τρίτη η Καρυστιανού, «ναι» σε πρόωρες εκλογές το 56%",
+          "url": "https://www.flash.gr/dimoskopisi-interview-mprosta-i-nd-me-12-2-triti-i-karystianoy-nai-se-proores-ekloges-to-56-1058569"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα για τη ΝΔ με 12,2% -Σταθερά δεύτερο το ΠΑΣΟΚ, τρίτο το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-probadisma-gia-tin-nd-trito-komma-maria-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Το 56% θέλει πρόωρες εκλογές – Στο 25,7% η ΝΔ, τρίτη δύναμη η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2100629/dimoskopisi-interview-to-56-thelei-proores-ekloges-sto-257-i-nd-triti-dynami-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού- Πτώση για τη ΝΔ",
+          "url": "https://www.tanea.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystiano-ptosi-gia-ti-nd/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού, «διαλύει» τη Κωνσταντοπούλου – Πώς αλλάζουν οι ισορροπίες",
+          "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystianou-dialyei-ti-konstantopoulou-pos-allazoun-oi-isorropies/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 30,1% στην εκτίμηση ψήφου -Ντέρμπι στη δεύτερη θέση, ο Τσίπρας πιέζει το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-apotelesmata"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% η Ν.Δ. στην εκτίμηση ψήφου – Ντέρμπι μεταξύ Τσίπρα και ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.naftemporiki.gr/politics/2109286/dimoskopisi-interview-sto-301-i-n-d-stin-ektimisi-psifoy-ntermpi-metaxy-tsipra-kai-pasok-gia-ti-2i-thesi/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Δεύτερο το ΠαΣοΚ, ακολουθεί ο Τσίπρας – Το μήνυμα των πολιτών",
+          "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-interview-deytero-to-pasok-akolouthei-o-tsipras-to-minyma-ton-politon/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-04-06",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-04-06",
+      "articles": [
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: Στο 33% η ΝΔ, στις 17 μονάδες η διαφορά -Ανοδος για το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-33-i-nd-stis-17-monades-i-diafora-me-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-07",
+          "title": "Δημοσκόπηση Interview: «Διχασμένοι» οι πολίτες με το ενδεχόμενο πρόωρων εκλογών – Κάμψη στο ποσοστό της ΝΔ",
+          "url": "https://www.naftemporiki.gr/politics/2095606/dimoskopisi-interview-dichasmenoi-oi-polites-me-to-endechomeno-prooron-eklogon-kampsi-sto-pososto-tis-nd/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 12,2% – Τρίτη η Καρυστιανού, «ναι» σε πρόωρες εκλογές το 56%",
+          "url": "https://www.flash.gr/dimoskopisi-interview-mprosta-i-nd-me-12-2-triti-i-karystianoy-nai-se-proores-ekloges-to-56-1058569"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα για τη ΝΔ με 12,2% -Σταθερά δεύτερο το ΠΑΣΟΚ, τρίτο το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-probadisma-gia-tin-nd-trito-komma-maria-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Το 56% θέλει πρόωρες εκλογές – Στο 25,7% η ΝΔ, τρίτη δύναμη η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2100629/dimoskopisi-interview-to-56-thelei-proores-ekloges-sto-257-i-nd-triti-dynami-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού- Πτώση για τη ΝΔ",
+          "url": "https://www.tanea.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystiano-ptosi-gia-ti-nd/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού, «διαλύει» τη Κωνσταντοπούλου – Πώς αλλάζουν οι ισορροπίες",
+          "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystianou-dialyei-ti-konstantopoulou-pos-allazoun-oi-isorropies/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 30,1% στην εκτίμηση ψήφου -Ντέρμπι στη δεύτερη θέση, ο Τσίπρας πιέζει το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-apotelesmata"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% η Ν.Δ. στην εκτίμηση ψήφου – Ντέρμπι μεταξύ Τσίπρα και ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.naftemporiki.gr/politics/2109286/dimoskopisi-interview-sto-301-i-n-d-stin-ektimisi-psifoy-ntermpi-metaxy-tsipra-kai-pasok-gia-ti-2i-thesi/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Δεύτερο το ΠαΣοΚ, ακολουθεί ο Τσίπρας – Το μήνυμα των πολιτών",
+          "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-interview-deytero-to-pasok-akolouthei-o-tsipras-to-minyma-ton-politon/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Καθαρό προβάδισμα ΝΔ με 29,5% -Δεύτερος ο Τσίπρας, τέταρτη η Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-katharo-probadisma-nd"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: 13 μονάδες μπροστά η Ν.Δ. στην πρόθεση ψήφου, 2ος ο Τσίπρας, 4ο το κόμμα Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2115248/dimoskopisi-interview-13-monades-mprosta-i-n-d-stin-prothesi-psifoy-2os-o-tsipras-4o-to-komma-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ μπροστά, ο Τσίπρας δεύτερος, τέταρτη η Καρυστιανού – Καταρρέει ο ΣΥΡΙΖΑ",
+          "url": "https://www.tanea.gr/2026/05/26/politics/dimoskopisi-interview-i-nd-mprosta-o-tsipras-deyteros-tetarti-i-karystianou-katarreei-o-syriza/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-28",
+          "title": "Δημοσκόπηση Interview στην Ανατολική Αττική: Πρώτη η ΝΔ με 36% – Δεύτερη η ΕΛΑΣ – Με 8,5% το ΠΑΣΟΚ στην τρίτη θέση",
+          "url": "https://www.naftemporiki.gr/politics/2116806/dimoskopisi-interview-stin-anatoliki-attiki-proti-i-nd-me-36-deyteri-i-elas-me-85-to-pasok-stin-triti-thesi/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-04-20",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-04-20",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 12,2% – Τρίτη η Καρυστιανού, «ναι» σε πρόωρες εκλογές το 56%",
+          "url": "https://www.flash.gr/dimoskopisi-interview-mprosta-i-nd-me-12-2-triti-i-karystianoy-nai-se-proores-ekloges-to-56-1058569"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα για τη ΝΔ με 12,2% -Σταθερά δεύτερο το ΠΑΣΟΚ, τρίτο το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-probadisma-gia-tin-nd-trito-komma-maria-karystianoy"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Το 56% θέλει πρόωρες εκλογές – Στο 25,7% η ΝΔ, τρίτη δύναμη η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2100629/dimoskopisi-interview-to-56-thelei-proores-ekloges-sto-257-i-nd-triti-dynami-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού- Πτώση για τη ΝΔ",
+          "url": "https://www.tanea.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystiano-ptosi-gia-ti-nd/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-04-21",
+          "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού, «διαλύει» τη Κωνσταντοπούλου – Πώς αλλάζουν οι ισορροπίες",
+          "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystianou-dialyei-ti-konstantopoulou-pos-allazoun-oi-isorropies/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 30,1% στην εκτίμηση ψήφου -Ντέρμπι στη δεύτερη θέση, ο Τσίπρας πιέζει το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-apotelesmata"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% η Ν.Δ. στην εκτίμηση ψήφου – Ντέρμπι μεταξύ Τσίπρα και ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.naftemporiki.gr/politics/2109286/dimoskopisi-interview-sto-301-i-n-d-stin-ektimisi-psifoy-ntermpi-metaxy-tsipra-kai-pasok-gia-ti-2i-thesi/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Δεύτερο το ΠαΣοΚ, ακολουθεί ο Τσίπρας – Το μήνυμα των πολιτών",
+          "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-interview-deytero-to-pasok-akolouthei-o-tsipras-to-minyma-ton-politon/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Καθαρό προβάδισμα ΝΔ με 29,5% -Δεύτερος ο Τσίπρας, τέταρτη η Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-katharo-probadisma-nd"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: 13 μονάδες μπροστά η Ν.Δ. στην πρόθεση ψήφου, 2ος ο Τσίπρας, 4ο το κόμμα Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2115248/dimoskopisi-interview-13-monades-mprosta-i-n-d-stin-prothesi-psifoy-2os-o-tsipras-4o-to-komma-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ μπροστά, ο Τσίπρας δεύτερος, τέταρτη η Καρυστιανού – Καταρρέει ο ΣΥΡΙΖΑ",
+          "url": "https://www.tanea.gr/2026/05/26/politics/dimoskopisi-interview-i-nd-mprosta-o-tsipras-deyteros-tetarti-i-karystianou-katarreei-o-syriza/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-28",
+          "title": "Δημοσκόπηση Interview στην Ανατολική Αττική: Πρώτη η ΝΔ με 36% – Δεύτερη η ΕΛΑΣ – Με 8,5% το ΠΑΣΟΚ στην τρίτη θέση",
+          "url": "https://www.naftemporiki.gr/politics/2116806/dimoskopisi-interview-stin-anatoliki-attiki-proti-i-nd-me-36-deyteri-i-elas-me-85-to-pasok-stin-triti-thesi/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ - Δεύτερη η ΕΛΑΣ του Τσίπρα, τρίτο με μικρή διαφορά το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-2-i-nd-deyteri-i-elas-toy-tsipra-trito-me-mikri-diafora-to-pasok-1066250"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ, 15 μονάδες πίσω η ΕΛΑΣ του Τσίπρα -Τρίτο το ΠΑΣΟΚ, πόσα κόμματα μπαίνουν στη Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-312-i-nd-15-monades-piso-komma-tsipra-trito-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 15 μονάδων για ΝΔ, δεύτερος ο Τσίπρας, «ξεφουσκώνει» η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2121530/dimoskopisi-interview-provadisma-15-monadon-gia-nd-deyteros-o-tsipras-xefoyskonei-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Οκτακομματική Βουλή και ανατροπές – Ο «κανένας» που κυριαρχεί",
+          "url": "https://www.tanea.gr/2026/06/09/politics/dimoskopisi-interview-oktakommatiki-vouli-kai-anatropes-o-kanenas-pou-kyriarxei/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-16",
+          "title": "Δημοσκόπηση Interview για Α΄Θεσσαλονίκης: Δεύτερος ο Βελόπουλος, τρίτη η ΕΛΑΣ, πέμπτο το ΠΑΣΟΚ",
+          "url": "https://www.naftemporiki.gr/politics/2124893/dimoskopisi-interview-gia-a%ce%84-thessalonikis-deyteros-o-velopoylos-triti-i-elas-pempto-to-pasok/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-05-11",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-05-11",
+      "articles": [
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 30,1% στην εκτίμηση ψήφου -Ντέρμπι στη δεύτερη θέση, ο Τσίπρας πιέζει το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-apotelesmata"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% η Ν.Δ. στην εκτίμηση ψήφου – Ντέρμπι μεταξύ Τσίπρα και ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.naftemporiki.gr/politics/2109286/dimoskopisi-interview-sto-301-i-n-d-stin-ektimisi-psifoy-ntermpi-metaxy-tsipra-kai-pasok-gia-ti-2i-thesi/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-05-12",
+          "title": "Δημοσκόπηση Interview: Δεύτερο το ΠαΣοΚ, ακολουθεί ο Τσίπρας – Το μήνυμα των πολιτών",
+          "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-interview-deytero-to-pasok-akolouthei-o-tsipras-to-minyma-ton-politon/"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Καθαρό προβάδισμα ΝΔ με 29,5% -Δεύτερος ο Τσίπρας, τέταρτη η Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-katharo-probadisma-nd"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: 13 μονάδες μπροστά η Ν.Δ. στην πρόθεση ψήφου, 2ος ο Τσίπρας, 4ο το κόμμα Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2115248/dimoskopisi-interview-13-monades-mprosta-i-n-d-stin-prothesi-psifoy-2os-o-tsipras-4o-to-komma-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ μπροστά, ο Τσίπρας δεύτερος, τέταρτη η Καρυστιανού – Καταρρέει ο ΣΥΡΙΖΑ",
+          "url": "https://www.tanea.gr/2026/05/26/politics/dimoskopisi-interview-i-nd-mprosta-o-tsipras-deyteros-tetarti-i-karystianou-katarreei-o-syriza/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-28",
+          "title": "Δημοσκόπηση Interview στην Ανατολική Αττική: Πρώτη η ΝΔ με 36% – Δεύτερη η ΕΛΑΣ – Με 8,5% το ΠΑΣΟΚ στην τρίτη θέση",
+          "url": "https://www.naftemporiki.gr/politics/2116806/dimoskopisi-interview-stin-anatoliki-attiki-proti-i-nd-me-36-deyteri-i-elas-me-85-to-pasok-stin-triti-thesi/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ - Δεύτερη η ΕΛΑΣ του Τσίπρα, τρίτο με μικρή διαφορά το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-2-i-nd-deyteri-i-elas-toy-tsipra-trito-me-mikri-diafora-to-pasok-1066250"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ, 15 μονάδες πίσω η ΕΛΑΣ του Τσίπρα -Τρίτο το ΠΑΣΟΚ, πόσα κόμματα μπαίνουν στη Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-312-i-nd-15-monades-piso-komma-tsipra-trito-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 15 μονάδων για ΝΔ, δεύτερος ο Τσίπρας, «ξεφουσκώνει» η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2121530/dimoskopisi-interview-provadisma-15-monadon-gia-nd-deyteros-o-tsipras-xefoyskonei-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Οκτακομματική Βουλή και ανατροπές – Ο «κανένας» που κυριαρχεί",
+          "url": "https://www.tanea.gr/2026/06/09/politics/dimoskopisi-interview-oktakommatiki-vouli-kai-anatropes-o-kanenas-pou-kyriarxei/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-16",
+          "title": "Δημοσκόπηση Interview για Α΄Θεσσαλονίκης: Δεύτερος ο Βελόπουλος, τρίτη η ΕΛΑΣ, πέμπτο το ΠΑΣΟΚ",
+          "url": "https://www.naftemporiki.gr/politics/2124893/dimoskopisi-interview-gia-a%ce%84-thessalonikis-deyteros-o-velopoylos-triti-i-elas-pempto-to-pasok/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος ΝΔ, παγίωση Τσίπρα στη δεύτερη θέση, πτώση για Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-nd-pagiosi-tsipra-sti-deyteri-thesi-ptosi-gia-karystianoy-1068420"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΝΔ, στο 28,1% -Δεύτερη θέση για ΕΛΑΣ, κολλημένο ΠΑΣΟΚ, πτώση για Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-anodos-gia-nd-me-281-deyteri-thesi-gia-elas-kollimeno-pasok-ptosi"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Εδραιώνεται στη δεύτερη θέση η ΕΛΑΣ του Τσίπρα, με στάσιμο το ΠΑΣΟΚ- «Βουτιά» για την Καρυστιανού, το 78% δεν θα ψήφιζε Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2127820/dimoskopisi-interview-edraionetai-sti-deyteri-thesi-i-elas-toy-tsipra-me-stasimo-to-pasok-voytia-gia-tin-karystianoy-to-78-den-tha-psifize-samara/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Δυσπιστία για στελέχη «ΕΛΑΣ», «Ελπίδας» – 12% θα ψήφιζε Σαμαρά",
+          "url": "https://www.tovima.gr/2026/06/23/politics/dimoskopisi-interview-dyspistia-gia-stelexi-elas-elpidas-12-tha-psifize-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στο 13% η διαφορά ΝΔ με ΕΛΑΣ - Αυτοδύναμη κυβέρνηση θέλει ένας στους δύο",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-13-i-diafora-nd-me-elas-aytodynami-kyvernisi-thelei-enas-stoys-dyo-1070737"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 30,1% -Αυτοδύναμη κυβέρνηση θέλει 1 στους 2, δεν πείθει ο Σαμαράς",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-301"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στις 11,5 μονάδες η διαφορά ΝΔ – ΕΛΑΣ",
+          "url": "https://www.naftemporiki.gr/politics/2134213/dimoskopisi-interview-stis-115-monades-i-diafora-nd-elas/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-05-25",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-05-25",
+      "articles": [
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Καθαρό προβάδισμα ΝΔ με 29,5% -Δεύτερος ο Τσίπρας, τέταρτη η Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-katharo-probadisma-nd"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: 13 μονάδες μπροστά η Ν.Δ. στην πρόθεση ψήφου, 2ος ο Τσίπρας, 4ο το κόμμα Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2115248/dimoskopisi-interview-13-monades-mprosta-i-n-d-stin-prothesi-psifoy-2os-o-tsipras-4o-to-komma-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-05-26",
+          "title": "Δημοσκόπηση Interview: Η ΝΔ μπροστά, ο Τσίπρας δεύτερος, τέταρτη η Καρυστιανού – Καταρρέει ο ΣΥΡΙΖΑ",
+          "url": "https://www.tanea.gr/2026/05/26/politics/dimoskopisi-interview-i-nd-mprosta-o-tsipras-deyteros-tetarti-i-karystianou-katarreei-o-syriza/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-05-28",
+          "title": "Δημοσκόπηση Interview στην Ανατολική Αττική: Πρώτη η ΝΔ με 36% – Δεύτερη η ΕΛΑΣ – Με 8,5% το ΠΑΣΟΚ στην τρίτη θέση",
+          "url": "https://www.naftemporiki.gr/politics/2116806/dimoskopisi-interview-stin-anatoliki-attiki-proti-i-nd-me-36-deyteri-i-elas-me-85-to-pasok-stin-triti-thesi/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ - Δεύτερη η ΕΛΑΣ του Τσίπρα, τρίτο με μικρή διαφορά το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-2-i-nd-deyteri-i-elas-toy-tsipra-trito-me-mikri-diafora-to-pasok-1066250"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ, 15 μονάδες πίσω η ΕΛΑΣ του Τσίπρα -Τρίτο το ΠΑΣΟΚ, πόσα κόμματα μπαίνουν στη Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-312-i-nd-15-monades-piso-komma-tsipra-trito-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 15 μονάδων για ΝΔ, δεύτερος ο Τσίπρας, «ξεφουσκώνει» η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2121530/dimoskopisi-interview-provadisma-15-monadon-gia-nd-deyteros-o-tsipras-xefoyskonei-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Οκτακομματική Βουλή και ανατροπές – Ο «κανένας» που κυριαρχεί",
+          "url": "https://www.tanea.gr/2026/06/09/politics/dimoskopisi-interview-oktakommatiki-vouli-kai-anatropes-o-kanenas-pou-kyriarxei/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-16",
+          "title": "Δημοσκόπηση Interview για Α΄Θεσσαλονίκης: Δεύτερος ο Βελόπουλος, τρίτη η ΕΛΑΣ, πέμπτο το ΠΑΣΟΚ",
+          "url": "https://www.naftemporiki.gr/politics/2124893/dimoskopisi-interview-gia-a%ce%84-thessalonikis-deyteros-o-velopoylos-triti-i-elas-pempto-to-pasok/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος ΝΔ, παγίωση Τσίπρα στη δεύτερη θέση, πτώση για Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-nd-pagiosi-tsipra-sti-deyteri-thesi-ptosi-gia-karystianoy-1068420"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΝΔ, στο 28,1% -Δεύτερη θέση για ΕΛΑΣ, κολλημένο ΠΑΣΟΚ, πτώση για Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-anodos-gia-nd-me-281-deyteri-thesi-gia-elas-kollimeno-pasok-ptosi"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Εδραιώνεται στη δεύτερη θέση η ΕΛΑΣ του Τσίπρα, με στάσιμο το ΠΑΣΟΚ- «Βουτιά» για την Καρυστιανού, το 78% δεν θα ψήφιζε Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2127820/dimoskopisi-interview-edraionetai-sti-deyteri-thesi-i-elas-toy-tsipra-me-stasimo-to-pasok-voytia-gia-tin-karystianoy-to-78-den-tha-psifize-samara/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Δυσπιστία για στελέχη «ΕΛΑΣ», «Ελπίδας» – 12% θα ψήφιζε Σαμαρά",
+          "url": "https://www.tovima.gr/2026/06/23/politics/dimoskopisi-interview-dyspistia-gia-stelexi-elas-elpidas-12-tha-psifize-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στο 13% η διαφορά ΝΔ με ΕΛΑΣ - Αυτοδύναμη κυβέρνηση θέλει ένας στους δύο",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-13-i-diafora-nd-me-elas-aytodynami-kyvernisi-thelei-enas-stoys-dyo-1070737"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 30,1% -Αυτοδύναμη κυβέρνηση θέλει 1 στους 2, δεν πείθει ο Σαμαράς",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-301"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στις 11,5 μονάδες η διαφορά ΝΔ – ΕΛΑΣ",
+          "url": "https://www.naftemporiki.gr/politics/2134213/dimoskopisi-interview-stis-115-monades-i-diafora-nd-elas/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ, σταθερά δεύτερη η ΕΛΑΣ και στοιχείο έκπληξη για Σαμαρά",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-8-i-nd-stathera-deyteri-i-elas-kai-stoicheio-ekplixi-gia-samara-1073140"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Πρώτη και με διαφορά 11 μονάδων η ΝΔ -Δεύτερη η ΕΛΑΣ, ξεφεύγει από το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-kai-me-diafora-nd-apo-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ,  προβάδισμα 11 μονάδων από ΕΛΑΣ – Διψήφια βάση για τον Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2140397/dimoskopisi-interview-sto-268-i-nd-provadisma-11-monadon-apo-elas-dipsifia-vasi-gia-ton-samara/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-06-08",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-06-08",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ - Δεύτερη η ΕΛΑΣ του Τσίπρα, τρίτο με μικρή διαφορά το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-31-2-i-nd-deyteri-i-elas-toy-tsipra-trito-me-mikri-diafora-to-pasok-1066250"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Στο 31,2% η ΝΔ, 15 μονάδες πίσω η ΕΛΑΣ του Τσίπρα -Τρίτο το ΠΑΣΟΚ, πόσα κόμματα μπαίνουν στη Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-sto-312-i-nd-15-monades-piso-komma-tsipra-trito-pasok"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Προβάδισμα 15 μονάδων για ΝΔ, δεύτερος ο Τσίπρας, «ξεφουσκώνει» η Καρυστιανού",
+          "url": "https://www.naftemporiki.gr/politics/2121530/dimoskopisi-interview-provadisma-15-monadon-gia-nd-deyteros-o-tsipras-xefoyskonei-i-karystianoy/"
+        },
+        {
+          "outlet": "Ta Nea",
+          "date": "2026-06-09",
+          "title": "Δημοσκόπηση Interview: Οκτακομματική Βουλή και ανατροπές – Ο «κανένας» που κυριαρχεί",
+          "url": "https://www.tanea.gr/2026/06/09/politics/dimoskopisi-interview-oktakommatiki-vouli-kai-anatropes-o-kanenas-pou-kyriarxei/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-16",
+          "title": "Δημοσκόπηση Interview για Α΄Θεσσαλονίκης: Δεύτερος ο Βελόπουλος, τρίτη η ΕΛΑΣ, πέμπτο το ΠΑΣΟΚ",
+          "url": "https://www.naftemporiki.gr/politics/2124893/dimoskopisi-interview-gia-a%ce%84-thessalonikis-deyteros-o-velopoylos-triti-i-elas-pempto-to-pasok/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος ΝΔ, παγίωση Τσίπρα στη δεύτερη θέση, πτώση για Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-nd-pagiosi-tsipra-sti-deyteri-thesi-ptosi-gia-karystianoy-1068420"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΝΔ, στο 28,1% -Δεύτερη θέση για ΕΛΑΣ, κολλημένο ΠΑΣΟΚ, πτώση για Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-anodos-gia-nd-me-281-deyteri-thesi-gia-elas-kollimeno-pasok-ptosi"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Εδραιώνεται στη δεύτερη θέση η ΕΛΑΣ του Τσίπρα, με στάσιμο το ΠΑΣΟΚ- «Βουτιά» για την Καρυστιανού, το 78% δεν θα ψήφιζε Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2127820/dimoskopisi-interview-edraionetai-sti-deyteri-thesi-i-elas-toy-tsipra-me-stasimo-to-pasok-voytia-gia-tin-karystianoy-to-78-den-tha-psifize-samara/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Δυσπιστία για στελέχη «ΕΛΑΣ», «Ελπίδας» – 12% θα ψήφιζε Σαμαρά",
+          "url": "https://www.tovima.gr/2026/06/23/politics/dimoskopisi-interview-dyspistia-gia-stelexi-elas-elpidas-12-tha-psifize-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στο 13% η διαφορά ΝΔ με ΕΛΑΣ - Αυτοδύναμη κυβέρνηση θέλει ένας στους δύο",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-13-i-diafora-nd-me-elas-aytodynami-kyvernisi-thelei-enas-stoys-dyo-1070737"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 30,1% -Αυτοδύναμη κυβέρνηση θέλει 1 στους 2, δεν πείθει ο Σαμαράς",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-301"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στις 11,5 μονάδες η διαφορά ΝΔ – ΕΛΑΣ",
+          "url": "https://www.naftemporiki.gr/politics/2134213/dimoskopisi-interview-stis-115-monades-i-diafora-nd-elas/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ, σταθερά δεύτερη η ΕΛΑΣ και στοιχείο έκπληξη για Σαμαρά",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-8-i-nd-stathera-deyteri-i-elas-kai-stoicheio-ekplixi-gia-samara-1073140"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Πρώτη και με διαφορά 11 μονάδων η ΝΔ -Δεύτερη η ΕΛΑΣ, ξεφεύγει από το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-kai-me-diafora-nd-apo-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ,  προβάδισμα 11 μονάδων από ΕΛΑΣ – Διψήφια βάση για τον Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2140397/dimoskopisi-interview-sto-268-i-nd-provadisma-11-monadon-apo-elas-dipsifia-vasi-gia-ton-samara/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-06-22",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-06-22",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος ΝΔ, παγίωση Τσίπρα στη δεύτερη θέση, πτώση για Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-nd-pagiosi-tsipra-sti-deyteri-thesi-ptosi-gia-karystianoy-1068420"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΝΔ, στο 28,1% -Δεύτερη θέση για ΕΛΑΣ, κολλημένο ΠΑΣΟΚ, πτώση για Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-anodos-gia-nd-me-281-deyteri-thesi-gia-elas-kollimeno-pasok-ptosi"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Εδραιώνεται στη δεύτερη θέση η ΕΛΑΣ του Τσίπρα, με στάσιμο το ΠΑΣΟΚ- «Βουτιά» για την Καρυστιανού, το 78% δεν θα ψήφιζε Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2127820/dimoskopisi-interview-edraionetai-sti-deyteri-thesi-i-elas-toy-tsipra-me-stasimo-to-pasok-voytia-gia-tin-karystianoy-to-78-den-tha-psifize-samara/"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-06-23",
+          "title": "Δημοσκόπηση Interview: Δυσπιστία για στελέχη «ΕΛΑΣ», «Ελπίδας» – 12% θα ψήφιζε Σαμαρά",
+          "url": "https://www.tovima.gr/2026/06/23/politics/dimoskopisi-interview-dyspistia-gia-stelexi-elas-elpidas-12-tha-psifize-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στο 13% η διαφορά ΝΔ με ΕΛΑΣ - Αυτοδύναμη κυβέρνηση θέλει ένας στους δύο",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-13-i-diafora-nd-me-elas-aytodynami-kyvernisi-thelei-enas-stoys-dyo-1070737"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 30,1% -Αυτοδύναμη κυβέρνηση θέλει 1 στους 2, δεν πείθει ο Σαμαράς",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-301"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στις 11,5 μονάδες η διαφορά ΝΔ – ΕΛΑΣ",
+          "url": "https://www.naftemporiki.gr/politics/2134213/dimoskopisi-interview-stis-115-monades-i-diafora-nd-elas/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ, σταθερά δεύτερη η ΕΛΑΣ και στοιχείο έκπληξη για Σαμαρά",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-8-i-nd-stathera-deyteri-i-elas-kai-stoicheio-ekplixi-gia-samara-1073140"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Πρώτη και με διαφορά 11 μονάδων η ΝΔ -Δεύτερη η ΕΛΑΣ, ξεφεύγει από το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-kai-me-diafora-nd-apo-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ,  προβάδισμα 11 μονάδων από ΕΛΑΣ – Διψήφια βάση για τον Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2140397/dimoskopisi-interview-sto-268-i-nd-provadisma-11-monadon-apo-elas-dipsifia-vasi-gia-ton-samara/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-07-06",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-07-06",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στο 13% η διαφορά ΝΔ με ΕΛΑΣ - Αυτοδύναμη κυβέρνηση θέλει ένας στους δύο",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-13-i-diafora-nd-me-elas-aytodynami-kyvernisi-thelei-enas-stoys-dyo-1070737"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ με 30,1% -Αυτοδύναμη κυβέρνηση θέλει 1 στους 2, δεν πείθει ο Σαμαράς",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-i-nd-me-301"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-07",
+          "title": "Δημοσκόπηση Interview: Στις 11,5 μονάδες η διαφορά ΝΔ – ΕΛΑΣ",
+          "url": "https://www.naftemporiki.gr/politics/2134213/dimoskopisi-interview-stis-115-monades-i-diafora-nd-elas/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ, σταθερά δεύτερη η ΕΛΑΣ και στοιχείο έκπληξη για Σαμαρά",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-8-i-nd-stathera-deyteri-i-elas-kai-stoicheio-ekplixi-gia-samara-1073140"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Πρώτη και με διαφορά 11 μονάδων η ΝΔ -Δεύτερη η ΕΛΑΣ, ξεφεύγει από το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-kai-me-diafora-nd-apo-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ,  προβάδισμα 11 μονάδων από ΕΛΑΣ – Διψήφια βάση για τον Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2140397/dimoskopisi-interview-sto-268-i-nd-provadisma-11-monadon-apo-elas-dipsifia-vasi-gia-ton-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Στο 26,5% η ΝΔ - Δεύτερη η ΕΛ.ΑΣ. με 14,5%, «βουτιά» για την Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-5-i-nd-deyteri-i-el-as-me-14-5-voytia-gia-tin-karystianoy-1078129"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Σταθερή πρωτιά για ΝΔ με 26,5% -Δεύτερος ο Τσίπρας, τρίτο το ΠΑΣΟΚ -Καταρρέει το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-statheri-protia-gia-nd-me-265-deyteros-o-tsipras"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Σταθερή η ΝΔ, η εκτίμηση για Τσίπρα και η πρόθεση για Σαμαρά",
+          "url": "https://www.tovima.gr/2026/08/25/politics/dimoskopisi-interview-statheri-i-nd-i-ektimisi-gia-tsipra-kai-i-prothesi-gia-samara/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-08-26",
+          "title": "Ηλεκτροσόκ σε λογαριασμούς και δημοσκοπήσεις",
+          "url": "https://www.naftemporiki.gr/paraskiniaka/2153496/ilektrosok-se-logariasmoys-kai-dimoskopiseis/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ - Προβάδισμα 13,6 μονάδων από την ΕΛΑΣ, τρίτο το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-1-i-nd-provadisma-13-6-monadon-apo-tin-elas-trito-to-pasok-1079550"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ, δεύτερος αλλά με απώλειες ο Τσίπρας, ανεβαίνει το ΠΑΣΟΚ -Τι απαντούν για Σαμαρά",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: 26,3% η ΝΔ, γεμίζει διαμαρτυρία η κάλπη – Η εικόνα για ΕΛΑΣ, ΠΑΣΟΚ, Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2156485/dimoskopisi-interview-263-i-nd-gemizei-diamartyria-i-kalpi-i-eikona-gia-elas-pasok-samara/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-07-20",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-07-20",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ, σταθερά δεύτερη η ΕΛΑΣ και στοιχείο έκπληξη για Σαμαρά",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-8-i-nd-stathera-deyteri-i-elas-kai-stoicheio-ekplixi-gia-samara-1073140"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Πρώτη και με διαφορά 11 μονάδων η ΝΔ -Δεύτερη η ΕΛΑΣ, ξεφεύγει από το ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-proti-kai-me-diafora-nd-apo-tsipra"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-07-21",
+          "title": "Δημοσκόπηση Interview: Στο 26,8% η ΝΔ,  προβάδισμα 11 μονάδων από ΕΛΑΣ – Διψήφια βάση για τον Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2140397/dimoskopisi-interview-sto-268-i-nd-provadisma-11-monadon-apo-elas-dipsifia-vasi-gia-ton-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Στο 26,5% η ΝΔ - Δεύτερη η ΕΛ.ΑΣ. με 14,5%, «βουτιά» για την Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-5-i-nd-deyteri-i-el-as-me-14-5-voytia-gia-tin-karystianoy-1078129"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Σταθερή πρωτιά για ΝΔ με 26,5% -Δεύτερος ο Τσίπρας, τρίτο το ΠΑΣΟΚ -Καταρρέει το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-statheri-protia-gia-nd-me-265-deyteros-o-tsipras"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Σταθερή η ΝΔ, η εκτίμηση για Τσίπρα και η πρόθεση για Σαμαρά",
+          "url": "https://www.tovima.gr/2026/08/25/politics/dimoskopisi-interview-statheri-i-nd-i-ektimisi-gia-tsipra-kai-i-prothesi-gia-samara/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-08-26",
+          "title": "Ηλεκτροσόκ σε λογαριασμούς και δημοσκοπήσεις",
+          "url": "https://www.naftemporiki.gr/paraskiniaka/2153496/ilektrosok-se-logariasmoys-kai-dimoskopiseis/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ - Προβάδισμα 13,6 μονάδων από την ΕΛΑΣ, τρίτο το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-1-i-nd-provadisma-13-6-monadon-apo-tin-elas-trito-to-pasok-1079550"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ, δεύτερος αλλά με απώλειες ο Τσίπρας, ανεβαίνει το ΠΑΣΟΚ -Τι απαντούν για Σαμαρά",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: 26,3% η ΝΔ, γεμίζει διαμαρτυρία η κάλπη – Η εικόνα για ΕΛΑΣ, ΠΑΣΟΚ, Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2156485/dimoskopisi-interview-263-i-nd-gemizei-diamartyria-i-kalpi-i-eikona-gia-elas-pasok-samara/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-08-24",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-08-24",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Στο 26,5% η ΝΔ - Δεύτερη η ΕΛ.ΑΣ. με 14,5%, «βουτιά» για την Καρυστιανού",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-26-5-i-nd-deyteri-i-el-as-me-14-5-voytia-gia-tin-karystianoy-1078129"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Σταθερή πρωτιά για ΝΔ με 26,5% -Δεύτερος ο Τσίπρας, τρίτο το ΠΑΣΟΚ -Καταρρέει το κόμμα Καρυστιανού",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-statheri-protia-gia-nd-me-265-deyteros-o-tsipras"
+        },
+        {
+          "outlet": "To Vima",
+          "date": "2026-08-25",
+          "title": "Δημοσκόπηση Interview: Σταθερή η ΝΔ, η εκτίμηση για Τσίπρα και η πρόθεση για Σαμαρά",
+          "url": "https://www.tovima.gr/2026/08/25/politics/dimoskopisi-interview-statheri-i-nd-i-ektimisi-gia-tsipra-kai-i-prothesi-gia-samara/"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-08-26",
+          "title": "Ηλεκτροσόκ σε λογαριασμούς και δημοσκοπήσεις",
+          "url": "https://www.naftemporiki.gr/paraskiniaka/2153496/ilektrosok-se-logariasmoys-kai-dimoskopiseis/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ - Προβάδισμα 13,6 μονάδων από την ΕΛΑΣ, τρίτο το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-1-i-nd-provadisma-13-6-monadon-apo-tin-elas-trito-to-pasok-1079550"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ, δεύτερος αλλά με απώλειες ο Τσίπρας, ανεβαίνει το ΠΑΣΟΚ -Τι απαντούν για Σαμαρά",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: 26,3% η ΝΔ, γεμίζει διαμαρτυρία η κάλπη – Η εικόνα για ΕΛΑΣ, ΠΑΣΟΚ, Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2156485/dimoskopisi-interview-263-i-nd-gemizei-diamartyria-i-kalpi-i-eikona-gia-elas-pasok-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΠΑΣΟΚ, ντέρμπι με ΕΛΑΣ για τη 2η θέση - Το κριτήριο της ψήφου",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-gia-pasok-ntermpi-me-elas-gia-ti-2i-thesi-to-kritirio-tis-psifoy-1083489"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 14,2 μονάδες διαφορά από τον δεύτερο -Κλείνει η «ψαλίδα» ΕΛΑΣ-ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-mprosta-i-nd-142-monades-diafora"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-29",
+          "title": "Σοβαρή καταγγελία στο ΕΣΡ για δημοσκόπηση «παραπλάνησης ψηφοφόρων»",
+          "url": "https://www.naftemporiki.gr/politics/2168127/sovari-kataggelia-sto-esr-gia-dimoskopisi-paraplanisis-psifoforon/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Πρώτη με κέρδη η ΝΔ με 29,6%, δεύτερη με μικρές απώλειες η ΕΛΑΣ με 15,4%, τρίτο με άνοδο στο 14% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1886395/dimoskopisi-interview-proti-me-kerdi-i-nd-me-296-deuteri-me-mikres-apoleies-i-elas-me-154-trito-me-anodo-sto-14-to-pasok/"
+        },
+        {
+          "outlet": "Newsbomb",
+          "date": "2026-09-30",
+          "title": "Η δημοσκόπηση «φάντασμα» που έβαλε φωτιά στο πολιτικό σκηνικό",
+          "url": "https://www.newsbomb.gr/politikh/story/1766856/i-dimoskopisi-fantasma-pou-evale-fotia-sto-politiko-skiniko"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Ψήφο με ψήφο ΕΛΑΣ - ΠΑΣΟΚ για τη 2η θέση - Ο Κασιδιάρης «μπαίνει» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-psifo-me-psifo-i-machi-elas-pasok-gia-ti-deyteri-thesi-o-kasidiaris-sti-voyli-1085824"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 13,9% διαφορά -«Μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-nd-elas-pasok"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Στο 29,6% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,6% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1894023/dimoskopisi-interview-sto-296-i-nd-sto-157-i-elas-sto-146-to-pasok/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-09-01",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-09-01",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ - Προβάδισμα 13,6 μονάδων από την ΕΛΑΣ, τρίτο το ΠΑΣΟΚ",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-1-i-nd-provadisma-13-6-monadon-apo-tin-elas-trito-to-pasok-1079550"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: Στο 29,1% η ΝΔ, δεύτερος αλλά με απώλειες ο Τσίπρας, ανεβαίνει το ΠΑΣΟΚ -Τι απαντούν για Σαμαρά",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-03",
+          "title": "Δημοσκόπηση Interview: 26,3% η ΝΔ, γεμίζει διαμαρτυρία η κάλπη – Η εικόνα για ΕΛΑΣ, ΠΑΣΟΚ, Σαμαρά",
+          "url": "https://www.naftemporiki.gr/politics/2156485/dimoskopisi-interview-263-i-nd-gemizei-diamartyria-i-kalpi-i-eikona-gia-elas-pasok-samara/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΠΑΣΟΚ, ντέρμπι με ΕΛΑΣ για τη 2η θέση - Το κριτήριο της ψήφου",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-gia-pasok-ntermpi-me-elas-gia-ti-2i-thesi-to-kritirio-tis-psifoy-1083489"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 14,2 μονάδες διαφορά από τον δεύτερο -Κλείνει η «ψαλίδα» ΕΛΑΣ-ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-mprosta-i-nd-142-monades-diafora"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-29",
+          "title": "Σοβαρή καταγγελία στο ΕΣΡ για δημοσκόπηση «παραπλάνησης ψηφοφόρων»",
+          "url": "https://www.naftemporiki.gr/politics/2168127/sovari-kataggelia-sto-esr-gia-dimoskopisi-paraplanisis-psifoforon/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Πρώτη με κέρδη η ΝΔ με 29,6%, δεύτερη με μικρές απώλειες η ΕΛΑΣ με 15,4%, τρίτο με άνοδο στο 14% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1886395/dimoskopisi-interview-proti-me-kerdi-i-nd-me-296-deuteri-me-mikres-apoleies-i-elas-me-154-trito-me-anodo-sto-14-to-pasok/"
+        },
+        {
+          "outlet": "Newsbomb",
+          "date": "2026-09-30",
+          "title": "Η δημοσκόπηση «φάντασμα» που έβαλε φωτιά στο πολιτικό σκηνικό",
+          "url": "https://www.newsbomb.gr/politikh/story/1766856/i-dimoskopisi-fantasma-pou-evale-fotia-sto-politiko-skiniko"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Ψήφο με ψήφο ΕΛΑΣ - ΠΑΣΟΚ για τη 2η θέση - Ο Κασιδιάρης «μπαίνει» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-psifo-me-psifo-i-machi-elas-pasok-gia-ti-deyteri-thesi-o-kasidiaris-sti-voyli-1085824"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 13,9% διαφορά -«Μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-nd-elas-pasok"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Στο 29,6% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,6% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1894023/dimoskopisi-interview-sto-296-i-nd-sto-157-i-elas-sto-146-to-pasok/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, «μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη δεύτερη θέση – 10κομματική Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-machi-el-as-pasok-gia-ti-deyteri-thesi-dekakommatiki-voyli-1088532"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, με 30,1% στην εκτίμηση ψήφου -Δεύτερη η ΕΛΑΣ, πλησιάζει το ΠΑΣΟΚ, 10κομματική Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-i-nd-me-301-stin-ektimisi-psifoy"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% με μικρή άνοδο η ΝΔ, στο 15,4% η ΕΛΑΣ, στο 14,3% το ΠΑΣΟΚ - Αυτοδύναμη κυβέρνηση ζητά το 46%, μια εκλογή το 54%",
+          "url": "https://www.protothema.gr/politics/article/1902295/dimoskopisi-interview-sto-301-me-mikri-anodo-i-nd-sto-154-i-elas-sto-143-to-pasok-autodunami-kuvernisi-to-46/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-09-28",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-09-28",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Άνοδος για ΠΑΣΟΚ, ντέρμπι με ΕΛΑΣ για τη 2η θέση - Το κριτήριο της ψήφου",
+          "url": "https://www.flash.gr/dimoskopisi-interview-anodos-gia-pasok-ntermpi-me-elas-gia-ti-2i-thesi-to-kritirio-tis-psifoy-1083489"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ με 14,2 μονάδες διαφορά από τον δεύτερο -Κλείνει η «ψαλίδα» ΕΛΑΣ-ΠΑΣΟΚ",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-mprosta-i-nd-142-monades-diafora"
+        },
+        {
+          "outlet": "Naftemporiki",
+          "date": "2026-09-29",
+          "title": "Σοβαρή καταγγελία στο ΕΣΡ για δημοσκόπηση «παραπλάνησης ψηφοφόρων»",
+          "url": "https://www.naftemporiki.gr/politics/2168127/sovari-kataggelia-sto-esr-gia-dimoskopisi-paraplanisis-psifoforon/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-09-29",
+          "title": "Δημοσκόπηση Interview: Πρώτη με κέρδη η ΝΔ με 29,6%, δεύτερη με μικρές απώλειες η ΕΛΑΣ με 15,4%, τρίτο με άνοδο στο 14% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1886395/dimoskopisi-interview-proti-me-kerdi-i-nd-me-296-deuteri-me-mikres-apoleies-i-elas-me-154-trito-me-anodo-sto-14-to-pasok/"
+        },
+        {
+          "outlet": "Newsbomb",
+          "date": "2026-09-30",
+          "title": "Η δημοσκόπηση «φάντασμα» που έβαλε φωτιά στο πολιτικό σκηνικό",
+          "url": "https://www.newsbomb.gr/politikh/story/1766856/i-dimoskopisi-fantasma-pou-evale-fotia-sto-politiko-skiniko"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Ψήφο με ψήφο ΕΛΑΣ - ΠΑΣΟΚ για τη 2η θέση - Ο Κασιδιάρης «μπαίνει» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-psifo-me-psifo-i-machi-elas-pasok-gia-ti-deyteri-thesi-o-kasidiaris-sti-voyli-1085824"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 13,9% διαφορά -«Μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-nd-elas-pasok"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Στο 29,6% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,6% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1894023/dimoskopisi-interview-sto-296-i-nd-sto-157-i-elas-sto-146-to-pasok/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, «μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη δεύτερη θέση – 10κομματική Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-machi-el-as-pasok-gia-ti-deyteri-thesi-dekakommatiki-voyli-1088532"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, με 30,1% στην εκτίμηση ψήφου -Δεύτερη η ΕΛΑΣ, πλησιάζει το ΠΑΣΟΚ, 10κομματική Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-i-nd-me-301-stin-ektimisi-psifoy"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% με μικρή άνοδο η ΝΔ, στο 15,4% η ΕΛΑΣ, στο 14,3% το ΠΑΣΟΚ - Αυτοδύναμη κυβέρνηση ζητά το 46%, μια εκλογή το 54%",
+          "url": "https://www.protothema.gr/politics/article/1902295/dimoskopisi-interview-sto-301-me-mikri-anodo-i-nd-sto-154-i-elas-sto-143-to-pasok-autodunami-kuvernisi-to-46/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, διψήφια διαφορά με ΕΛΑΣ, ΠΑΣΟΚ - Ποιοι «μπαίνουν» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-4-i-nd-dipsifia-diafora-me-elas-pasok-poioi-mpainoyn-sti-voyli-1090494"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,5% το ΠΑΣΟΚ, με 10 κόμματα η Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1908380/dimoskopisi-interview-sto-294-i-nd-sto-157-i-elas-sto-145-to-pasok-me-10-kommata-i-vouli/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Πρώτη με διαφορά η ΝΔ, στήθος με στήθος ΕΛΑΣ - ΠΑΣΟΚ, μέσα στη Βουλή ο Κασιδιάρης",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-me-diafora-i-nd-stithos-me-stithos-elas-pasok-mesa-sti-vouli-o-kasidiaris-1630363"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, στο 1,4% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ, δέκα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1916021/dimoskopisi-interview-sto-293-i-nd-sto-14-i-diafora-elas-pasok-deka-kommata-sti-vouli/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-27",
+          "title": "Δημοσκόπηση Interview: Καθαρή πρωτιά της ΝΔ στη Θεσσαλονίκη με διαφορά έως 19,1 μονάδων, στο νήμα η δεύτερη θέση μεταξύ ΕΛΑΣ και ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1917893/dimoskopisi-interview-kathari-protia-tis-nd-sti-thessaloniki-me-diafora-eos-191-monadon/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-10-10",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-10-10",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Ψήφο με ψήφο ΕΛΑΣ - ΠΑΣΟΚ για τη 2η θέση - Ο Κασιδιάρης «μπαίνει» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-psifo-me-psifo-i-machi-elas-pasok-gia-ti-deyteri-thesi-o-kasidiaris-sti-voyli-1085824"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ με 13,9% διαφορά -«Μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη 2η θέση",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-nd-elas-pasok"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-13",
+          "title": "Δημοσκόπηση Interview: Στο 29,6% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,6% το ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1894023/dimoskopisi-interview-sto-296-i-nd-sto-157-i-elas-sto-146-to-pasok/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, «μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη δεύτερη θέση – 10κομματική Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-machi-el-as-pasok-gia-ti-deyteri-thesi-dekakommatiki-voyli-1088532"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, με 30,1% στην εκτίμηση ψήφου -Δεύτερη η ΕΛΑΣ, πλησιάζει το ΠΑΣΟΚ, 10κομματική Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-i-nd-me-301-stin-ektimisi-psifoy"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% με μικρή άνοδο η ΝΔ, στο 15,4% η ΕΛΑΣ, στο 14,3% το ΠΑΣΟΚ - Αυτοδύναμη κυβέρνηση ζητά το 46%, μια εκλογή το 54%",
+          "url": "https://www.protothema.gr/politics/article/1902295/dimoskopisi-interview-sto-301-me-mikri-anodo-i-nd-sto-154-i-elas-sto-143-to-pasok-autodunami-kuvernisi-to-46/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, διψήφια διαφορά με ΕΛΑΣ, ΠΑΣΟΚ - Ποιοι «μπαίνουν» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-4-i-nd-dipsifia-diafora-me-elas-pasok-poioi-mpainoyn-sti-voyli-1090494"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,5% το ΠΑΣΟΚ, με 10 κόμματα η Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1908380/dimoskopisi-interview-sto-294-i-nd-sto-157-i-elas-sto-145-to-pasok-me-10-kommata-i-vouli/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Πρώτη με διαφορά η ΝΔ, στήθος με στήθος ΕΛΑΣ - ΠΑΣΟΚ, μέσα στη Βουλή ο Κασιδιάρης",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-me-diafora-i-nd-stithos-me-stithos-elas-pasok-mesa-sti-vouli-o-kasidiaris-1630363"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, στο 1,4% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ, δέκα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1916021/dimoskopisi-interview-sto-293-i-nd-sto-14-i-diafora-elas-pasok-deka-kommata-sti-vouli/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-27",
+          "title": "Δημοσκόπηση Interview: Καθαρή πρωτιά της ΝΔ στη Θεσσαλονίκη με διαφορά έως 19,1 μονάδων, στο νήμα η δεύτερη θέση μεταξύ ΕΛΑΣ και ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1917893/dimoskopisi-interview-kathari-protia-tis-nd-sti-thessaloniki-me-diafora-eos-191-monadon/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28% η ΝΔ, σε απόσταση αναπνοής ΕΛΑΣ και ΠΑΣΟΚ - Με 10 κόμματα η νέα Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-28-i-nd-se-apostasi-anapnois-elas-kai-pasok-me-10-kommata-i-nea-vouli-1659228"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28,1% η ΝΔ, στο 0,9% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ - Πόσες έδρες θα έπαιρναν τα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1923384/dimoskopisi-interview-sto-281-i-nd-sto-09-i-diafora-elas-pasok-poses-edres-tha-epairnan-ta-kommata-sti-vouli/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-10-25",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-10-25",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, «μάχη» ΕΛΑΣ-ΠΑΣΟΚ για τη δεύτερη θέση – 10κομματική Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-machi-el-as-pasok-gia-ti-deyteri-thesi-dekakommatiki-voyli-1088532"
+        },
+        {
+          "outlet": "Iefimerida",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Σταθερά πρώτη η ΝΔ, με 30,1% στην εκτίμηση ψήφου -Δεύτερη η ΕΛΑΣ, πλησιάζει το ΠΑΣΟΚ, 10κομματική Βουλή",
+          "url": "https://www.iefimerida.gr/politiki/dimoskopisi-interview-stathera-proti-i-nd-me-301-stin-ektimisi-psifoy"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-10-29",
+          "title": "Δημοσκόπηση Interview: Στο 30,1% με μικρή άνοδο η ΝΔ, στο 15,4% η ΕΛΑΣ, στο 14,3% το ΠΑΣΟΚ - Αυτοδύναμη κυβέρνηση ζητά το 46%, μια εκλογή το 54%",
+          "url": "https://www.protothema.gr/politics/article/1902295/dimoskopisi-interview-sto-301-me-mikri-anodo-i-nd-sto-154-i-elas-sto-143-to-pasok-autodunami-kuvernisi-to-46/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, διψήφια διαφορά με ΕΛΑΣ, ΠΑΣΟΚ - Ποιοι «μπαίνουν» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-4-i-nd-dipsifia-diafora-me-elas-pasok-poioi-mpainoyn-sti-voyli-1090494"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,5% το ΠΑΣΟΚ, με 10 κόμματα η Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1908380/dimoskopisi-interview-sto-294-i-nd-sto-157-i-elas-sto-145-to-pasok-me-10-kommata-i-vouli/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Πρώτη με διαφορά η ΝΔ, στήθος με στήθος ΕΛΑΣ - ΠΑΣΟΚ, μέσα στη Βουλή ο Κασιδιάρης",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-me-diafora-i-nd-stithos-me-stithos-elas-pasok-mesa-sti-vouli-o-kasidiaris-1630363"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, στο 1,4% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ, δέκα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1916021/dimoskopisi-interview-sto-293-i-nd-sto-14-i-diafora-elas-pasok-deka-kommata-sti-vouli/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-27",
+          "title": "Δημοσκόπηση Interview: Καθαρή πρωτιά της ΝΔ στη Θεσσαλονίκη με διαφορά έως 19,1 μονάδων, στο νήμα η δεύτερη θέση μεταξύ ΕΛΑΣ και ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1917893/dimoskopisi-interview-kathari-protia-tis-nd-sti-thessaloniki-me-diafora-eos-191-monadon/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28% η ΝΔ, σε απόσταση αναπνοής ΕΛΑΣ και ΠΑΣΟΚ - Με 10 κόμματα η νέα Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-28-i-nd-se-apostasi-anapnois-elas-kai-pasok-me-10-kommata-i-nea-vouli-1659228"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28,1% η ΝΔ, στο 0,9% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ - Πόσες έδρες θα έπαιρναν τα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1923384/dimoskopisi-interview-sto-281-i-nd-sto-09-i-diafora-elas-pasok-poses-edres-tha-epairnan-ta-kommata-sti-vouli/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-11-07",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-11-07",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, διψήφια διαφορά με ΕΛΑΣ, ΠΑΣΟΚ - Ποιοι «μπαίνουν» στη Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-29-4-i-nd-dipsifia-diafora-me-elas-pasok-poioi-mpainoyn-sti-voyli-1090494"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-10",
+          "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,5% το ΠΑΣΟΚ, με 10 κόμματα η Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1908380/dimoskopisi-interview-sto-294-i-nd-sto-157-i-elas-sto-145-to-pasok-me-10-kommata-i-vouli/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Πρώτη με διαφορά η ΝΔ, στήθος με στήθος ΕΛΑΣ - ΠΑΣΟΚ, μέσα στη Βουλή ο Κασιδιάρης",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-me-diafora-i-nd-stithos-me-stithos-elas-pasok-mesa-sti-vouli-o-kasidiaris-1630363"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, στο 1,4% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ, δέκα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1916021/dimoskopisi-interview-sto-293-i-nd-sto-14-i-diafora-elas-pasok-deka-kommata-sti-vouli/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-27",
+          "title": "Δημοσκόπηση Interview: Καθαρή πρωτιά της ΝΔ στη Θεσσαλονίκη με διαφορά έως 19,1 μονάδων, στο νήμα η δεύτερη θέση μεταξύ ΕΛΑΣ και ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1917893/dimoskopisi-interview-kathari-protia-tis-nd-sti-thessaloniki-me-diafora-eos-191-monadon/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28% η ΝΔ, σε απόσταση αναπνοής ΕΛΑΣ και ΠΑΣΟΚ - Με 10 κόμματα η νέα Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-28-i-nd-se-apostasi-anapnois-elas-kai-pasok-me-10-kommata-i-nea-vouli-1659228"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28,1% η ΝΔ, στο 0,9% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ - Πόσες έδρες θα έπαιρναν τα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1923384/dimoskopisi-interview-sto-281-i-nd-sto-09-i-diafora-elas-pasok-poses-edres-tha-epairnan-ta-kommata-sti-vouli/"
+        }
+      ]
+    },
+    {
+      "pollId": "interview-2026-11-22",
+      "pollster": "Interview",
+      "fieldworkEnd": "2026-11-22",
+      "articles": [
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Πρώτη με διαφορά η ΝΔ, στήθος με στήθος ΕΛΑΣ - ΠΑΣΟΚ, μέσα στη Βουλή ο Κασιδιάρης",
+          "url": "https://www.flash.gr/dimoskopisi-interview-proti-me-diafora-i-nd-stithos-me-stithos-elas-pasok-mesa-sti-vouli-o-kasidiaris-1630363"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-24",
+          "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, στο 1,4% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ, δέκα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1916021/dimoskopisi-interview-sto-293-i-nd-sto-14-i-diafora-elas-pasok-deka-kommata-sti-vouli/"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-11-27",
+          "title": "Δημοσκόπηση Interview: Καθαρή πρωτιά της ΝΔ στη Θεσσαλονίκη με διαφορά έως 19,1 μονάδων, στο νήμα η δεύτερη θέση μεταξύ ΕΛΑΣ και ΠΑΣΟΚ",
+          "url": "https://www.protothema.gr/politics/article/1917893/dimoskopisi-interview-kathari-protia-tis-nd-sti-thessaloniki-me-diafora-eos-191-monadon/"
+        },
+        {
+          "outlet": "Flash.gr",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28% η ΝΔ, σε απόσταση αναπνοής ΕΛΑΣ και ΠΑΣΟΚ - Με 10 κόμματα η νέα Βουλή",
+          "url": "https://www.flash.gr/dimoskopisi-interview-sto-28-i-nd-se-apostasi-anapnois-elas-kai-pasok-me-10-kommata-i-nea-vouli-1659228"
+        },
+        {
+          "outlet": "Proto Thema",
+          "date": "2026-12-08",
+          "title": "Δημοσκόπηση Interview: Στο 28,1% η ΝΔ, στο 0,9% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ - Πόσες έδρες θα έπαιρναν τα κόμματα στη Βουλή",
+          "url": "https://www.protothema.gr/politics/article/1923384/dimoskopisi-interview-sto-281-i-nd-sto-09-i-diafora-elas-pasok-poses-edres-tha-epairnan-ta-kommata-sti-vouli/"
         }
       ]
     },

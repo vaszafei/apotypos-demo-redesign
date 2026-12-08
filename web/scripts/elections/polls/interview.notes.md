@@ -1,36 +1,48 @@
 # Interview: notes
 
-Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
+Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-08.
 
 ## Result
 
-- 28 national polls, 2023-12-08 → 2025-09-22.
+- 55 national polls, 2023-12-08 → 2026-11-22.
 - Clients: Politic.gr and POLITICAL. Source tier: `pollster-site` (`interview.com.gr` PDFs).
-- 27 parliamentary records and 1 European record (June 2024).
-- For 18 polls the estimate is printed only as an Από-Έως range, so `estimate` is null and the range is in `notes`. The remaining 10 have a point estimate.
+- 54 parliamentary records and 1 European record (June 2024).
+- 24 records have a point estimate. The other 31 print either an Από-Έως range (early polls) or no estimate at all (the later 2026 decks); the range or the absence is recorded in `notes`.
+
+## Added in the second Interview pass
+
+27 weekly records from the `interview.com.gr` presentation PDFs, October 2025 → November 2026:
+
+- 2025: 10-08, 10-28, 11-10, 11-24, 12-08, 12-19 (six).
+- 2026: 01-12, 01-26, 02-09, 02-23, 03-09, 03-22, 04-06, 04-20, 05-11, 05-25, 06-08, 06-22, 07-06, 07-20, 08-24, 09-01, 09-28, 10-10, 10-25, 11-07, 11-22 (twenty-one).
+
+The 2026 decks from May onward print intention only; `estimate` is null for those. The January–April 2026 decks print both.
 
 ## Gaps
 
-- Sep-Oct 2023, Jul 2024, Jul 2025 and every release after 2025-09-22 (Oct 2025 → Nov 2026) are not extracted.
-- `national.txt` in the scratchpad lists 55 national PDFs in the window; 28 are in the JSON. The rest are weekly Politic.gr/POLITICAL releases that were left for a second pass.
+- **Sep–Oct 2023, Jul 2024, Jul 2025:** no PDF found in the yearly presentation pages; the lead articles for those months are regional or thematic, not national vote releases.
+- **2026-12-08:** Flash.gr and Proto Thema report a national Interview poll, but no December 2026 presentation PDF was published on the `ereynes-2026` page at scrape time. The lead is in `leads.json`; check the page again.
+- The old `national.txt` that listed 55 national PDFs is gone with the scratchpad; the yearly page now carries the presentation decks used here.
 
 ## Format quirks
 
-- Party names on the vote charts are logos only; the order was mapped by eye from the chart and the estimate table.
-- Early polls print only the national estimate range. From March 2025 a point estimate is printed.
+- Party names on the vote charts are logos only; the order was mapped by eye from each chart.
+- Early polls print only the national estimate range. From March 2025 a point estimate is printed. From May 2026 the deck prints intention only, with no estimate page.
 - `Δεν ξέρω / Δεν απάντησα` is `undecided`; `Λευκό / Άκυρο` is `blank_invalid`.
+- The separate bracket value under the first bars is `Δεν θα ψηφίσω` and sits outside the intention base; it is not stored in `intention` (the interview records do not use an `abstain` key).
+- The orange `ΔΗΜΟΚΡΑΤΕΣ` is `dimokrates`. The purple `ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ` is `kidi`. They appear as separate bars in April 2026; from May 2026 only `dimokrates` remains in these charts.
+- `ΕΛΑΣ` is `elas`, `ΕΛΠΙΔΑ` is `elpida`, `ΣΥΜΜΑΧΙΑ ΕΛΛΗΝΩΝ` is `symmachia_ellinon` from October 2026 onward.
 - The European record is the 6 June 2024 question "Την επόμενη Κυριακή έχουμε εκλογές…"; no parliamentary question in that PDF.
 
 ## Sum checks
 
-- Every intention sums to 100.0; every point estimate sums to 100.0.
-- No estimate for the range-only polls, so no check.
+- Every intention sums to 99.5–101.0. All 2025 and 2026 records are 99.9–100.1 except the 2026-10-10 intention chart, which prints 99.6.
+- Every point estimate sums to 100.0.
 
 ## New keys
 
-- None beyond the standard keys.
+- `dimokrates` (orange ΔΗΜΟΚΡΑΤΕΣ), `symmachia_ellinon`, `elas`, `elpida`.
 
 ## Effort
 
-- 28 PDFs parsed with `pdftotext -layout`; the chart pages were read by eye for party order.
-- Wall-clock effort was not logged by the failed agent; the count and checks above are from the output file.
+- 55 PDFs parsed with `pdftotext -layout`; the vote chart pages were rendered with `pdftoppm` and read by eye for party order and logo labels. The presentation PDFs are the pollster's own decks, hosted on `interview.com.gr`.
