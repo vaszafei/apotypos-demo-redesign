@@ -1,19 +1,33 @@
 # GPO: notes
 
-Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
+Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-08.
 
 ## Result
 
-- 14 national polls, 2024-01-11 → 2026-10-19. Eleven are parliamentary, three are European Parliament questions (January, February and May 2024).
+- 22 national polls, 2024-01-11 → 2026-10-19. Eighteen are parliamentary, four are European Parliament questions (January, February, April and May 2024).
 - Clients: Parapolitika / Παραπολιτικά 90,1 FM, Flash.gr and iefimerida. Source tier: `pollster-document` — GPO's own PDF or GPO-branded chart image, hosted by the client and linked from its article.
-- Every record carries GPO's printed ταυτότητα, either in the PDF or in the `tautotita` image published with the article. The 2026 PDFs leave the εντολέας field blank on some pages; the article and the second part name iefimerida. The 2025-03 PDF names Flash.gr as client.
+- Every record carries GPO's printed ταυτότητα, either in the PDF, in a `tautotita` image published with the article, or in the identity block printed in the article text. The 2026 PDFs leave the εντολέας field blank on some pages; the article and the second part name iefimerida. The 2025-03 PDF names Flash.gr as client.
+- The June 2025 PDF's p.23 intention chart was read in this pass, so `gpo-2025-06-13` now has both intention and estimate. The earlier pass had stored the estimate only.
+
+## Added in the second GPO pass
+
+Eight records from Parapolitika chart images plus a printed ταυτότητα:
+
+- **2024-04-22, European, n=1,400.** Identity printed in the article text (`ΧΡΟΝΙΚΗ ΠΕΡΙΟΔΟΣ 17-22/04/2024`). Intention and estimate.
+- **2025-01-29, parliament, n=1,000.** Ταυτότητα image in the 2025-02-03 article. Intention only.
+- **2025-02-14, parliament, n=1,000.** Ταυτότητα image in the 2025-02-19 article. Intention only.
+- **2025-04-30, parliament, n=1,000.** Identity printed in the article text (`ΠΕΡΙΟΔΟΣ 28-30/04/25`). Intention only.
+- **2025-10-11, parliament, n=1,000.** Ταυτότητα image in the 2025-10-13 article. Intention and estimate.
+- **2025-12-13, parliament, n=1,000.** Βαρόμετρο 2025; ταυτότητα image. Intention and estimate.
+- **2026-01-15, parliament, n=1,000.** Ταυτότητα image in the 2026-01-18 article. Intention and estimate.
+- **2026-09-16, parliament, n=1,000.** Ταυτότητα image in the 2026-09-21 article. Intention and estimate.
 
 ## Gaps
 
 - **2023:** the October 2023 PDF is image-only and has no ταυτότητα page. The November and December 2023 chart images are readable, but no pollster-printed sample was found. They are not records yet.
-- **2024:** January, February, May and November were added from the Parapolitika releases. April, September, October and December 2024 chart images exist in the outlet corpus, but no printed ταυτότητα was found for them in this pass.
-- **2025:** March, April, June and September are in the file. January, February, May, July, August, October, November and December 2025 are not extracted.
-- **2026:** February, March, April, July and October are in the file. January, May, June, August, September, November and December 2026 are missing.
+- **2024:** January, February, April, May and November are in the file. September, October and December 2024 chart images and article leads exist, but no printed ταυτότητα was found in the Parapolitika article galleries or text.
+- **2025:** January, February, March, April (two releases), June, September, October and December are in the file. A 2025-06-04 article reports a GPO poll but prints no identity; July, August and November 2025 also lack a printed ταυτότητα in the available articles.
+- **2026:** January, February, March, April, July, September and October are in the file. The 2026-01-28, 2026-06-27, May, August, November and December 2026 releases are missing or lack a printed ταυτότητα. The 2026-09-09 and 2026-09-19 articles report the 8 September and 14-16 September fieldwork respectively; only the latter carries a ταυτότητα image.
 - `gpo.gr` has no posts or media after 2020. The outlet corpus and the Parapolitika article pages are the route to the missing releases.
 
 ## Format quirks
@@ -21,17 +35,17 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 - GPO prints intention and estimate in separate tables. Some labels are truncated in the PDF itself (`ΕΛΛΗΝΙΚΗ ...`, `Πλεύση Ελε...`, `ΕΛΑΣ (Τσίπ...`, `ΕΛΠΙΔΑ (Κα...`); they are stored as printed.
 - `Λευκό / Άκυρο` is one figure, stored as `blank_invalid`; `Δεν θα ψηφίσω` is `abstain`.
 - `Δεν ξέρω / Δεν έχω αποφασίσει` is `undecided`.
-- Method printed as 65% CATI + 35% online panel.
+- The 2025-12 and 2026-01/09 charts print only `Λευκό/Άκυρο` and `Αναποφάσιστοι`, with no separate `Δεν θα ψηφίσω` bar; those records have no `abstain` key.
+- Method printed as 65% CATI + 35% online panel through most releases; the October and December 2025 charts print 70% CATI + 30% online.
 
 ## Sum checks
 
-- All fourteen stored intention/estimate sets sum to 100.0, except the April 2025 intention chart, which prints bars summing to 101.0 because of rounding.
+- All stored intention/estimate sets sum to 99.5–100.5, except the April 2025 intention chart (101.0 as printed) and the September 2026 intention chart (100.3 as printed, from rounding).
 
 ## New keys
 
-- `elas` (Τσίπρας' ΕΛ.ΑΣ.), `elpida` (Καρυστιανού), `symmachia_ellinon` (Συμμαχία Ελλήνων).
+- `elas` (Τσίπρας' ΕΛ.ΑΣ.), `elpida` (Καρυστιανού), `symmachia_ellinon` (Συμμαχία Ελλήνων), `kidi` (Κίνημα Δημοκρατίας).
 
 ## Effort
 
-- 14 releases: 6 PDFs parsed with `pdftotext -layout` and 8 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika article pages. Party order and a few truncated labels checked by eye.
-- Wall-clock effort was not logged by the failed agent; the count and checks above are from the output file.
+- 22 releases: 6 PDFs parsed with `pdftotext -layout` and 16 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika article pages. Party order and a few truncated labels checked by eye.
