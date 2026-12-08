@@ -4,8 +4,8 @@ import PlegmaRing from '~/components/plegma/PlegmaRing.vue'
 import type { RingMiddle, RingPart } from '~/components/plegma/PlegmaRing.vue'
 import type { Tip } from '~/stores/tooltip'
 // Εκλογές › Δημοσκοπήσεις: one chart, the date on the axis (a window of four months at most, dragged and zoomed, with the strip of all the years under it) and the share on the other. Every poll of the kind of the tab is a dot for each party, in the color
-// of the party; there are no lines between them. The scale is stretched for the small parties (the square root of the share), so they stand apart. The name of each party stands at the right, at the median of its polls in the window. A line for every election in the window (the votes of the parties are in its tooltip).
-// Pointing at a dot lights the dots of that company.
+// of the party, with a smooth line of each party through its dots and its name at the end of the line. The scale is stretched for the small parties (the square root of the share), so they stand apart. A line for every election in the window,
+// with the result of each party on it as a bar with its percentage (the votes are also in the tooltip of the line). Pointing at a dot lights the dots of that company; the rings at the right count the polls of the window.
 const props = defineProps<{ data: ElwData, picked: string[] }>()
 const { t } = useI18n()
 const tooltip = useTooltipStore()
@@ -33,26 +33,7 @@ const top = computed(() => {
   for (const p of seen.value) for (const k of props.picked) m = Math.max(m, elwValue(p, k) ?? 0)
   return Math.max(10, Math.ceil((m + 1) / 5) * 5)
 })
-// The scale. «sqrt»: the height follows the square root of the share. «smart» (the default): the same, mixed with the order of the parties, so that the parties which crowd together (the medians of the window) are spread apart and the empty
-// stretches between the big ones are shortened; the medians, not every dot, shape it, so it does not shake while the window moves. (?stretch=sqrt shows the first.)
-const stretch = computed(() => String(useRoute().query.stretch ?? 'smart'))
-const medians = computed(() => props.picked.flatMap((key) => {
-  const vs = seen.value.map(p => elwValue(p, key)).filter((v): v is number => v !== undefined).sort((a, b) => a - b)
-  if (!vs.length) return []
-  const mid = vs.length >> 1
-  return [{ key, v: vs.length % 2 ? vs[mid]! : (vs[mid - 1]! + vs[mid]!) / 2 }]
-}))
-const rank = computed(() => {
-  const knots = [0, ...medians.value.map(m => m.v).filter(v => v > 0 && v < top.value).sort((a, b) => a - b), top.value].filter((v, i, a) => i === 0 || v - a[i - 1]! > 0.05)
-  return (v: number) => {
-    const c = Math.min(top.value, Math.max(0, v))
-    let i = 1
-    while (i < knots.length - 1 && knots[i]! < c) i++
-    return ((i - 1) + (c - knots[i - 1]!) / (knots[i]! - knots[i - 1]!)) / (knots.length - 1)
-  }
-})
-const level = (v: number) => (stretch.value === 'sqrt' ? Math.sqrt(Math.max(0, v) / top.value) : 0.4 * Math.sqrt(Math.max(0, v) / top.value) + 0.6 * rank.value(v))
-const y = (v: number) => IN.t + (1 - level(v)) * (H.value - IN.t - IN.b)
+const y = (v: number) => IN.t + (1 - Math.sqrt(Math.max(0, v) / top.value)) * (H.value - IN.t - IN.b)
 // The ticks of the stretched scale: 0, 1, 2, 3, 5, 8, 10 and every 5 after, as many as stand 22 px apart.
 const yTicks = computed(() => {
   const out: number[] = []
@@ -125,7 +106,7 @@ const trends = computed(() => {
 })
 const lines = trends
 
-// MOCK: the name of the company along a vertical line at each poll (not closer than 12 px to the one before).
+// The name of the company along a vertical line at each poll (not closer than 12 px to the one before).
 const labels = computed(() => {
   let last = -99
   return [...shownPolls.value].sort((a, b) => elwDay(a.to) - elwDay(b.to)).flatMap((p) => {
@@ -161,8 +142,7 @@ const names = computed(() => {
 })
 
 const inWin = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
-// MOCK: ?res=dots|ticks|flags draws the results on the election lines
-const res = computed(() => String(useRoute().query.res ?? 'ticks'))
+// The result of each picked party on the line of an election, with its percentage next to the bar.
 const marks = computed(() => inWin.value.flatMap(e => spread(props.picked.flatMap(k => e.results[k] === undefined ? [] : [{ id: `${e.id}:${k}`, px: x(elwDay(e.date)), py: y(e.results[k]!), ty: y(e.results[k]!), key: k, v: e.results[k]! }]).sort((a, b) => a.py - b.py), 11.5)))
 function sideOf(e: ElwElection) {
   const next = props.data.elections[props.data.elections.indexOf(e) + 1]
@@ -233,12 +213,10 @@ const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
           <g clip-path="url(#elw-plot)" class="elw-dots">
             <circle v-for="s in dots" :key="s.id" :cx="s.px" :cy="s.py" :r="hover?.id === s.id ? 6 : isLit(s.poll) ? 4.6 : 3.6" :fill="elwColor(s.key)" :opacity="fade(s.poll)" :stroke="isLit(s.poll) ? 'var(--ink)' : 'var(--surface-page)'" />
           </g>
-          <g v-if="res !== 'off'" class="elw-results">
+          <g class="elw-results">
             <template v-for="m in marks" :key="m.id">
-              <circle v-if="res === 'dots'" :cx="m.px" :cy="m.py" r="5.5" :fill="elwColor(m.key)" stroke="var(--ink)" stroke-width="1.5" />
-              <line v-else-if="res === 'ticks'" :x1="m.px - 9" :x2="m.px + 9" :y1="m.py" :y2="m.py" :stroke="elwColor(m.key)" stroke-width="3.5" stroke-linecap="round" />
-              <line v-else-if="res === 'flags'" :x1="m.px" :x2="m.px + 34" :y1="m.py" :y2="m.py" :stroke="elwColor(m.key)" stroke-width="3" stroke-linecap="round" />
-              <text class="elw-result-pct" :x="m.px + (res === 'flags' ? 39 : res === 'dots' ? 10 : 13)" :y="m.ty + 3.5" :fill="elwColor(m.key)">{{ fmtDec(m.v) }}</text>
+              <line :x1="m.px" :x2="m.px + 34" :y1="m.py" :y2="m.py" :stroke="elwColor(m.key)" stroke-width="3" stroke-linecap="round" />
+              <text class="elw-result-pct" :x="m.px + 39" :y="m.ty + 3.5" :fill="elwColor(m.key)">{{ fmtDec(m.v) }}</text>
             </template>
           </g>
           <g class="elw-house-names">

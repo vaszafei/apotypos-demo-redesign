@@ -28,14 +28,6 @@
 .elw .elw-canvas.is-dragging svg { cursor: grabbing; }
 .elw .elw-side { grid-area: side; display: flex; flex-direction: column; gap: var(--space-3); min-height: 0; pointer-events: auto; overflow-y: auto; }
 .elw-card { background: var(--card-glass); backdrop-filter: blur(10px); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-2) var(--space-3) var(--space-3); display: flex; flex-direction: column; gap: 6px; }
-.elw-legend, .elw-pollsters, .elw-choice { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: var(--text-small); color: var(--text-primary); }
-.elw-legend li { display: flex; align-items: center; gap: 8px; }
-.elw-legend svg { flex: none; width: 16px; height: 16px; }
-.elw-pollsters li { display: flex; justify-content: space-between; gap: 8px; padding: 1px 4px; margin: 0 -4px; border-radius: 4px; cursor: default; }
-.elw-pollsters li.is-focus { background: var(--card-tint); color: var(--ink); }
-.elw-pollsters b { font-weight: 500; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
-.elw-choice button { width: 100%; text-align: left; padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px; background: transparent; color: var(--text-primary); font: inherit; font-size: var(--text-small); cursor: pointer; }
-.elw-choice button[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); background: var(--card-tint); }
 .elw-note { margin: 0; font-size: var(--text-caption); color: var(--text-secondary); }
 .elw svg text { font-family: inherit; }
 .elw-axis { font-size: 12px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }

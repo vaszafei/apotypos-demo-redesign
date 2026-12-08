@@ -13,26 +13,6 @@ export const elwColor = (key: string) => `var(--party-${key === 'nea_aristera' ?
 export const elwValue = (p: ElwPoll, key: string) => (p.e ?? p.i)?.[key]
 export const elwIsEstimate = (p: ElwPoll) => p.e !== null
 
-// The polls that name the party, by the day fieldwork ended.
-export const elwSeries = (polls: ElwPoll[], key: string) => polls.flatMap(p => { const v = elwValue(p, key); return v === undefined ? [] : [{ p, day: elwDay(p.to), v }] }).sort((a, b) => a.day - b.day)
-
-// The weather of the polls: the median of the polls within `half` days of each of `steps` days, so one pollster's outlier does not move it.
-export const elwTrend = (series: { day: number, v: number }[], from: number, to: number, half = 28, steps = 90) => {
-  const out: { day: number, v: number }[] = []
-  for (let k = 0; k <= steps; k++) {
-    const day = from + (to - from) * k / steps
-    const near = series.filter(s => Math.abs(s.day - day) <= half).map(s => s.v).sort((a, b) => a - b)
-    if (near.length < 3) continue
-    const mid = near.length >> 1
-    out.push({ day, v: near.length % 2 ? near[mid]! : (near[mid - 1]! + near[mid]!) / 2 })
-  }
-  return out
-}
-
-// The step of a scale from 0 to `max`: 5 up to 30 %, 10 above.
-export const elwTicks = (max: number) => { const step = max > 30 ? 10 : 5; return Array.from({ length: Math.floor(max / step) + 1 }, (_, i) => i * step) }
-
-
 // The votes of a place in an election (a district, a municipality or a sum of them): the valid, the registered, the blank and the invalid, the votes of each party and the rest as `other`,
 // and the same of the election the Ministry compares with (`pv`, `pvalid`: the national election of 2019, May 2023 or the European election of 2019).
 export interface ElwVotes { valid: number, reg: number, blank: number, invalid: number, v: Record<string, number>, pvalid: number, pv: Record<string, number> }
