@@ -112,7 +112,7 @@ GPO is at 23, Pulse at 28 and Real Polls at 21. The remaining Prorata, Interview
 - Coverage: **271 of 273 records**, **2,701 article links**. `real-polls-2023-11-29` and `marc-2026-02-22` are uncovered; the latter because the Proto Thema article is outside the 8-outlet corpus, not because the record lacks a document.
 - Leads: **102** articles nested under the eight scraped outlets, still naming a pollster but outside every matching poll window:
   - GPO 46, MRB 34, Marc 9, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2.
-- The lead drop (146 → 102) is from the eight new Marc windows. GPO is now the biggest set. Pulse has no leads left.
+- The lead drop (146 → 102) is from the nine new Marc windows. GPO is now the biggest set. Pulse has no leads left.
 
 ## Previous work carried forward
 
