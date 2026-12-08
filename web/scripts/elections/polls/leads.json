@@ -123,14 +123,14 @@
    "url": "https://www.naftemporiki.gr/politics/2159739/pasok-akomi-kai-tin-anodo-toy-stis-dimoskopiseis-tha-tin-apokrypsoyn-apo-tin-koini-gnomi/"
   },
   {
-   "pollster": "mrb",
+   "pollster": "marc",
    "outlet": "Newsbomb",
    "date": "2025-05-05",
    "title": "Η ακτινογραφία των δημοσκοπήσεων: Πολιτική κυριαρχία ΝΔ σε νέο σκηνικό με τέσσερις αναγνώσεις",
    "url": "https://www.newsbomb.gr/politikh/story/1752443/i-aktinografia-ton-dimoskopiseon-politiki-kyriarxia-nd-se-neo-skiniko-me-tesseris-anagnoseis"
   },
   {
-   "pollster": "marc",
+   "pollster": "mrb",
    "outlet": "Newsbomb",
    "date": "2025-05-05",
    "title": "Η ακτινογραφία των δημοσκοπήσεων: Πολιτική κυριαρχία ΝΔ σε νέο σκηνικό με τέσσερις αναγνώσεις",
@@ -312,18 +312,18 @@
    "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-kasselakis"
   },
   {
-   "pollster": "prorata",
-   "outlet": "Iefimerida",
-   "date": "2023-10-03",
-   "title": "Δημοσκόπηση Prorata: Κοντά σε εκλογή από την πρώτη Κυριακή Χαρδαλιάς-Μπακογιάννης",
-   "url": "https://www.iefimerida.gr/elamefora/dimoskopisi-prorata-hardalias-mpakogiannis"
-  },
-  {
    "pollster": "gpo",
    "outlet": "Iefimerida",
    "date": "2023-10-03",
    "title": "Δημοσκόπηση GPO για τον Δήμο Φιλοθέης-Ψυχικού: Ισχυρό προβάδισμα Γαλάνη -Τα κύρια προβλήματα των δημοτών",
    "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-gia-dimo-filotheis-psyhikoy"
+  },
+  {
+   "pollster": "prorata",
+   "outlet": "Iefimerida",
+   "date": "2023-10-03",
+   "title": "Δημοσκόπηση Prorata: Κοντά σε εκλογή από την πρώτη Κυριακή Χαρδαλιάς-Μπακογιάννης",
+   "url": "https://www.iefimerida.gr/elamefora/dimoskopisi-prorata-hardalias-mpakogiannis"
   },
   {
    "pollster": "interview",
