@@ -65,8 +65,11 @@
 .elw-map-rows li:hover, .elw-map-rows li.is-on { background: var(--card-tint); }
 .elw-map-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; }
 .elw-map-track u { display: block; height: 100%; border-radius: 2px; text-decoration: none; }
-.elw-map-chart { display: flex; flex-direction: column; gap: 4px; --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); }
-.elw-map-chart .plegma-view-title { margin: 0; }
+.elw-map-elections { display: flex; justify-content: flex-start; }
+.elw-map-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); align-items: start; }
+.elw-map-pair .elw-card { padding: var(--space-2); gap: 4px; min-width: 0; }
+.elw-map-pair .elw-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
+.elw-map-pair .elw-table th, .elw-map-pair .elw-table td { padding: 2px 3px; }
 .elw-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; margin: 0; }
 .elw-facts div { display: flex; flex-direction: column; gap: 1px; }
 .elw-facts dt { font-size: var(--text-caption); color: var(--text-secondary); }
@@ -85,3 +88,4 @@ b.elw-dot { margin-left: 2px; }
 .elw-link { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-decoration-style: dotted; cursor: pointer; text-transform: inherit; letter-spacing: inherit; }
 .elw-map-rows.is-scroll { max-height: 260px; overflow-y: auto; padding-right: 4px; }
 .elw-map-rows li i { display: inline-flex; align-items: center; }
+.elw-map-pair .elw-table th:not(:first-child), .elw-map-pair .elw-table td:not(:first-child) { padding-left: 10px; }

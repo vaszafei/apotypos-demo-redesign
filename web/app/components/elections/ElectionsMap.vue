@@ -3,11 +3,11 @@ import { useElementSize, useWindowSize } from '@vueuse/core'
 import PlegmaRing from '~/components/plegma/PlegmaRing.vue'
 import type { RingMiddle, RingPart } from '~/components/plegma/PlegmaRing.vue'
 import type { Tip } from '~/stores/tooltip'
-import type { Series } from '~/types/topics'
 // Εκλογές › Επισκόπηση: the official results on the map of Greece, laid out as the map of Αναλύσεις › ΟΗΕ › Ισραήλ–Παλαιστίνη: the country as a lattice of dots, each district its own land, and a column of rings and tables beside it.
 // The layers of the map: the party that came first (stronger = it won by more), the share of one party, and the change of that share from the election before (the μεταβολή).
-// A click goes into a district (an εκλογική περιφέρεια, a νομός) or into a region (one of the 13 Περιφέρειες, from the list): the column and the chart under the map then tell that place:
-// its votes, the parties with their share and change, the districts of its region, its municipalities. Under the map the elections stand in time, as the days of the speeches do under theirs; a point of the chart shows that election on the map.
+// A click goes into a district (an εκλογική περιφέρεια, a νομός) or into a region (one of the 13 Περιφέρειες, from the list): the column then tells that place:
+// its votes, the parties with their share and change, the districts of its region, its municipalities.
+// The elections to choose from stand at the bottom of the map.
 const props = defineProps<{ data: ElwData, map: ElwMapData }>()
 const { t, locale } = useI18n()
 const route = useRoute()
@@ -18,9 +18,7 @@ const WORLD = W.view
 
 const elections = computed(() => props.data.elections)
 const chosen = computed(() => elections.value.find(e => e.id === route.query.e) ?? elections.value.filter(e => e.type === 'parliament').at(-1)!)
-// The election a point of the chart under the pointer shows, while the pointer is on it.
-const preview = ref<number | null>(null)
-const election = computed(() => (preview.value !== null ? elections.value[preview.value] ?? chosen.value : chosen.value))
+const election = chosen
 const layer = computed<'winner' | 'share' | 'swing'>(() => (route.query.layer === 'share' ? 'share' : route.query.layer === 'swing' ? 'swing' : 'winner'))
 const party = ref(typeof route.query.party === 'string' && props.data.parties.some(p => p.key === route.query.party) ? route.query.party : 'nd')
 const nav = (q: Record<string, string | undefined>) => router.replace({ query: { ...route.query, ...q } })
@@ -253,27 +251,6 @@ const wins = computed(() => {
 })
 const regionRows = computed(() => [...regions.value.values()].sort((a, b) => b.x.valid - a.x.valid))
 const swingClass = (v: number) => (v >= 0 ? 'is-up' : 'is-down')
-
-// Under the map: the elections in time. A line for each of the parties with at least 4.5% somewhere in the place, its share in each election.
-const series = computed<Series[]>(() => {
-  const at = elections.value.map((e) => {
-    const f = focus.value
-    if (!f) return elwSum(Object.values(props.map.districts).flatMap(d => (d.region && d.e[e.id] ? [d.e[e.id]!] : [])))
-    if (f.kind === 'district') return props.map.districts[f.id]?.e[e.id]
-    return elwSum(Object.values(props.map.districts).filter(d => d.region === Number(f.id) && d.e[e.id]).map(d => d.e[e.id]!))
-  })
-  const all = [...new Set(at.flatMap(a => (a ? Object.keys(a.v) : [])))].filter(k => k !== 'other')
-  const keys = all.filter(k => at.some(a => a && elwPct(a.v, a.valid, k) >= 4.5)).sort((a, b) => Math.max(...at.map(x => (x ? elwPct(x.v, x.valid, b) : 0))) - Math.max(...at.map(x => (x ? elwPct(x.v, x.valid, a) : 0))))
-  return keys.map(k => ({ key: k, name: t(`elw.party.${k}`), color: elwColor(k), values: at.map(a => (a ? Math.round(elwPct(a.v, a.valid, k) * 10) / 10 : 0)) }))
-})
-const dates = computed(() => elections.value.map(e => e.date))
-const days = computed(() => dates.value.map(elwDay))
-const tickLabel = (d: string) => new Intl.DateTimeFormat(locale.value, { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(Date.parse(`${d}T00:00:00Z`))
-const chartTall = computed(() => Math.round(Math.min(300, Math.max(150, winH.value * 0.17))))
-const chartTip = (i: number): Tip => {
-  const e = elections.value[i]!
-  return { title: `${t(`elw.election.${e.type}`)} · ${fmtDate(e.date)}`, rows: series.value.filter(s => s.values[i]! > 0).map(s => ({ label: s.name, value: pct(s.values[i]!), color: s.color, v: s.values[i]! })).sort((a, b) => b.v - a.v).map(({ label, value, color }) => ({ label, value, color })), note: scope.value.id === 'gr' ? t('elw.map.chart.country') : scope.value.name }
-}
 </script>
 
 <template>
@@ -282,7 +259,6 @@ const chartTip = (i: number): Tip => {
       <h3 class="plegma-view-title">{{ t('elw.map.title') }}{{ focus ? ` · ${scope.name}` : '' }}</h3>
       <div class="elw-map-controls">
         <button v-if="scale > 1.001 || focus" type="button" class="elw-chip" @click="toCountry">{{ t('elw.map.back') }}</button>
-        <SegmentedControl :model-value="chosen.id" class="elw-map-tab" :label="t('elw.map.election')" :options="elections.map(e => ({ value: e.id, label: shortDate(e) }))" @update:model-value="v => nav({ e: v })" />
         <SegmentedControl :model-value="layer" class="elw-map-tab" :label="t('elw.map.layer')" :options="[{ value: 'winner', label: t('elw.map.layer.winner') }, { value: 'share', label: t('elw.map.layer.share', { party: t(`elw.party.${party}`) }) }, { value: 'swing', label: t('elw.map.layer.swing', { party: t(`elw.party.${party}`) }) }]" @update:model-value="v => nav({ layer: v === 'winner' ? undefined : v })" />
       </div>
     </div>
@@ -304,10 +280,9 @@ const chartTip = (i: number): Tip => {
           </g>
         </svg>
         <p class="elw-note">{{ t(`elw.map.note.${layer}`, { party: t(`elw.party.${party}`), prev: prevName(election) }) }}</p>
-        <section class="elw-map-chart">
-          <h3 class="plegma-view-title">{{ t('elw.map.chart.title') }} · {{ scope.id === 'gr' ? t('elw.map.country') : scope.name }}</h3>
-          <LinesChart :dates="dates" :at="days" :tick-label="tickLabel" :series="series" :caption="t('elw.map.chart.title')" :tall="chartTall" :tip-of="chartTip" @hover="i => (preview = i)" />
-        </section>
+        <div class="elw-map-elections">
+          <SegmentedControl :model-value="chosen.id" class="elw-map-tab" :label="t('elw.map.election')" :options="elections.map(e => ({ value: e.id, label: shortDate(e) }))" @update:model-value="v => nav({ e: v })" />
+        </div>
       </div>
       <aside class="elw-map-side">
         <div class="elw-map-rings">
@@ -321,49 +296,51 @@ const chartTip = (i: number): Tip => {
           </section>
         </div>
 
-        <section class="elw-card">
-          <h3 class="plegma-view-title">{{ focus ? scope.name : t('elw.map.country') }}<template v-if="scopeRegion && focus?.kind === 'district'"> · <button type="button" class="elw-link" @click="openRegion(scopeRegion)">{{ regionName(scopeRegion) }}</button></template><template v-else-if="focus?.kind === 'region'"> · {{ t('elw.map.region') }}</template></h3>
-          <dl class="elw-facts">
-            <div v-for="f in facts" :key="f.label"><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>
-          </dl>
-          <table class="elw-table">
-            <thead><tr><th>{{ t('elw.map.col.party') }}</th><th>{{ t('elw.map.col.votes') }}</th><th>%</th><th :title="prevName(election)">{{ t('elw.map.col.swing') }}</th></tr></thead>
-            <tbody>
-              <tr v-for="r in partyRows" :key="r.key" :class="{ 'is-on': party === r.key }" @click="party = r.key" @pointerenter="ringOn = r.key" @pointerleave="ringOn = null">
-                <td><i class="elw-dot" :style="{ background: elwColor(r.key) }" />{{ t(`elw.party.${r.key}`) }}</td>
-                <td>{{ fmtInt(r.votes) }}</td>
-                <td>{{ fmtDec(r.share) }}</td>
-                <td :class="r.swing && !r.swing.isNew ? swingClass(r.swing.pp) : ''">{{ r.swing ? (r.swing.isNew ? t('elw.map.new') : signed(r.swing.pp)) : '–' }}</td>
-              </tr>
-            </tbody>
-          </table>
-          <p class="elw-note">{{ t('elw.map.swing.note', { prev: prevName(election) }) }}</p>
-        </section>
+        <div class="elw-map-pair">
+          <section class="elw-card">
+            <h3 class="plegma-view-title">{{ focus ? scope.name : t('elw.map.country') }}<template v-if="scopeRegion && focus?.kind === 'district'"> · <button type="button" class="elw-link" @click="openRegion(scopeRegion)">{{ regionName(scopeRegion) }}</button></template><template v-else-if="focus?.kind === 'region'"> · {{ t('elw.map.region') }}</template></h3>
+            <dl class="elw-facts">
+              <div v-for="f in facts" :key="f.label"><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>
+            </dl>
+            <table class="elw-table">
+              <thead><tr><th>{{ t('elw.map.col.party') }}</th><th>{{ t('elw.map.col.votes') }}</th><th>%</th><th :title="prevName(election)">{{ t('elw.map.col.swing') }}</th></tr></thead>
+              <tbody>
+                <tr v-for="r in partyRows" :key="r.key" :class="{ 'is-on': party === r.key }" @click="party = r.key" @pointerenter="ringOn = r.key" @pointerleave="ringOn = null">
+                  <td><i class="elw-dot" :style="{ background: elwColor(r.key) }" />{{ t(`elw.party.${r.key}`) }}</td>
+                  <td>{{ fmtInt(r.votes) }}</td>
+                  <td>{{ fmtDec(r.share) }}</td>
+                  <td :class="r.swing && !r.swing.isNew ? swingClass(r.swing.pp) : ''">{{ r.swing ? (r.swing.isNew ? t('elw.map.new') : signed(r.swing.pp)) : '–' }}</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="elw-note">{{ t('elw.map.swing.note', { prev: prevName(election) }) }}</p>
+          </section>
 
-        <section v-if="!focus" class="elw-card">
-          <h3 class="plegma-view-title">{{ t('elw.map.regions.title') }}</h3>
-          <table class="elw-table is-regions">
-            <thead><tr><th>{{ t('elw.map.region') }}</th><th>{{ t('elw.map.col.first') }}</th><th>%</th><th>{{ t('elw.tip.turnout') }}</th></tr></thead>
-            <tbody>
-              <tr v-for="r in regionRows" :key="r.id" @click="openRegion(Number(r.id))" @pointerenter="regionOn = Number(r.id)" @pointerleave="regionOn = null">
-                <td>{{ r.name }}</td>
-                <td><i class="elw-dot" :style="{ background: elwColor(r.win![0]) }" />{{ t(`elw.party.${r.win![0]}`) }}</td>
-                <td>{{ fmtDec(r.win![1]) }}</td>
-                <td>{{ fmtDec(r.turnout) }}</td>
-              </tr>
-            </tbody>
-          </table>
-        </section>
+          <section v-if="!focus" class="elw-card">
+            <h3 class="plegma-view-title">{{ t('elw.map.regions.title') }}</h3>
+            <table class="elw-table is-regions">
+              <thead><tr><th>{{ t('elw.map.region') }}</th><th>{{ t('elw.map.col.first') }}</th><th>%</th><th>{{ t('elw.tip.turnout') }}</th></tr></thead>
+              <tbody>
+                <tr v-for="r in regionRows" :key="r.id" @click="openRegion(Number(r.id))" @pointerenter="regionOn = Number(r.id)" @pointerleave="regionOn = null">
+                  <td>{{ r.name }}</td>
+                  <td><i class="elw-dot" :style="{ background: elwColor(r.win![0]) }" />{{ t(`elw.party.${r.win![0]}`) }}</td>
+                  <td>{{ fmtDec(r.win![1]) }}</td>
+                  <td>{{ fmtDec(r.turnout) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
 
-        <section v-if="focus && inRegion.length" class="elw-card">
-          <h3 class="plegma-view-title">{{ t('elw.map.districts.title', { region: regionName(scopeRegion) }) }}</h3>
-          <ul class="elw-map-rows">
-            <li v-for="d in inRegion" :key="d.id" :class="{ 'is-on': focus.kind === 'district' && focus.id === d.id }" @pointerenter="hovered = d.id" @pointerleave="hovered = null" @click="openDistrict(d.id)">
-              <span>{{ d.name }}</span><i><b class="elw-dot" :style="{ background: elwColor(d.win![0]) }" />{{ t(`elw.party.${d.win![0]}`) }} {{ fmtDec(d.win![1]) }}%</i>
-              <span class="elw-map-track"><u :style="{ width: `${d.win![1]}%`, background: elwColor(d.win![0]) }" /></span>
-            </li>
-          </ul>
-        </section>
+          <section v-if="focus && inRegion.length" class="elw-card">
+            <h3 class="plegma-view-title">{{ t('elw.map.districts.title', { region: regionName(scopeRegion) }) }}</h3>
+            <ul class="elw-map-rows">
+              <li v-for="d in inRegion" :key="d.id" :class="{ 'is-on': focus.kind === 'district' && focus.id === d.id }" @pointerenter="hovered = d.id" @pointerleave="hovered = null" @click="openDistrict(d.id)">
+                <span>{{ d.name }}</span><i><b class="elw-dot" :style="{ background: elwColor(d.win![0]) }" />{{ t(`elw.party.${d.win![0]}`) }} {{ fmtDec(d.win![1]) }}%</i>
+                <span class="elw-map-track"><u :style="{ width: `${d.win![1]}%`, background: elwColor(d.win![0]) }" /></span>
+              </li>
+            </ul>
+          </section>
+        </div>
 
         <section v-if="focus && townsOf.length" class="elw-card">
           <h3 class="plegma-view-title">{{ t('elw.map.towns.title', { n: townsOf.length }) }}</h3>
