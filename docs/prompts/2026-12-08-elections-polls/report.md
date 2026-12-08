@@ -1,0 +1,120 @@
+# Report: polls from pollsters' own releases (2026-12-08, second pass)
+
+Window: fieldwork 2023-06-26 → 2026-12-08. Output: `web/scripts/elections/polls/<pollster>.json` + `.notes.md`. PDFs and slide images stay in the session scratchpad, not in the repo.
+
+The nine background agents from the previous attempt failed, but their JSON files and scratchpads were recovered. The MRB deep pass and the notes/report below were finished in the main session.
+
+## Result
+
+| Pollster | Records | Fieldwork range | Client(s) | Status |
+|---|---:|---|---|---|
+| Metron Analysis | 35 | 2023-09-26 → 2026-11-17 | MEGA | complete as found |
+| Opinion Poll | 30 | 2023-09-26 → 2026-11-13 | ACTION 24, THE TOC, tomanifesto, LIBRE | complete as found |
+| MRB | 8 | 2024-01-24 → 2025-12-12 | OPEN TV; own ΤΑΣΕΙΣ | deep pass; 6 polls |
+| Alco | 16 | 2023-09-28 → 2025-09-27 | Alpha | partial; 14 later releases listed |
+| GPO | 6 | 2025-03-10 → 2026-10-19 | Flash.gr, Παραπολιτικά, iefimerida | partial; 2023-2025 mostly missing |
+| Marc | 8 | 2023-11-16 → 2024-06-05 | Πρώτο Θέμα, ANT1 | partial; site has no later vote PDF |
+| Interview | 28 | 2023-12-08 → 2025-09-22 | Politic.gr, POLITICAL | partial; 27 later PDFs listed |
+| Prorata | 16 | 2023-11-20 → 2026-12-02 | self-funded, Attica TV, ΕφΣυν | as published; 9 intention-only |
+| Pulse RC | 20 | 2023-09-27 → 2025-10-20 | ΣΚΑΪ | partial; 12 later releases listed |
+| Real Polls | 20 | 2023-11-29 → 2026-11-09 | Documento, Star, Protagon | partial; one side of the pair often missing |
+| **Total** | **187** | 2023-09-26 → 2026-12-02 | | 10 pollsters |
+
+Counts are records, not distinct polls: Metron, Opinion Poll, MRB, Prorata and Pulse have separate records for European and parliamentary questions from the same fieldwork.
+
+## MRB deep pass
+
+The first pass had one poll. This pass found MRB's OPEN TV decks in the `tvopen.gr` press archive: MRB's own slides, with the legal ταυτότητα, hosted by the client. 29 candidate articles were listed; about 340 slide images were OCR'd and read.
+
+Recorded:
+
+- 2024-01-22/24, n=1,000 — parliament and european.
+- 2024-02-21/27, n=1,500 — parliament and european (the European estimate slide prints only the first six parties, so `estimate` is null).
+- 2024-08-26/30, n=1,611 — parliament.
+- 2024-09-30/10-02, n=1,691 — parliament.
+- 2025-01-27/29, n=1,000 — parliament.
+- 2025-12-04/12, n=2,000 — MRB's own ΤΑΣΕΙΣ December 2025.
+
+Found but not recorded, with reasons in `mrb.notes.md`:
+
+- 2023-09-29, 2023-11-02: no vote table in the published gallery (thematic deck).
+- 2024-04-01/03: European-only, split in a way that leaves the intention incomplete.
+- 2024-07-11 ΤΑΣΕΙΣ: no fieldwork dates/sample printed.
+- 2024-09-13/18 and 2024-12-18: only half of the intention chart is published.
+- 2025-03-07: identity slide still says 27-29 Jan 2025 and the figures differ from the 30/01/2025 deck; unresolved.
+- 2025-06-26 ΤΑΣΕΙΣ: no fieldwork dates/sample printed.
+- 2025-09-18, 2025-10-16, 2026-01-29, 2026-09-17: video-only pages, no slide gallery.
+
+## Pollsters added
+
+- **Alco** (16): Alpha monthly series. Alco prints only valid-vote intention, so no estimate. May, June and September 2025 were added from the Alco decks; 14 later releases are listed but not extracted.
+- **GPO** (6): 2026 PDFs on iefimerida plus the March 2025 Flash.gr and June 2025 Parapolitika PDFs, found through outlet leads. `gpo.gr` stops in 2020; 2023-2024 and most of 2025 remain the big gap.
+- **Marc** (8): `marc.gr` has vote PDFs only through June 2024. Later Marc polls are not on the pollster's site.
+- **Interview** (28): 27 later PDFs are listed in `national.txt`; the series is weekly for Politic.gr/POLITICAL.
+- **Prorata** (16): quarterly ΣΦΥΓΜΟΣ waves; 7 have an estimate, 9 print intention only.
+- **Pulse RC** (20): 18 have both sets; 2 are range-only/no-slide. 12 later releases are listed.
+- **Real Polls** (20): weekly for Protagon in 2025-2026, but the intention chart is often only in the Protagon article, which was Cloudflare-blocked for 2026; the estimate chart is often only there for 2025.
+
+## Checks
+
+- Every JSON file validates with `python3 -I`. No duplicate ids, sorted by `fieldworkEnd`, required fields present.
+- Sums: every stored intention and estimate is 99.5-100.2, except the known Opinion Poll Jan 2024 estimate (98.5 as printed) and the MRB Feb 2024 European estimate (not stored; the printed top-six sum is 82.7).
+- Spot checks against PDFs still stand for Opinion Poll Nov 2026, Opinion Poll Oct 2025 and Metron Nov 2026.
+- MRB values were read from the slide images and cross-checked against the printed previous-measurement rows (the grey boxes sum to the previous poll's figures).
+
+## Data quirks for the build step
+
+- **Valid-vote basis:** Alco's `intention` is the total-sample base, not the bar-top valid-vote figure. Six Opinion Poll polls print only the valid-vote chart. Prorata's "Χωρίς Αποχή - Α/Λ" charts exclude abstention/blank from the base. These are flagged in each record's `notes`.
+- **Party key for Κασσελάκης' party:** `kidi` everywhere. The 2026 label "ΔΗΜΟΚΡΑΤΕΣ" is stored as `labels.kidi`, not a new key.
+- **Loverdos' ΔΗΜΟΚΡΑΤΕΣ (2024):** `dimokrates`.
+- **New keys:** `no_answer`, `symmachia_ellinon`, `elas`, `elpida`, `kosmos`, `patriotes`, `fl`, `dimokrates`.
+- **MRB:** `Λευκό / Άκυρο / Αποχή` is one figure, stored as `blank_invalid`. Party bars are logos only.
+- **Real Polls:** 2026 records have only `estimate`; 2025 records mostly have only `intention`. The pair is split between the pollster page and the Protagon article.
+- **Published dates:** for Opinion Poll this is the site upload date; for MRB it is the broadcast date.
+
+
+## Ownership and connections (second enrichment pass)
+
+Full note: `docs/prompts/2026-12-08-elections-polls/pollster-ownership.md`. Structured data: `web/scripts/elections/polls/pollsters.meta.json` and `outlets.meta.json`.
+
+The short answer to the OPEN TV / Metron question: **Metron works for MEGA, MRB works for OPEN TV.** Both are client relationships, not ownership. Metron is independent (Fanaras 76%). MRB was RPC/Mavros 56% + WPP 44% until January 2026, when Choose (Giannis Detsis) acquired it.
+
+The useful ownership map is two-layer:
+
+- **Alter Ego (Marinakis):** MEGA, Ta Nea, To Vima, Proto Thema. Clients: Metron (MEGA), Marc (Proto Thema).
+- **Wide Media (Bakos/Kaymenakis/Exarchou):** Action 24, Flash.gr, Iefimerida (from Jan 2026). Clients: Opinion Poll (Action 24), GPO (Iefimerida).
+- **Antenna (Kyriakou):** ANT1, In.gr. Client: Marc (ANT1).
+- **Alafouzos:** Kathimerini, SKAI. Client: Pulse RC (SKAI).
+- **Vardinogiannis:** Alpha, Star. Clients: Alco (Alpha), Real Polls (Star).
+- **DPG (Giannakopoulos):** Newsbomb. Client: Prorata (one poll).
+- **Dimera (Savvidis):** OPEN TV. Client: MRB.
+
+No pollster is owned by one of the ten prototype outlet groups. The edges are commissions, not ownership. The prototype's `elections.json` lists Iefimerida as Marinakis-owned; that is outdated — it passed to Intelext/Wide Media in January 2026.
+
+## Outlet article scrape
+
+Folder: `web/scripts/elections/polls/outlet-articles/`. Counts and method in its README.
+
+- **2,944 poll-related articles** from 8 of the 10 outlets, 2023-06-26 → 2026-12-08.
+- Iefimerida 650, Flash.gr 449, In.gr 477, Ta Nea 371, To Vima 378, Naftemporiki 559, Proto Thema 31, Newsbomb 29.
+- **1,371** mention a pollster in the title/excerpt; **1,655** have a Greek-scope title.
+- `coverage.json` matches 186 of 187 poll records to at least one article (1,742 article links).
+- `leads.json` has **487** articles that name a pollster but do not match an existing poll record. The biggest lead sets: GPO 132, Alco 80, Interview 88, MRB 76, Marc 61, Pulse 39. This is where the missing polls are.
+- Kathimerini (403) and ANT1/antenna.gr (no usable poll tag) are not scraped yet.
+- **GPO document discovery:** `lead-documents-gpo.json` follows the 157 GPO leads. 82 articles contain at least one GPO chart image (314 images total) and 5 contain a PDF. Three GPO PDFs were downloaded: October 2023 (iefimerida), March 2025 (Flash.gr, fieldwork 6-10 Mar, n=1,100) and June 2025 (Parapolitika FM, n=1,000). The March and June PDFs are text tables; October 2023 is image-only. This is the route to filling the 2023-2025 GPO gap.
+
+## Next candidates
+
+- **Use the leads first.** `leads.json` points at the missing GPO, Alco, Interview, MRB, Marc and Pulse releases. Open the article, find the pollster's PDF/image, extract the figures, then add the record. GPO alone has 132 lead articles across 2023-2026.
+- **Palmos Analysis:** 6-9 national PDFs in 2023-2026 are listed on `palmosanalysis.com`. The vote tables are in PDFs; a first download attempt hit an HTML wrapper, so the file URLs need resolving.
+- **RASS:** regularly appears in the November 2026 round-up; its site was not searched yet.
+- **Kathimerini and ANT1:** complete the outlet scrape (Kathimerini 403, ANT1 has no usable poll tag).
+- **Ownership layer for the page:** two-layer graph (solid ownership, dashed commission). Do not merge the layers; no pollster is owned by an outlet group.
+
+## Handoff
+
+Next session: `docs/prompts/2026-12-08-elections-polls/handoff.md`.
+
+## Not committed
+
+Nothing from this task is committed or pushed. `git status` also shows unrelated work in `web/app/assets/css/plegma.css`, `web/app/components/group/GroupDetail.vue`, `web/app/components/group/GroupBranches.vue` and `docs/prompts/2026-12-08-outlet-group-restyle/`; it was not touched.

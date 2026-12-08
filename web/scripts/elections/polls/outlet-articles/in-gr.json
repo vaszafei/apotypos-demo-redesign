@@ -1,0 +1,3454 @@
+{
+  "outlet": "in-gr",
+  "displayName": "In.gr",
+  "source": "https://www.in.gr/wp-json/wp/v2/posts?search=δημοσκόπηση",
+  "generated": "2026-12-08",
+  "count": 477,
+  "articles": [
+    {
+      "date": "2023-08-04",
+      "title": "ΗΠΑ: Δημοσκόπηση «καταπέλτης» για τον Τραμπ – Οι μισοί Ρεπουμπλικανοί δεν θα τον ψηφίσουν αν καταδικαστεί",
+      "url": "https://www.in.gr/2023/08/04/world/ipa-dimoskopisi-katapeltis-gia-ton-tramp-oi-misoi-repoumplikanoi-den-tha-ton-psifisoun-katadikastei/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-08-05",
+      "title": "Δημοσκόπηση στις ΗΠΑ για τον πόλεμο στην Ουκρανία: Η πλειοψηφία αντιτίθεται στην παροχή περαιτέρω βοήθειας στο Κίεβο",
+      "url": "https://www.in.gr/2023/08/05/world/dimoskopisi-stis-ipa-gia-ton-polemo-stin-oukrania-pleiopsifia-antitithetai-stin-paroxi-peraitero-voitheias-sto-kievo/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-08-16",
+      "title": "Δημοσκόπηση στις ΗΠΑ: Η πλειονότητα τάσσεται υπέρ της επιβολής δασμών και της στρατιωτικής προετοιμασίας απέναντι στην Κίνα",
+      "url": "https://www.in.gr/2023/08/16/world/dimoskopisi-stis-ipa-pleionotita-tassetai-yper-tis-epivolis-dasmon-kai-tis-stratiotikis-proetoimasias-apenanti-stin-kina/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Κεντρικό Δελτίο Ειδήσεων: Η πρώτη μεγάλη δημοσκόπηση της Metron Analysis για τις εκλογές στον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/09/14/plus/medianews/kentriko-deltio-eidiseon-proti-megali-dimoskopisi-tis-metron-analysis-gia-tis-ekloges-ston-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Δημοσκόπηση για Περιφέρεια Αττικής: Ο Χαρδαλιάς κοντά σε εκλογή από τον πρώτο γύρο",
+      "url": "https://www.in.gr/2023/09/14/politics/dimoskopisi-gia-perifereia-attikis-o-xardalias-konta-se-eklogi-apo-ton-proto-gyro/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Δημοσκόπηση: «Κόκκινη κάρτα» στην κυβέρνηση – Εξαντλείται η υπομονή λόγω ακρίβειας",
+      "url": "https://www.in.gr/2023/09/14/politics/kokkini-karta-stin-kyvernisi-dimoskopisi-metron-analysis-gia-mega/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "«Ντέρμπι» Αχτσιόγλου – Κασσελάκη βλέπει δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2023/09/14/politics/ntermpi-axtsioglou-kasselaki-vlepei-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-15",
+      "title": "Κασσελάκης: Κάλεσμα για εγγραφή στον ΣΥΡΙΖΑ και ψήφο την Κυριακή – «Η μόνη δημοσκόπηση που μετράει»",
+      "url": "https://www.in.gr/2023/09/15/politics/epikairotita/kasselakis-kalesma-gia-eggrafi-ston-syriza-kai-psifo-tin-kyriaki-moni-dimoskopisi-pou-metraei/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-22",
+      "title": "Εκλογές ΣΥΡΙΖΑ: Δημοσκόπηση (χωρίς το «κρατίδιο») προβλέπει νίκη Κασσελάκη την Κυριακή",
+      "url": "https://www.in.gr/2023/09/22/politics/epikairotita/ekloges-syriza-dimoskopisi-provlepei-niki-kasselaki-tin-kyriaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-23",
+      "title": "Ελεύθερη κυκλοφορία στην Ευρώπη, αλλά για… εμάς – Δημοσκόπηση σε 10 χώρες της ΕΕ για το μεταναστευτικό",
+      "url": "https://www.in.gr/2023/09/23/greece/eleytheri-kykloforia-stin-eyropi-alla-gia-emas-dimoskopisi-se-10-xores-tis-ee-gia-metanasteytiko/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-27",
+      "title": "Δημοσκόπηση: Την κυβέρνηση «δείχνουν» ως βασική αιτία για τις καταστροφές σε Θεσσαλία και Έβρο",
+      "url": "https://www.in.gr/2023/09/27/politics/epikairotita/dimoskopisi-tin-kyvernisi-deixnoun-os-vasiki-aitia-gia-tis-katastrofes-se-thessalia-kai-evro/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-27",
+      "title": "Πτώση ΣΥΡΙΖΑ και ΝΔ – Πόσοι «βλέπουν» διάσπαση; – Πρώτη δημοσκόπηση με πρόεδρο Κασσελάκη",
+      "url": "https://www.in.gr/2023/09/27/politics/epikairotita/proti-dimoskopisi-meta-tin-eklogi-kasselaki-enisxyei-ton-syriza-posoi-vlepoun-diaspasi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "MEGA: Η μεγάλη δημοσκόπηση μετά την εκλογή του Στέφανου Κασσελάκη στον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/09/28/go-fun/tv/megali-dimoskopisi-meta-tin-eklogi-tou-stefanou-kasselaki-ston-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Δυσαρέσκεια για κυβέρνηση – απογοήτευση από ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/09/28/politics/dimoskopisi-metron-analysis-sto-mega-dysareskeia-gia-kyvernisi-apogoiteysi-apo-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Δημοσκόπηση: Απώλειες για ΝΔ – Δεν «τραβάει» ακόμη ο Κασσελάκης",
+      "url": "https://www.in.gr/2023/09/28/politics/politiki-grammateia/dimoskopisi-apoleies-gia-nd-den-travaei-akomi-o-kasselakis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-30",
+      "title": "Προβάδισμα 20 μονάδων για ΝΔ σε δημοσκόπηση – Πατώνει ο Κασσελάκης",
+      "url": "https://www.in.gr/2023/09/30/politics/epikairotita/stathero-provadisma-gia-nd-kai-mitsotaki-se-nea-dimoskopisi-ti-lene-gia-kasselaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-03",
+      "title": "Δημοσκόπηση: Στις 19 μονάδες η διαφορά ΝΔ και ΣΥΡΙΖΑ – Δεν «πείθει» ο Κασσελάκης",
+      "url": "https://www.in.gr/2023/10/03/politics/epikairotita/dimoskopisi-stis-19-monades-diafora-nd-kai-syriza-den-peithei-o-kasselakis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-05",
+      "title": "Δημοσκόπηση: Με ισχυρή δυναμική ο  Δημήτρης Πτωχός στην Περιφέρεια Πελοποννήσου",
+      "url": "https://www.in.gr/2023/10/05/politics/aftodioikisi/dimoskopisi-isxyri-dynamiki-o-dimitris-ptoxos-stin-perifereia-peloponnisou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-10-16",
+      "title": "Δημοσκόπηση στις ΗΠΑ για το Ισραήλ: Υπέρ των αμάχων της Παλαιστίνης η πλειοψηφία των Αμερικανών",
+      "url": "https://www.in.gr/2023/10/16/world/dimoskopisi-stis-ipa-gia-israil-yper-ton-amaxon-tis-palaistinis-pleiopsifia-ton-amerikanon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-10-25",
+      "title": "Ο… κεντροδεξιος αρχηγός του ΣΥΡΙΖΑ – Αποκαλυπτική δημοσκόπηση",
+      "url": "https://www.in.gr/2023/10/25/politics/epikairotita/o-kentrodeksios-arxigos-tou-syriza-apokalyptiki-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-26",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο κεντρικό δελτίο ειδήσεων του Mega",
+      "url": "https://www.in.gr/2023/10/26/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-10-26",
+      "title": "Δημοσκόπηση: Η κοινωνία αγωνιά, ο Κασσελάκης δεν τραβάει, η κυβέρνηση δεν ανησυχεί (ακόμη)",
+      "url": "https://www.in.gr/2023/10/26/politics/dimoskopisi-koinonia-agonia-o-kasselakis-den-travaei-kyvernisi-den-anisyxei-akomi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-31",
+      "title": "Δημοσκόπηση: Ανοίγει η ψαλίδα ΝΔ και ΣΥΡΙΖΑ – Η ακρίβεια το μεγάλο αγκάθι",
+      "url": "https://www.in.gr/2023/10/31/politics/epikairotita/dimoskopisi-anoigei-psalida-nd-kai-syriza-akriveia-megalo-agkathi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-05",
+      "title": "Δημοσκόπηση: Μια κοινωνία μειωμένων προσδοκιών σε μια εποχή πολυ-κρίσεων",
+      "url": "https://www.in.gr/2023/11/05/politics/dimoskopisi-mia-koinonia-meiomenon-prosdokion-se-mia-epoxi-poly-kriseon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-06",
+      "title": "Δημοσκόπηση: Κυρίαρχος ο Μητσοτάκης, χάνει και άλλο ο ΣΥΡΙΖΑ – Μεγάλο «αγκάθι» η ακρίβεια",
+      "url": "https://www.in.gr/2023/11/06/politics/epikairotita/kyriarxos-o-mitsotsakis-xanei-kai-allo-o-syriza-megalo-agkathi-akriveia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-07",
+      "title": "Δημοσκόπηση: Συμπεριφέρεται αλαζονικά η κυβέρνηση λέει 1 στους 2 – Αυξάνεται η δυσαρέσκεια",
+      "url": "https://www.in.gr/2023/11/07/politics/epikairotita/dimoskopisi-symperiferetai-alazonika-kyvernisi-leei-1-stous-2-ayksanetai-dysareskeia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-08",
+      "title": "Πόλεμος Ισραήλ – Χαμάς: Διχασμένοι οι Αμερικάνοι – Τι δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2023/11/08/world/polemos-israil-xamas-dixasmenoi-oi-amerikanoi-ti-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-16",
+      "title": "Δημοσκόπηση: 7 στους 10 δυσαρεστημένοι με την κυβέρνηση – Η ακρίβεια παραμένει πληγή",
+      "url": "https://www.in.gr/2023/11/16/greece/dimoskopisi-7-stous-10-dysarestimenoi-tin-kyvernisi-akriveia-paramenei-pligi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-16",
+      "title": "Δημοσκόπηση: Για πρώτη φορά δεύτερο το ΠΑΣΟΚ και τρίτος ο ΣΥΡΙΖΑ – Στο 38,5% η ΝΔ",
+      "url": "https://www.in.gr/2023/11/16/politics/epikairotita/dimoskopisi-gia-proti-fora-deytero-pasok-kai-tritos-o-syriza-sto-385-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-16",
+      "title": "Δημοσκόπηση: Νέο κόμμα από στελέχη του ΣΥΡΙΖΑ θέλει το 54% των ψηφοφόρων του",
+      "url": "https://www.in.gr/2023/11/16/politics/epikairotita/dimoskopisi-neo-komma-apo-stelexi-tou-syriza-thelei-54-ton-psifoforon-tou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Ξανά τρίτο κόμμα ο ΣΥΡΙΖΑ – Κυρίαρχη η ΝΔ με 36%",
+      "url": "https://www.in.gr/2023/11/18/politics/epikairotita/dimoskopisi-gpo-ksana-trito-komma-o-syriza-kyriarxi-nd-36/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-21",
+      "title": "Δημοσκόπηση: To KKE έφτασε τον ΣΥΡΙΖΑ, κυριαρχεί η ΝΔ, δεύτερο το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2023/11/21/politics/epikairotita/dimoskopisi-kyriarxei-nd-deytero-pasok-stin-triti-thesi-syriza-kai-kke/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-24",
+      "title": "Ισραήλ: Καταρρέουν τα ποσοστά των κυβερνητικών κομμάτων σε νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2023/11/24/world/israil-katarreoun-ta-pososta-ton-kyvernitikon-kommaton-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-28",
+      "title": "Το 66% των Βρετανών θεωρεί λάθος την ακύρωση της συνάντησης με Μητσοτάκη – Δημοσκόπηση κόλαφος για τον Σούνακ",
+      "url": "https://www.in.gr/2023/11/28/world/66-ton-vretanon-theorei-lathos-tin-akyrosi-tis-synantisis-mitsotaki-dimoskopisi-kolafos-gia-ton-sounak/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "«Mega Γεγονότα»: Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στo Κεντρικό Δελτίο Ειδήσεων",
+      "url": "https://www.in.gr/2023/11/30/plus/medianews/mega-gegonota-megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Δημοσκόπηση: Η φορολογία και η ακρίβεια πλήττουν σοβαρά την κυβέρνηση",
+      "url": "https://www.in.gr/2023/11/30/politics/politiki-grammateia/dimoskopisi-forologia-kai-akriveia-plittoun-sovara-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Δημοσκόπηση: Οριακά πάνω από μονοψήφιο ο ΣΥΡΙΖΑ μετά την διάσπαση, μικρά κέρδη για ΠΑΣΟΚ και ΝΔ",
+      "url": "https://www.in.gr/2023/11/30/politics/politiki-grammateia/dimoskopisi-oriaka-pano-apo-monopsifio-o-syriza-meta-tin-diaspasi-mikra-kerdi-gia-pasok-kai-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-01",
+      "title": "Δημοσκόπηση: Ανατροπές στην Κεντροαριστερά – «Ψυχρολουσία» για Κασσελάκη, πού πάνε όσοι φεύγουν από τον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/12/01/politics/epikairotita/dimoskopisi-anatropes-stin-kentroaristera-psyxrolousia-gia-kasselaki-pou-pane-osoi-feygoun-apo-ton-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-02",
+      "title": "Η πρώτη δημοσκόπηση με το νέο κόμμα των «11»",
+      "url": "https://www.in.gr/2023/12/02/politics/proti-dimoskopisi-neo-komma-ton-11/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Στο 2,5% η Νέα Αριστερά – Παραμένει πρώτη η ΝΔ, κάτω από 10% ο ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/12/09/politics/epikairotita/dimoskopisi-gpo-sto-25-nea-aristera-paramenei-proti-nd-kato-apo-10-o-syriza/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-11",
+      "title": "Νέα δημοσκόπηση με εκπλήξεις – Ποια η διαφορά ΝΔ με ΣΥΡΙΖΑ, τι ποσοστό παίρνει η Νέα Αριστερά",
+      "url": "https://www.in.gr/2023/12/11/politics/epikairotita/nea-dimoskopisi-ekplikseis-poia-diafora-nd-syriza-ti-pososto-pairnei-nea-aristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-12",
+      "title": "Ανατροπές από νέα δημοσκόπηση – Ποιο κόμμα βρίσκεται στη δεύτερη θέση, τι γίνεται με τη Νέα Αριστερά",
+      "url": "https://www.in.gr/2023/12/12/politics/epikairotita/anatropes-apo-nea-dimoskopisi-poio-komma-vrisketai-sti-deyteri-thesi-ti-ginetai-ti-nea-aristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-13",
+      "title": "Χαμάς: Αυξάνεται η υποστήριξή της εν μέσω πολέμου σύμφωνα με δημοσκόπηση – Το 88% ζητάει παραίτηση Αμπάς",
+      "url": "https://www.in.gr/2023/12/13/world/xamas-ayksanetai-ypostiriksi-tis-en-meso-polemou-symfona-dimoskopisi-88-zitaei-paraitisi-ampas/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "«Mega Γεγονότα»: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2023/12/21/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση: Ακρίβεια, εγκληματικότητα, καταστροφές και διαφθορά τα αδύνατα σημεία της κυβέρνησης",
+      "url": "https://www.in.gr/2023/12/21/politics/dimoskopisi-akriveia-egklimatikotita-katastrofes-kai-diafthora-ta-adynata-simeia-tis-kyvernisis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση: Διχασμένοι οι πολίτες για γάμο ομοφύλων και ιδιωτικά πανεπιστήμια – Τι λένε για την οπαδική βία",
+      "url": "https://www.in.gr/2023/12/21/politics/epikairotita/dimoskopisi-dixasmenoi-oi-polites-gia-gamo-omofylon-kai-idiotika-panepistimia-ti-lene-gia-tin-opadiki-via/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση MEGA: Επεσε το ΠΑΣΟΚ – Σταθερά τρίτο κόμμα ο ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/12/21/politics/politiki-grammateia/dimoskopisi-mega-stathera-trito-komma-o-syriza-xanei-sxedon-tous-misous-psifoforous/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-22",
+      "title": "Δημοσκοπήση: Το πολυπόθητο Κέντρο ποιος θα το πάρει; – Το ΠΑΣΟΚ λαχανιάζει, ο ΣΥΡΙΖΑ ταλαντεύεται",
+      "url": "https://www.in.gr/2023/12/22/politics/epikairotita/dimoskopisi-polypothito-kentro-poios-tha-parei-pasok-laxaniazei-o-syriza-talanteyetai/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-30",
+      "title": "Δημοσκόπηση για Brexit: Η πλειοψηφία των Βρετανών δηλώνει ότι ήταν μια αποτυχία",
+      "url": "https://www.in.gr/2023/12/30/world/dimoskopisi-gia-brexit-pleiopsifia-ton-vretanon-dilonei-oti-itan-mia-apotyxia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-31",
+      "title": "Δημοσκόπηση: Πληγή που δεν κλείνει η ακρίβεια – Πρωτιά ΝΔ, τρίτος ο ΣΥΡΙΖΑ, «άφαντη» η Νέα Αριστερά",
+      "url": "https://www.in.gr/2023/12/31/politics/epikairotita/dimoskopisi-pligi-pou-den-kleinei-akriveia-protia-nd-tritos-o-syriza-afanti-nea-aristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-08",
+      "title": "Δημοσκόπηση: Ενισχύεται η δυσαρέσκεια των πολιτών – Οι μισοί Έλληνες περιμένουν ένα «χειρότερο» 2024",
+      "url": "https://www.in.gr/2024/01/08/politics/epikairotita/stathero-provadisma-gia-nd-stis-eyroekloges-poioi-einai-oi-fovoi-ton-politon-gia-2024/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-09",
+      "title": "Δημοσκόπηση: Η εγκληματικότητα και η ελλιπής αστυνόμευση το νούμερο 1 πρόβλημα για τους κατοίκους της Αττικής",
+      "url": "https://www.in.gr/2024/01/09/greece/dimoskopisi-egklimatikotita-kai-ellipis-astynomeysi-noumero-1-provlima-gia-tous-katoikous-tis-attikis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-09",
+      "title": "Στέφανος Κασσελάκης: Το 62% των πολιτών έχει αρνητική γνώμη για τον πρόεδρο του ΣΥΡΙΖΑ – Δημοσκόπηση ALCO",
+      "url": "https://www.in.gr/2024/01/09/politics/epikairotita/stefanos-kasselakis-62-ton-politon-exei-arnitiki-gnomi-gia-ton-proedro-tou-syriza-dimoskopisi-alco/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-11",
+      "title": "Δημοσκόπηση: «Κλειδώνει» στη δεύτερη θέση το ΠΑΣΟΚ – Τι λένε για τα ιδιωτικά πανεπιστήμια",
+      "url": "https://www.in.gr/2024/01/11/politics/epikairotita/dimoskopisi-kleidonei-sti-deyteri-thesi-pasok-ti-lene-gia-ta-idiotika-panepistimia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Μπροστά 20,6% η ΝΔ από το ΠΑΣΟΚ – Οριστικά τρίτος ο ΣΥΡΙΖΑ, τι λένε για το γάμο ομοφύλων",
+      "url": "https://www.in.gr/2024/01/13/politics/epikairotita/dimoskopisi-gpo-mprosta-206-nd-apo-pasok-oristika-tritos-o-syriza-ti-lene-gia-gamo-omofylon/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-15",
+      "title": "Δημοσκόπηση Opinion: Προβάδισμα της ΝΔ από το ΠΑΣΟΚ – Διχάζει ο γάμος των ομόφυλων",
+      "url": "https://www.in.gr/2024/01/15/politics/epikairotita/dimoskopisi-opinion-provadisma-tis-nd-apo-pasok-dixazei-o-gamos-ton-omofylon/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-23",
+      "title": "Κατρακυλούν τα ποσοστά του ακροδεξιού AfD μετά το μυστικό σχέδιο απελάσεων – Τι δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/01/23/world/katrakyloun-ta-pososta-tou-afd-meta-mystiko-sxedio-apelaseon-ti-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.in.gr/2024/01/25/go-fun/tv/megali-dimoskopisi-tis-metron-analysis-sto-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Δημοσκόπηση: Φθορά της κυβέρνησης – «Κόκκινες κάρτες» για ακρίβεια, εγκληματικότητα, δικαιώματα",
+      "url": "https://www.in.gr/2024/01/25/politics/dimoskopisi-fthora-tis-kyvernisis-kokkines-kartes-gia-akriveia-egklimatikotita-dikaiomata/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-26",
+      "title": "Δημοσκόπηση: «Ναι» στο γάμο των ομόφυλων – «Όχι» στην τεκνοθεσία",
+      "url": "https://www.in.gr/2024/01/26/politics/dimoskopisi-nai-sto-gamo-ton-omofylon-oxi-stin-teknothesia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-26",
+      "title": "Απογοητευμένοι οι Αμερικανοί ενόψει νέας αναμέτρησης μεταξύ Τραμπ και Μπάιντεν – Τι δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/01/26/world/apogoiteymenoi-oi-amerikanoi-enopsei-neas-anametrisis-metaksy-tramp-kai-mpainten-ti-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-29",
+      "title": "Δημοσκόπηση: Νέος «πονοκέφαλος» για την κυβέρνηση το επίπεδο ασφάλειας στη χώρα",
+      "url": "https://www.in.gr/2024/01/29/politics/epikairotita/dimoskopisi-neos-ponokefalos-gia-tin-kyvernisi-epipedo-asfaleias-sti-xora/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-01",
+      "title": "Δημοσκόπηση: Υπέρ των αγροτών το 68% των πολιτών – Δίκαια τα αιτήματά τους",
+      "url": "https://www.in.gr/2024/02/01/greece/dimoskopisi-yper-ton-agroton-68-ton-politon-dikaia-ta-aitimata-tous/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-01",
+      "title": "Τζο Μπάιντεν: Προβάδισμα 6 μονάδων από τον Ντόναλντ Τραμπ δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/02/01/world/tzo-mpainten-provadisma-6-monadon-apo-ton-ntonalnt-tramp-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-08",
+      "title": "Δημοσκόπηση: Απώλειες για ΝΔ, ΣΥΡΙΖΑ – Πληγή η ακρίβεια, «όχι» στα απογευματινά χειρουργεία, «ναι» στους αγρότες",
+      "url": "https://www.in.gr/2024/02/08/politics/epikairotita/dimoskopisi-apoleies-gia-nd-syriza-pligi-akriveia-oxi-sta-apogeymatina-xeirourgeia-nai-stous-agrotes/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-09",
+      "title": "Δημοσκόπηση: Ένα στους δύο ενδιαφέρονται «λίγο ή καθόλου» για τις ευρωεκλογές – Οι συσπειρώσεις των κομμάτων",
+      "url": "https://www.in.gr/2024/02/09/politics/epikairotita/ena-stous-dyo-endiaferontai-ligo-katholou-gia-tis-eyroekloges-oi-syspeiroseis-ton-kommaton/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-13",
+      "title": "Δημοσκόπηση: Πρώτη η ΝΔ με πτωτικές τάσεις – Όλο και χαμηλότερα ΣΥΡΙΖΑ και ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/02/13/politics/epikairotita/dimoskopisi-proti-nd-ptotikes-taseis-olo-kai-xamilotera-syriza-kai-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-19",
+      "title": "Δημοσκόπηση: Ακρίβεια και αγρότες «πληγώνουν» την κυβέρνηση",
+      "url": "https://www.in.gr/2024/02/19/politics/epikairotita/dimoskopisi-akriveia-kai-agrotes-pligonoun-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-20",
+      "title": "Δημοσκόπηση: 8 στους 10 κεντροαριστερούς λένε «ναι» σε συνεργασία ΣΥΡΙΖΑ-ΠΑΣΟΚ-Νέας Αριστεράς",
+      "url": "https://www.in.gr/2024/02/20/politics/epikairotita/dimoskopisi-8-stous-10-kentroaristerous-lene-nai-se-synergasia-syriza-pasok-neas-aristeras/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-21",
+      "title": "Δημοσκόπηση ΕΕ: Εννέα στους δέκα Ευρωπαίους δεν βλέπουν νίκη της Ουκρανίας επί του πεδίου",
+      "url": "https://www.in.gr/2024/02/21/world/dimoskopisi-ee-ennea-stous-deka-eyropaious-den-vlepoun-niki-tis-oukranias-epi-tou-pediou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-21",
+      "title": "Δημοσκόπηση: Οι περισσότεροι Ισραηλινοί δεν πιστεύουν σε «πλήρη νίκη» στη Γάζα",
+      "url": "https://www.in.gr/2024/02/21/world/dimoskopisi-oi-perissoteroi-israilinoi-den-pisteyoun-se-pliri-niki-sti-gaza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-21",
+      "title": "Σε ελεύθερη πτώση τα ποσοστά της ακροδεξιάς στη Γερμανία – Τι δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/02/21/world/se-eleytheri-ptosi-ta-pososta-tis-akrodeksias-sti-germania-ti-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.in.gr/2024/02/22/go-fun/tv/megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Δημοσκόπηση MEGA: Αντιμέτωπη με την κοινωνική δυσαρέσκεια η κυβέρνηση – στο πλευρό των αγροτών οι πολίτες",
+      "url": "https://www.in.gr/2024/02/22/politics/dimoskopisi-mega-antimetopi-tin-koinoniki-dysareskeia-kyvernisi-sto-pleyro-ton-agroton-oi-polites/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-28",
+      "title": "Δημοσκόπηση: «Εύστοχη» η παρέμβαση Τσίπρα λένε οι ψηφοφόροι ΣΥΡΙΖΑ – Αποδυναμωμένο το κόμμα από το συνέδριο",
+      "url": "https://www.in.gr/2024/02/28/politics/epikairotita/dimoskopisi-eystoxi-paremvasi-tsipra-lene-oi-psifoforoi-syriza-apodynamomeno-komma-apo-synedrio/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-28",
+      "title": "Δημοσκόπηση: Συνεχής η φθορά της ΝΔ λόγω ακρίβειας – Δεν πιστεύουν στην Εξεταστική για τα Τέμπη",
+      "url": "https://www.in.gr/2024/02/28/politics/epikairotita/dimoskopisi-synexis-fthora-tis-nd-logo-akriveias-den-pisteyoun-stin-eksetastiki-gia-ta-tempi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-28",
+      "title": "Ισραήλ: Ο Νετανιάχου απαντάει με μια δημοσκόπηση σε επικριτικά σχόλια του Μπάιντεν",
+      "url": "https://www.in.gr/2024/02/28/world/israil-o-netaniaxou-apantaei-mia-dimoskopisi-se-epikritika-sxolia-tou-mpainten/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-29",
+      "title": "Δημοσκόπηση: Δεν θέλουν τα απογευματινά χειρουργεία – Οι νέοι λένε «όχι» στα ιδιωτικά πανεπιστήμια",
+      "url": "https://www.in.gr/2024/02/29/politics/epikairotita/dimoskopisi-den-theloun-ta-apogeymatina-xeirourgeia-oi-neoi-lene-oxi-sta-idiotika-panepistimia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-29",
+      "title": "Αντιμέτωπος με το πολιτικό κόστος της στήριξης του Ισραήλ ο Μπάιντεν – Τι δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/02/29/world/antimetopos-politiko-kostos-tis-stiriksis-tou-israil-o-mpainten-ti-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-01",
+      "title": "Δημοσκόπηση: «Πέφτουν» ΝΔ, ΣΥΡΙΖΑ, ΠΑΣΟΚ – Ανησυχητική ενίσχυση «δεξιά της δεξιάς»",
+      "url": "https://www.in.gr/2024/03/01/politics/epikairotita/dimoskopisi-peftoun-nd-syriza-pasok-anisyxitiki-enisxysi-deksia-tis-deksias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-01",
+      "title": "Μειώνει η Κεντροαριστερά τη διαφορά από τη Μελόνι – Τι δείχνει δημοσκόπηση στην Ιταλία",
+      "url": "https://www.in.gr/2024/03/01/world/meionei-kentroaristera-ti-diafora-apo-ti-meloni-ti-deixnei-dimoskopisi-stin-italia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-04",
+      "title": "Δημοσκόπηση: Μάχη «στήθος με στήθος»  ΣΥΡΙΖΑ – ΠΑΣΟΚ – Ο «Κανένας» δεύτερος καταλληλότερος πρωθυπουργός",
+      "url": "https://www.in.gr/2024/03/04/politics/epikairotita/dimoskopisi-maxi-syriza-pasok-gia-ti-deyteri-thesi-syntriptiki-pleiopsifia-tha-psifisei-stis-eyroekloges/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-06",
+      "title": "Δημοσκόπηση: Το 54,1% υπέρ της ίδρυσης ιδιωτικών πανεπιστημίων – Διχασμένοι οι νέοι",
+      "url": "https://www.in.gr/2024/03/06/politics/epikairotita/dimoskopisi-541-yper-tis-idrysis-idiotikon-panepistimion-dixasmenoi-oi-neoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-07",
+      "title": "Δημοσκόπηση: Προσπάθεια συγκάλυψης στα Τέμπη βλέπουν σχεδόν 8 στους 10 – Φθορά ΝΔ",
+      "url": "https://www.in.gr/2024/03/07/politics/epikairotita/dimoskopisi-prospatheia-sygkalypsis-sta-tempi-vlepoun-sxedon-8-stous-10-fthora-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-08",
+      "title": "Δημοσκόπηση: Ευρωεκλογές ως ψήφος διαμαρτυρίας για 6 στους 10 – Οι συσπειρώσεις των κομμάτων",
+      "url": "https://www.in.gr/2024/03/08/politics/epikairotita/dimoskopisi-eyroekloges-os-psifos-diamartyrias-gia-6-stous-10-oi-syspeiroseis-ton-kommaton/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-08",
+      "title": "Δημοσκόπηση: Κατά της παράδοσης πυραύλων Τaurus στην Ουκρανία τάσσεται η πλειοψηφία των Γερμανών",
+      "url": "https://www.in.gr/2024/03/08/world/dimoskopisi-kata-tis-paradosis-pyraylon-taurus-stin-oukrania-tassetai-pleiopsifia-ton-germanon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-12",
+      "title": "Δημοσκόπηση: Απώλειες για τη ΝΔ – Για ψήφο διαμαρτυρίας πάει 1 στους δύο – Ο «Κανένας» πλησιάζει τον Μητσοτάκη",
+      "url": "https://www.in.gr/2024/03/12/politics/epikairotita/dimoskopisi-apoleies-gia-ti-nd-gia-psifo-diamartyrias-paei-1-stous-2-o-kanenas-plisiazei-ton-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση: Το 42% θέλει στις ευρωεκλογές να στείλει μήνυμα αποδοκιμασίας στο «41% της κυβέρνησης»",
+      "url": "https://www.in.gr/2024/03/14/politics/epikairotita/dimoskopisi-42-thelei-stis-eyroekloges-na-steilei-minyma-sto-41/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-17",
+      "title": "Δημοσκόπηση: Ακρίβεια και υγεία «τρώνε τις σάρκες» της κυβέρνησης – Πέφτει το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/03/17/politics/epikairotita/dimoskopisi-akriveia-kai-ygeia-trone-tis-sarkes-tis-kyvernisis-peftei-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.in.gr/2024/03/21/plus/medianews/megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-4/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Δημοσκόπηση: Μεγάλη φθορά κυβέρνησης και Μητσοτάκη από Τέμπη και ιδιωτικά ΑΕΙ – Δημοφιλέστερος ο «Κανένας»",
+      "url": "https://www.in.gr/2024/03/21/politics/dimoskopisi-megali-fthora-kyvernisis-kai-mitsotaki-apo-tempi-kai-idiotika-aei-dimofilesteros-o-kanenas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Ιταλία: Πρώτο με διαφορά το κόμμα της Μελόνι δείχνει δημοσκόπηση για τις Ευρωεκλογές",
+      "url": "https://www.in.gr/2024/03/21/world/italia-proto-diafora-komma-tis-meloni-deixnei-dimoskopisi-gia-tis-eyroekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-22",
+      "title": "Δημοσκόπηση: Οι «κόκκινες κάρτες» των πολιτών απέναντι στην κυβέρνηση – Αυξάνεται η δυσαρέσκεια",
+      "url": "https://www.in.gr/2024/03/22/politics/epikairotita/dimoskopisi-oi-kokkines-kartes-ton-politon-apenanti-stin-kyvernisi-ayksanetai-dysareskeia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-22",
+      "title": "Λωρίδα της Γάζας: Οι νέοι Αμερικανοί αντιμετωπίζουν πολύ πιο επικριτικά το Ισραήλ, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2024/03/22/world/lorida-tis-gazas-oi-neoi-amerikanoi-antimetopizoun-poly-pio-epikritika-israil-symfona-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-29",
+      "title": "Δημοσκόπηση: Οι Έλληνες «γυρνούν την πλάτη» στη συνέχιση παροχής βοήθειας στην Ουκρανία",
+      "url": "https://www.in.gr/2024/03/29/world/dimoskopisi-oi-ellines-gyrnoun-tin-plati-sti-synexisi-paroxis-voitheias-stin-oukrania/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-02",
+      "title": "Δημοσκόπηση: Είναι «δεμένοι» μεταξύ τους οι Έλληνες; – Είναι διατεθειμένοι να υπερασπιστούν την πατρίδα τους;",
+      "url": "https://www.in.gr/2024/04/02/greece/dimoskopisi-einai-demenoi-metaksy-tous-oi-ellines-einai-diatetheimenoi-na-yperaspistoun-tin-patrida-tous/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-03",
+      "title": "Δημοσκόπηση: «Ναι» σε Προανακριτική για τα Τέμπη, κόκκινη κάρτα για ακρίβεια – Βλέπει κορυφή ο «Κανένας»",
+      "url": "https://www.in.gr/2024/04/03/politics/epikairotita/dimoskopisi-nai-se-proanakritiki-gia-ta-tempi-kokkini-karta-gia-akriveia-vlepei-koryfi-o-kanenas/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-04",
+      "title": "Δημοσκόπηση: Νικητές και ηττημένοι μετά την πρόταση μομφής – Πόσο πληγώνουν τη ΝΔ οι «αποπομπές» Μπρατάκου, Παπασταύρου;",
+      "url": "https://www.in.gr/2024/04/04/politics/epikairotita/dimoskopisi-oi-nikites-kai-oi-ittimenoi-meta-tin-protasi-momfis-posi-einai-politiki-xasoura-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-04",
+      "title": "Δημοσκόπηση: Πέφτει η ΝΔ – Κλείνει η «ψαλίδα» με τον ΣΥΡΙΖΑ, τρίτο το ΠΑΣΟΚ – Νικητής ο «Κανένας»",
+      "url": "https://www.in.gr/2024/04/04/politics/epikairotita/dimoskopisi-peftei-nd-kleinei-psalida-ton-syriza-trito-pasok-nikitis-o-kanenas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-05",
+      "title": "Δημοσκόπηση: Απογοήτευση και θυμός κυρίαρχα συναισθήματα – Αναζητά ελπίδα η ελληνική κοινωνία",
+      "url": "https://www.in.gr/2024/04/05/greece/dimoskopisi-apogoiteysi-kai-thymos-kyriarxa-synaisthimata-anazita-elpida-elliniki-koinonia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-08",
+      "title": "Δημοσκόπηση: Ένας στους δύο πάνε στην ευρωκάλπη να διαμαρτυρηθούν –  Τα Τέμπη πληγώνουν τη ΝΔ",
+      "url": "https://www.in.gr/2024/04/08/politics/epikairotita/dimoskopisi-enas-stous-dyo-pane-stin-eyrokalpi-na-diamartyrithoun-ta-tempi-pligonoun-ti-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-09",
+      "title": "Δημοσκόπηση: Ο «Κανένας» έγινε και επιτυχημένος υπουργός – 6 στους 10 κατηγορούν για αλαζονεία την κυβέρνηση",
+      "url": "https://www.in.gr/2024/04/09/politics/epikairotita/dimoskopisi-o-kanenas-egine-kai-epityximenos-ypourgos-6-stous-10-katigoroun-gia-alazoneia-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-15",
+      "title": "Δημοσκόπηση: Μειώνεται η ψαλίδα ΝΔ και ΣΥΡΙΖΑ – Καταλληλότερος πρωθυπουργός ξανά ο Κανένας",
+      "url": "https://www.in.gr/2024/04/15/politics/dimoskopisi-meionetai-psalida-nd-kai-syriza-katalliloteros-prothypourgos-ksana-o-kanenas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-18",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.in.gr/2024/04/18/plus/medianews/megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-5/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-18",
+      "title": "Δημοσκόπηση: Παραμένουν οι «κόκκινες κάρτες» για την κυβέρνηση – Ισχυρή η δυναμική του «Κανένα»",
+      "url": "https://www.in.gr/2024/04/18/politics/dimoskopisi-metron-analysis-paramenoun-oi-kokkines-kartes-gia-tin-kyvernisi-isxyri-dynamiki-tou-kanena/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-25",
+      "title": "Δημοσκόπηση στην Κύπρο: συντριπτικά υπέρ της δημιουργίας παραρτήματος του ΕΚΠΑ η κοινωνία",
+      "url": "https://www.in.gr/2024/04/25/greece/dimoskopisi-stin-kypro-syntriptika-yper-tis-dimiourgias-parartimatos-tou-ekpa-koinonia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-26",
+      "title": "Δημοσκόπηση: Πώς νιώθουν οι Έλληνες για την επταετία της χούντας – Ποιοι τη θεωρούν «λαμπρή περίοδο» της ιστορίας",
+      "url": "https://www.in.gr/2024/04/26/politics/epikairotita/dimoskopisi-pos-niothoun-oi-ellines-gia-tin-eptaetia-tis-xountas-poioi-ti-theoroun-lampri-periodo-tis-istorias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-01",
+      "title": "Ισραήλ: Άνοδος της ακροδεξιάς και παραίτηση Νετανιάχου – Τι δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2024/05/01/world/israil-anodos-tis-akrodeksias-kai-paraitisi-netaniaxou-ti-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-14",
+      "title": "Δημοσκόπηση: «Κλειδώνει» τη 2η θέση ο ΣΥΡΙΖΑ στις ευρωεκλογές – Ποιοι μπαίνουν στην ευρωβουλή",
+      "url": "https://www.in.gr/2024/05/14/politics/epikairotita/dimoskopisi-kleidonei-ti-2i-thesi-o-syriza-stis-eyroekloges-poioi-mpainoun-eyrovouli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-16",
+      "title": "Ευρωεκλογές: Η δημοσκόπηση των δημοσκοπήσεων – Οι «κερδισμένοι» και οι «χαμένοι»",
+      "url": "https://www.in.gr/2024/05/16/politics/epikairotita/eyroekloges-dimoskopisi-ton-dimoskopiseon-oi-kerdismenoi-kai-oi-xamenoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-20",
+      "title": "Δημοσκόπηση: Το «ταβάνι» και ο «πάτος» των κομμάτων – Πώς κατανέμεται η αποχή",
+      "url": "https://www.in.gr/2024/05/20/politics/epikairotita/dimoskopisi-tavani-kai-o-patos-ton-kommaton-pos-katanemetai-apoxi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-23",
+      "title": "ΗΠΑ: Τι φοβούνται τα 2/3 των Αμερικανών – Δημοσκόπηση για τις προεδρικές εκλογές",
+      "url": "https://www.in.gr/2024/05/23/world/ipa-ti-fovountai-ta-2-3-ton-amerikanon-dimoskopisi-gia-tis-proedrikes-ekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-28",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο Κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.in.gr/2024/05/28/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-tou-mega-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-28",
+      "title": "Δημοσκόπηση: Η ΝΔ έχει προβάδισμα αλλά πραγματική πρώτη δύναμη είναι η δυσαρέσκεια",
+      "url": "https://www.in.gr/2024/05/28/politics/dimoskopisi-nd-exei-provadisma-alla-pragmatiki-proti-dynami-einai-dysareskeia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-29",
+      "title": "Δημοσκόπηση: «Πάμε λάθος» λένε 6 στους 10 – Η ακρίβεια το βασικότερο πρόβλημα",
+      "url": "https://www.in.gr/2024/05/29/politics/epikairotita/dimoskopisi-pame-lathos-lene-6-stous-10-akriveia-vasikotero-provlima/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση: Έκπληξη με το ΠΑΣΟΚ στη δεύτερη θέση – Στον «πήχη» του 33% η ΝΔ",
+      "url": "https://www.in.gr/2024/05/30/politics/epikairotita/dimoskopisi-ekpliksi-pasok-sti-deyteri-thesi-ston-pixi-tou-33-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση: Έξι στους δέκα λένε πως πάνε στις κάλπες για να καταψηφίσουν την κυβέρνηση",
+      "url": "https://www.in.gr/2024/05/30/politics/epikairotita/dimoskopisi-eksi-stous-deka-lene-pos-pane-stis-kalpes-gia-na-katapsifisoun-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-31",
+      "title": "Δημοσκόπηση: Κάτω από τον πήχη Μητσοτάκη η ΝΔ – Άνοδος ΣΥΡΙΖΑ – Στις 15,3 μονάδες η διαφορά",
+      "url": "https://www.in.gr/2024/05/31/politics/epikairotita/dimoskopisi-kato-apo-ton-pixi-mitsotaki-nd-anodos-syriza-stis-153-monades-diafora/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-31",
+      "title": "Δημοσκόπηση: Το προφίλ των αναποφάσιστων – Ποιο κόμμα έχει τη μεγαλύτερη δεξαμενή ψήφων",
+      "url": "https://www.in.gr/2024/05/31/politics/epikairotita/dimoskopisi-profil-ton-anapofasiston-poio-komma-exei-ti-megalyteri-deksameni-psifon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-31",
+      "title": "Δημοσκόπηση: Στις 14 μονάδες η διαφορά της ΝΔ από τον ΣΥΡΙΖΑ – Τα σενάρια κατανομής των εδρών",
+      "url": "https://www.in.gr/2024/05/31/politics/epikairotita/dimoskopisi-stis-14-monades-diafora-tis-nd-apo-ton-syriza-ta-senaria-katanomis-ton-edron/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-03",
+      "title": "Ευρωεκλογές-Δημοσκόπηση: Οι παράγοντες που θα καθορίσουν την ψήφο των πολιτών",
+      "url": "https://www.in.gr/2024/06/03/politics/epikairotita/eyroekloges-dimoskopisi-oi-paragontes-pou-tha-kathorisoun-tin-psifo-ton-politon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-03",
+      "title": "Βρετανία: Θρίαμβο για τους Εργατικούς και πανωλεθρία για τους Συντηρητικούς προβλέπει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/06/03/world/vretania-thriamvo-gia-tous-ergatikous-kai-panolethria-gia-tous-syntiritikous-provlepei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-05",
+      "title": "Δημοσκόπηση: Στο 33,9% το «ταβάνι» της ΝΔ – Από τι θα κριθεί η δεύτερη θέση;",
+      "url": "https://www.in.gr/2024/06/05/politics/epikairotita/dimoskopisi-sto-339-tavani-tis-nd-apo-ti-tha-krithei-deyteri-thesi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-06",
+      "title": "Δημοσκόπηση: Οριακά στον πήχη του 33% η ΝΔ – Καθαρά δεύτερος ο ΣΥΡΙΖΑ με διαφορά 5 μονάδων από το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/06/06/politics/epikairotita/dimoskopisi-oriaka-ston-pixi-tou-33-nd-kathara-deyteros-o-syriza-diafora-5-monadon-apo-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-06",
+      "title": "Νέα δημοσκόπηση: Κάτω από το 33% η ΝΔ, σκληρή μάχη ΣΥΡΙΖΑ – ΠΑΣΟΚ για τη δεύτερη θέση",
+      "url": "https://www.in.gr/2024/06/06/politics/epikairotita/nea-dimoskopisi-kato-apo-33-nd-skliri-maxi-syriza-pasok-gia-ti-deyteri-thesi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Απόψε η τελευταία μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2024/06/07/plus/medianews/mega-gegonota-apopse-teleytaia-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Δημοσκόπηση: Πρωτιά ΝΔ σε τοπίο δυσαρέσκειας – Δεν πιάνει το 33% – κλειδί η αποχή – «ντέρμπι» γύρω από το 3%",
+      "url": "https://www.in.gr/2024/06/07/politics/dimoskopisi-protia-nd-se-topio-dysareskeias-den-pianei-33-kleidi-apoxi-ntermpi-gyro-apo-3/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-20",
+      "title": "Δημοσκόπηση: Συνεργασία ΣΥΡΙΖΑ – ΠΑΣΟΚ θέλει το 70%, με Αλέξη Τσίπρα αρχηγό μια ενωμένη Κεντροαριστερά",
+      "url": "https://www.in.gr/2024/06/20/politics/epikairotita/dimoskopisi-synergasia-syriza-pasok-thelei-70-aleksi-tsipra-arxigo-mia-enomeni-kentroaristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-28",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Πρόβαδισμα Δούκα έναντι Ανδρουλάκη, από κοντά ο Γερουλάνος",
+      "url": "https://www.in.gr/2024/06/28/politics/epikairotita/dimoskopisi-gia-pasok-provadisma-douka-enanti-androulaki-apo-konta-o-geroulanos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-30",
+      "title": "Δημοσκόπηση: Τι λένε για Κεντροαριστερά και το ρόλο του Τσίπρα – Πήρε ή όχι τα μηνύματα της κάλπης η κυβέρνηση",
+      "url": "https://www.in.gr/2024/06/30/politics/epikairotita/dimoskopisi-ti-lene-gia-kentroaristera-kai-rolo-tou-tsipra-pire-oxi-ta-minymata-tis-kalpis-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-03",
+      "title": "Εκλογές ΗΠΑ: Μάχη στήθος με στήθος Τραμπ και Μπάιντεν – Τι δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/07/03/world/ekloges-ipa-maxi-stithos-stithos-tramp-kai-mpainten-ti-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2024/07/04/plus/medianews/mega-gegonota-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "Δημοσκόπηση Mega: Σε πτώση η ΝΔ, σε φάση ρευστότητας το κομματικό σύστημα και αγωνία για την ακρίβεια",
+      "url": "https://www.in.gr/2024/07/04/politics/dimoskopisi-mega-se-ptosi-nd-se-fasi-reystotitas-kommatiko-systima-kai-agonia-gia-tin-akriveia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "Γαλλία: Νέα δημοσκόπηση για τις εκλογές – Το 47% δεν επιθυμεί απόλυτη πλειοψηφία της Λεπέν",
+      "url": "https://www.in.gr/2024/07/04/world/gallia-nea-dimoskopisi-gia-tis-ekloges-47-den-epithymei-apolyti-pleiopsifia-tis-lepen/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-06",
+      "title": "Δημοσκόπηση: Δούκες και Μαρκήσιοι δεν φαίνεται να συγκινούν τον λαό του ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/07/06/politics/epikairotita/dimoskopisi-protia-androulaki-sto-pasok-akolouthoun-alla-den-plisiazoun-doukas-kai-geroulanos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-11",
+      "title": "Δημοσκόπηση: Ντέρμπι Ανδρουλάκη – Δούκα για την ηγεσία του ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/07/11/politics/epikairotita/dimoskopisi-ntermpi-androulaki-douka-gia-tin-igesia-tou-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-11",
+      "title": "«Σκίζει» ο «Κανένας» σε νέα δημοσκόπηση για τον πιο δημοφιλή πρωθυπουργό – Ρωγμές στο προφίλ Μητσοτάκη",
+      "url": "https://www.in.gr/2024/07/11/politics/epikairotita/skizei-o-kanenas-se-nea-dimoskopisi-gia-ton-pio-dimofili-prothypourgo-rogmes-sto-profil-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-16",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Δημοφιλέστερος ο Ανδρουλάκης… καταλληλότερος ο Δούκας – Μάχη «στήθος με στήθος»",
+      "url": "https://www.in.gr/2024/07/16/politics/epikairotita/dimoskopisi-gia-pasok-dimofilesteros-o-androulakis-katalliloteros-o-doukas-maxi-stithos-stithos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-23",
+      "title": "Δημοσκόπηση: Η Χάρις προηγείται του Τραμπ με 44% έναντι 42% στην κούρσα για τις προεδρικές εκλογές",
+      "url": "https://www.in.gr/2024/07/23/world/dimoskopisi-xaris-proigeitai-tou-tramp-44-enanti-42-stin-koursa-gia-tis-proedrikes-ekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-31",
+      "title": "Εκλογές ΗΠΑ: Η Κάμαλα Χάρις αποκτά προβάδισμα έναντι του Τραμπ σε δημοσκόπηση των Reuters",
+      "url": "https://www.in.gr/2024/07/31/world/ekloges-ipa-kamala-xaris-apokta-provadisma-enanti-tou-tramp-se-dimoskopisi-ton-reuters/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-08-02",
+      "title": "Ουκρανία: Τι πιστεύουν οι πολίτες της χώρας για τη συνέχεια του πολέμου – Αποκαλυπτική δημοσκόπηση",
+      "url": "https://www.in.gr/2024/08/02/world/oukrania-ti-pisteyoun-oi-polites-tis-xoras-gia-ti-synexeia-tou-polemou-apokalyptiki-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-08-19",
+      "title": "ΗΠΑ: Προβάδισμα της Χάρις έναντι του Τραμπ, δίνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/08/19/world/ipa-provadisma-tis-xaris-enanti-tou-tramp-dinei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-08-27",
+      "title": "Σαρώνει ο «Κανένας» σε δημοσκόπηση",
+      "url": "https://www.in.gr/2024/08/27/politics/politiki-grammateia/saronei-o-kanenas-se-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-02",
+      "title": "Δημοσκόπηση: Εκτίναξη του δείκτη απαισιοδοξίας – Σε ελεύθερη πτώση η ΝΔ, δεν ανακάμπτει η αντιπολίτευση",
+      "url": "https://www.in.gr/2024/09/02/politics/epikairotita/dimoskopisi-ektinaksi-tou-deikti-apaisiodoksias-se-eleytheri-ptosi-nd-den-anakamptei-antipoliteysi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-02",
+      "title": "ΠΑΣΟΚ: Μάχη μεταξύ Ανδρουλάκη – Δούκα δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2024/09/02/politics/epikairotita/pasok-maxi-metaksy-androulaki-douka-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-07",
+      "title": "Δημοσκόπηση: Εκλογές για νέο πρόεδρο του ΣΥΡΙΖΑ  θέλουν 6 στους 10 – Φόβοι για νέα διάσπαση λέει το 83%",
+      "url": "https://www.in.gr/2024/09/07/politics/dimoskopisi-ekloges-gia-neo-proedro-tou-syriza-theloun-6-stous-10-fovoi-gia-nea-diaspasi-leei-83/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-07",
+      "title": "Νέα δημοσκόπηση: Ποιος προηγείται στην κούρσα διαδοχής στο ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/09/07/politics/nea-dimoskopisi-poios-proigeitai-stin-koursa-diadoxis-sto-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-09",
+      "title": "Εκλογές ΗΠΑ: Ισόπαλοι Τραμπ και Χάρις σε νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/09/09/world/ekloges-ipa-isopaloi-tramp-kai-xaris-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-10",
+      "title": "Πολάκης: Κυκλοφορεί ότι ο Κασσελάκης κάνει δημοσκόπηση για να φτιάξει κόμμα",
+      "url": "https://www.in.gr/2024/09/10/politics/epikairotita/polakis-kykloforei-oti-o-kasselakis-kanei-dimoskopisi-gia-na-ftiaksei-komma/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-10",
+      "title": "Δημοσκόπηση: Φθορά και απώλειες για τη ΝΔ, κατάρρευση για τον ΣΥΡΙΖΑ – Παγιώνεται στη δεύτερη θέση το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/09/10/politics/politiki-grammateia/dimoskopisi-fthora-kai-apoleies-gia-ti-nd-katarreysi-gia-ton-syriza-pagionetai-sti-deyteri-thesi-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-10",
+      "title": "Εκλογές ΠΑΣΟΚ: Κούρσα για δύο δείχνει νέα δημοσκόπηση – Ποιος επικρατεί στα ζευγάρια του δεύτερου γύρου",
+      "url": "https://www.in.gr/2024/09/10/politics/politiki-grammateia/ekloges-pasok-koursa-gia-dyo-deixnei-nea-dimoskopisi-poios-epikratei-sta-zeygaria-tou-deyterou-gyrou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση: Οι ψηφοφόροι του ΣΥΡΙΖΑ θέλουν Τσίπρα και συμφωνούν με την καθαίρεση Κασσελάκη",
+      "url": "https://www.in.gr/2024/09/11/politics/epikairotita/dimoskopisi-oi-psifoforoi-tou-syriza-theloun-tsipra-kai-symfonoun-tin-kathairesi-kasselaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση: Πρώτη η ΝΔ στη πρόθεση ψήφου, δεύτερο το ΠΑΣΟΚ – Πώς κρίνουν οι πολίτες τις εξαγγελίες Μητσοτάκη",
+      "url": "https://www.in.gr/2024/09/11/politics/epikairotita/dimoskopisi-proti-nd-sti-prothesi-psifou-deytero-pasok-pos-krinoun-oi-polites-tis-eksaggelies-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "MEGA Γεγονότα: Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στις 19.45",
+      "url": "https://www.in.gr/2024/09/12/plus/medianews/mega-gegonota-megali-dimoskopisi-tis-metron-analysis-apopse-stis-19-45-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "Δημοσκόπηση: Μεγάλη φθορά κυβέρνησης – Δεύτερο το ΠΑΣΟΚ, κατρακυλά ο ΣΥΡΙΖΑ στην 5η θέση – Ενίσχυση Ακροδεξιάς",
+      "url": "https://www.in.gr/2024/09/12/politics/dimoskopisi-metron-analysis-gia-mega-se-troxia-fthoras-kyvernisi-deytero-komma-pasok-enisxysi-akrodeksias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-13",
+      "title": "Δημοσκόπηση: Η Ακροδεξιά «βρυχάται» κερδίζοντας «πόντους» από τη «δεξιά πολυκατοικία»",
+      "url": "https://www.in.gr/2024/09/13/politics/politiki-grammateia/dimoskopisi-akrodeksia-vryxatai-kerdizontas-pontous-apo-ti-deksia-polykatoikia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-18",
+      "title": "Δημοσκόπηση: Η ακρίβεια ροκανίζει την πρωτιά Μητσοτάκη – Ποιον προτιμούν οι πολίτες για πρόεδρο του ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/09/18/politics/politiki-grammateia/dimoskopisi-akriveia-rokanizei-tin-protia-mitsotaki-poion-protimoun-oi-polites-gia-proedro-tou-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-19",
+      "title": "Δημοσκόπηση: Άνοδος για ΠΑΣΟΚ, πέμπτος ο ΣΥΡΙΖΑ, στο 28% η ΝΔ – Ποιος προηγείται στην κούρσα σε ΠΑΣΟΚ και ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2024/09/19/politics/politiki-grammateia/dimoskopisi-anodos-gia-pasok-pemptos-o-syriza-pano-apo-10-kke-stathera-nd-para-ti-dysareskeia-gia-ta-metra-deth/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-24",
+      "title": "Εκλογές ΗΠΑ: Σε απόσταση αναπνοής η Χάρις από τον Τραμπ σύμφωνα με νέα δημοσκόπηση του CNN",
+      "url": "https://www.in.gr/2024/09/24/world/ekloges-ipa-se-apostasi-anapnois-xaris-apo-ton-tramp-symfona-nea-dimoskopisi-tou-cnn/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-25",
+      "title": "Δημοσκόπηση: Πίεση ΝΔ από τα δεξιά – Προβάδισμα Ανδρουλάκη, τι βλέπουν στο ΣΥΡΙΖΑ – Σε λάθος κατεύθυνση η χώρα",
+      "url": "https://www.in.gr/2024/09/25/politics/politiki-grammateia/dimoskopisi-piesi-nd-apo-ta-deksia-provadisma-androulaki-ti-vlepoun-sto-syriza-se-lathos-kateythynsi-xora/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-25",
+      "title": "Εκλογές ΗΠΑ: Ξεκάθαρο προβάδισμά της Κάμαλα Χάρις δείχνει νέα δημοσκόπηση – Γιατί χάνει έδαφος ο Τραμπ",
+      "url": "https://www.in.gr/2024/09/25/world/ekloges-ipa-ksekatharo-provadisma-tis-kamala-xaris-deixnei-nea-dimoskopisi-giati-xanei-edafos-o-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο Κεντρικό δελτίο ειδήσεων MEGA Γεγονότα",
+      "url": "https://www.in.gr/2024/09/26/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Προβάδισμα Ανδρουλάκη – «κλειδί» η σύνθεση του εκλογικού σώματος",
+      "url": "https://www.in.gr/2024/09/26/politics/dimoskopisi-gia-pasok-provadisma-androulaki-kleidi-synthesi-tou-eklogikou-somatos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Δημοσκόπηση: Πρώτο κόμμα η δυσαρέσκεια – ΣΥΡΙΖΑ σε κρίση – Οι νέοι θέλουν νέα σχήματα",
+      "url": "https://www.in.gr/2024/09/26/politics/dimoskopisi-proto-komma-dysareskeia-syriza-se-krisi-oi-neoi-theloun-nea-sximata/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-27",
+      "title": "Δημοσκόπηση: Οι εκπλήξεις στις μετακινήσεις των ψηφοφόρων",
+      "url": "https://www.in.gr/2024/09/27/politics/politiki-grammateia/dimoskopisi-oi-ekplikseis-stis-metakiniseis-ton-psifoforon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-27",
+      "title": "ΠΑΣΟΚ: Οι κερδισμένοι του ντιμπέιτ – Τι δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2024/09/27/politics/politiki-grammateia/pasok-oi-kerdismenoi-tou-ntimpeit-ti-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-30",
+      "title": "Δημοσκόπηση Palmos Analysis: Ποιοι προηγούνται σε ΣΥΡΙΖΑ και ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/09/30/politics/politiki-grammateia/dimoskopisi-palmos-analysis-poioi-proigountai-se-syriza-kai-pasok/",
+      "pollsters": [
+        "palmos"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-30",
+      "title": "Ισραήλ: Το κόμμα του Νετανιάχου ενίσχυσε τα ποσοστά του μετά τη δολοφονία Νασράλα, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2024/09/30/world/israil-komma-tou-netaniaxou-enisxyse-ta-pososta-tou-meta-ti-dolofonia-nasrala-symfona-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-01",
+      "title": "ΠΑΣΟΚ: Στο νήμα θα κριθεί η μάχη για την προεδρία – Ντέρμπι δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/10/01/politics/politiki-grammateia/pasok-sto-nima-tha-krithei-maxi-gia-tin-proedria-ntermpi-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-01",
+      "title": "Δημοσκόπηση σε Ισραήλ και Παλαιστίνη: Σβήνει κάθε προοπτική για ειρήνη στη Μέση Ανατολή",
+      "url": "https://www.in.gr/2024/10/01/world/dimoskopisi-se-israil-kai-palaistini-svinei-kathe-prooptiki-gia-eirini-sti-mesi-anatoli/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-03",
+      "title": "Δημοσκόπηση: Ντέρμπι για γερά νεύρα οι εκλογές του ΠΑΣΟΚ – Τι καταγράφεται στον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2024/10/03/politics/politiki-grammateia/dimoskopisi-ntermpi-gia-gera-neyra-oi-ekloges-tou-pasok-ti-katagrafetai-ston-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-03",
+      "title": "Δημοσκόπηση: Σε ιστορικά υψηλά ο δείκτης απαισιοδοξίας στη χώρα – Η πρόθεση ψήφου",
+      "url": "https://www.in.gr/2024/10/03/politics/politiki-grammateia/dimoskopisi-se-istorika-ypsila-o-deiktis-apaisiodoksias-sti-xora-prothesi-psifou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2024/10/04/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Το προβάδισμα Ανδρουλάκη και τα σενάρια για τον δεύτερο γύρο",
+      "url": "https://www.in.gr/2024/10/04/politics/dimoskopisi-gia-pasok-provadisma-androulaki-kai-ta-senaria-gia-ton-deytero-gyro/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση: Κοινωνική δυσαρέσκεια, κυβερνητική φθορά, κατρακύλα ΣΥΡΙΖΑ και άνοδος ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2024/10/04/politics/dimoskopisi-koinoniki-dysareskeia-kyvernitiki-fthora-katrakyla-syriza-kai-anodos-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση: Τι θα ψηφίσουν οι ψηφοφόροι του ΠΑΣΟΚ με βάση ηλικία, τόπο διαμονής και ιδεολογικό αυτοπροσδιορισμό",
+      "url": "https://www.in.gr/2024/10/04/politics/politiki-grammateia/dimoskopisi-ti-tha-psifisoun-oi-psifoforoi-tou-pasok-vasi-ilikia-topo-diamonis-kai-ideologiko-aytoprosdiorismo/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-10",
+      "title": "Εκλογές ΗΠΑ – Δημοσκόπηση: Η Χάρις παίρνει κεφάλι στην κούρσα για την προεδρία – Πού προηγείται;",
+      "url": "https://www.in.gr/2024/10/10/world/ekloges-ipa-dimoskopisi-xaris-pairnei-kefali-stin-koursa-gia-tin-proedria-pou-proigeitai/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-11",
+      "title": "Εκλογές ΗΠΑ: Νέα δημοσκόπηση δείχνει ισοπαλία Χάρις – Τραμπ στις επτά κρίσιμες πολιτείες",
+      "url": "https://www.in.gr/2024/10/11/world/ekloges-ipa-nea-dimoskopisi-deixnei-isopalia-xaris-tramp-stis-epta-krisimes-politeies/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση: Οι νέες ισορροπίες μετά την επανεκλογή Ανδρουλάκη – «Τσίμπησε» το ΠΑΣΟΚ, σταθερά μπροστά η Ν.Δ.",
+      "url": "https://www.in.gr/2024/10/17/politics/politiki-grammateia/dimoskopisi-oi-nees-isorropies-meta-tin-epaneklogi-androulaki-tsimpise-pasok-stathera-mprosta-n-d/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-21",
+      "title": "Δημοσκόπηση: Κερδίζει συνεχώς έδαφος το «καθόλου ικανοποιημένοι από την κυβέρνηση»",
+      "url": "https://www.in.gr/2024/10/21/politics/politiki-grammateia/dimoskopisi-kerdizei-synexos-edafos-katholou-ikanopoiimenoi-apo-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-22",
+      "title": "Δημοσκόπηση Alco: Αδικαιολόγητη η καθυστέρηση στην έρευνα για τα Τέμπη πιστεύει το 75% των πολιτών",
+      "url": "https://www.in.gr/2024/10/22/greece/dimoskopisi-alco-adikaiologiti-kathysterisi-stin-ereyna-gia-ta-tempi-pisteyei-75-ton-politon/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-22",
+      "title": "Δημοσκόπηση: Πρώτος σταθερά ο «κανένας» για πρωθυπουργός – Ποιος κερδίζει τις εντυπώσεις στον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2024/10/22/politics/politiki-grammateia/dimoskopisi-protos-stathera-o-kanenas-gia-prothypourgos-poios-kerdizei-tis-entyposeis-ston-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Έρχονται απόψε με τη μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2024/10/24/plus/medianews/mega-gegonota-erxontai-apopse-ti-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "Δημοσκόπηση: Φθορά ΝΔ, ενίσχυση ΠΑΣΟΚ, κατρακύλα ΣΥΡΙΖΑ – Καταλληλότερος πρωθυπουργός ο «Κανένας»",
+      "url": "https://www.in.gr/2024/10/24/politics/dimoskopisi-fthora-nd-enisxysi-pasok-epipleon-ypoxorisi-syriza-katalliloteros-prothypourgos-o-kanenas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "Εκλογές ΗΠΑ: Οριακό προβάδισμα Τραμπ έναντι της Χάρις δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2024/10/24/world/ekloges-ipa-oriako-provadisma-tramp-enanti-tis-xaris-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Βία ανηλίκων: Ένα panic button δεν φέρνει την άνοιξη – Πανελλαδική δημοσκόπηση",
+      "url": "https://www.in.gr/2024/10/25/greece/via-anilikon-ena-panic-button-den-fernei-tin-anoiksi-panelladiki-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Δημοσκόπηση: Κυρίαρχος ο Ανδρουλάκης στην αντιπολίτευση, σε ελεύθερη πτώση ο ΣΥΡΙΖΑ – Ρήγμα στη «γαλάζια πολυκατοικία»",
+      "url": "https://www.in.gr/2024/10/25/politics/politiki-grammateia/dimoskopisi-kyriarxos-o-androulakis-stin-antipoliteysi-se-eleytheri-ptosi-o-syriza-rigma-sti-galazia-polykatoikia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Δημοσκόπηση: Το νέο τοπίο στον πολιτικό χάρτη – Αναζητείται αντιπολιτευτικός πόλος",
+      "url": "https://www.in.gr/2024/10/25/politics/politiki-grammateia/dimoskopisi-neo-topio-ston-politiko-xarti-anaziteitai-antipoliteytikos-polos/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Aμερικανικές εκλογές: Τραμπ ή Χάρις; Τι δείχνει η τελευταία δημοσκόπηση",
+      "url": "https://www.in.gr/2024/10/25/world/amerikanikes-ekloges-tramp-xaris-ti-deixnei-teleytaia-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-29",
+      "title": "Δημοσκόπηση: Ισχυρός αντιπολιτευτικός πόλος το ΠΑΣΟΚ αλλά δεν «απειλεί» τη ΝΔ – Κούρσα για έναν στον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2024/10/29/politics/politiki-grammateia/dimoskopisi-isxyros-antipoliteytikos-polos-pasok-alla-den-apeilei-ti-nd-koursa-gia-enan-ston-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-30",
+      "title": "Δημοσκόπηση: Οι συσπειρώσεις και οι διαρροές των κομμάτων – Πού κατευθύνονται οι ψηφοφόροι",
+      "url": "https://www.in.gr/2024/10/30/politics/politiki-grammateia/dimoskopisi-oi-syspeiroseis-kai-oi-diarroes-ton-kommaton-pou-kateythynontai-oi-psifoforoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-03",
+      "title": "Εκλογές στις ΗΠΑ: Ντέρμπι στην κόψη του ξυραφιού για Χάρις και Τραμπ – Η τελική δημοσκόπηση των New York Times",
+      "url": "https://www.in.gr/2024/11/03/world/ekloges-stis-ipa-ntermpi-stin-kopsi-tou-ksyrafiou-gia-xaris-kai-tramp-teliki-dimoskopisi-ton-new-york-times/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-03",
+      "title": "Εκλογές στις ΗΠΑ: Σε δημοσκόπηση – έκπληξη, η Κάμαλα Χάρις προηγείται του Ντόναλντ Τραμπ στην «κόκκινη» Αιόβα",
+      "url": "https://www.in.gr/2024/11/03/world/ekloges-stis-ipa-se-dimoskopisi-ekpliksi-kamala-xaris-proigeitai-tou-ntonalnt-tramp-stin-kokkini-aiova/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-05",
+      "title": "Αμερικανικές εκλογές: Νικητή ανέδειξε δημοσκόπηση… μπισκότων – Τι έδειξαν οι προβλέψεις φούρνου στο Οχάιο",
+      "url": "https://www.in.gr/2024/11/05/world/amerikanikes-ekloges-nikiti-anedeikse-dimoskopisi-mpiskoton-ti-edeiksan-oi-provlepseis-fournou-sto-oxaio/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-06",
+      "title": "Ψήφισε Κάμαλα Χάρις η Κάρι Μπράντσο; – Δημοσκόπηση σχετικά με την πολιτική φανταστικών χαρακτήρων",
+      "url": "https://www.in.gr/2024/11/06/go-fun/fizz/psifise-kamala-xaris-kari-mprantso-dimoskopisi-sxetika-tin-politiki-fantastikon-xaraktiron/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-08",
+      "title": "Δημοσκόπηση: Ποιον θέλουν στη θέση του Όλαφ Σολτς οι υποστηρικτές του SPD για καγκελάριο",
+      "url": "https://www.in.gr/2024/11/08/world/dimoskopisi-poios-einai-o-eklektos-ton-germanon-tou-spd-gia-kagkelarios/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-13",
+      "title": "Δημοσκόπηση: Πρώτο crash test για το «κόμμα Κασσελάκη» με σχεδόν διπλάσιο ποσοστό από του ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2024/11/13/politics/politiki-grammateia/dimoskopisi-proto-crash-test-gia-komma-kasselaki-sxedon-diplasio-pososto-apo-tou-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-13",
+      "title": "Δημοσκόπηση: Βάζει μπροστά το δύο το ΠΑΣΟΚ – Στην πέμπτη θέση ο ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2024/11/13/politics/politiki-grammateia/dimoskopisi-vazei-mprosta-dyo-pasok-stin-pempti-thesi-o-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-16",
+      "title": "Χαμηλές πτήσεις για ΝΔ σε νέα δημοσκόπηση, ανεβαίνει το ΠΑΣΟΚ, νέα καθίζηση για ΣΥΡΙΖΑ και εξαφάνιση Κασσελάκη",
+      "url": "https://www.in.gr/2024/11/16/politics/politiki-grammateia/dimoskopisi-xamiles-ptiseis-gia-nd-anevainei-pasok-nea-kathizisi-gia-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-16",
+      "title": "Εξαΰλωση για τον Κασσελάκη δείχνει νέα δημοσκόπηση – κάτω από το όριο εισόδου στη Βουλή",
+      "url": "https://www.in.gr/2024/11/16/politics/politiki-grammateia/stefanos-kasselakis-ti-pososto-katagrafei-komma-tou-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-18",
+      "title": "Δημοσκόπηση: Οι Έλληνες απαντούν τι νομίζουν ότι θα φέρει η νέα προεδρία Τραμπ",
+      "url": "https://www.in.gr/2024/11/18/greece/dimoskopisi-oi-ellines-apantoun-ti-nomizoun-oti-tha-ferei-nea-proedria-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-20",
+      "title": "Δημοσκόπηση: Πάνω από τους μισούς Ουκρανούς θέλουν τερματισμό του πολέμου ακόμα και με εδαφικές παραχωρήσεις",
+      "url": "https://www.in.gr/2024/11/20/world/dimoskopisi-pano-apo-tous-misous-oukranous-theloun-termatismo-tou-polemou-akoma-kai-edafikes-paraxoriseis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-25",
+      "title": "Δημοσκόπηση: Χαμηλές πτήσεις για ΝΔ, κάτω από το 9% η διαφορά του δεύτερου ΠΑΣΟΚ – Κυβέρνηση συνεργασίας «βλέπει»  ένας στους δύο",
+      "url": "https://www.in.gr/2024/11/25/politics/dimoskopisi-xamiles-ptiseis-gia-nd-kato-apo-9-diafora-tou-deyterou-pasok-kyvernisi-synergasias-vlepei-enas-stous-dyo/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Κόλαφος η δημοσκόπηση της GPO για την ακρίβεια: Το 55% δεν έχει ούτε για τα βασικά",
+      "url": "https://www.in.gr/2024/11/26/economy/kolafos-dimoskopisi-tis-gpo-gia-tin-akriveia-55-den-exei-oute-gia-ta-vasika/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Δημοσκόπηση: Πρώτος ξανά ο «Κανένας» – Τα ποσοστά των κομμάτων και οι γνώμες για τη διαγραφή Σαμαρά",
+      "url": "https://www.in.gr/2024/11/26/politics/politiki-grammateia/dimoskopisi-protos-ksana-o-kanenas-ta-pososta-ton-kommaton-kai-oi-gnomes-gia-ti-diagrafi-samara/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-27",
+      "title": "Δημοσκόπηση: Δεν καρπώνεται το ΠΑΣΟΚ τη «βουτιά» του ΣΥΡΙΖΑ – Η δυναμική του Κινήματος Δημοκρατίας",
+      "url": "https://www.in.gr/2024/11/27/politics/politiki-grammateia/dimoskopisi-den-karponetai-pasok-ti-voutia-tou-syriza-dynamiki-tou-kinimatos-dimokratias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "MEGA Γεγονότα: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2024/11/28/plus/medianews/mega-gegonota-megali-dimoskopisi-tis-metron-analysis-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "Δημοσκόπηση: Θέλουν διάλογο με την Τουρκία, αλλά «βλέπουν» επιδείνωση των ελληνοτουρκικών σχέσεων",
+      "url": "https://www.in.gr/2024/11/28/politics/politiki-grammateia/dimoskopisi-theloun-dialogo-tin-tourkia-alla-vlepoun-epideinosi-ton-ellinotourkikon-sxeseon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-29",
+      "title": "Δημοσκόπηση: Πόσο αλλάζει τις «ισορροπίες» το κόμμα Κασσελάκη – Ανατροπές στο πολιτικό σκηνικό",
+      "url": "https://www.in.gr/2024/11/29/politics/politiki-grammateia/dimoskopisi-poso-allazei-tis-isorropies-komma-kasselaki-anatropes-sto-politiko-skiniko/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-05",
+      "title": "Δημοσκόπηση: Οι Γάλλοι θεωρούν τον Εμανουέλ Μακρόν κύριο υπεύθυνο για την πολιτική αστάθεια",
+      "url": "https://www.in.gr/2024/12/05/world/dimoskopisi-oi-galloi-theoroun-ton-emanouel-makron-kyrio-ypeythyno-gia-tin-politiki-astatheia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-07",
+      "title": "Πρωτεύον πρόβλημα η οικονομία στη Γερμανία – Τι δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2024/12/07/world/deutsche-welle/proteyon-provlima-i-oikonomia-sti-germania-ti-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-09",
+      "title": "Δημοσκόπηση: Κλείνει η ψαλίδα ΝΔ – ΠΑΣΟΚ – Προς εννιακομματική Βουλή",
+      "url": "https://www.in.gr/2024/12/09/politics/politiki-grammateia/dimoskopisi-kleinei-psalida-n-d-pasok-pros-enniakommatiki-vouli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-10",
+      "title": "Δημοσκόπηση: «Κοκκίνισαν» οι δείκτες ικανοποίησης για την κυβέρνηση – Στα τάρταρα τα ποσοστά των υπουργών",
+      "url": "https://www.in.gr/2024/12/10/politics/politiki-grammateia/dimoskopisi-kokkinisan-oi-deiktes-ikanopoiisis-gia-tin-kyvernisi-sta-tartara-ta-pososta-kai-ton-ypourgon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-11",
+      "title": "Δημοσκόπηση: Τι ψηφίζουν οι πολίτες βάσει της οικονομικής κατάστασης τους – Κυρίαρχο συναίσθημα η «απογοήτευση»",
+      "url": "https://www.in.gr/2024/12/11/politics/politiki-grammateia/dimoskopisi-ti-psifizoun-oi-polites-vasei-tis-oikonomikis-katastasis-tous-kyriarxo-synaisthima-apogoiteysi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-17",
+      "title": "Δημοσκόπηση: Σύνταγμα ή Πεδίον Άρεως; – Τι επιλέγουν οι πολίτες για το ρεβεγιόν",
+      "url": "https://www.in.gr/2024/12/17/greece/dimoskopisi-syntagma-pedion-areos-ti-epilegoun-oi-polites-gia-revegion/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-17",
+      "title": "Δημοσκόπηση: Στραβά αρμενίζουμε λένε 6 στους 10 – Προς δεκακομματική Βουλή",
+      "url": "https://www.in.gr/2024/12/17/politics/politiki-grammateia/dimoskopisi-strava-armenizoume-lene-6-stous-10-pros-dekakommatiki-vouli/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-18",
+      "title": "Δημοσκόπηση MRB: Ποιος είναι ο αγαπημένος ξένος ηγέτης των Ελλήνων;",
+      "url": "https://www.in.gr/2024/12/18/greece/dimoskopisi-mrb-poios-einai-o-agapimenos-ksenos-igetis-ton-ellinon/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-18",
+      "title": "Συνεχίζονται οι «χαμηλές πτήσεις» για ΝΔ σε νέα δημοσκόπηση – Πόσοι θέλουν πρόωρες κάλπες, ποιον «ψηφίζουν» για ΠτΔ",
+      "url": "https://www.in.gr/2024/12/18/politics/politiki-grammateia/synexizontai-oi-xamiles-ptiseis-gia-nd-se-nea-dimoskopisi-posoi-theloun-proores-kalpes-poion-psifizoun-gia-ptd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-18",
+      "title": "ΗΠΑ: Ο Τραμπ καταθέτει μήνυση και αγωγή για δημοσκόπηση που προέβλεψε ήττα του στην Αϊόβα",
+      "url": "https://www.in.gr/2024/12/18/world/ipa-o-tramp-katathetei-minysi-kai-agogi-gia-dimoskopisi-pou-proevlepse-itta-tou-stin-aiova/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-19",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2024/12/19/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-19",
+      "title": "Δημοσκόπηση: επιμένει η δυσαρέσκεια – αναζητείται αντιπολίτευση",
+      "url": "https://www.in.gr/2024/12/19/politics/dimoskopisi-epimenei-dysareskeia-anaziteitai-antipoliteysi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-19",
+      "title": "Φρανσουά Μπαϊρού: Σπάει τα ρεκόρ αντιδημοφιλίας – Τι δείχνει δημοσκόπηση για τον νέο πρωθυπουργό",
+      "url": "https://www.in.gr/2024/12/19/world/fransoua-mpairou-spaei-ta-rekor-antidimofilias-ti-deixnei-dimoskopisi-gia-ton-neo-prothypourgo/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-20",
+      "title": "Δημοσκόπηση: Οι αδύναμοι ψηφίζουν τον «Κανένα»",
+      "url": "https://www.in.gr/2024/12/20/politics/politiki-grammateia/dimoskopisi-oi-adynamoi-psifizoun-ton-kanena/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-23",
+      "title": "Γερμανία: Χάνει σε δημοτικότητα ο Σολτς – Τι δείχνει η πρώτη δημοσκόπηση μετά την επίθεση στο Μαγδεμβούργο",
+      "url": "https://www.in.gr/2024/12/23/world/germania-xanei-se-dimotikotita-o-solts-ti-deixnei-proti-dimoskopisi-meta-tin-epithesi-sto-magdemvourgo/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-28",
+      "title": "Διαβάστε στο Βήμα της Κυριακής: «Τι πιστεύουν οι Ελληνες» – Μεγάλη δημοσκόπηση",
+      "url": "https://www.in.gr/2024/12/28/plus/medianews/diavaste-sto-vima-tis-kyriakis-ti-pisteyoun-oi-ellines-megali-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-29",
+      "title": "Γερμανία: Μεγάλος συνασπισμός ενόψει – Τι δείχνει νέα δημοσκόπηση για τον σχηματισμό κυβέρνησης",
+      "url": "https://www.in.gr/2024/12/29/world/germania-megalos-synaspismos-enopsei-ti-deixnei-nea-dimoskopisi-gia-ton-sximatismo-kyvernisis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-31",
+      "title": "Δημοσκόπηση για το 2025: Ελπίδα εναντίον ανασφάλειας – Ποιος νικάει στην Ελλάδα",
+      "url": "https://www.in.gr/2024/12/31/world/dimoskopisi-gia-2025-elpida-enantion-anasfaleias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-12",
+      "title": "Γερμανία: Μειωμένο προβάδισμα CDU-CSU βλέπει νέα δημοσκόπηση – Άνοδος για το AfD",
+      "url": "https://www.in.gr/2025/01/12/world/germania-meiomeno-provadisma-cdu-csu-vlepei-nea-dimoskopisi-anodos-gia-afd/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-13",
+      "title": "Δημοσκόπηση: Ο Κυριάκος Μητσοτάκης κερδίζει τον «Κανέναν» και παίρνει δημοσκοπική ανάσα",
+      "url": "https://www.in.gr/2025/01/13/politics/politiki-grammateia/dimoskopisi-o-kyriakos-mitsotakis-kerdizei-ton-kanenan-kai-pairnei-dimoskopiki-anasa/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-13",
+      "title": "Δημοσκόπηση: «Συναίνεση» για την εκλογή του ΠτΔ ζητούν οι πολίτες – Τι λένε οι ψηφοφόροι της ΝΔ",
+      "url": "https://www.in.gr/2025/01/13/politics/politiki-grammateia/dimoskopisi-synainesi-gia-tin-eklogi-tou-zitoun-oi-polites-ti-lene-oi-psifoforoi-tis-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-18",
+      "title": "Γάζα: Η εκεχειρία θα ξεκινήσει στις 8:30 την Κυριακή – Τι δείχνει δημοσκόπηση στο Ισραήλ για τη συμφωνία",
+      "url": "https://www.in.gr/2025/01/18/world/gaza-ekexeiria-tha-ksekinisei-stis-830-tin-kyriaki-ti-deixnei-dimoskopisi-sto-israil-gia-ti-symfonia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-19",
+      "title": "Πρόεδρος της Δημοκρατίας: Η πρώτη δημοσκόπηση για τους 3 υποψηφίους – Τι λένε για Τασούλα, Γιαννίτση, Κατσέλη",
+      "url": "https://www.in.gr/2025/01/19/politics/politiki-grammateia/proedros-tis-dimokratias-proti-dimoskopisi-gia-tous-3-ypopsifious-ti-lene-gia-tasoula-giannitsi-katseli/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-20",
+      "title": "Δημοσκόπηση: Εννιακομματική Bουλή, χάνει δυναμική το ΠΑΣΟΚ, ενισχύεται ΝΔ και ΣΥΡΙΖΑ  – Τι λένε για Τασούλα",
+      "url": "https://www.in.gr/2025/01/20/politics/politiki-grammateia/dimoskopisi-enniakommatiki-bouli-xanei-dynamiki-pasok-enisxyetai-nd-kai-syriza-ti-lene-gia-tasoula/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-21",
+      "title": "Δημοσκόπηση: Oι πολίτες δεν είναι «καθόλου ικανοποιημένοι» από την κυβέρνηση και το 2025",
+      "url": "https://www.in.gr/2025/01/21/politics/politiki-grammateia/dimoskopisi-oi-polites-den-einai-katholou-ikanopoiimenoi-apo-tin-kyvernisi-kai-2025/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-22",
+      "title": "Δημοσκόπηση: Επιμένει η δυσαρέσκεια για την κυβέρνηση – Ξαναπαίρνει κεφάλι ο «Κανένας» – άνοδος ακροδεξιάς",
+      "url": "https://www.in.gr/2025/01/22/in-analysis/dimoskopisi-epimenei-dysareskeia-gia-nd-kai-prothypourgo-ksanapairnei-kefali-o-kanenas-anodos-akrodeksias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-22",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Η μεγάλη δημοσκόπηση της Μetron Analysis απόψε στις 19.45",
+      "url": "https://www.in.gr/2025/01/22/plus/medianews/mega-gegonota-megali-dimoskopisi-tis-metron-analysis-apopse-stis-19-45-3/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-30",
+      "title": "Δημοσκόπηση: Δεν εμπιστεύονται κυβέρνηση και Δικαιοσύνη για τα Τέμπη – Οργισμένο το 46,8% – Διψήφια διαφορά ΝΔ-ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2025/01/30/politics/politiki-grammateia/dimoskopisi-den-empisteyontai-kyvernisi-kai-dikaiosyni-gia-ta-tempi-orgismeno-468-dipsifia-diafora-nd-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-01",
+      "title": "Δημοσκόπηση: Πέφτουν τα ποσοστά ΝΔ, ΠΑΣΟΚ, ΣΥΡΙΖΑ – Τι λένε οι πολίτες για την επιλογή Τασούλα",
+      "url": "https://www.in.gr/2025/02/01/politics/politiki-grammateia/dimoskopisi-peftoun-ta-pososta-nd-pasok-syriza-ti-lene-oi-polites-gia-tin-epilogi-tasoula/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-04",
+      "title": "Βρετανία: Πρώτο το ακροδεξιό κόμμα του Φάρατζ για πρώτη φορά σε δημοσκόπηση",
+      "url": "https://www.in.gr/2025/02/04/world/vretania-proto-akrodeksio-komma-tou-faratz-gia-proti-fora-se-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-06",
+      "title": "Δημοσκόπηση: Ανύπαρκτο το κράτος δικαίου, ζητούν αλλαγές στη Δικαιοσύνη, βλέπουν συγκάλυψη σε Τέμπη και υποκλοπές",
+      "url": "https://www.in.gr/2025/02/06/politics/politiki-grammateia/dimoskopisi-anyparkto-kratos-dikaiou-zitoun-allages-sti-dikaiosyni-vlepoun-sygkalypsi-se-tempi-kai-ypoklopes/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-15",
+      "title": "Πανευρωπαϊκή δημοσκόπηση: Οι Αμερικανοί δεν είναι σύμμαχοι αλλά εταίροι",
+      "url": "https://www.in.gr/2025/02/15/world/paneyropaiki-dimoskopisi-oi-amerikanoi-den-einai-symmaxoi-alla-etairoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-19",
+      "title": "Δημοσκόπηση: Κόλαφος για την κυβέρνηση – 7 στους 10 «βλέπουν» συγκάλυψη στην τραγωδία στα Τέμπη",
+      "url": "https://www.in.gr/2025/02/19/greece/dimoskopisi-kolafos-gia-tin-kyvernisi-7-stous-10-vlepoun-sygkalypsi-stin-tragodia-sta-tempi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο Κεντρικό Δελτίο Ειδήσεων του MEGA",
+      "url": "https://www.in.gr/2025/02/20/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-tou-mega-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Δημοσκόπηση: Αντιμέτωπη η κυβέρνηση με τείχος οργής της κοινωνίας για ακρίβεια και Τέμπη – Δεν πείθει το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2025/02/20/politics/dimoskopisi-antimetopi-kyvernisi-teixos-orgis-tis-koinonias-gia-akriveia-kai-tempi-den-peithei-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Πώς βλέπουν τις πρώτες ενέργειες του διδύμου Τραμπ-Μασκ οι Αμερικανοί; – Τι δείχνει μεγάλη δημοσκόπηση",
+      "url": "https://www.in.gr/2025/02/20/world/pos-vlepoun-tis-protes-energeies-tou-didymou-tramp-mask-oi-amerikanoi-ti-deixnei-megali-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-23",
+      "title": "Δημοσκόπηση: Τι «βαθμό» παίρνει ο Ντόναλντ Τραμπ για τις πρώτες ημέρες του στο τιμόνι των ΗΠΑ",
+      "url": "https://www.in.gr/2025/02/23/world/dimoskopisi-ti-vathmo-pairnei-o-ntonalnt-tramp-gia-tis-protes-imeres-tou-sto-timoni-ton-ipa/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-25",
+      "title": "Δημοσκόπηση: Συνεχιζόμενη πτώση για ΝΔ και ΠΑΣΟΚ, στην έκτη θέση ο ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2025/02/25/politics/politiki-grammateia/dimoskopisi-synexizomeni-ptosi-gia-nd-kai-pasok-stin-ekti-thesi-o-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-25",
+      "title": "Δημοσκόπηση: Υποχωρούν τα ποσοστά ΝΔ και ΠΑΣΟΚ –  Έλλειψη εμπιστοσύνης των πολιτών στην κυβέρνηση",
+      "url": "https://www.in.gr/2025/02/25/politics/politiki-grammateia/dimoskopisi-ypoxoroun-ta-pososta-nd-kai-pasok-elleipsi-empistosynis-ton-politon-stin-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-26",
+      "title": "Δημοσκόπηση: Δεν έγινε διερεύνηση και απόδοση ευθυνών για τα Τέμπη, λέει το 56% – Έως και 10 κόμματα στη Βουλή",
+      "url": "https://www.in.gr/2025/02/26/politics/politiki-grammateia/dimoskopisi-den-egine-diereynisi-kai-apodosi-eythynon-gia-ta-tempi-leei-56-eos-kai-10-kommata-sti-vouli/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-03",
+      "title": "Τραμπ: Αρνητική η γνώμη της πλειοψηφίας των Αμερικανών σύμφωνα με νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2025/03/03/world/tramp-arnitiki-gnomi-tis-pleiopsifias-ton-amerikanon-symfona-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση: Πτώση για τη ΝΔ μετά τα μεγαλειώδη συλλαλητήρια – Μονοψήφια η διαφορά με το ΠΑΣΟΚ – Θέλουν πρόωρες εκλογές",
+      "url": "https://www.in.gr/2025/03/05/politics/politiki-grammateia/dimoskopisi-ptosi-gia-ti-nd-meta-ta-megaleiodi-syllalitiria-monopsifia-diafora-pasok-theloun-proores-ekloges/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-06",
+      "title": "Δημοσκόπηση: Δικαιοσύνη και τιμωρία των ενόχων για τα Τέμπη ζητά το 76% των διαδηλωτών – Το 78% θέλει αλλαγή κυβέρνησης",
+      "url": "https://www.in.gr/2025/03/06/politics/politiki-grammateia/dimoskopisi-dikaiosyni-kai-timoria-ton-enoxon-gia-ta-tempi-zita-76-ton-diadiloton-78-thelei-allagi-kyvernisis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-08",
+      "title": "Δημοσκόπηση: Οι πρωτοβουλίες Στάρμερ στη διεθνή σκηνή ενισχύουν τη δημοτικότητά του",
+      "url": "https://www.in.gr/2025/03/08/world/dimoskopisi-oi-protovoulies-starmer-sti-diethni-skini-enisxyoun-ti-dimotikotita-tou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-17",
+      "title": "Δημοσκόπηση για Τραμπ: Τα πρώτα σύννεφα κοινωνικής δυσαρέσκειας για την οικονομία",
+      "url": "https://www.in.gr/2025/03/17/world/dimoskopisi-gia-tramp-ta-prota-synnefa-koinonikis-dysareskeias-gia-tin-oikonomia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-20",
+      "title": "H μεγάλη δημοσκόπηση της Metron Analysis στο αποψινό κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.in.gr/2025/03/20/plus/medianews/h-megali-dimoskopisi-tis-metron-analysis-sto-apopsino-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-20",
+      "title": "Δημοσκόπηση: Μαζική αποδοκιμασία κυβέρνησης – Αρνητική αξιολόγηση ΠΑΣΟΚ – Κατακερματισμένη αντιπολιτευτική ψήφος",
+      "url": "https://www.in.gr/2025/03/20/politics/politiki-grammateia/dimoskopisi-maziki-apodokimasia-kyvernisis-arnitiki-aksiologisi-pasok-katakermatismeni-antipoliteytiki-psifos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-01",
+      "title": "Δασμοί: Ποια στάση κρατούν οι Ευρωπαίοι πολίτες απέναντι στις αποφάσεις του Τραμπ – Δημοσκόπηση σε επτά χώρες",
+      "url": "https://www.in.gr/2025/04/01/economy/diethnis-oikonomia/dasmoi-poia-stasi-kratoun-oi-eyropaioi-polites-apenanti-stis-apofaseis-tou-tramp-dimoskopisi-se-epta-xores/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-01",
+      "title": "Δημοσκόπηση: Στο ναδίρ ο Μητσοτάκης – Χαμηλές προσδοκίες από ΠΑΣΟΚ και ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2025/04/01/politics/politiki-grammateia/dimoskopisi-sto-nadir-o-mitsotakis-xamiles-prosdokies-apo-pasok-kai-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2025/04/10/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sta-mega-gegonota-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση: Μπροστά σε τείχος δυσαρέσκειας η ΝΔ – απουσία εναλλακτικού πόλου διακυβέρνησης",
+      "url": "https://www.in.gr/2025/04/10/politics/politiki-grammateia/dimoskopisi-mprosta-se-teixos-dysareskeias-nd-apousia-enallaktikou-polou-diakyvernisis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-11",
+      "title": "Δημοσκόπηση: Αν όλα τα κόμματα είχαν για αρχηγό διαφορετικό πρόσωπο από αυτό που έχουν τώρα",
+      "url": "https://www.in.gr/2025/04/11/politics/politiki-grammateia/dimoskopisi-ola-ta-kommata-eixan-gia-arxigo-diaforetiko-prosopo-apo-ayto-pou-exoun-tora/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-12",
+      "title": "Δημοσκόπηση: Σκηνικό πολιτικής ρευστότητας",
+      "url": "https://www.in.gr/2025/04/12/politics/politiki-grammateia/dimoskopisi-skiniko-politikis-reystotitas/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-15",
+      "title": "Ελβετία: Λιγότερο πρόθυμοι οι Ελβετοί τουρίστες να φύγουν για διακοπές στις ΗΠΑ, δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2025/04/15/world/elvetia-ligotero-prothymoi-oi-elvetoi-touristes-na-fygoun-gia-diakopes-stis-ipa-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-23",
+      "title": "Δημοσκόπηση: Απογοητευμένοι οι Αμερικανοί από τους χειρισμούς του Τραμπ στην οικονομία",
+      "url": "https://www.in.gr/2025/04/23/world/dimoskopisi-apogoiteymenoi-oi-amerikanoi-apo-tous-xeirismous-tou-tramp-stin-oikonomia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-29",
+      "title": "Δημοσκόπηση: Χαμηλά τα εκλογικά ταβάνια των κομμάτων – 2ο ξανά το ΠΑΣΟΚ, δεν πείθει η κυβερνητική παροχολογία",
+      "url": "https://www.in.gr/2025/04/29/politics/politiki-grammateia/dimoskopisi-xamila-ta-eklogika-tavania-ton-kommaton-2o-ksana-pasok-den-peithei-kyvernitiki-paroxologia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-01",
+      "title": "Δημοσκόπηση: Eνας στους τρεις Γάλλους δηλώνει ότι στις προεδρικές εκλογές του 2027 θα ψηφίσει ακροδεξιά",
+      "url": "https://www.in.gr/2025/05/01/world/dimoskopisi-enas-stous-treis-gallous-dilonei-oti-stis-proedrikes-ekloges-tou-2027-tha-psifisei-akrodeksia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Δημοσκόπηση- Τσίπρας: Την «πλεύση επιστροφής» δεν βλέπουν θετικά μόνο στον ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2025/05/05/politics/politiki-grammateia/dimoskopisi-tsipras-tin-pleysi-epistrofis-den-vlepoun-thetika-mono-ston-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-06",
+      "title": "Δημοσκόπηση: Αμερικανοί και Ευρωπαίοι μπροστά στο φόβο ενός νέου Παγκόσμιου Πόλεμου",
+      "url": "https://www.in.gr/2025/05/06/world/dimoskopisi-amerikanoi-kai-eyropaioi-mprosta-sto-fovo-enos-neou-pagkosmiou-polemou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-08",
+      "title": "Δημοσκόπηση: Η «ακτινογραφία» του στεγαστικού στην Ελλάδα – 1 στους 6 δίνει το μισό εισόδημά του στο ενοίκιο",
+      "url": "https://www.in.gr/2025/05/08/economy/oikonomikes-eidiseis/dimoskopisi-aktinografia-tou-stegastikou-stin-ellada-1-stous-6-dinei-miso-eisodima-tou-sto-enoikio/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-13",
+      "title": "Δημοσκόπηση Interview: Ξανά 2ο το ΠΑΣΟΚ, «ξεφουσκώνει» η Πλεύση Ελευθερίας – Η ακρίβεια παραμένει βασικό πρόβλημα",
+      "url": "https://www.in.gr/2025/05/13/politics/politiki-grammateia/dimoskopisi-interview-ksana-2o-pasok-ksefouskonei-pleysi-eleytherias-akriveia-paramenei-vasiko-provlima/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-15",
+      "title": "Δημοφιλία στα τάρταρα: Mέγκαν και Χάρι οι πιο αντιπαθητικοί όλων σε νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2025/05/15/go-fun/dimofilia-sta-tartara-megkan-kai-xari-oi-pio-antipathitikoi-olon-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-17",
+      "title": "Τα λεφτά δεν φέρνουν την ευτυχία… αλλά διώχνουν τη δυστυχία – Τι δείχνει διεθνής δημοσκόπηση",
+      "url": "https://www.in.gr/2025/05/17/economy/ta-lefta-den-fernoun-tin-eytyxia-alla-dioxnoun-ti-dystyxia-ti-deixnei-diethnis-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-22",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.in.gr/2025/05/22/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-mega-gegonota-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-22",
+      "title": "Δημοσκόπηση: Παραμένει η δυσαρέσκεια – Η κοινωνία αναζητά «αντίπαλο δέος» στην κυβέρνηση (και δεν το βρίσκει)",
+      "url": "https://www.in.gr/2025/05/22/politics/dimoskopisi-paramenei-dysareskeia-koinonia-anazita-antipalo-deos-stin-kyvernisi-kai-den-vriskei/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-24",
+      "title": "Ισραήλ: «Ενδιαφέρεται περισσότερο για την εξουσία παρά για τους ομήρους» – Νέα δημοσκόπηση για Νετανιάχου",
+      "url": "https://www.in.gr/2025/05/24/world/israil-endiaferetai-perissotero-gia-tin-eksousia-para-gia-tous-omirous-nea-dimoskopisi-gia-netaniaxou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-30",
+      "title": "Δημοσκόπηση MRB: Ένα κόμμα υπό τον Αλέξη Τσίπρα θα απειλούσε τη ΝΔ",
+      "url": "https://www.in.gr/2025/05/30/politics/politiki-grammateia/dimoskopisi-mrb-ena-komma-ypo-ton-aleksi-tsipra-tha-mporouse-na-apeilisei-ti-nd/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-07",
+      "title": "Ο Μασκ διαμηνύει ότι οι ΗΠΑ χρειάζονται ένα νέο πολιτικό κόμμα, επικαλούμενος δημοσκόπηση στο Χ",
+      "url": "https://www.in.gr/2025/06/07/world/o-mask-diaminyei-oti-oi-ipa-xreiazontai-ena-neo-politiko-komma-epikaloumenos-dimoskopisi-sto-x/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-11",
+      "title": "Δημοσκόπηση: 6 στους 10 θέλουν ενότητα της Κεντροαριστεράς – Με «βάση» 22% θα ξεκινούσε ένα κόμμα Τσίπρα",
+      "url": "https://www.in.gr/2025/06/11/politics/politiki-grammateia/dimoskopisi-6-stous-10-theloun-enotita-tis-kentroaristeras-vasi-22-tha-ksekinouse-ena-komma-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-11",
+      "title": "Δημοσκόπηση Interview: Δύο πρώην πρωθυπουργοί αλλάζουν τον πολιτικό χάρτη, ρευστό το πολιτικό σκηνικό",
+      "url": "https://www.in.gr/2025/06/11/politics/politiki-grammateia/dimoskopisi-interview-dyo-proin-prothypourgoi-allazoun-ton-politiko-xarti-reysto-politiko-skiniko/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση: Δεύτερος και μόνο με την ιδέα ότι φτιάχνει κόμμα ο Τσίπρας – Αλλαγή κυβέρνησης θέλει το 68,1%",
+      "url": "https://www.in.gr/2025/06/16/politics/politiki-grammateia/dimoskopisi-allagi-kyvernisis-thelei-681-ti-lene-oi-psifoforoi-gia-kentroaristera-kai-komma-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-17",
+      "title": "Δημοσκόπηση: Η ακρίβεια «τρώει» τις καλοκαιρινές διακοπές – «Απαγορευτικό» το κόστος διαμονής",
+      "url": "https://www.in.gr/2025/06/17/greece/dimoskopisi-akriveia-troei-tis-kalokairines-diakopes-apagoreytiko-kostos-diamonis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-17",
+      "title": "Δημοσκόπηση: Στο κάδρο των ευθυνών ο Μητσοτάκης για τα Τέμπη σε μια κυβέρνηση που απογοητεύει",
+      "url": "https://www.in.gr/2025/06/17/politics/politiki-grammateia/dimoskopisi-sto-kadro-ton-eythynon-o-mitsotakis-gia-ta-tempi-se-mia-kyvernisi-pou-apogoiteyei/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-24",
+      "title": "ΣΥΡΙΖΑ για δημοσκόπηση που τον παρουσιάζει εκτός Βουλής: Παντελώς αναξιόπιστη, το σύστημα Μαξίμου δημιουργεί «εργαλεία»",
+      "url": "https://www.in.gr/2025/06/24/politics/politiki-grammateia/syriza-gia-dimoskopisi-pou-ton-parousiazei-ektos-voulis-pantelos-anaksiopisti-systima-maksimou-dimiourgei-ergaleia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2025/06/26/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-4/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Δημοσκόπηση: Φθίνει εκ νέου η δυναμική της ΝΔ και αυξάνεται η δυσαρέσκεια",
+      "url": "https://www.in.gr/2025/06/26/politics/dimoskopisi-fthinei-ek-neou-dynamiki-tis-nd-kai-ayksanetai-dysareskeia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Δημοσκόπηση: Αντιπαθής ο Τραμπ, απαράδεκτη η επίθεση στο Ιράν, φταίνε Νετανιάχου και Χαμάς για την αιματοχυσία στη Γάζα",
+      "url": "https://www.in.gr/2025/06/26/world/dimoskopisi-antipathis-o-tramp-aparadekti-epithesi-sto-iran-ftaine-netaniaxou-kai-xamas-gia-tin-aimatoxysia-sti-gaza/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-02",
+      "title": "Δημοσκόπηση: Τι αποτύπωμα αφήνει το σκάνδαλο ΟΠΕΚΕΠΕ – Σε ποιους ρίχνουν ευθύνες οι πολίτες",
+      "url": "https://www.in.gr/2025/07/02/politics/politiki-grammateia/dimoskopisi-ti-apotypoma-afinei-skandalo-opekepe-se-poious-rixnoun-eythynes-oi-polites/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-07",
+      "title": "Δημοσκόπηση: «Μετράει πληγές» από το σκάνδαλο η κυβέρνηση – Ο ΟΠΕΚΕΠΕ γυρνά πίσω δημοσκοπικά τη ΝΔ",
+      "url": "https://www.in.gr/2025/07/07/politics/politiki-grammateia/dimoskopisi-metraei-pliges-apo-skandalo-kyvernisi-o-opekepe-gyrna-piso-dimoskopika-ti-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-08",
+      "title": "Πόσοι Αμερικανοί θα ψήφιζαν το «κόμμα Μασκ» – Δημοσκόπηση-σοκ",
+      "url": "https://www.in.gr/2025/07/08/world/posoi-amerikanoi-tha-psifizan-komma-mask-dimoskopisi-sok/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-18",
+      "title": "ΕΕ: Δημοσκόπηση «χαστούκι» στην αύξηση δαπανών για εξοπλισμούς – Οι πολίτες ζητούν λεφτά για υγεία, παιδεία",
+      "url": "https://www.in.gr/2025/07/18/world/ee-dimoskopisi-xastouki-stin-ayksisi-dapanon-gia-eksoplismous-oi-polites-zitoun-lefta-gia-ygeia-paideia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-26",
+      "title": "Δημοσκόπηση: Νέες απώλειες η ΝΔ λόγω του σκανδάλου ΟΠΕΚΕΠΕ, δεν καρπώνεται η αντιπολίτευση – 7 στους 10 θέλουν άλλη κυβέρνηση",
+      "url": "https://www.in.gr/2025/07/26/politics/politiki-grammateia/dimoskopisi-nees-apoleies-nd-logo-tou-skandalou-opekepe-den-karponetai-antipoliteysi-7-stous-10-theloun-alli-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-28",
+      "title": "Δημοσκόπηση: Ριζισπαστικοποίηση της αμερικανικής κοινωνίας σε ηλικίες κάτω των 30 ετών",
+      "url": "https://www.in.gr/2025/07/28/world/dimoskopisi-rizispastikopoiisi-tis-amerikanikis-koinonias-se-ilikies-kato-ton-30-eton/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-29",
+      "title": "Δημοσκόπηση: Δυσαρεστημένοι οι Αμερικανοί με τον χειρισμό της υπόθεσης Έπσταϊν από Τραμπ",
+      "url": "https://www.in.gr/2025/07/29/world/dimoskopisi-dysarestimenoi-oi-amerikanoi-ton-xeirismo-tis-ypothesis-epstain-apo-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-04",
+      "title": "Δημοσκόπηση: Μόλις ένας στους 6 Γερμανούς έτοιμος να πολεμήσει για τη χώρα",
+      "url": "https://www.in.gr/2025/08/04/world/dimoskopisi-molis-enas-stous-6-germanous-etoimos-na-polemisei-gia-ti-xora/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-12",
+      "title": "Γερμανία: Πρώτο κόμμα η AfD σε νέα δημοσκόπηση – Επιβεβαιώνεται η δυσαρέσκεια για τον Μερτς",
+      "url": "https://www.in.gr/2025/08/12/world/germania-proto-komma-afd-se-nea-dimoskopisi-epivevaionetai-dysareskeia-gia-ton-merts/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-15",
+      "title": "Δημοσκόπηση στη Γερμανία: Χαμηλές προσδοκίες για τη συνάντηση Τραμπ με Πούτιν – Τι πιστεύουν για τη Γάζα",
+      "url": "https://www.in.gr/2025/08/15/world/dimoskopisi-sti-germania-xamiles-prosdokies-gia-ti-synantisi-tramp-poutin-ti-pisteyoun-gia-ti-gaza/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-26",
+      "title": "Δημοσκόπηση: Ο Τσίπρας απειλεί τον Μητσοτάκη χωρίς να έχει κόμμα",
+      "url": "https://www.in.gr/2025/08/26/politics/politiki-grammateia/dimoskopisi-ragdaia-fthora-stin-empistosyni-pros-ton-mitsotaki-sympleysi-tsipra-thelei-enas-stous-2-psifoforous-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-08-27",
+      "title": "Γαλλία-δημοσκόπηση: Το 63% θέλει διάλυση της Βουλής και εκλογές",
+      "url": "https://www.in.gr/2025/08/27/world/gallia-dimoskopisi-63-thelei-dialysi-tis-voulis-kai-ekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-01",
+      "title": "ΗΠΑ: Νέα δημοσκόπηση – Το 60% των ψηφοφόρων της Gen Z υποστηρίζουν τη Χαμάς στον πόλεμο με το Ισραήλ",
+      "url": "https://www.in.gr/2025/09/01/world/ipa-nea-dimoskopisi-60-ton-psifoforon-tis-gen-z-ypostirizoun-ti-xamas-ston-polemo-israil/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-16",
+      "title": "Οι Αμερικανοί πιστεύουν ότι η σκληρή πολιτική ρητορική πυροδοτεί τη βία, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2025/09/16/world/oi-amerikanoi-pisteyoun-oti-skliri-politiki-ritoriki-pyrodotei-ti-via-symfona-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-17",
+      "title": "Δημοσκόπηση: Τα μέτρα και οι εξαγγελίες στη ΔΕΘ είναι «σε λανθασμένη κατεύθυνση» – Γυρίζουν την πλάτη στην κυβέρνηση οι νέοι",
+      "url": "https://www.in.gr/2025/09/17/politics/politiki-grammateia/dimoskopisi-ta-metra-kai-oi-eksaggelies-sti-deth-einai-se-lanthasmeni-kateythynsi-gyrizoun-tin-plati-stin-kyvernisi-oi-neoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-18",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στα «MEGA Γεγονότα»",
+      "url": "https://www.in.gr/2025/09/18/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sta-mega-gegonota-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-18",
+      "title": "Το «πακέτο ΔΕΘ» δεν απέδωσε – Δημοσκόπηση κόλαφος για την κυβέρνηση Μητσοτάκη – Ισχυρό αίτημα πολιτικής αλλαγής",
+      "url": "https://www.in.gr/2025/09/18/politics/paketo-deth-den-apedose-dimoskopisi-kolafos-gia-tin-kyvernisi-mitsotaki-isxyro-aitima-politikis-allagis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-26",
+      "title": "Δημοσκόπηση: Η ακρίβεια μόνιμος «πονοκέφαλος» για το Μαξίμου – Δεν επαρκεί το διαθέσιμο εισόδημα για τις ανάγκες του μήνα",
+      "url": "https://www.in.gr/2025/09/26/politics/politiki-grammateia/dimoskopisi-akriveia-monimos-ponokefalos-gia-maksimou-den-eparkei-diathesimo-eisodima-gia-tis-anagkes-tou-mina/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-28",
+      "title": "Γερμανία: Πρώτο κόμμα το AfD και αυξημένη δυσαρέσκεια για τον καγκελάριο Μερτς δείχνει νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2025/09/28/world/germania-proto-komma-afd-kai-ayksimeni-dysareskeia-gia-ton-kagkelario-merts-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-29",
+      "title": "Δημοσκόπηση: Κυβέρνηση «συγκάλυψης» και «αναποτελεσματικότητας» – Υποχωρεί το ποσοστό της ΝΔ",
+      "url": "https://www.in.gr/2025/09/29/politics/politiki-grammateia/dimoskopisi-kyvernisi-sygkalypsis-kai-anapotelesmatikotitas-ypoxorei-pososto-tis-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-30",
+      "title": "Δημοσκόπηση: «Καθόλου δεν μας ωφελούν τα νέα μέτρα Μητσοτάκη» λέει το 53%",
+      "url": "https://www.in.gr/2025/09/30/economy/oikonomikes-eidiseis/dimoskopisi-katholou-den-mas-ofeloun-ta-nea-metra-mitsotaki-leei-to-53/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-02",
+      "title": "Δημοσκόπηση: Ισχυροποιείται η ακροδεξιά στη Γερμανία, πρώτο το AfD – Δυσαρέσκεια για την κυβέρνηση",
+      "url": "https://www.in.gr/2025/10/02/world/dimoskopisi-sti-germania-ayksanetai-dysareskeia-gia-tous-xristianodimokrates-stin-koryfi-afd-ti-cdu/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-07",
+      "title": "«Λιγότερο δημοφιλής και από διάρροια»: Ο Τζίμι Κίμελ για τον Ντόναλντ Τραμπ μετά από νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2025/10/07/life/ligotero-dimofilis-kai-apo-diarroia-o-tzimi-kimel-gia-ton-ntonalnt-tramp-meta-apo-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-10",
+      "title": "Δημοσκόπηση: Επικροτείται η παραίτηση Τσίπρα, με 16% εκλογικό έρμα θα ξεκινούσε κόμμα, «αδειάζει» την Κεντροαριστερά",
+      "url": "https://www.in.gr/2025/10/10/politics/politiki-grammateia/dimoskopisi-epikroteitai-paraitisi-tsipra-16-eklogiko-erma-tha-ksekinouse-komma-adeiazei-tin-kentroaristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση: Αλλαγή κυβέρνησης θέλει το 71,6% – Πώς αλλάζουν το σκηνικό οι κινήσεις Τσίπρα και Σαμαρά",
+      "url": "https://www.in.gr/2025/10/13/politics/politiki-grammateia/dimoskopisi-allagi-kyvernisis-thelei-716-pos-allazoun-skiniko-oi-kiniseis-tsipra-kai-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-17",
+      "title": "Δημοσκόπηση: Δυσαρέσκεια για τους χειρισμούς της κυβέρνησης στην υπόθεση Ρούτσι – Έλλειψη εμπιστοσύνης στη Δικαιοσύνη",
+      "url": "https://www.in.gr/2025/10/17/politics/politiki-grammateia/dimoskopisi-dysareskeia-gia-tous-xeirismous-tis-kyvernisis-stin-ypothesi-routsi-elleipsi-empistosynis-sti-dikaiosyni/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-17",
+      "title": "Δημοσκόπηση: Θετικά αξιολογείται η απόφαση Τσίπρα να παραιτηθεί – Στο 21,8% η βάση για ένα «κόμμα Τσίπρα»",
+      "url": "https://www.in.gr/2025/10/17/politics/politiki-grammateia/dimoskopisi-thetika-aksiologeitai-apofasi-tsipra-na-paraitithei-sto-218-vasi-gia-ena-komma-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-19",
+      "title": "Γερμανία: Έξι στους δέκα πολίτες διαφωνούν με τη στρατιωτική θητεία με κλήρωση, αναφέρει δημοσκόπηση",
+      "url": "https://www.in.gr/2025/10/19/world/germania-eksi-stous-deka-polites-diafonoun-ti-stratiotiki-thiteia-klirosi-anaferei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-20",
+      "title": "Δημοσκόπηση: «Σφήνα» Τσίπρα στην προτίμηση για πρωθυπουργό – Αλλάζει ο πολιτικός χάρτης",
+      "url": "https://www.in.gr/2025/10/20/politics/politiki-grammateia/dimoskopisi-sfina-tsipra-stin-protimisi-gia-prothypourgo-allazei-o-politikos-xartis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-21",
+      "title": "Δημοσκόπηση: Δύο πρώην πρωθυπουργοί Αλ. Τσίπρας και Αντ. Σαμαράς, στο ραντάρ των δημοσκοπήσεων – Ποιοι και πόσοι θα τους ψήφιζαν",
+      "url": "https://www.in.gr/2025/10/21/politics/politiki-grammateia/dimoskopisi-dyo-proin-prothypourgoi-al-tsipras-kai-ant-samaras-sto-rantar-ton-dimoskopiseon-poioi-kai-posoi-tha-tous-psifizan/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στα «MEGA Γεγονότα»",
+      "url": "https://www.in.gr/2025/10/22/plus/medianews/megali-dimoskopisi-tis-metron-analysis-apopse-sta-mega-gegonota-4/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Ανακατατάξεις στο πολιτικό σκηνικό φέρνουν Τσίπρας και Σαμαράς σε δημοσκόπηση της Metron για το Μega",
+      "url": "https://www.in.gr/2025/10/22/politics/politiki-grammateia/anakatatakseis-sto-politiko-skiniko-fernoun-tsipras-kai-samaras-se-dimoskopisi-tis-metron-gia-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "ΗΠΑ: Αποκαλυπτική δημοσκόπηση – Οι περισσότεροι Αμερικανοί στηρίζουν την αναγνώριση παλαιστινιακού κράτους",
+      "url": "https://www.in.gr/2025/10/22/world/ipa-apokalyptiki-dimoskopisi-oi-perissoteroi-amerikanoi-stirizoun-tin-anagnorisi-palaistiniakou-kratous/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-23",
+      "title": "Δημοσκόπηση ΗΠΑ: Η πλειοψηφία πιστεύει ότι ο Τραμπ χρησιμοποιεί τους θεσμούς για να επιτεθεί σε αντιπάλους του",
+      "url": "https://www.in.gr/2025/10/23/world/dimoskopisi-ipa-pleiopsifia-pisteyei-oti-o-tramp-xrisimopoiei-tous-thesmous-gia-na-epitethei-se-antipalous-tou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-28",
+      "title": "Δημοσκόπηση: Κρίση εμπιστοσύνης στην Κεντροαριστερά – Το 33% πιστεύει ότι ο Αλέξης Τσίπρας μπορεί να ηγηθεί της ανασυγκρότησης",
+      "url": "https://www.in.gr/2025/10/28/politics/politiki-grammateia/dimoskopisi-krisi-empistosynis-stin-kentroaristera-33-pisteyei-oti-o-aleksis-tsipras-mporei-na-igithei-tis-anasygkrotisis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-29",
+      "title": "Δημοσκόπηση: Επιλέγουν το «χάος» έναντι Μητσοτάκη – «Καμία βελτίωση» στην οικονομία για την πλειοψηφία",
+      "url": "https://www.in.gr/2025/10/29/politics/politiki-grammateia/dimoskopisi-epilegoun-xaos-enanti-mitsotaki-kamia-veltiosi-stin-oikonomia-gia-tin-pleiopsifia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-02",
+      "title": "Μια πρωτότυπη δημοσκόπηση σε αυτόχθονες: Από το κακό στο χειρότερο",
+      "url": "https://www.in.gr/2025/11/02/world/mia-prototypi-dimoskopisi-se-aytoxthones-apo-kako-sto-xeirotero/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-02",
+      "title": "Χαμάς: Η συντριπτική πλειονότητα των Παλαιστίνιων ενάντια στον αφοπλισμό της, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2025/11/02/world/xamas-syntriptiki-pleionotita-ton-palaistinion-enantia-ston-afoplismo-tis-symfona-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-03",
+      "title": "Δημοσκόπηση: Τα πρόσωπα του αριστερού ημισφαιρίου – Οδηγεί την «κούρσα» ο Αλ. Τσίπρας",
+      "url": "https://www.in.gr/2025/11/03/politics/politiki-grammateia/dimoskopisi-ta-prosopa-tou-aristerou-imisfairiou-odigei-tin-koursa-o-al-tsipras/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-04",
+      "title": "Δημοσκόπηση: Αμείωτη η ακρίβεια λέει το 81%, απογοητευμένο από τον Μητσοτάκη το 51%, το 34% εμπιστεύεται τον Τσίπρα",
+      "url": "https://www.in.gr/2025/11/04/politics/politiki-grammateia/dimoskopisi-ameioti-akriveia-leei-81-apogoiteymeno-apo-ton-mitsotaki-51-34-empisteyetai-ton-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-04",
+      "title": "Δημοσκόπηση: To «κόμμα αναποφάσιστων» απειλεί τη Νέα Δημοκρατία – Διπλασίασε τα ποσοστά του σε δέκα μήνες",
+      "url": "https://www.in.gr/2025/11/04/politics/politiki-grammateia/dimoskopisi-komma-anapofasiston-apeilei-ti-nea-dimokratia-diplasiase-ta-pososta-tou-se-deka-mines/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-05",
+      "title": "Δημοσκόπηση: Η ακτινογραφία της (κεντρο)αριστεράς – Φόβοι, προσδοκίες, ταύτιση, δεσμοί",
+      "url": "https://www.in.gr/2025/11/05/politics/dimoskopisi-aktinografia-tis-kentroaristeras-fovoi-prosdokies-taytisi-desmoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-11",
+      "title": "Δημοσκόπηση: Χάνει 4 περιφέρειες η ΝΔ – «Εκτός ελέγχου» η κατάσταση στη χώρα λέει το 68% – Πώς βλέπουν την επιστροφή Τσίπρα",
+      "url": "https://www.in.gr/2025/11/11/politics/politiki-grammateia/dimoskopisi-xanei-4-perifereies-nd-ektos-elegxou-katastasi-sti-xora-leei-68-pos-vlepoun-tin-epistrofi-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-12",
+      "title": "Fed: Προς νέα μείωση επιτοκίων τον Δεκέμβριο – Τι δείχνει δημοσκόπηση του Reuters",
+      "url": "https://www.in.gr/2025/11/12/economy/oikonomikes-eidiseis/fed-pros-nea-meiosi-epitokion-ton-dekemvrio-ti-deixnei-dimoskopisi-tou-reuters/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Τραμπ: Το ποσοστό αποδοκιμασίας του έχει ανέβει στο 58% – Δημοσκόπηση εν όψει των ενδιάμεσων εκλογών στις ΗΠΑ",
+      "url": "https://www.in.gr/2025/11/13/world/tramp-pososto-apodokimasias-tou-exei-anevei-sto-58-dimoskopisi-en-opsei-ton-endiameson-eklogon-stis-ipa/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-14",
+      "title": "Δημοσκόπηση για τη Δημοκρατία: Δυσαρεστημένοι οι πολίτες στη Δύση από τη λειτουργία του συστήματος",
+      "url": "https://www.in.gr/2025/11/14/world/dimoskopisi-gia-ti-dimokratia-dysarestimenoi-oi-polites-sti-dysi-apo-ti-leitourgia-tou-systimatos/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2025/11/20/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-5/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Metron Analysis: Αντιμέτωπη με τείχος δυσαρέσκειας η κυβέρνηση – Όνειρο άπιαστο η αυτοδυναμία",
+      "url": "https://www.in.gr/2025/11/20/politics/politiki-grammateia/dimoskopisi-metron-analysis-antimetopi-teixos-dysareskeias-kyvernisi-oneiro-apiasto-aytodynamia/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-22",
+      "title": "Δημοσκόπηση: Πάνω από 70% ζητά αλλαγή κυβέρνησης – Μόλις 6% ζει άνετα και αποταμιεύει",
+      "url": "https://www.in.gr/2025/11/22/politics/politiki-grammateia/dimoskopisi-pano-apo-70-zita-allagi-kyvernisis-molis-6-zei-aneta-kai-apotamieyei/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Δημοσκόπηση: Η «γκρίζα ζώνη» του 20%, τα «βαλτωμένα» ποσοστά της ΝΔ και οι αποφάσεις λίγο πριν την κάλπη",
+      "url": "https://www.in.gr/2025/11/25/politics/politiki-grammateia/dimoskopisi-gkriza-zoni-tou-20-ta-valtomena-pososta-tis-nd-kai-oi-apofaseis-ligo-prin-tin-kalpi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Γαλλία: Προηγείται σε δημοσκόπηση για τις προεδρικές εκλογές ο ακροδεξιός Μπαρντελά",
+      "url": "https://www.in.gr/2025/11/25/world/gallia-proigeitai-se-dimoskopisi-gia-tis-proedrikes-ekloges-o-akrodeksios-mparntela/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-26",
+      "title": "Τι επιφυλάσσει το 2026 για τις αγορές – Οι προβλέψεις της δημοσκόπησης του Reuters",
+      "url": "https://www.in.gr/2025/11/26/economy/diethnis-oikonomia/ti-epifylassei-2026-gia-tis-agores-oi-provlepseis-tis-dimoskopisis-tou-reuters/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση: Τα ποσοστά του Αλέξη Τσίπρα μετά την «Ιθάκη» – Ανοδική η τάση του «νέου κόμματος»",
+      "url": "https://www.in.gr/2025/11/27/politics/politiki-grammateia/dimoskopisi-ta-pososta-tou-aleksi-tsipra-meta-tin-ithaki-anodiki-tasi-tou-neou-kommatos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-28",
+      "title": "Γαλλία: Φαβορί η ακροδεξιά με τον Μπαρντελά στις προεδρικές εκλογές 2027, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2025/11/28/world/gallia-favori-akrodeksia-ton-mparntela-stis-proedrikes-ekloges-2027-symfona-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-30",
+      "title": "Δημοσκόπηση: Ισχυρό το αίτημα πολιτικής αλλαγής αλλά χαμηλή εμπιστοσύνη στην αντιπολίτευση – Πώς αλλάζει το σκηνικό ένα κόμμα Τσίπρα",
+      "url": "https://www.in.gr/2025/11/30/politics/politiki-grammateia/dimoskopisi-isxyro-aitima-politikis-allagis-alla-xamili-empistosyni-stin-antipoliteysi-pos-allazei-skiniko-ena-komma-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-04",
+      "title": "Δημοσκόπηση: Οι μισοί Ευρωπαίοι βλέπουν τον Τραμπ ως εχθρό – Τι πιστεύουν για τις σχέσεις με ΗΠΑ, Κίνα, Ρωσία",
+      "url": "https://www.in.gr/2025/12/04/world/dimoskopisi-oi-misoi-eyropaioi-vlepoun-ton-tramp-os-exthro-ti-pisteyoun-gia-tis-sxeseis-ipa-kina-rosia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-09",
+      "title": "Δημοσκόπηση: Ολική επαναφορά Τσίπρα στο πολιτικό προσκήνιο – Ένας στους πέντε πολίτες δηλώνουν δυνητικοί ψηφοφόροι",
+      "url": "https://www.in.gr/2025/12/09/politics/politiki-grammateia/dimoskopisi-oliki-epanafora-tsipra-sto-politiko-proskinio-enas-stous-pente-polites-dilonoun-dynitikoi-psifoforoi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-12",
+      "title": "Δημοσκόπηση: «Πληγώνουν» την κυβέρνηση οι κινητοποιήσεις των αγροτών – «Κομμένοι» δρόμοι, «κομμένα» ποσοστά",
+      "url": "https://www.in.gr/2025/12/12/politics/politiki-grammateia/dimoskopisi-pligonoun-tin-kyvernisi-oi-kinitopoiiseis-ton-agroton-kommenoi-dromoi-kommena-pososta/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-12",
+      "title": "Δημοσκόπηση: Τι θα ψήφιζαν οι πολίτες αν όλα τα κόμματα είχαν άλλον αρχηγό – Μεγάλες ανατροπές στο πολιτικό σκηνικό",
+      "url": "https://www.in.gr/2025/12/12/politics/politiki-grammateia/dimoskopisi-ti-tha-psifizan-oi-polites-ola-ta-kommata-eixan-allon-arxigo-megales-anatropes-sto-politiko-skiniko/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση: Νέο «χαστούκι» στην κυβέρνηση – Δίκαια τα αιτήματα και δικαιολογημένες οι κινητοποιήσεις των αγροτών",
+      "url": "https://www.in.gr/2025/12/15/politics/politiki-grammateia/dimoskopisi-neo-xastouki-stin-kyvernisi-dikaia-ta-aitimata-kai-dikaiologimenes-oi-kinitopoiiseis-ton-agroton/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση: Με τους αγρότες 8 στους 10 πολίτες – Να γίνουν εκλογές το 2026",
+      "url": "https://www.in.gr/2025/12/15/politics/politiki-grammateia/dimoskopisi-tous-agrotes-8-stous-10-polites-na-ginoun-ekloges-2026/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2025/12/18/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-6/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Δημοσκόπηση:  Στο πλευρό των αγροτών η κοινωνία – Ακρίβεια και διαφθορά συρρικνώνουν την επιρροή της ΝΔ",
+      "url": "https://www.in.gr/2025/12/18/politics/dimoskopisi-sto-pleyro-ton-agroton-koinonia-akriveia-kai-diafthora-syrriknonoun-tin-epirroi-tis-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-24",
+      "title": "Ρωσία: Νέα δημοσκόπηση – Η πλειοψηφία των Ρώσων αναμένει ότι ο πόλεμος στην Ουκρανία θα τελειώσει το 2026",
+      "url": "https://www.in.gr/2025/12/24/world/rosia-nea-dimoskopisi-pleiopsifia-ton-roson-anamenei-oti-o-polemos-stin-oukrania-tha-teleiosei-2026/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-14",
+      "title": "Δημοσκόπηση: Ένα «νέο κόμμα» για να βελτιωθεί η κατάσταση της χώρας θέλουν 4 στους 10",
+      "url": "https://www.in.gr/2026/01/14/politics/dimoskopisi-ena-neo-komma-gia-na-veltiothei-katastasi-tis-xoras-theloun-4-stous-10/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-20",
+      "title": "Δημοσκόπηση: Η πλειοψηφία των Γάλλων βλέπει τις ΗΠΑ του Τραμπ ως στρατιωτική απειλή για τη χώρα",
+      "url": "https://www.in.gr/2026/01/20/world/dimoskopisi-pleiopsifia-ton-gallon-vlepei-tis-ipa-tou-tramp-os-stratiotiki-apeili-gia-ti-xora/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-21",
+      "title": "Δημοσκόπηση: Η «επιρροή» του Αλέξη Τσίπρα στους δυνητικούς ψηφοφόρους του «κόμματος Καρυστιανού»",
+      "url": "https://www.in.gr/2026/01/21/politics/epikairotita/dimoskopisi-epirroi-tou-aleksi-tsipra-stous-dynitikous-psifoforous-tou-kommatos-karystianou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στις 19.45",
+      "url": "https://www.in.gr/2026/01/22/plus/medianews/mega-gegonota-megali-dimoskopisi-tis-metron-analysis-apopse-stis-19-45-4/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "«Πυρ και μανία» ο Τραμπ κατά των New York Times μετά τη δημοσίευση δυσμενούς δημοσκόπησης – «Εγκληματική ενέργεια»",
+      "url": "https://www.in.gr/2026/01/22/world/pyr-kai-mania-o-tramp-kata-ton-new-york-times-meta-ti-dimosieysi-dysmenous-dimoskopisis-egklimatiki-energeia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-23",
+      "title": "Ο Τραμπ θεωρείται «εχθρός της Ευρώπης» – Η δημοσκόπηση σε επτά ευρωπαϊκές χώρες",
+      "url": "https://www.in.gr/2026/01/23/world/o-tramp-theoreitai-exthros-tis-eyropis-dimoskopisi-se-epta-eyropaikes-xores/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-27",
+      "title": "Δημοσκόπηση: «Ταβάνι» στο 27% για Μητσοτάκη – «Δεν είναι έτοιμη η Καρυστιανού για την πολιτική»",
+      "url": "https://www.in.gr/2026/01/27/politics/politiki-grammateia/dimoskopisi-tavani-sto-27-gia-mitsotaki-den-einai-etoimi-karystianou-gia-tin-politiki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-28",
+      "title": "Δημοσκόπηση: Μειώνονται τα ποσοτά της ΝΔ – Το 70% θέλει αλλαγή κυβέρνησης",
+      "url": "https://www.in.gr/2026/01/28/politics/politiki-grammateia/dimoskopisi-meionontai-ta-posota-tis-nd-70-thelei-allagi-kyvernisis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-02",
+      "title": "Δημοσκόπηση: Τέσσερις στους δέκα αναζητούν «καινούργιο κόμμα» – Δεν αρκεί το αίτημα για δικαιοσύνη και κάθαρση",
+      "url": "https://www.in.gr/2026/02/02/politics/politiki-grammateia/dimoskopisi-tesseris-stous-deka-anazitoun-kainourgio-komma-den-arkei-aitima-gia-dikaiosyni-kai-katharsi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-03",
+      "title": "Δημοσκόπηση: «Καθόλου ικανοποιημένοι» 6 στους 10 με την απόδοση της κυβέρνησης – Ακρίβεια και διαφθορά «γκρεμίζουν» την εικόνα της",
+      "url": "https://www.in.gr/2026/02/03/politics/politiki-grammateia/dimoskopisi-katholou-ikanopoiimenoi-6-stous-10-tin-apodosi-tis-kyvernisis-akriveia-kai-diafthora-gkremizoun-tin-eikona-tis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-06",
+      "title": "Δυτική Ευρώπη: Αυξάνεται η αντιπάθεια για τον Τραμπ μετά τις απειλές κατά της Γροιλανδίας – Νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2026/02/06/world/dytiki-eyropi-ayksanetai-antipatheia-gia-ton-tramp-meta-tis-apeiles-kata-tis-groilandias-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-10",
+      "title": "Δημοσκόπηση στη Γερμανία: Τα 2/3 των πολιτών θεωρούν τις ΗΠΑ μεγάλη απειλή για την παγκόσμια ειρήνη",
+      "url": "https://www.in.gr/2026/02/10/world/dimoskopisi-sti-germania-ta-2-3-ton-politon-theoroun-tis-ipa-megali-apeili-gia-tin-pagkosmia-eirini/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-11",
+      "title": "Δημοσκόπηση: Τα σκάνδαλα «θυμώνουν» τους πολίτες – ΟΠΕΚΕΠΕ και ΓΣΕΕ στο προσκήνιο",
+      "url": "https://www.in.gr/2026/02/11/politics/politiki-grammateia/dimoskopisi-ta-skandala-thymonoun-tous-polites-opekepe-kai-gsee-sto-proskinio/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-13",
+      "title": "Δημοσκόπηση: Οι πολίτες της Δύσης θεωρούν πιθανό έναν Γ’ ΠΠ αλλά δεν θέλουν θυσίες για στρατιωτικές δαπάνες",
+      "url": "https://www.in.gr/2026/02/13/world/dimoskopisi-oi-polites-tis-dysis-theoroun-pithano-enan-g-pp-alla-den-theloun-thysies-gia-stratiotikes-dapanes/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/02/19/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-7/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "Δημοσκόπηση: Μια απαισιόδοξη κοινωνία αναζητά διέξοδο σε ένα πολιτικό τοπίο που δεν πρόκειται να παραμείνει ίδιο",
+      "url": "https://www.in.gr/2026/02/19/politics/dimoskopisi-mia-apaisiodoksi-koinonia-anazita-dieksodo-se-ena-politiko-topio-pou-den-prokeitai-na-parameinei-idio/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-24",
+      "title": "ΗΠΑ: Αποκαλυπτική δημοσκόπηση – Μόνο το 21% των Αμερικανών συμφωνούν με έναν πόλεμο του Τραμπ στο Ιράν",
+      "url": "https://www.in.gr/2026/02/24/world/ipa-apokalyptiki-dimoskopisi-mono-21-ton-amerikanon-symfonoun-enan-polemo-tou-tramp-sto-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-10",
+      "title": "Δημοσκόπηση: Δύο στους τρεις πιστεύουν πως έγινε προσπάθεια συγκάλυψης στα Τέμπη",
+      "url": "https://www.in.gr/2026/03/10/politics/politiki-grammateia/dimoskopisi-dyo-stous-treis-pisteyoun-pos-egine-prospatheia-sygkalypsis-sta-tempi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-10",
+      "title": "Δημοσκόπηση: Η «καυτή πατάτα» του σκανδάλου των υποκλοπών – Έκθετη πολιτικά η κυβέρνηση μετά την απόφαση του δικαστηρίου",
+      "url": "https://www.in.gr/2026/03/10/politics/politiki-grammateia/dimoskopisi-kayti-patata-tou-skandalou-ton-ypoklopon-ektheti-politika-kyvernisi-meta-tin-apofasi-tou-dikastiriou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-11",
+      "title": "Δημοσκόπηση: Τι ανησυχεί τους Έλληνες από την ανάφλεξη στη Μέση Ανατολή – Το «νέο κόμμα» που κερδίζει έδαφος",
+      "url": "https://www.in.gr/2026/03/11/politics/politiki-grammateia/dimoskopisi-ti-anisyxei-tous-ellines-apo-tin-anafleksi-sti-mesi-anatoli-neo-komma-pou-kerdizei-edafos/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-13",
+      "title": "Δημοσκόπηση: Τα δύο «ανοιχτά τραύματα» της κυβέρνησης Μητσοτάκη εν μέσω πολέμου στη Μέση Ανατολή",
+      "url": "https://www.in.gr/2026/03/13/politics/politiki-grammateia/dimoskopisi-ta-dyo-anoixta-traymata-tis-kyvernisis-mitsotaki-en-meso-polemou-sti-mesi-anatoli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/03/19/plus/medianews/mega-gegonota-apopse-megali-dimoskopisi-tis-metron-analysis-8/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση: ο πόλεμος αυξάνει τη συσπείρωση της ΝΔ, ακρίβεια και υποκλοπές τη δυσαρέσκεια για την κυβέρνηση",
+      "url": "https://www.in.gr/2026/03/19/politics/politiki-grammateia/dimoskopisi-o-polemos-ayksanei-ti-syspeirosi-tis-nd-akriveia-kai-ypoklopes-ti-dysareskeia-gia-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-22",
+      "title": "Δημοσκόπηση: 6 στους 10 Αμερικανούς αποδοκιμάζουν τον πόλεμο στο Ιράν",
+      "url": "https://www.in.gr/2026/03/22/world/dimoskopisi-6-stous-10-amerikanous-apodokimazoun-ton-polemo-sto-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-31",
+      "title": "Δημοσκόπηση: Κάτω από τη βάση η κυβέρνηση σε κρίσιμα θέματα – Ανεπαρκή τα μέτρα στήριξης, δώρο άδωρο η αύξηση του κατώτατου, σημαντικό θέμα οι υποκλοπές",
+      "url": "https://www.in.gr/2026/03/31/politics/politiki-grammateia/dimoskopisi-kato-apo-ti-vasi-i-kyvernisi-se-krisima-themata-aneparki-ta-metra-stiriksis-doro-adoro-i-ayksisi-tou-katotatou-simantiko-thema-oi-ypoklopes/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-02",
+      "title": "Δημοσκόπηση: Στασιμότητα για τη Νέα Δημοκρατία – «Τσίμπησε» μια μονάδα το ΠΑΣΟΚ – «Ισοπαλία» Τσίπρας-Καρυστιανού",
+      "url": "https://www.in.gr/2026/04/02/politics/politiki-grammateia/dimoskopisi-stasimotita-gia-ti-nea-dimokratia-tsimpise-mia-monada-to-pasok-isopalia-tsipra-karystianou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-05",
+      "title": "Ο Ντόναλντ Τραμπ εμφανίζει δημοσκόπηση που τον παρουσιάζει με 96% θετική γνώμη ως πρόεδρο των ΗΠΑ",
+      "url": "https://www.in.gr/2026/04/05/world/o-ntonalnt-tramp-emfanizei-dimoskopisi-pou-ton-parousiazei-me-96-thetiki-gnomi-os-proedro-ton-ipa/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-06",
+      "title": "Δημοσκόπηση: Η λέξη «συγκάλυψη» χαρακτηρίζει την κυβέρνηση λένε 7 στους 10 – Χάνει έδαφος η ΝΔ από το σκάνδαλο ΟΠΕΚΕΠΕ",
+      "url": "https://www.in.gr/2026/04/06/politics/dimoskopisi-i-leksi-sygkalypsi-xaraktirizei-tin-kyvernisi-lene-7-stous-10-xanei-edafos-apo-to-skandalo-opekepe/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-17",
+      "title": "Δημοσκόπηση: Πρώτη η Ακροδεξιά στη Γερμανία, δυσαρέσκεια για τα μέτρα του Φρίντριχ Μερτς",
+      "url": "https://www.in.gr/2026/04/17/world/dimoskopisi-proti-i-akrodeksia-sti-germania-dysareskeia-gia-ta-metra-tou-frintrix-merts/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Δημοσκόπηση: «Χαστούκι» στις κυβερνητικές κραυγές για την Ευρωπαϊκή Εισαγγελία – Το «εφέ πολέμου» του Μαξίμου εξανεμίζεται",
+      "url": "https://www.in.gr/2026/04/21/politics/politiki-grammateia/dimoskopisi-xastouki-stis-kyvernitikes-krayges-gia-tin-eyropaiki-eisaggelia-to-efe-polemou-tou-maksimou-eksanemizetai/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Κρυφή δημοσκόπηση δείχνει τους πραγματικούς συσχετισμούς – Με ορμή το κόμμα Τσίπρα ξεπερνά το ΠΑΣΟΚ και «απειλεί» τον Μητσοτάκη",
+      "url": "https://www.in.gr/2026/04/21/politics/politiki-grammateia/kryfi-dimoskopisi-deixnei-tous-pragmatikous-sysxetismous-me-ormi-to-komma-tsipra-kseperna-to-pasok-kai-apeilei-ton-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Τραμπ: Η πνευματική διαύγεια του προέδρου υπό αμφισβήτηση – Τι δείχνει δημοσκόπηση στις ΗΠΑ",
+      "url": "https://www.in.gr/2026/04/21/world/tramp-i-pneymatiki-diaygeia-tou-proedrou-ypo-amfisvitisi-ti-deixnei-dimoskopisi-stis-ipa/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/04/29/plus/medianews/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Δημοσκόπηση: Η κρίση νομιμοποίησης οδηγεί σε κατάρρευση τα ποσοστά της ΝΔ",
+      "url": "https://www.in.gr/2026/04/29/politics/dimoskopisi-i-krisi-nomimopoiisis-odigei-se-katarreysi-ta-pososta-tis-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-30",
+      "title": "Δημοσκόπηση: Οι κόκκινες κάρτες των πολιτών στην κυβέρνηση – Σε ελεύθερη πτώση η ΝΔ",
+      "url": "https://www.in.gr/2026/04/30/politics/politiki-grammateia/dimoskopisi-oi-kokkines-kartes-ton-politon-stin-kyvernisi-se-eleytheri-ptosi-i-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-03",
+      "title": "Δημοσκόπηση: Η μεγάλη «αιμορραγία» της κυβέρνησης – Χάνει το Κέντρο, σημαντική φθορά σε κρίσιμες ηλικιακές ομάδες",
+      "url": "https://www.in.gr/2026/05/03/politics/politiki-grammateia/dimoskopisi-i-megali-aimorragia-tis-kyvernisis-xanei-to-kentro-simantiki-fthora-se-krisimes-ilikiakes-omades/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-04",
+      "title": "Δημοσκόπηση: Χωρίς «φρένο» η καθοδική πορεία της ΝΔ – Ανεβασμένο το ΠΑΣΟΚ, κερδίζει πόντους το «κόμμα Τσίπρα»",
+      "url": "https://www.in.gr/2026/05/04/politics/politiki-grammateia/dimoskopisi-xoris-freno-i-kathodiki-poreia-tis-nd-anevasmeno-to-pasok-kerdizei-pontous-tou-komma-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-05",
+      "title": "Δημοσκόπηση: Τι κυβέρνηση θέλουν οι ψηφοφόροι, ανάλογα με το κόμμα που ψηφίζουν, αν δεν επιτευχθεί αυτονομία",
+      "url": "https://www.in.gr/2026/05/05/politics/politiki-grammateia/dimoskopisi-ti-kyvernisi-theloun-oi-psifoforoi-analoga-me-to-komma-pou-psifizoun-an-den-epiteyxthei-aytonomia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-06",
+      "title": "Δημοσκόπηση: Ένα «καράβι» σε λάθος… κατεύθυνση – Γιατί οι πολίτες νιώθουν αποκλεισμένοι",
+      "url": "https://www.in.gr/2026/05/06/politics/politiki-grammateia/dimoskopisi-ena-karavi-se-lathos-kateythynsi-giati-oi-polites-niothoun-apokleismenoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "Δημοσκόπηση: Τον δρόμο της εξόδου δείχνουν οι πολίτες σε Μητσοτάκη-ΝΔ – Εμπιστοσύνη σε Κοβέσι, συντριπτικό «ναι» σε εξεταστική για υποκλοπές",
+      "url": "https://www.in.gr/2026/05/07/politics/politiki-grammateia/dimoskopisi-ton-dromo-tis-eksodou-deixnoun-oi-polites-se-mitsotaki-nd-empistosyni-se-kovesi-syntriptiko-nai-se-eksetastiki-gia-ypoklopes/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-11",
+      "title": "Δημοσκόπηση: «Ανώμαλη προσγείωση» για τη Νέα Δημοκρατία – Δυναμικό «μπάσιμο» για το «κόμμα Τσίπρα»",
+      "url": "https://www.in.gr/2026/05/11/politics/politiki-grammateia/dimoskopisi-anomali-prosgeiosi-gia-ti-nea-dimokratia-dynamiko-mpasimo-gia-to-komma-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-12",
+      "title": "Δημοσκόπηση: Αντίπαλο δέος του Μητσοτάκη ο Τσίπρας – Τι περικόπτουν οι πολίτες λόγω του νέου κύματος ακρίβειας",
+      "url": "https://www.in.gr/2026/05/12/politics/politiki-grammateia/dimoskopisi-antipalo-deos-ston-mitsotaki-o-tsipras-ti-perikoptoun-oi-polites-logo-tou-neou-kymatos-akriveias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-12",
+      "title": "Δημοσκόπηση: Η κυβέρνηση υπεύθυνη για την ακρίβεια και ο όχι ο πόλεμος στο Ιράν – Δεν βοήθησαν τα μέτρα λένε 6 στους 10",
+      "url": "https://www.in.gr/2026/05/12/politics/politiki-grammateia/dimoskopisi-i-kyvernisi-ypeythyni-gia-tin-akriveia-kai-o-oxi-o-polemos-sto-iran-den-voithisan-ta-metra-lene-6-stous-10/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-19",
+      "title": "Θα αποφύγει τη μείωση επιτοκίων η Fed – Τι δείχνει δημοσκόπηση του Reuters",
+      "url": "https://www.in.gr/2026/05/19/economy/diethnis-oikonomia/tha-apofygei-ti-meiosi-epitokion-i-fed-ti-deixnei-dimoskopisi-tou-reuters/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-19",
+      "title": "Δημοσκόπηση: Συντριπτική δυσαρέσκεια για την κυβέρνηση – Πορεία προς τα πίσω, συμπιεσμένα εισοδήματα και θεσμική απαξίωση",
+      "url": "https://www.in.gr/2026/05/19/politics/politiki-grammateia/dimoskopisi-syntriptiki-dysareskeia-gia-tin-kyvernisi-poreia-pros-ta-piso-sympiesmena-eisodimata-kai-thesmiki-apaksiosi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-26",
+      "title": "Δημοσκόπηση: Ανακατατάξεις στο πολιτικό σκηνικό φέρνουν Τσίπρας-Καρυστιανού – Το νέο τοπίο που… χάραξε",
+      "url": "https://www.in.gr/2026/05/26/politics/politiki-grammateia/dimoskopisi-anakatatakseis-sto-politiko-skiniko-fernoun-tsipras-karystianou-to-neo-topio-pou-xarakse/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-27",
+      "title": "Δημοσκόπηση: Δεύτερο κόμμα ήδη, πριν την επίσημη ανακοίνωση, η ΕΛΑΣ με 16,1% – Το 39% βλέπει στον Τσίπρα το αντίπαλο δέος στον Μητσοτάκη",
+      "url": "https://www.in.gr/2026/05/27/politics/politiki-grammateia/dimoskopisi-deytero-komma-idi-prin-tin-episimi-anakoinosi-i-elas-me-161-to-39-vlepei-ston-tsipra-to-antipalo-deos-ston-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-29",
+      "title": "Δημοσκόπηση: Στη δεύτερη θέση η ΕΛΑΣ – Ο Τσίπρας ισχυρότερος αντίπαλος του Μητσοτάκη – Μάχη ΠΑΣΟΚ με Καρυστιανού για την τρίτη θέση",
+      "url": "https://www.in.gr/2026/05/29/politics/politiki-grammateia/dimoskopisi-sti-deyteri-thesi-i-elas-o-tsipras-isxyroteros-antipalos-tou-mitsotaki-maxi-pasok-me-karystianou-gia-tin-triti-thesi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Δημοσκόπηση: Ανατροπή και αλλαγή συσχετισμών – Υποχωρεί η ΝΔ, σταθερά στη δεύτερη θέση η ΕΛΑΣ του Τσίπρα, τέταρτο το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2026/06/01/politics/politiki-grammateia/dimoskopisi-anatropi-kai-allagi-sysxetismon-ypoxorei-i-nd-stathera-sti-deyteri-thesi-i-elas-tou-tsipra-tetarto-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Γερμανία: Νέα δημοσκόπηση – Τι λένε για ενδεχόμενη παραίτηση Μερτς οι ψηφοφόροι",
+      "url": "https://www.in.gr/2026/06/01/world/germania-nea-dimoskopisi-ti-lene-gia-endexomeni-paraitisi-merts-oi-psifoforoi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση: Το 69,1% θέλει αλλαγή κυβέρνησης, η ΕΛΑΣ του Τσίπρα αποτελεί αξιόπιστη εναλλακτική κυβερνητική πρόταση",
+      "url": "https://www.in.gr/2026/06/03/politics/politiki-grammateia/dimoskopisi-to-691-thelei-allagi-kyvernisis-i-elas-tou-tsipra-apotelei-aksiopisti-enallaktiki-kyvernitiki-protasi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων «MEGA Γεγονότα»",
+      "url": "https://www.in.gr/2026/06/04/plus/medianews/i-megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Δημοσκόπηση: Το 41% φοβάται νέα θητεία Μητσοτάκη – Η ΕΛΑΣ δεύτερο κόμμα, με μονοψήφια διαφορά από τη ΝΔ",
+      "url": "https://www.in.gr/2026/06/05/politics/dimoskopisi-to-41-fovatai-nea-thiteia-mitsotaki-i-elas-deytero-komma-me-monopsifia-diafora-apo-ti-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Δημοσκόπηση: Σε συμπληγάδες η κυβέρνηση – Το «καράβι» σε λάθος κατεύθυνση – Κάθε πέρσι και καλύτερα",
+      "url": "https://www.in.gr/2026/06/05/politics/politiki-grammateia/dimoskopisi-se-sympligades-i-kyvernisi-to-karavi-se-lathos-kateythynsi-kathe-persi-kai-kalytera/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-06",
+      "title": "Δημοσκόπηση: Υποχωρεί η Νέα Δημοκρατία – Με διαφορά δεύτερη η ΕΛΑΣ του Τσίπρα – Σηκώνονται από τον «καναπέ» οι ψηφοφόροι",
+      "url": "https://www.in.gr/2026/06/06/politics/politiki-grammateia/dimoskopisi-ypoxorei-i-nea-dimokratia-me-diafora-deyteri-i-elas-tou-tsipra-sikonontai-apo-ton-kanape-oi-psifoforoi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-08",
+      "title": "Δημοσκόπηση για τη Θεσσαλονίκη: Χαμηλές πτήσεις για τη ΝΔ, σταθερά δεύτερη η ΕΛΑΣ του Τσίπρα, μάχη ΠΑΣΟΚ με Καρυστιανού για την τρίτη θέση",
+      "url": "https://www.in.gr/2026/06/08/politics/politiki-grammateia/dimoskopisi-gia-ti-thessaloniki-xamiles-ptiseis-gia-ti-nd-stathera-deyteri-i-elas-tou-tsipra-maxi-pasok-me-karystianou-gia-tin-triti-thesi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-09",
+      "title": "Δημοσκόπηση: Οκτακομματική Βουλή – Μακριά από αυτοδυναμία η ΝΔ, σταθερά 2η η ΕΛΑΣ, τρίτο το ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2026/06/09/politics/politiki-grammateia/dimoskopisi-oktakommatiki-vouli-makria-apo-aytodynamia-i-nd-stathera-2i-i-elas-trito-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-16",
+      "title": "Δημοσκόπηση: Κάθε πέρσι και καλύτερα… Λιγότεροι θα μπορέσουν φέτος να πάνε διακοπές",
+      "url": "https://www.in.gr/2026/06/16/greece/dimoskopisi-kathe-persi-kai-kalytera-ligoteroi-tha-mporesoun-fetos-na-pane-diakopes/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-24",
+      "title": "Δημοσκόπηση: Αντίπαλος πόλος της ΝΔ η ΕΛΑΣ του Τσίπρα με μονοψήφια διαφορά για πρώτη φορά από το 2016 – Τέταρτο κόμμα το ΠΑΣΟΚ, πίσω από Καρυστιανού",
+      "url": "https://www.in.gr/2026/06/24/politics/politiki-grammateia/dimoskopisi-antipalos-polos-tis-nd-i-elas-tou-tsipra-me-monopsifia-diafora-gia-proti-fora-apo-to-2016-tetarto-komma-to-pasok-piso-apo-karystianou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-24",
+      "title": "Δημοσκόπηση ΗΠΑ: Μόνο ένας στους τέσσερις πιστεύει ότι ο πόλεμος στο Ιράν άξιζε το κόστος του",
+      "url": "https://www.in.gr/2026/06/24/world/dimoskopisi-ipa-mono-enas-stous-tesseris-pisteyei-oti-o-polemos-sto-iran-aksize-to-kostos-tou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση: Η πλειοψηφία ζητά άλλη κυβέρνηση, ζουν χειρότερα από ό,τι το 2019 – Ενισχύεται η ΕΛΑΣ – Υποχωρούν ΠΑΣΟΚ και «Ελπίδα»",
+      "url": "https://www.in.gr/2026/06/27/politics/politiki-grammateia/dimoskopisi-i-pleiopsifia-zita-alli-kyvernisi-zoun-xeirotera-apo-oti-to-2019-enisxyetai-i-elas-ypoxoroun-pasok-kai-elpida/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-30",
+      "title": "Δημοσκόπηση: Παγιώνεται το δίπολο ΝΔ-ΕΛΑΣ – Ντέρμπι για την τρίτη θέση – Ένας στους τρεις Νεοδημοκράτες αξιολογούν αρνητικά την κυβέρνηση",
+      "url": "https://www.in.gr/2026/06/30/politics/politiki-grammateia/dimoskopisi-pagionetai-to-dipolo-nd-elas-ntermpi-gia-tin-triti-thesi-enas-stous-treis-neodimokrates-aksiologoun-arnitika-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-30",
+      "title": "Δημοσκόπηση: Πολιτική αλλαγή «ψηφίζουν» οι πολίτες – «Καταψηφίζουν» το δίλημμα «σταθερότητα ή ακυβερνησία»",
+      "url": "https://www.in.gr/2026/06/30/politics/politiki-grammateia/dimoskopisi-politiki-allagi-psifizoun-oi-polites-katapsifizoun-to-dilimma-statherotita-i-akyvernisia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Δημοσκόπηση: «Κερδίζουν» οι δεύτερες εκλογές σε περίπτωση μη αυτοδυναμίας – Tι «ψηφίζουν» όσοι σηκωθούν από τον καναπέ",
+      "url": "https://www.in.gr/2026/07/01/politics/politiki-grammateia/dimoskopisi-kerdizoun-oi-deyteres-ekloges-se-periptosi-mi-aytodynamias-ti-psifizoun-osoi-sikothoun-apo-ton-kanape/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Γερμανία – δημοσκόπηση: Παραμένει πρώτη η ακροδεξιά AfD – Σημαντικότερο θέμα οι συντάξεις",
+      "url": "https://www.in.gr/2026/07/01/world/germania-dimoskopisi-paramenei-proti-i-akrodeksia-afd-simantikotero-thema-oi-syntakseis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "MEGA Γεγονότα: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/07/02/plus/medianews/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "Δημοσκόπηση MEGA: Πολιτική αλλαγή έναντι σταθερότητας ζητά το 60% – Αντίπαλος πόλος της ΝΔ η ΕΛΑΣ του Τσίπρα",
+      "url": "https://www.in.gr/2026/07/02/politics/politiki-grammateia/dimoskopisi-mega-politiki-allagi-enanti-statherotitas-zita-to-60-antipalos-polos-tis-nd-i-elas-tou-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-03",
+      "title": "Δημοσκόπηση: «Τάνγκο για δύο» με το ρυθμό να δίνουν… οι αναποφάσιστοι",
+      "url": "https://www.in.gr/2026/07/03/politics/politiki-grammateia/dimoskopisi-tangko-gia-dyo-me-to-rythmo-na-dinoun-oi-anapofasistoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-06",
+      "title": "Δημοσκόπηση Prorata: Μονοψήφια η διαφορά ΝΔ και ΕΛΑΣ – Σε λάθος κατεύθυνση η χώρα λέει το 69%",
+      "url": "https://www.in.gr/2026/07/06/politics/dimoskopisi-prorata-monopsifia-i-diafora-nd-kai-elas-se-lathos-kateythynsi-i-xora-leei-to-69/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-07",
+      "title": "Δημοσκόπηση: Με Εμπαπέ οι κεντρώοι και δεξιοί ψηφοφόροι – Με Γιαμάλ και Μέσι οι αριστεροί",
+      "url": "https://www.in.gr/2026/07/07/politics/paraskinio/dimoskopisi-me-empape-oi-kentrooi-kai-deksioi-psifoforoi-me-giamal-kai-mesi-oi-aristeroi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Δημοσκόπηση: Πρώτος σε δημοτικότητα υπουργός ο Νίκος Δένδιας – Σε ανοδική τροχιά ο Βασίλης Κικίλιας",
+      "url": "https://www.in.gr/2026/07/09/politics/politiki-grammateia/dimoskopisi-protos-se-dimotikotita-ypourgos-o-nikos-dendias-se-anodiki-troxia-o-vasilis-kikilias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-10",
+      "title": "Δημοσκόπηση: «Πατάει γκάζι» η ΕΛΑΣ και μειώνει την απόσταση από τη ΝΔ – Οι πρόωρες εκλογές «κερδίζουν»",
+      "url": "https://www.in.gr/2026/07/10/politics/politiki-grammateia/dimoskopisi-pataei-gkazi-i-elas-kai-meionei-tin-apostasi-apo-ti-nd-oi-proores-ekloges-kerdizoun/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-11",
+      "title": "Δημοσκόπηση: «Μεγαλύτερα τα προβλήματα από το 2019 – Ανύπαρκτο επιτελικό κράτος», δηλώνει η πλειοψηφία",
+      "url": "https://www.in.gr/2026/07/11/politics/politiki-grammateia/dimoskopisi-megalytera-ta-provlimata-apo-to-2019-anyparkto-epiteliko-kratos-dilonei-i-pleiopsifia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-14",
+      "title": "Δημοσκόπηση: «Σφήνα» στην κυριαρχία της Νέας Δημοκρατίας μπαίνει σε δύο κρίσιμους τομείς η ΕΛΑΣ",
+      "url": "https://www.in.gr/2026/07/14/politics/politiki-grammateia/dimoskopisi-sfina-stin-kyriarxia-tis-neas-dimokratias-mpainei-se-dyo-krisimous-tomeis-i-elas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-15",
+      "title": "Δημοσκόπηση: Σε απόσταση αναπνοής ΝΔ – ΕΛΑΣ στην Αχαΐα – Αλλάζει τις ισορροπίες το «κόμμα Σαμαρά»",
+      "url": "https://www.in.gr/2026/07/15/politics/politiki-grammateia/dimoskopisi-se-apostasi-anapnois-nd-elas-stin-axaia-allazei-tis-isorropies-to-komma-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-26",
+      "title": "Δημοσκόπηση: Παγιώνεται στη δεύτερη θέση η ΕΛΑΣ – Μάχη για τους κεντρώους και τους «χωρίς ταύτιση» ψηφοφόρους",
+      "url": "https://www.in.gr/2026/07/26/politics/politiki-grammateia/dimoskopisi-pagionetai-sti-deyteri-thesi-i-elas-maxi-gia-tous-kentroous-kai-tous-xoris-taytisi-psifoforous/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-08-06",
+      "title": "Δημοσκόπηση ΗΠΑ: Χάος στη Μέση Ανατολή βλέπουν οι Αμερικανοί λόγω της πολιτικής Τραμπ στο Ιράν",
+      "url": "https://www.in.gr/2026/08/06/world/dimoskopisi-ipa-xaos-sti-mesi-anatoli-vlepoun-oi-amerikanoi-logo-tis-politikis-tramp-sto-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-16",
+      "title": "Δημοσκόπηση FT: Δυσαρέσκεια των Αμερικανών ψηφοφόρων για την οικονομία υπό την προεδρία Τραμπ",
+      "url": "https://www.in.gr/2026/08/16/world/dimoskopisi-ft-dysareskeia-ton-amerikanon-psifoforon-gia-tin-oikonomia-ypo-tin-proedria-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-18",
+      "title": "Δημοσκόπηση ΗΠΑ: Στο ναδίρ η δημοτικότητα του Τραμπ – Μόλις 33% εγκρίνει τις ενέργειές του",
+      "url": "https://www.in.gr/2026/08/18/world/dimoskopisi-ipa-sto-nadir-i-dimotikotita-tou-tramp-molis-33-egkrinei-tis-energeies-tou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-01",
+      "title": "Δημοσκόπηση-κόλαφος για τον Τραμπ ενόψει ενδιάμεσων εκλογών",
+      "url": "https://www.in.gr/2026/09/01/world/dimoskopisi-kolafos-gia-ton-tramp-enopsei-endiameson-eklogon/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-11",
+      "title": "Βραζιλία: Οριακό προβάδισμα του Φλάβιο Μπολσονάρο στον δεύτερο γύρο, δίνει δημοσκόπηση",
+      "url": "https://www.in.gr/2026/09/11/world/vrazilia-oriako-provadisma-tou-flavio-mpolsonaro-ston-deytero-gyro-dinei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-12",
+      "title": "Δημοσκόπηση: 2 στους 3 ζητούν πολιτική αλλαγή – Ενισχύεται η ΕΛΑΣ, μονοψήφια η διαφορά με τη ΝΔ",
+      "url": "https://www.in.gr/2026/09/12/politics/politiki-grammateia/dimoskopisi-2-stous-3-zitoun-politiki-allagi-enisxyetai-i-elas-monopsifia-i-diafora-me-ti-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-13",
+      "title": "Γερμανία: Η AfD διευρύνει το προβάδισμά της έναντι των συντηρητικών του Μερτς σε πανεθνική δημοσκόπηση",
+      "url": "https://www.in.gr/2026/09/13/world/germania-i-afd-dieyrynei-to-provadisma-tis-enanti-ton-syntiritikon-tou-merts-se-panethniki-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-14",
+      "title": "Βραζιλία: Νέα δημοσκόπηση – Ο Λούλα ανακτά ελαφρύ προβάδισμα επί του Μπολσονάρο",
+      "url": "https://www.in.gr/2026/09/14/world/vrazilia-nea-dimoskopisi-o-loula-anakta-elafry-provadisma-epi-tou-mpolsonaro/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-15",
+      "title": "Νέα δημοσκόπηση στις ΗΠΑ: Η εμπιστοσύνη στα εμβόλια κατά της ιλαράς μειώνεται",
+      "url": "https://www.in.gr/2026/09/15/in-science/emvolia/nea-dimoskopisi-stis-ipa-i-empistosyni-sta-emvolia-kata-tis-ilaras-meionetai/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-15",
+      "title": "Γερμανία – Δημοσκόπηση: Στο 30% για πρώτη φορά η AfD – «Ακατάλληλος» ο Μερτς",
+      "url": "https://www.in.gr/2026/09/15/world/germania-dimoskopisi-sto-30-gia-proti-fora-i-afd-akatallilos-o-merts/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Δημοσκόπηση: ΔΕΘ χωρίς κερδισμένους – Πώς αξιολογούν τα προγράμματα των κομμάτων οι πολίτες",
+      "url": "https://www.in.gr/2026/09/16/politics/epikairotita/dimoskopisi-deth-xoris-kerdismenous-pos-aksiologoun-ta-programmata-ton-kommaton-oi-polites/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Δημοσκόπηση: Ελάχιστη σημασία είχε η ΔΕΘ για τους πολίτες – Δεν έπεισαν οι εξαγγελίες",
+      "url": "https://www.in.gr/2026/09/16/politics/epikairotita/dimoskopisi-elaxisti-simasia-eixe-i-deth-gia-tous-polites-den-epeisan-oi-eksaggelies/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-18",
+      "title": "Δημοσκόπηση: Γκρεμίζει το ποσοστό της ΝΔ το «κόμμα Σαμαρά» και ψαλιδίζει τη διαφορά ΝΔ – ΕΛΑΣ κάτω από 6%",
+      "url": "https://www.in.gr/2026/09/18/politics/epikairotita/dimoskopisi-edraionetai-i-monopsifia-i-diafora-tis-nd-me-tin-elas-gkremizei-to-pososto-tis-nd-to-komma-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-18",
+      "title": "Γερμανία: Σχεδόν οι μισοί ψηφοφόροι αναμένουν αντικατάσταση του Μερτς μέσα στο 2026, δείχνει δημοσκόπηση",
+      "url": "https://www.in.gr/2026/09/18/world/germania-sxedon-oi-misoi-psifoforoi-anamenoun-antikatastasi-tou-merts-mesa-sto-2026-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-21",
+      "title": "Δημοσκόπηση: Αποδοκιμασία των μέτρων της κυβέρνησης για την ακρίβεια –  Επτά στους δέκα θέλουν αλλαγή διακυβέρνησης",
+      "url": "https://www.in.gr/2026/09/21/politics/epikairotita/dimoskopisi-apodokimasia-ton-metron-tis-kyvernisis-gia-tin-akriveia-epta-stous-deka-theloun-allagi-diakyvernisis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Δημοσκόπηση: Σε λάθος κατεύθυνση οδεύει η χώρα – Δεν πιστεύουν σε αυτοδυναμία της ΝΔ οι πολίτες",
+      "url": "https://www.in.gr/2026/09/22/politics/epikairotita/dimoskopisi-se-lathos-kateythynsi-odeyei-i-xora-den-pisteyoun-se-aytodynamia-tis-nd-oi-polites/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Τεχνητή Νοημοσύνη: Ο τρόμος που εξαπλώνεται σε όλο τον πλανήτη έγινε… δημοσκόπηση",
+      "url": "https://www.in.gr/2026/09/23/world/texniti-noimosyni-o-tromos-pou-eksaplonetai-se-olo-ton-planiti-egine-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/09/24/plus/medianews/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Δημοσκόπηση: Ισχυρό αίτημα πολιτικής αλλαγής – γονατίζει την κοινωνία η ακρίβεια",
+      "url": "https://www.in.gr/2026/09/24/politics/dimoskopisi-isxyro-aitima-politikis-allagis-gonatizei-tin-koinonia-i-akriveia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-25",
+      "title": "Δημοσκόπηση: Οι φόβοι Μαξίμου για το κόμμα Σαμαρά επιβεβαιώνονται – Παίρνει 1 στους 5 από τους σίγουρους ψηφοφόρους της ΝΔ",
+      "url": "https://www.in.gr/2026/09/25/politics/politiki-grammateia/dimoskopisi-oi-fovoi-maksimou-gia-to-komma-samara-epivevaionontai-pairnei-1-stous-5-apo-tous-sigourous-psifoforous-tis-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Σοβαρή καταγγελία στο ΕΣΡ για «δημοσκόπηση» που επιδιώκει «εσκεμμένη παραπλάνηση των ψηφοφόρων»",
+      "url": "https://www.in.gr/2026/09/29/politics/sovari-kataggelia-sto-esr-gia-dimoskopisi-pou-epidiokei-eskemmeni-paraplanisi-ton-psifoforon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Δημοσκόπηση θέλει τον γερουσιαστή Μπολσονάρου να έχει μικρό προβάδισμα έναντι του προέδρου Λούλα",
+      "url": "https://www.in.gr/2026/10/09/world/dimoskopisi-thelei-ton-gerousiasti-mpolsonarou-na-exei-mikro-provadisma-enanti-tou-proedrou-loula/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Metron Analysis – Τα πρώτα στοιχεία: Απαισιόδοξοι για τον χειμώνα 7 στους 10 – Δύσκολα τα βγάζει πέρα το 82%",
+      "url": "https://www.in.gr/2026/10/13/politics/dimoskopisi-metron-analysis-ta-prota-stoixeia-apaisiodoksoi-gia-to-xeimona-7-stous-10-dyskola-ta-vgazei-pera-to-82/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση: Η πολιτική αλλαγή «κερδίζει» τη σταθερότητα – Μικρή πτώση στο ποσοστό της ΝΔ και «καθαρά» δεύτερη η ΕΛΑΣ",
+      "url": "https://www.in.gr/2026/10/13/politics/epikairotita/dimoskopisi-i-politiki-allagi-kerdizei-ti-statherotita-mikri-ptosi-sto-pososto-tis-nd-kai-kathara-deyteri-i-elas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Φαναράς για δημοσκόπηση Metron Analysis: Το 74% προσδοκά να βελτιωθούν τα πράγματα από την επόμενη κυβέρνηση",
+      "url": "https://www.in.gr/2026/10/13/politics/politiki-grammateia/dimoskopisi-metron-analysis-o-stratos-fanaras-parousiazei-ta-eyrimata-sto-mega-news-1046/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Γαλλία: Νέα δημοσκόπηση – Προηγείται η Λεπέν, ακολουθεί ο Μελανσόν",
+      "url": "https://www.in.gr/2026/10/14/world/gallia-nea-dimoskopisi-proigeitai-i-lepen-akolouthei-o-melanson/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Ισπανία: Ισχυρό προβάδισμα για τους Σοσιαλιστές του Σάντσεθ έναντι του Λαϊκού Κόμματος σε νέα δημοσκόπηση",
+      "url": "https://www.in.gr/2026/10/14/world/ispania-isxyro-provadisma-gia-tous-sosialistes-tou-santseth-enanti-tou-laikou-kommatos-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "Εκλογές στη Βραζιλία: Νέα δημοσκόπηση δίνει στον Μπολσονάρο την προεδρία – Μειωμένη η διαφορά με τον Λούλα",
+      "url": "https://www.in.gr/2026/10/16/world/ekloges-sti-vrazilia-nea-dimoskopisi-dinei-ston-mpolsonaro-tin-proedria-meiomeni-i-diafora-me-ton-loula/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "Γαλλία: Νέα δημοσκόπηση για τις προεδρικές εκλογές – Πώς αλλάζει το σκηνικό η υποψηφιότητα του Γκλικσμάν",
+      "url": "https://www.in.gr/2026/10/16/world/gallia-nea-dimoskopisi-gia-tis-proedrikes-ekloges-pos-allazei-to-skiniko-i-ypopsifiotita-tou-gkliksman/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Ανατροπές σε δημοσκόπηση για την περιφέρεια Αττικής – «Κόκκινη κάρτα» στην κυβέρνηση για τα μέτρα κατά της ακρίβειας",
+      "url": "https://www.in.gr/2026/10/20/politics/politiki-grammateia/anatropes-se-dimoskopisi-gia-tin-perifereia-attikis-kokkini-karta-stin-kyvernisi-gia-ta-metra-kata-tis-akriveias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "ΠΑΣΟΚ: Με 36 βουλευτές το κόμμα – Η προσχώρηση Κοροβέση και η δημοσκόπηση στην Αττική",
+      "url": "https://www.in.gr/2026/10/21/politics/pasok-me-36-vouleytes-to-komma-i-prosxorisi-korovesi-kai-i-dimoskopisi-stin-attiki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/10/22/plus/medianews/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση: Τείχος λαϊκής δυσαρέσκειας απέναντι στην κυβέρνηση – «Ταβάνι» της ΝΔ στην πρόθεση ψήφου το 25%",
+      "url": "https://www.in.gr/2026/10/22/politics/dimoskopisi-teixos-laikis-dysareskeias-apenanti-stin-kyvernisi-tavani-tis-nd-stin-prothesi-psifou-to-25/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση: Το κόστος ζωής βγάζει την επόμενη κυβέρνηση – Τα κίνητρα για την επιλογή της ψήφου",
+      "url": "https://www.in.gr/2026/10/22/politics/dimoskopisi-to-kostos-zois-vgazei-tin-epomeni-kyvernisi-ta-kinitra-gia-tin-epilogi-tis-psifou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-25",
+      "title": "Τραμπ: Νέα δημοσκόπηση – Οι ψηφοφόροι συνδέουν τη διαφθορά στην κυβέρνηση με την αύξηση του κόστους ζωής",
+      "url": "https://www.in.gr/2026/10/25/world/tramp-nea-dimoskopisi-oi-psifoforoi-syndeoun-ti-diafthora-stin-kyvernisi-me-tin-ayksisi-tou-kostous-zois/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Δημοσκόπηση: «Όχι» σε τρίτη θητεία Μητσοτάκη λένε 7 στους 10 – Στην κυβέρνηση ο «λογαριασμός» για την ακρίβεια",
+      "url": "https://www.in.gr/2026/11/02/politics/epikairotita/dimoskopisi-oxi-se-triti-thiteia-mitsotaki-lene-7-stous-10-stin-kyvernisi-o-logariasmos-gia-tin-akriveia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Οι περισσότεροι Ευρωπαίοι επιθυμούν δράση για την κλιματική κρίση, αλλά όχι με κάθε κόστος, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2026/11/06/in-science/perivallon-b-science/oi-perissoteroi-eyropaioi-epithymoun-drasi-gia-tin-klimatiki-krisi-alla-oxi-me-kathe-kostos-symfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Γαλλία: Νέα απεργία στις 17 Νοέμβρη – Μελανσόν και Λεπέν περνούν στον δεύτερο γύρο σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2026/11/09/world/gallia-nea-apergia-stis-17-noemvri-melanson-kai-lepen-pernoun-ston-deytero-gyro-symfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Δημοσκόπηση: Πάνω από 7 στους 10 πολίτες δεν εμπιστεύονται την κυβέρνηση να αντιμετωπίσει το ενεργειακό κόστος και την ακρίβεια",
+      "url": "https://www.in.gr/2026/11/11/politics/politiki-grammateia/dimoskopisi-pano-apo-7-stous-10-polites-den-empisteyontai-tin-kyvernisi-na-antimetopisei-to-energeiako-kostos-kai-tin-akriveia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Δημοσκόπηση: Δυσαρεστημένοι 6 στους 10 από την κυβέρνηση – Ευθύνες στη ΝΔ για την τοξικότητα στον πολιτικό διάλογο",
+      "url": "https://www.in.gr/2026/11/12/politics/epikairotita/dimoskopisi-dysarestimenoi-6-stous-10-apo-tin-kyvernisi-eythynes-sti-nd-gia-tin-toksikotita-ston-politiko-dialogo/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Δημοσκόπηση: «Κολλημένη η βελόνα» της Νέας Δημοκρατίας – Κερδίζουν έδαφος ΕΛΑΣ και ΠΑΣΟΚ",
+      "url": "https://www.in.gr/2026/11/16/politics/politiki-grammateia/dimoskopisi-kollimeni-i-velona-tis-neas-dimokratias-kerdizoun-edafos-elas-kai-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Δημοσκόπηση: Οι ανοιχτές πληγές του ΠΑΣΟΚ στον δρόμο προς τις κάλπες – Το 18,5% προτιμά Μητσοτάκη έναντι Ανδρουλάκη",
+      "url": "https://www.in.gr/2026/11/17/politics/politiki-grammateia/dimoskopisi-i-anoixti-pligi-tou-pasok-ston-dromo-pros-tis-kalpes-o-ek-deksion-kindynos-na-xasei-krisimes-dynameis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.in.gr/2026/11/19/plus/medianews/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-4/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Δημοσκόπηση-χαστούκι για τη ΝΔ – 24,1% πρόθεση ψήφου – καθολική αποδοκιμασία κυβέρνησης – 62% θέλουν πολιτική αλλαγή",
+      "url": "https://www.in.gr/2026/11/19/politics/dimoskopisi-xastouki-gia-ti-nd-241-prothesi-psifou-katholiki-apodokimasia-kyvernisis-62-theloun-politiki-allagi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Δημοσκόπηση: Κερδίζει έδαφος το αίτημα για πολιτική αλλαγή – Ισχυρό το αποτύπωμα της κριτικής Σαμαρά",
+      "url": "https://www.in.gr/2026/11/19/politics/politiki-grammateia/dimoskopisi-kerdizei-edafos-to-aitima-gia-politiki-allagi-isxyro-to-apotypoma-tis-kritikis-samara/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Δημοσκόπηση: Πρώτη αλλά κάτω από το 25% η Νέα Δημοκρατία – Σε λανθασμένη κατεύθυνση η χώρα λέει το 63%",
+      "url": "https://www.in.gr/2026/11/22/politics/politiki-grammateia/dimoskopisi-proti-alla-kato-apo-to-25-i-nea-dimokratia-se-lanthasmeni-kateythynsi-i-xora-leei-to-63/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Δημοσκόπηση για την Ήπειρο: Ντέρμπι ΝΔ-ΕΛΑΣ για την πρωτιά – Μοιρασμένο το προβάδισμα στους τέσσερις νομούς",
+      "url": "https://www.in.gr/2026/11/25/politics/politiki-grammateia/dimoskopisi-gia-tin-ipeiro-ntermpi-nd-elas-gia-tin-protia-moirasmeno-to-provadisma-stous-tesseris-nomous/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Δημοσκόπηση: Στο 23,6% η πρόθεση ψήφου για τη ΝΔ – Δεύτερη η ΕΛΑΣ – Ακρίβεια και εισόδημα το δίλημμα της κάλπης",
+      "url": "https://www.in.gr/2026/12/03/politics/epikairotita/dimoskopisi-sto-236-i-prothesi-psifou-gia-ti-nd-deyteri-i-elas-akriveia-kai-eisodima-to-dilimma-tis-kalpis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Τουρκία: Η ακρίβεια προκαλεί δυσαρέσκεια στη βάση του AKP – Στο 30% οι αναποφάσιστοι σύμφωνα με δημοσκόπηση",
+      "url": "https://www.in.gr/2026/12/04/world/tourkia-i-akriveia-prokalei-dysareskeia-sti-vasi-tou-akp-sto-30-oi-anapofasistoi-symfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Δημοσκόπηση: Η κυβερνησιμότητα δεν είναι κριτήριο για τις πρώτες κάλπες – Απογοήτευση και οργή για το μέλλον της χώρας",
+      "url": "https://www.in.gr/2026/12/05/politics/politiki-grammateia/dimoskopisi-i-kyvernisimotita-den-einai-kritirio-gia-tis-protes-kalpes-apogoiteysi-kai-orgi-gia-to-mellon-tis-xoras/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Δημοσκόπηση: Στην κάλπη για να εκφράσουν διαμαρτυρία επτά στους δέκα – Υποχωρεί το ποσοστό της ΝΔ στην πρόθεση ψήφου",
+      "url": "https://www.in.gr/2026/12/07/politics/politiki-grammateia/dimoskopisi-stin-kalpi-gia-na-ekfrasoun-diamartyria-epta-stous-deka-ypoxorei-to-pososto-tis-nd-stin-prothesi-psifou/",
+      "pollsters": [],
+      "scope": "greece"
+    }
+  ]
+}
