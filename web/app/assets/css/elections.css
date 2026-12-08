@@ -118,3 +118,4 @@ b.elw-dot { margin-left: 2px; }
 .elw .elw-canvas.is-stack .elw-scroll svg { cursor: grab; }
 .elw .elw-canvas.is-stack.is-dragging .elw-scroll svg { cursor: grabbing; }
 .elw .elw-canvas.is-stack .elw-foot .elw-mini { cursor: pointer; }
+.elw-vote { font-size: 11px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; }
