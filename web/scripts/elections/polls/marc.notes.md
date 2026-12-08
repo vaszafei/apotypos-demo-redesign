@@ -36,6 +36,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 - **Sep-Oct 2023, Feb 2024 (national):** not on marc.gr.
 - **2024-12-02:** only TV graphics on Enikos/Flash.gr; no printed ταυτότητα found.
 - **2025-04-02/03, 2025-05-17:** charts and article text, but no printed ταυτότητα in the Enikos galleries or the eight scraped outlets. The 2025-04-02 Enikos gallery has only ANT1 TV graphics.
+- **2025-09-13 (double poll before/after the TIF):** referenced on Proto Thema, but no identity PDF or printed ταυτότητα was found on the page checked. Not added.
 - **2026-06-06, 2026-07-25:** charts on Flash.gr/Iefimerida/Naftemporiki; no printed ταυτότητα found. The 2026-07-25 Enikos article gives dates and N in its text, but not on a pollster slide, so it stays a lead.
 - **2026-11-12:** recorded. The B' μέρος article (2026-11-13) is a separate thematic release, not a second vote record.
 
