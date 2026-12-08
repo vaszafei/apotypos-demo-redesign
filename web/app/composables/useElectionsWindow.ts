@@ -4,15 +4,15 @@ import { useElementSize } from '@vueuse/core'
 // (it stays where it is when the view changes). `M` are the margins of the chart; the strip of all the years stands in the bottom margin.
 export const ELW_FULL = { from: elwDay('2019-03-01'), to: elwDay('2027-06-01') }
 export const ELW_STRIP = { top: 46, h: 22 }
-const MIN_SPAN = 120
+const MIN_SPAN = 30
 
-export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void) => {
+export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void, initial: { from: number, to: number }) => {
   const { t, locale } = useI18n()
   const tooltip = useTooltipStore()
   const box = ref<HTMLElement | null>(null)
   const svgEl = ref<SVGSVGElement>()
   const { width, height } = useElementSize(box)
-  const view = useState('elw-window', () => ({ from: elwDay('2023-04-01'), to: elwDay('2027-04-01') }))
+  const view = useState('elw-window', () => ({ ...initial }))
   const W = computed(() => Math.max(320, width.value))
   const H = computed(() => Math.max(260, height.value))
   const PW = computed(() => W.value - M.l - M.r)
@@ -67,17 +67,22 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
   const stripMove = (e: PointerEvent) => { if (strip) toStrip(e) }
   const stripUp = () => { strip = false }
 
-  // The axis: a tick every six months of a wide window, every three of a middle one, every month of a narrow one; the year at January.
+  // The axis: a tick every six months of a wide window, every three of a middle one, every month of a narrow one and every week of the narrowest; the year at January.
   const monthName = (yr: number, m: number) => new Intl.DateTimeFormat(locale.value, { month: 'short', timeZone: 'UTC' }).format(Date.UTC(yr, m, 1))
+  const dayName = (day: number) => new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(day * 86400000)
   const ticks = computed(() => {
+    const out: { day: number, label: string, year: boolean }[] = []
+    if (span.value <= 100) {
+      for (let day = Math.ceil(view.value.from); day <= view.value.to; day++) if (day % 7 === 4) out.push({ day, label: dayName(day), year: false })
+      return out
+    }
     const step = span.value > 1500 ? 6 : span.value > 520 ? 3 : 1
-    const out: { day: number, yr: number, m: number }[] = []
     const y0 = new Date(view.value.from * 86400000).getUTCFullYear()
     const y1 = new Date(view.value.to * 86400000).getUTCFullYear()
-    for (let yr = y0; yr <= y1; yr++) for (let m = 0; m < 12; m += step) { const day = Date.UTC(yr, m, 1) / 86400000; if (day >= view.value.from && day <= view.value.to) out.push({ day, yr, m }) }
+    for (let yr = y0; yr <= y1; yr++) for (let m = 0; m < 12; m += step) { const day = Date.UTC(yr, m, 1) / 86400000; if (day >= view.value.from && day <= view.value.to) out.push({ day, label: m === 0 ? String(yr) : monthName(yr, m), year: m === 0 }) }
     return out
   })
   const electionLabel = (e: ElwElection) => `${t(`elw.election.${e.type}.short`)} ${new Intl.DateTimeFormat(locale.value, { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(Date.parse(`${e.date}T00:00:00Z`))}`
 
-  return { box, svgEl, W, H, PW, view, span, x, mx, inside, clamp, dragging, onDown, dragMove, up, onWheel, stripDown, stripMove, stripUp, ticks, monthName, electionLabel }
+  return { box, svgEl, W, H, PW, view, span, x, mx, inside, clamp, dragging, onDown, dragMove, up, onWheel, stripDown, stripMove, stripUp, ticks, electionLabel }
 }

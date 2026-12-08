@@ -10,8 +10,11 @@ const IN = { t: 22, b: 8 }
 interface Spot { id: string, px: number, py: number, key: string, poll?: ElwPoll, election?: ElwElection }
 const hover = ref<Spot | null>(null)
 const focus = ref<string | null>(null)
-const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null })
-const { box, svgEl, W, H, PW, x, inside, dragging, ticks, monthName, electionLabel } = win
+// The window opens on the time since the last election, to a little after the last poll (a company polls about once a month; all of them together every three days).
+const lastVote = props.data.elections.reduce((m, e) => Math.max(m, elwDay(e.date)), 0)
+const lastPoll = props.data.polls.reduce((m, p) => Math.max(m, elwDay(p.to)), 0)
+const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null }, { from: lastVote - 20, to: lastPoll + 50 })
+const { box, svgEl, W, H, PW, x, inside, dragging, ticks, electionLabel } = win
 
 const houses = computed(() => props.data.pollsters)
 const polls = computed(() => props.data.polls)
@@ -36,7 +39,19 @@ const charts = computed(() => props.picked.map((key, i) => {
   const lines = houses.value.map((h) => {
     const series = elwSeries(polls.value.filter(p => p.pollster === h.name), key)
     const dots = series.filter(s => inside(x(s.day), 6)).map(s => ({ id: `${s.p.id}:${key}`, px: x(s.day), py: y(s.v), key, poll: s.p }) as Spot)
-    return { name: h.name, path: series.map((s, k) => `${k ? 'L' : 'M'}${x(s.day).toFixed(1)} ${y(s.v).toFixed(1)}`).join(''), dots, last: dots[dots.length - 1] }
+    // Where the line ends in the window: at its last poll, or, when it goes on past the right edge, at the edge (where the line is there).
+    const lastAll = series[series.length - 1]
+    let last: { px: number, py: number } | undefined
+    if (lastAll && x(lastAll.day) >= M.l) {
+      if (x(lastAll.day) <= W.value - M.r + 6) last = { px: x(lastAll.day), py: y(lastAll.v) }
+      else {
+        const k = series.findIndex(s => s.day > win.view.value.to)
+        const a = series[k - 1]
+        const b = series[k]
+        if (a && b) last = { px: W.value - M.r, py: y(a.v + (b.v - a.v) * (win.view.value.to - a.day) / (b.day - a.day)) }
+      }
+    }
+    return { name: h.name, path: series.map((s, k) => `${k ? 'L' : 'M'}${x(s.day).toFixed(1)} ${y(s.v).toFixed(1)}`).join(''), dots, last }
   })
   // The names at the ends of the lines: in a column after the last of them (a leader to each), spread a line apart around where their lines end; a line that stopped long before the others (Marc) is named at its own end.
   const all = lines.flatMap(l => (l.last ? [{ name: l.name, px: l.last.px, py: l.last.py, ty: l.last.py }] : []))
@@ -53,7 +68,7 @@ const charts = computed(() => props.picked.map((key, i) => {
   }
   const nameW = Math.max(0, ...ends.map(e => e.name.length)) * 6.4
   const nx = Math.min(edge + 16, W.value - 6 - nameW)
-  const names = [...ends.map(e => ({ ...e, nx, lead: true })), ...all.filter(e => edge - e.px >= 90).map(e => ({ ...e, nx: e.px + 9, lead: false }))]
+  const names = [...ends.map(e => ({ ...e, nx, lead: nx - 3 > e.px + 4 })), ...all.filter(e => edge - e.px >= 90).map(e => ({ ...e, nx: e.px + 9, lead: false }))]
   const results = props.data.elections.flatMap(e => (e.results[key] !== undefined && inside(x(elwDay(e.date)), 2) ? [{ id: `${e.id}:${key}`, px: x(elwDay(e.date)), py: y(e.results[key]!), key, election: e } as Spot] : []))
   const yTicks = Array.from({ length: Math.floor((hi - lo) / 5) + 1 }, (_, k) => lo + k * 5)
   return { key, top, lo, hi, y, lines, names, results, yTicks }
@@ -92,8 +107,8 @@ const shown = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.
         <defs><clipPath id="elw-houses-plot"><rect :x="M.l" :y="0" :width="PW" :height="bottom + 2" /></clipPath></defs>
         <g class="elw-grid">
           <g v-for="q in ticks" :key="q.day">
-            <line class="elw-tick" :class="{ 'is-year': q.m === 0 }" :x1="x(q.day)" :x2="x(q.day)" :y1="M.t - 10" :y2="bottom" />
-            <text class="elw-axis" :x="x(q.day) + 4" :y="bottom + 18">{{ q.m === 0 ? q.yr : monthName(q.yr, q.m) }}</text>
+            <line class="elw-tick" :class="{ 'is-year': q.year }" :x1="x(q.day)" :x2="x(q.day)" :y1="M.t - 10" :y2="bottom" />
+            <text class="elw-axis" :x="x(q.day) + 4" :y="bottom + 18">{{ q.label }}</text>
           </g>
           <g v-for="c in charts" :key="c.key">
             <g v-for="v in c.yTicks" :key="v">
