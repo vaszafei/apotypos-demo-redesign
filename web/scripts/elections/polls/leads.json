@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-08",
  "note": "Poll-related articles that name a pollster but do not fall inside the matching window of any stored poll record.",
- "count": 106,
+ "count": 102,
  "leads": [
   {
    "pollster": "opinion-poll",
@@ -107,13 +107,6 @@
    "date": "2025-12-09",
    "title": "Η πρώτη δημοσκόπηση της Prorata για την επιστροφή Τσίπρα στη Ναυτεμπορική TV: Τι πιστεύουν οι πολίτες για το νέο κόμμα, πόσοι θα το ψήφιζαν",
    "url": "https://www.naftemporiki.gr/politics/2044262/i-proti-dimoskopisi-tis-prorata-gia-tin-epistrofi-tsipra-sti-naytemporiki-tv-ti-pisteyoyn-oi-polites-gia-to-neo-komma-posoi-tha-to-psifizan/"
-  },
-  {
-   "pollster": "marc",
-   "outlet": "Naftemporiki",
-   "date": "2026-05-03",
-   "title": "Δημοσκόπηση Marc: Άνοδος για ΝΔ παρά τα «αγκάθια» από ακρίβεια, Τέμπη, ΟΠΕΚΕΠΕ",
-   "url": "https://www.naftemporiki.gr/politics/2105536/dimoskopisi-marc-akriveia-tempi-kai-opekepe-pligonoyn-tin-kyvernisi/"
   },
   {
    "pollster": "gpo",
@@ -275,13 +268,6 @@
    "date": "2025-05-30",
    "title": "Δημοσκόπηση MRB: Πόσοι θα ψήφιζαν ένα κόμμα Τσίπρα και πόσοι ένα κόμμα Σαμαρά",
    "url": "https://www.flash.gr/dimoskopisi-mrb-posoi-tha-psifizan-ena-komma-tsipra-kai-posoi-ena-komma-samara-1003995"
-  },
-  {
-   "pollster": "marc",
-   "outlet": "Flash.gr",
-   "date": "2026-06-06",
-   "title": "Δημοσκόπηση Marc: Σταθερά πρώτη ΝΔ και δεύτερος ο Τσίπρας – «Μάχη» Καρυστιανού-ΠΑΣΟΚ για την 3η θέση",
-   "url": "https://www.flash.gr/dimoskopisi-marc-stathera-proti-nd-kai-deyteros-o-tsipras-machi-karystianoy-pasok-gia-tin-3i-thesi-1065924"
   },
   {
    "pollster": "gpo",
@@ -536,13 +522,6 @@
    "url": "https://www.iefimerida.gr/politiki/dimoskopisi-prorata-komma-tsipra"
   },
   {
-   "pollster": "marc",
-   "outlet": "Iefimerida",
-   "date": "2026-06-06",
-   "title": "Δημοσκόπηση Marc: Σταθερά πρώτη η ΝΔ, δεύτερος Τσίπρας -Τέταρτο το ΠΑΣΟΚ, μετά την Καρυστιανού",
-   "url": "https://www.iefimerida.gr/ellada/dimoskopisi-marc-stathera-proti-i-nd-deyteros-tsipras"
-  },
-  {
    "pollster": "gpo",
    "outlet": "Iefimerida",
    "date": "2026-09-09",
@@ -597,13 +576,6 @@
    "date": "2024-12-18",
    "title": "Δημοσκόπηση MRB: Ποιους ξένους ηγέτες θαυμάζουν οι Έλληνες;",
    "url": "https://www.tanea.gr/2024/12/18/world/dimoskopisi-mrb-poious-ksenous-igetes-thaymazoun-oi-ellines/"
-  },
-  {
-   "pollster": "marc",
-   "outlet": "Ta Nea",
-   "date": "2026-05-02",
-   "title": "Δημοσκόπηση Marc: Στο 32,2% η ΝΔ έναντι 13,5% του ΠΑΣΟΚ – «Πληγή» η ακρίβεια",
-   "url": "https://www.tanea.gr/2026/05/02/politics/dimoskopisi-marc-sto-322-i-nd-enanti-135-tou-pasok-pligi-i-akriveia/"
   },
   {
    "pollster": "gpo",

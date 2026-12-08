@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-08",
  "note": "Articles from the 8 scraped outlets matched to poll records by pollster mention and publication date within 3 days before / 60 days after fieldwork end.",
- "pollsWithCoverage": 269,
+ "pollsWithCoverage": 271,
  "coverage": [
   {
    "pollId": "opinion-poll-2023-09-26",
@@ -11255,6 +11255,25 @@
    ]
   },
   {
+   "pollId": "marc-2025-11-30",
+   "pollster": "Marc",
+   "fieldworkEnd": "2025-11-26",
+   "articles": [
+    {
+     "outlet": "Flash.gr",
+     "date": "2025-11-30",
+     "title": "Δημοσκόπηση Marc:Στο 31% η ΝΔ και χωρίς αντίπαλο ο Μητσοτάκης-Συνθήκη πίεσης για το ΠΑΣΟΚ από Τσίπρα",
+     "url": "https://www.flash.gr/dimoskopisi-marc-sto-31-i-nd-kai-choris-antipalo-o-mitsotakis-synthiki-piesis-gia-to-pasok-apo-tsipra-1035939"
+    },
+    {
+     "outlet": "Iefimerida",
+     "date": "2025-11-30",
+     "title": "Δημοσκόπηση Marc: Στο 31% η ΝΔ στην εκτίμηση -Τι λένε οι πολίτες για ενεργειακές συμφωνίες και Τσίπρα-Σαμαρά",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-i-nd-pano-apo-30-stin-ektimisi"
+    }
+   ]
+  },
+  {
    "pollId": "real-polls-2025-12-08",
    "pollster": "Real Polls",
    "fieldworkEnd": "2025-12-08",
@@ -14234,6 +14253,37 @@
      "date": "2026-06-04",
      "title": "Δημοσκόπηση Metron: Καταδίκη της επίθεσης στο Ιράν, αβεβαιότητα για τις σχέσεις ΗΠΑ – ΕΕ",
      "url": "https://www.tovima.gr/2026/06/04/world/dimoskopisi-metron-katadiki-tis-epithesis-sto-iran-avevaiotita-gia-tis-sxeseis-ipa-ee/"
+    }
+   ]
+  },
+  {
+   "pollId": "marc-2026-05-03",
+   "pollster": "Marc",
+   "fieldworkEnd": "2026-04-28",
+   "articles": [
+    {
+     "outlet": "Naftemporiki",
+     "date": "2026-05-03",
+     "title": "Δημοσκόπηση Marc: Άνοδος για ΝΔ παρά τα «αγκάθια» από ακρίβεια, Τέμπη, ΟΠΕΚΕΠΕ",
+     "url": "https://www.naftemporiki.gr/politics/2105536/dimoskopisi-marc-akriveia-tempi-kai-opekepe-pligonoyn-tin-kyvernisi/"
+    },
+    {
+     "outlet": "Flash.gr",
+     "date": "2026-06-06",
+     "title": "Δημοσκόπηση Marc: Σταθερά πρώτη ΝΔ και δεύτερος ο Τσίπρας – «Μάχη» Καρυστιανού-ΠΑΣΟΚ για την 3η θέση",
+     "url": "https://www.flash.gr/dimoskopisi-marc-stathera-proti-nd-kai-deyteros-o-tsipras-machi-karystianoy-pasok-gia-tin-3i-thesi-1065924"
+    },
+    {
+     "outlet": "Iefimerida",
+     "date": "2026-06-06",
+     "title": "Δημοσκόπηση Marc: Σταθερά πρώτη η ΝΔ, δεύτερος Τσίπρας -Τέταρτο το ΠΑΣΟΚ, μετά την Καρυστιανού",
+     "url": "https://www.iefimerida.gr/ellada/dimoskopisi-marc-stathera-proti-i-nd-deyteros-tsipras"
+    },
+    {
+     "outlet": "Ta Nea",
+     "date": "2026-05-02",
+     "title": "Δημοσκόπηση Marc: Στο 32,2% η ΝΔ έναντι 13,5% του ΠΑΣΟΚ – «Πληγή» η ακρίβεια",
+     "url": "https://www.tanea.gr/2026/05/02/politics/dimoskopisi-marc-sto-322-i-nd-enanti-135-tou-pasok-pligi-i-akriveia/"
     }
    ]
   },
