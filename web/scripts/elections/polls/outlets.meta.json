@@ -1,0 +1,182 @@
+{
+  "generated": "2026-12-08",
+  "note": "The ten outlets used by the Εκλογές prototype, with the group that controls them during the poll window. Ownership changed inside the window in at least two cases (Iefimerida, OPEN TV); the change is recorded.",
+  "outlets": [
+    {
+      "slug": "ant1",
+      "name": "ANT1",
+      "group": "Antenna Group",
+      "owner": "Οικογένεια Κυριακού (Θοδωρής Κυριακού)",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://nbozionelos.gr/poios-einai-o-idioktitis-toy-ant1-i-oikogeneia-kyriakoy-kai-o-omilos-antenna/",
+        "https://el.wikipedia.org/wiki/Όμιλος_Antenna"
+      ]
+    },
+    {
+      "slug": "in-gr",
+      "name": "In.gr",
+      "group": "Antenna Group",
+      "owner": "Οικογένεια Κυριακού (Θοδωρής Κυριακού)",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://nbozionelos.gr/poios-einai-o-idioktitis-toy-ant1-i-oikogeneia-kyriakoy-kai-o-omilos-antenna/"
+      ]
+    },
+    {
+      "slug": "iefimerida",
+      "name": "Iefimerida",
+      "group": "Wide Media (Intelext Ltd.)",
+      "owner": "Δημήτρης Μπάκος 40%, Γιάννης Καϋμενάκης 40%, Αλέξανδρος Εξάρχου 20%",
+      "status": "active",
+      "changedInWindow": true,
+      "changes": [
+        {
+          "date": "2026-01",
+          "from": "Χρήστος Ράπτης (New Media Network Synapsis)",
+          "to": "Intelext Ltd. / Wide Media (Μπάκος, Καϋμενάκης, Εξάρχου)",
+          "source": "https://el.wikipedia.org/wiki/Iefimerida.gr"
+        }
+      ],
+      "sources": [
+        "https://el.wikipedia.org/wiki/Iefimerida.gr",
+        "https://newmoney.gr/roh/palmos-oikonomias/epixeiriseis/bakos-kaimenakis-exarchou-exagora-tou-iefimerida-ke-stratigiki-sinergasia-me-ton-omilo-parapolitika",
+        "https://whoownsthemedia.gr/en/blog/etairies-simferonton-mpakou-kaimenaki-exarchou"
+      ]
+    },
+    {
+      "slug": "flash",
+      "name": "Flash.gr",
+      "group": "Wide Media",
+      "owner": "Δημήτρης Μπάκος 40%, Γιάννης Καϋμενάκης 40%, Αλέξανδρος Εξάρχου 20%",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://whoownsthemedia.gr/en/blog/etairies-simferonton-mpakou-kaimenaki-exarchou",
+        "https://typologies.gr/poylithike-to-flash-gr-se-mpako-kaymenaki-exarchoy/"
+      ]
+    },
+    {
+      "slug": "kathimerini",
+      "name": "Kathimerini",
+      "group": "Καθημερινή / SKAI Group",
+      "owner": "Οικογένεια Αλαφούζου (Γιάννης Αλαφούζος)",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://skai.gr/en/about-us",
+        "https://e-tetradio.gr/Article/17789/aytoi-einai-oi-idiokthtes-twn-panelladikwn-kanaliwn"
+      ]
+    },
+    {
+      "slug": "naftemporiki",
+      "name": "Naftemporiki",
+      "group": "Naftemporiki Group",
+      "owner": "Οικογένεια Μελισσανίδη (Δημήτρης και Γιώργος Μελισσανίδης)",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://e-tetradio.gr/Article/17789/aytoi-einai-oi-idiokthtes-twn-panelladikwn-kanaliwn"
+      ]
+    },
+    {
+      "slug": "newsbomb",
+      "name": "Newsbomb",
+      "group": "DPG Digital Media",
+      "owner": "Δημήτρης Γιαννακόπουλος",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://whoownsthemedia.gr/en/blog/o-elegchos-ton-ellinikon-mme-kai-i-diaploki-stin-tetarti-exousia",
+        "https://kalypsi.online/source/newsbomb"
+      ]
+    },
+    {
+      "slug": "protothema",
+      "name": "Proto Thema",
+      "group": "Alter Ego Media",
+      "owner": "Βαγγέλης Μαρινάκης (άμεσα και έμμεσα περίπου 74,6%)",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://ot.gr/2026/11/25/epixeiriseis/alter-ego-media-ayksisi-metoxikou-kefalaiou-40-ekat-eyro-gia-ti-xrimatodotisi-neon-ependyseon"
+      ]
+    },
+    {
+      "slug": "tanea",
+      "name": "Ta Nea",
+      "group": "Alter Ego Media",
+      "owner": "Βαγγέλης Μαρινάκης",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://ot.gr/2026/11/25/epixeiriseis/alter-ego-media-ayksisi-metoxikou-kefalaiou-40-ekat-eyro-gia-ti-xrimatodotisi-neon-ependyseon"
+      ]
+    },
+    {
+      "slug": "tovima",
+      "name": "To Vima",
+      "group": "Alter Ego Media",
+      "owner": "Βαγγέλης Μαρινάκης",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://ot.gr/2026/11/25/epixeiriseis/alter-ego-media-ayksisi-metoxikou-kefalaiou-40-ekat-eyro-gia-ti-xrimatodotisi-neon-ependyseon"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "slug": "alter-ego",
+      "name": "Alter Ego Media",
+      "owner": "Βαγγέλης Μαρινάκης",
+      "outlets": ["MEGA", "Ta Nea", "To Vima", "Proto Thema"],
+      "pollsterClients": ["Metron Analysis", "Marc"]
+    },
+    {
+      "slug": "wide-media",
+      "name": "Wide Media / Intelext",
+      "owner": "Δημήτρης Μπάκος, Γιάννης Καϋμενάκης, Αλέξανδρος Εξάρχου",
+      "outlets": ["Action 24", "Iefimerida", "Flash.gr"],
+      "pollsterClients": ["GPO", "Opinion Poll"]
+    },
+    {
+      "slug": "antenna",
+      "name": "Antenna Group",
+      "owner": "Οικογένεια Κυριακού",
+      "outlets": ["ANT1", "In.gr"],
+      "pollsterClients": ["Marc"]
+    },
+    {
+      "slug": "alafouzos",
+      "name": "Καθημερινή / SKAI",
+      "owner": "Γιάννης Αλαφούζος",
+      "outlets": ["Kathimerini", "SKAI"],
+      "pollsterClients": ["Pulse RC"]
+    },
+    {
+      "slug": "vardinogiannis",
+      "name": "Vardinogiannis / Motor Oil",
+      "owner": "Οικογένεια Βαρδινογιάννη",
+      "outlets": ["Alpha", "Star"],
+      "pollsterClients": ["Alco", "Real Polls"]
+    },
+    {
+      "slug": "dpgg",
+      "name": "DPG Digital Media",
+      "owner": "Δημήτρης Γιαννακόπουλος",
+      "outlets": ["Newsbomb", "CNN Greece"],
+      "pollsterClients": ["Prorata"]
+    },
+    {
+      "slug": "dimera",
+      "name": "Dimera Media Investments",
+      "owner": "Ιβάν Σαββίδης",
+      "outlets": ["OPEN TV"],
+      "pollsterClients": ["MRB"],
+      "note": "A sale of OPEN to Δημήτρης Μάρης was reported in January 2025; completion not confirmed in the sources checked."
+    }
+  ]
+}

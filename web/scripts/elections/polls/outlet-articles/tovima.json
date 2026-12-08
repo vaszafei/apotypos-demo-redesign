@@ -1,0 +1,3207 @@
+{
+  "outlet": "tovima",
+  "displayName": "To Vima",
+  "source": "https://www.tovima.gr/wp-json/wp/v2/posts?search=δημοσκόπηση",
+  "generated": "2026-12-08",
+  "count": 378,
+  "articles": [
+    {
+      "date": "2023-07-22",
+      "title": "Με το ΒΗΜΑ αυτή την Κυριακή: Δημοσκόπηση της Metron Analysis – Ποιος προηγείται στον ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/07/22/media/dimoskopisi-tis-metron-analysis-sto-vima-poios-proigeitai-ston-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "«MEGA Γεγονότα»: Απόψε η πρώτη μεγάλη δημοσκόπηση της Metron Analysis για τις εκλογές στον ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/09/14/media/mega-gegonota-apopse-i-proti-megali-dimoskopisi-tis-metron-analysis-gia-tis-ekloges-ston-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Δημοσκόπηση: Ακρίβεια και φυσικές καταστροφές «στριμώχνουν» την κυβέρνηση",
+      "url": "https://www.tovima.gr/2023/09/14/politics/dimoskopisi-akriveia-kai-fysikes-katastrofes-strimoxnoun-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Δημοσκόπηση για Περιφέρεια Αττικής: Κοντά σε εκλογή από τον πρώτο γύρο ο Χαρδαλιάς",
+      "url": "https://www.tovima.gr/2023/09/14/politics/dimoskopisi-gia-perifereia-attikis-konta-se-eklogi-apo-ton-proto-gyro-o-xardalias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "«Μάχη» Αχτσιόγλου – Κασσελάκη στον ΣΥΡΙΖΑ δείχνει δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tovima.gr/2023/09/14/politics/maxi-axtsioglou-kasselaki-ston-syriza-deixnei-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-15",
+      "title": "Κασσελάκης για εκλογές ΣΥΡΙΖΑ: «Μόνο η δημοσκόπηση της Κυριακής μετράει, αν ταυτίζονται να ψηφίσουν»",
+      "url": "https://www.tovima.gr/2023/09/15/politics/kasselakis-gia-ekloges-syriza-mono-i-dimoskopisi-tis-kyriakis-metraei-an-taytizontai-na-psifisoun/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-27",
+      "title": "Δημοσκόπηση Opinion Poll: Στο 17,7% η διαφορά ΝΔ-ΣΥΡΙΖΑ – Ικανοποιημένο το 47,2% από τη νίκη Κασσελάκη",
+      "url": "https://www.tovima.gr/2023/09/27/politics/dimoskopisi-opinion-poll-sto-177-i-diafora-nd-syriza-ikanopoiimeno-to-472-apo-tin-niki-kasselaki/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Δημοσκόπηση Metron Analysis: Στασιμότητα στον ΣΥΡΙΖΑ παρά την εκλογή Κασσελάκη",
+      "url": "https://www.tovima.gr/2023/09/28/politics/dimoskopisi-metron-analysis-stasimotita-ston-syriza-para-tin-eklogi-kasselaki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-03",
+      "title": "Δημοσκόπηση Prorata: Στις 19 μονάδες η διαφορά ΝΔ-ΣΥΡΙΖΑ – Προβάδισμα Μπακογιάννη και Χαρδαλιά",
+      "url": "https://www.tovima.gr/2023/10/03/politics/dimoskopisi-prorata-stis-19-monades-i-diafora-nd-syriza-provadisma-mpakogianni-kai-xardalia/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-25",
+      "title": "Δημοσκόπηση GPO: Σταθερή η ΝΔ – Πτώση για τον ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/10/25/politics/dimoskopisi-gpo-statheri-i-nd-ptosi-gia-ton-syriza/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-26",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο κεντρικό δελτίο ειδήσεων του Mega",
+      "url": "https://www.tovima.gr/2023/10/26/media/i-megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-10-26",
+      "title": "Δημοσκόπηση Metron Analysis για το Mega: Συνεχίζεται η πτωτική πορεία του ΣΥΡΙΖΑ – Αρνητική γνώμη για το έργο Κασσελάκη",
+      "url": "https://www.tovima.gr/2023/10/26/politics/dimoskopisi-metron-analysis-gia-to-mega-synexizetai-i-ptotiki-poreia-tou-syriza-arnitiki-gnomi-gia-to-ergo-kasselaki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-31",
+      "title": "Δημοσκόπηση Pulse: «Ροκανίζεται» η διαφορά ΣΥΡΙΖΑ-ΠαΣοΚ – Το 58% αξιολογεί αρνητικά τις κινήσεις Κασσελάκη",
+      "url": "https://www.tovima.gr/2023/10/31/politics/dimoskopisi-pulse-rokanizetai-i-diafora-syriza-pasok-to-58-aksiologei-arnitika-tis-kiniseis-kasselaki/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-02",
+      "title": "Δημοσκόπηση: Συνεχίζεται η πτώση του ΣΥΡΙΖΑ – «Μάχη» με το ΠαΣοΚ για τη 2η θέση",
+      "url": "https://www.tovima.gr/2023/11/02/politics/dimoskopisi-synexizetai-i-ptosi-tou-syriza-maxi-me-to-pasok-gia-ti-2i-thesi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-03",
+      "title": "Δημοσκόπηση: Διάσπαση ΣΥΡΙΖΑ βλέπει το 80% – Ποιοι κερδίζουν αυτούς που χάνει ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/11/03/politics/dimoskopisi-diaspasi-syriza-vlepei-to-80-poioi-kerdizoun-aytous-pou-xanei-o-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-05",
+      "title": "Δημοσκόπηση του Κύκλου Ιδεών: Η τριπλή ασυμμετρία του ελληνικού πολιτικού συστήματος",
+      "url": "https://www.tovima.gr/2023/11/05/politics/dimoskopisi-tou-kyklou-ideon-i-tripli-asymmetria-tou-ellinikou-politikou-systimatos/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-06",
+      "title": "Δημοσκόπηση Alco: Κυρίαρχη η ΝΔ – Νιώθει την ανάσα του ΠαΣοΚ ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/11/06/politics/dimoskopisi-alco-kyriarxi-i-nd-niothei-tin-anasa-tou-pasok-o-syriza/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-07",
+      "title": "Δημοσκόπηση: Αυξάνεται η δυσαρέσκεια – «Συμπεριφέρεται αλαζονικά η κυβέρνηση»",
+      "url": "https://www.tovima.gr/2023/11/07/politics/dimoskopisi-ayksanetai-i-dysareskeia-symperiferetai-alazonika-i-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-16",
+      "title": "Δημοσκόπηση Opinion Poll: Δεύτερο κόμμα το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2023/11/16/politics/dimoskopisi-opinion-poll-ekthronise-ton-syriza-to-pasok-deytero-komma/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Δένδιας, Πιερρακάκης και Κεφαλογιάννη οι πιο δημοφιλείς υπουργοί",
+      "url": "https://www.tovima.gr/2023/11/18/politics/dimoskopisi-gpo-dendias-pierrakakis-kai-kefalogianni-oi-pio-dimofileis-ypourgoi/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Τρίτος ξανά ο ΣΥΡΙΖΑ – Κυρίαρχη με 36% η ΝΔ",
+      "url": "https://www.tovima.gr/2023/11/18/politics/dimoskopisi-gpo-tritos-ksana-syriza-kyriarxi-me-36-i-nd/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-21",
+      "title": "Δημοσκόπηση: Το ΚΚΕ έπιασε τον ΣΥΡΙΖΑ – Στο 39% η εμπιστοσύνη στον Κ. Μητσοτάκη",
+      "url": "https://www.tovima.gr/2023/11/21/politics/dimoskopisi-to-kke-epiase-ton-syriza-sto-39-i-empistosyni-ston-k-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-23",
+      "title": "Δημοσκόπηση: Ο ΣΥΡΙΖΑ χάνει δυνάμεις, δεν πείθει ο Κασσελάκης",
+      "url": "https://www.tovima.gr/2023/11/23/politics/dimoskopisi-o-syriza-xanei-dynameis-den-peithei-o-kasselakis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο Mega Γεγονότα",
+      "url": "https://www.tovima.gr/2023/11/30/media/i-megali-dimoskopisi-tis-metron-analysis-apopse-sto-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Δημοσκόπηση Metron Analysis: Άνοδος ΠαΣοΚ και ΚΚΕ, αντίπαλος του Μητσοτάκη η καθημερινότητα",
+      "url": "https://www.tovima.gr/2023/11/30/politics/dimoskopisi-metron-analysis-anodos-pasok-kai-kke-kanenas-o-antipalos-mitsotaki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Δημοσκόπηση Opinion Poll: Καμία εμπιστοσύνη στην Κυβέρνηση για φοροδιαφυγή και ακρίβεια",
+      "url": "https://www.tovima.gr/2023/11/30/society/dimoskopisi-opinion-poll-kamia-empistosyni-stin-kyvernisi-gia-forodiafygi-kai-akriveia/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-01",
+      "title": "5 το πρωί: Η νέα δημοσκόπηση της Metron Analysis – Επιστολική ψήφος στις Ευρωεκλογές – Φτωχότερη η Ελλάδα χωρίς τον Βασίλη Βασιλικό",
+      "url": "https://www.tovima.gr/2023/12/01/5-to-proi/5-to-proi-i-nea-dimoskopisi-tis-metron-analysis-epistoliki-psifos-stis-eyroekloges-ftoxoteri-i-ellada-xoris-ton-vasili-vasiliko/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Σε μονοψήφια ποσοστά ο ΣΥΡΙΖΑ – Στο 2,5% η Νέα Αριστερά",
+      "url": "https://www.tovima.gr/2023/12/09/politics/dimoskopisi-gpo-se-monopsifia-pososta-o-syriza-sto-25-i-nea-aristera/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-12",
+      "title": "Δημοσκόπηση MRB: Παραμένουν σταθερά στην πρώτη θέση ΝΔ και ακρίβεια",
+      "url": "https://www.tovima.gr/2023/12/12/politics/dimoskopisi-mrb-paramenoun-stathera-stin-proti-thesi-nd-kai-akriveia/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-18",
+      "title": "Δημοσκόπηση Opinion Poll:  Προβάδισμα 23,1% για τη ΝΔ – Πόσοι θα ψήφιζαν τη Νέα Αριστερά",
+      "url": "https://www.tovima.gr/2023/12/18/politics/dimoskopisi-opinion-poll-provadisma-231-gia-ti-nd-posoi-tha-psifizan-ti-nea-aristera/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Νέα δημοσκόπηση της Metron Analysis παρουσιάζει σήμερα το MEGA",
+      "url": "https://www.tovima.gr/2023/12/21/media/nea-dimoskopisi-tis-metron-analysis-parousiazei-simera-to-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση Metron Analysis: Η Κυβέρνηση «χάνει» μόνο από την ακρίβεια – Χαμηλά η Νέα Αριστερά",
+      "url": "https://www.tovima.gr/2023/12/21/politics/dimoskopisi-metron-analysis-i-kyvernisi-xanei-mono-apo-tin-akriveia-xamila-i-nea-aristera/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση Pulse: 18,5 μονάδες μπροστά η ΝΔ – Δεύτερο το ΠαΣοΚ – Τρίτος ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/12/21/politics/dimoskopisi-pulse-185-monades-mprosta-i-nd-deytero-to-pasok-tritos-o-syriza/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-08",
+      "title": "Δημοσκόπηση Alco: «Όχι» στον γάμο των ομόφυλων ζευγαριών λέει το 49%",
+      "url": "https://www.tovima.gr/2024/01/08/politics/dimoskopisi-alco-oxi-ston-gamo-ton-omofylon-zeygarion-leei-to-49/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-09",
+      "title": "Δημοσκόπηση: Οι πιο επιτυχημένοι υπουργοί – Η ικανοποίηση για το έργο της κυβέρνησης",
+      "url": "https://www.tovima.gr/2024/01/09/politics/dimoskopisi-poioi-einai-oi-pio-epityximenoi-ypourgoi-poso-ikanopoiimenoi-einai-oi-polites-apo-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Στο 20,6% η ψαλίδα μεταξύ ΝΔ και ΠαΣοΚ – Tρίτο κόμμα ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/01/13/politics/dimoskopisi-gpo-sto-206-i-psalida-metaksy-nd-kai-pasok-trito-komma-o-syriza/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-16",
+      "title": "Δημοσκόπηση Marc: Η Νέα Δημοκρατία δεν πλήττεται από το νομοσχέδιο για τα ομόφυλα ζευγάρια",
+      "url": "https://www.tovima.gr/2024/01/16/politics/dimoskopisi-marc-i-nea-dimokratia-den-plittetai-apo-to-nomosxedio-gia-ta-omofyla-zeygaria/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-24",
+      "title": "Δημοσκόπηση Marc: Στο 39% η ΝΔ – Θετικό το 57,8% στον γάμο ομοφύλων",
+      "url": "https://www.tovima.gr/2024/01/24/politics/dimoskopisi-marc-sto-39-i-nd-thetiko-to-578-ston-gamo-omofylon/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Δημοσκόπηση της Metron Analysis απόψε στo Κεντρικό Δελτίο Ειδήσεων του Mega",
+      "url": "https://www.tovima.gr/2024/01/25/media/dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Δημοσκόπηση Metron Analysis: Η ακρίβεια «στριμώχνει» την κυβέρνηση – «Ναι» στο γάμο των ομόφυλων",
+      "url": "https://www.tovima.gr/2024/01/25/politics/dimoskopisi-metron-analysis-i-akriveia-strimoxnei-tin-kyvernisi-nai-sto-gamo-ton-omofylon/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-26",
+      "title": "Δημοσκόπηση: Οι «μαύρες τρύπες» της κυβέρνησης και οι πρώτες ενδείξεις φθοράς",
+      "url": "https://www.tovima.gr/2024/01/26/politics/dimoskopisi-oi-mayres-trypes-tis-kyvernisis-kai-oi-protes-endeikseis-fthoras/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-26",
+      "title": "Δημοσκόπηση: Πού κερδίζουν και πού χάνουν οι πολιτικοί αρχηγοί",
+      "url": "https://www.tovima.gr/2024/01/26/politics/dimoskopisi-pou-kerdizoun-kai-pou-xanoun-oi-politikoi-arxigoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-01",
+      "title": "Δημοσκόπηση Pulse: Θετική η πλειοψηφία στα αιτήματα των αγροτών – «Ναι» στα F-35",
+      "url": "https://www.tovima.gr/2024/02/01/politics/dimoskopisi-pulse-thetiki-i-pleiopsifia-sta-aitimata-ton-agroton-nai-sta-f-35/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-08",
+      "title": "Δημοσκόπηση Alco: Πρωτιά με απώλειες για τη ΝΔ εν μέσω αμφισβήτησης",
+      "url": "https://www.tovima.gr/2024/02/08/politics/dimoskopisi-alco-protia-me-apoleies-gia-ti-nd-en-meso-amfisvitisis/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-09",
+      "title": "Δημοσκόπηση ALCO: Οι πιο επιτυχημένοι υπουργοί – Πως ψηφίζουν οι Έλληνες στις ευρωεκλογές",
+      "url": "https://www.tovima.gr/2024/02/09/politics/dimoskopisi-alco-oi-pio-epityximenoi-ypourgoi-pos-psifizoun-oi-ellines-stis-eyroekloges/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-19",
+      "title": "Δημοσκόπηση Opinion Poll: Σταθερή η πρωτιά της ΝΔ – «Ανοίγει την ψαλίδα» με τον ΣΥΡΙΖΑ το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/02/19/politics/dimoskopisi-opinion-poll-statheri-i-protia-tis-nd-anoigei-tin-psalida-me-ton-syriza-to-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-20",
+      "title": "Δημοσκόπηση Opinion Poll: Η πλειοψηφία των κεντροαριστερών ψηφοφόρων θέλει συνεργασία του χώρου",
+      "url": "https://www.tovima.gr/2024/02/20/politics/dimoskopisi-opinion-poll-i-pleiopsifia-ton-kentroaristeron-psifoforon-thelei-synergasia-tou-xorou/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Δημοσκόπηση: Αυξάνεται η κοινωνική δυσαρέσκεια – Σε ποιους τομείς χάνει η κυβέρνηση",
+      "url": "https://www.tovima.gr/2024/02/22/politics/dimoskopisi-ayksanetai-i-koinoniki-dysareskeia-se-poious-tomeis-xanei-i-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Δημοσκόπηση Metron Analysis: Στο κεντρικό δελτίο ειδήσεων του Mega",
+      "url": "https://www.tovima.gr/2024/02/22/politics/dimoskopisi-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Δημοσκόπηση: Πέφτει για τέταρτο μήνα η δημοτικότητα Μητσοτάκη",
+      "url": "https://www.tovima.gr/2024/02/22/politics/dimoskopisi-peftei-gia-tetarto-mina-i-dimotikotita-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-25",
+      "title": "Δημοσκόπηση: Ποιους θέλουν οι Έλληνες σε ευρωπαϊκά πόστα",
+      "url": "https://www.tovima.gr/2024/02/25/politics/dimoskopisi-poious-theloun-oi-ellines-se-eyropaika-posta/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-28",
+      "title": "Δημοσκόπηση MRB: Σταθερά πρώτη η ΝΔ – Ενισχύεται ο Κυριάκος Βελόπουλος",
+      "url": "https://www.tovima.gr/2024/02/28/politics/dimoskopisi-mrb-stathera-proti-i-nd-enisxyetai-o-kyriakos-velopoulos/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-29",
+      "title": "Δημοσκόπηση Opinion Poll: Σε διψήφιο ποσοστό ο Κ. Βελόπουλος – Πώς κρίνεται η παρέμβαση Τσίπρα",
+      "url": "https://www.tovima.gr/2024/02/29/politics/dimoskopisi-opinion-poll-se-dipsifio-pososto-o-k-velopoulos-pos-krinetai-i-paremvasi-tsipra/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-02",
+      "title": "«Ανησυχητικές ενδείξεις» για τον Μπάιντεν σε νέα δημοσκόπηση",
+      "url": "https://www.tovima.gr/2024/03/02/world/anisyxitikes-endeikseis-gia-ton-mpainten-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-04",
+      "title": "Δημοσκόπηση Pulse: Ισοπαλία ΣΥΡΙΖΑ-ΠαΣοΚ για την δεύτερη θέση",
+      "url": "https://www.tovima.gr/2024/03/04/politics/dimoskopisi-pulse-isopalia-syriza-pasok-gia-tin-deyteri-thesi/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-06",
+      "title": "Δημοσκόπηση για τα μη κρατικά ΑΕΙ: Υπέρ το σύνολο, κατά οι νέοι 17-29 ετών",
+      "url": "https://www.tovima.gr/2024/03/06/society/dimoskopisi-gia-ta-mi-kratika-aei-yper-to-synolo-kata-oi-neoi-18-29-eton/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-07",
+      "title": "Δημοσκόπηση Alco: Προβάδισμα 15,5 μονάδων για τη ΝΔ – Δεύτερο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/03/07/politics/dimoskopisi-alco-provadisma-155-monadon-gia-ti-nd-deytero-to-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-08",
+      "title": "Δημοσκόπηση Alco: Δένδιας και Πιερρακάκης οι πιο δημοφιλείς υπουργοί της κυβέρνησης",
+      "url": "https://www.tovima.gr/2024/03/08/politics/dimoskopisi-alco-dendias-kai-pierrakakis-oi-pio-dimofileis-ypourgoi-tis-kyvernisis/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-11",
+      "title": "Ρωσία: Ο Πούτιν εξασφαλίζει 82% σε δημοσκόπηση ενόψει προεδρικών εκλογών",
+      "url": "https://www.tovima.gr/2024/03/11/world/rosia-o-poutin-eksasfalizei-82-se-dimoskopisi-enopsei-proedrikon-eklogon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-12",
+      "title": "Δημοσκόπηση: Δεύτερος ο ΣΥΡΙΖΑ – Μάχη Ανδρουλάκη – Βελόπουλου για 3η θέση",
+      "url": "https://www.tovima.gr/2024/03/12/politics/dimoskopisi-interview-deyteros-o-syriza-maxi-androulaki-me-velopoulo-gia-tin-3i-thesi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση GPO: Οριακό προβάδισμα ΣΥΡΙΖΑ για τη δεύτερη θέση",
+      "url": "https://www.tovima.gr/2024/03/14/politics/dimoskopisi-gpo-oriako-provadisma-syriza-gia-ti-deyteri-thesi/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-15",
+      "title": "Δημοσκόπηση Good Affairs: Το προβάδισμα της ΝΔ και το ντέρμπι της 2ης θέσης",
+      "url": "https://www.tovima.gr/2024/03/15/politics/dimoskopisi-good-affairs-to-provadisma-tis-nd-kai-to-ntermpi-tis-2is-thesis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-20",
+      "title": "Ιταλία: Πρώτο το κόμμα της Μελόνι σε δημοσκόπηση για τις ευρωεκλογές",
+      "url": "https://www.tovima.gr/2024/03/20/world/italia-proto-to-komma-tis-meloni-se-dimoskopisi-gia-tis-eyroekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.tovima.gr/2024/03/21/media/i-megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Δημοσκόπηση: Αυξάνεται η δυσαρέσκεια για την κυβέρνηση – Καταλληλότερος ο «Κανένας»",
+      "url": "https://www.tovima.gr/2024/03/21/politics/dimoskopisi-ayksanetai-i-dysareskeia-gia-tin-kyvernisi-dimofilesteros-o-kanenas/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-29",
+      "title": "Ένας Άδωνις για τα λουκέτα…, τα 3+1 projects του ΤΑΙΠΕΔ και η δημοσκόπηση για τους υδρογονάνθρακες",
+      "url": "https://www.ot.gr/2024/03/29/inside-stories/enas-adonis-gia-ta-louketa-ta-31-projects-tou-taiped-kai-i-dimoskopisi-gia-tous-ydrogonanthrakes/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-03",
+      "title": "Δημοσκόπηση Pulse: Το 61% θέλει προανακριτική για τα Τέμπη",
+      "url": "https://www.tovima.gr/2024/04/03/politics/dimoskopisi-pulse-to-61-thelei-proanakritiki-gia-ta-tempi/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-03",
+      "title": "Δημοσκόπηση WSJ: Ο Τραμπ προηγείται του Μπάιντεν σε έξι κρίσιμες Πολιτείες",
+      "url": "https://www.tovima.gr/2024/04/03/world/dimoskopisi-wsj-o-tramp-proigeitai-tou-mpainten-se-eksi-krisimes-politeies/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-04",
+      "title": "Δημοσκόπηση: Οι νικητές και οι ηττημένοι μετά την πρόταση μομφής",
+      "url": "https://www.tovima.gr/2024/04/04/politics/dimoskopisi-oi-nikites-kai-oi-ittimenoi-meta-tin-protasi-momfis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-06",
+      "title": "Δημοσκόπηση GPO: Το 49,2% καταλογίζει στη κυβέρνηση τη κύρια ευθύνη για τα Τέμπη",
+      "url": "https://www.tovima.gr/2024/04/06/politics/dimoskopisi-gpo-to-492-katalogizei-sti-kyvernisi-ti-kyria-eythyni-gia-ta-tempi/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-08",
+      "title": "Δημοσκόπηση ALCO: Τα Τέμπη «πληγώνουν» την κυβέρνηση – Κερδισμένο από την πρόταση μομφής το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/04/08/politics/dimoskopisi-alco-megali-i-diafora-tis-nd-kerdismeno-apo-tin-protasi-momfis-to-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-11",
+      "title": "Δημοσκόπηση Opinion Poll: Ακρίβεια και Οικονομία τα «αγκάθια» – «Όχι» σε πρόωρες εκλογές",
+      "url": "https://www.tovima.gr/2024/04/11/politics/dimoskopisi-alco-akriveia-kai-oikonomia-ta-agkathia-oxi-se-proores-ekloges/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-15",
+      "title": "Δημοσκόπηση PRORATA: Πτώση για τη ΝΔ, καταλληλότερος ο «κανένας»",
+      "url": "https://www.tovima.gr/2024/04/15/politics/dimoskopisi-prorata-ptosi-gia-ti-nd-katalliloteros-o-kanenas/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-18",
+      "title": "Mega Γεγονότα: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tovima.gr/2024/04/18/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-18",
+      "title": "Δημοσκόπηση Metron Analysis: Προς τη λάθος κατεύθυνση η χώρα – «Αγκάθι» η ακρίβεια",
+      "url": "https://www.tovima.gr/2024/04/18/politics/dimoskopisi-metron-analysis-pros-ti-lathos-kateythynsi-i-xora-agkathi-i-akriveia/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-23",
+      "title": "Δημοσκόπηση Opinion Poll: Τα φαβορί της ΝΔ και του ΣΥΡΙΖΑ για την Ευρωβουλή",
+      "url": "https://www.tovima.gr/2024/04/23/politics/dimoskopisi-opinion-poll-poia-einai-ta-favori-gia-tin-eyrovouli/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-23",
+      "title": "Δημοσκόπηση Opinion Poll: Σταθερά πρώτη η ΝΔ – Ανοίγει την ψαλίδα ο ΣΥΡΙΖΑ από το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/04/23/politics/dimoskopisi-opinion-poll-stathera-proti-i-nd-anoigei-tin-psalida-o-syriza-apo-to-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-24",
+      "title": "Η πρώτη δημοσκόπηση με Μπελέρη και Μελέτη",
+      "url": "https://www.tovima.gr/2024/04/24/stiles/vimatodotis/i-proti-dimoskopisi-me-mpeleri-kai-meleti/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-11",
+      "title": "Ευρωεκλογές – Δημοσκόπηση: Ποιοι προηγούνται στη μάχη του σταυρού, ποια κόμματα μπαίνουν στην Ευρωβουλή",
+      "url": "https://www.tovima.gr/2024/05/11/politics/eyroekloges-poioi-proigountai-sti-maxi-tou-stayrou-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-14",
+      "title": "Δημοσκόπηση: Σχεδόν διπλή η διαφορά ΝΔ-ΣΥΡΙΖΑ – Ποιοι μπαίνουν Ευρωβουλή",
+      "url": "https://www.tovima.gr/2024/05/14/politics/dimoskopisi-sxedon-dipli-i-diafora-nd-syriza-poioi-mpainoun-eyrovouli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-15",
+      "title": "Ευρωεκλογές-Δημοσκόπηση MRB: Η ψήφος δυσαρέσκειας και η γνώμη για Ράμα, Μπελέρη",
+      "url": "https://www.tovima.gr/2024/05/15/politics/eyroekloges-dimoskopisi-mrb-i-psifos-dysareskeias-kai-i-gnomi-gia-rama-mpeleri/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-16",
+      "title": "Δημοσκόπηση Alco: Τα κριτήρια για την ψήφο των ευρωεκλογών – Γρίφος η 4η θέση",
+      "url": "https://www.tovima.gr/2024/05/16/politics/dimoskopisi-alco-ta-kritiria-gia-tin-psifo-ton-eyroeklogon-grifos-i-4i-thesi/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-16",
+      "title": "Δημοσκόπηση Marc: Η απογοήτευση από τη ΝΔ και οι ψηφοφόροι των Σπαρτιατών",
+      "url": "https://www.tovima.gr/2024/05/16/politics/dimoskopisi-marc-i-apogoiteysi-apo-ti-nd-kai-oi-psifoforoi-ton-spartiaton/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-16",
+      "title": "Δημοσκόπηση Pulse: Η μεγάλη διαφορά της ΝΔ και τα κριτήρια της ψήφου",
+      "url": "https://www.tovima.gr/2024/05/16/politics/dimoskopisi-pulse-i-megali-diafora-tis-nd-kai-ta-kritiria-tis-psifou/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-17",
+      "title": "Δημοσκόπηση Alco: Οι πιο δημοφιλείς υπουργοί και η απόφαση για το Μάτι",
+      "url": "https://www.tovima.gr/2024/05/17/politics/dimoskopisi-alco-oi-pio-dimofileis-ypourgoi-kai-i-apofasi-gia-to-mati/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-20",
+      "title": "Δημοσκόπηση: Τι πιστεύουν και τι φοβούνται οι Έλληνες για Ισραήλ-Παλαιστίνη",
+      "url": "https://www.tovima.gr/2024/05/20/world/dimoskopisi-ti-pisteyoun-kai-ti-fovountai-oi-ellines-gia-israil-palaistini/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-25",
+      "title": "Δημοσκόπηση GPO: Ο ηγέτης της Κεντροαριστεράς και ο αντίπαλος του Μητσοτάκη",
+      "url": "https://www.tovima.gr/2024/05/25/politics/dimoskopisi-gpo-o-igetis-tis-kentroaristeras-kai-o-antipalos-tou-mitsotaki/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-28",
+      "title": "Δημοσκόπηση-Ευρωεκλογές: Πτώση για τη ΝΔ-Ποια κόμματα κινούνται στο όριο",
+      "url": "https://www.tovima.gr/2024/05/28/politics/dimoskopisi-eyroekloges-ptosi-gia-ti-nd-poia-kommata-kinountai-sto-orio/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-28",
+      "title": "Δημοσκόπηση – Ευρωεκλογές: Το «θολό» μέλλον της Ευρωπαϊκής Ένωσης – Τι βλέπουν οι Έλληνες",
+      "url": "https://www.tovima.gr/2024/05/28/politics/dimoskopisi-eyroekloges-to-tholo-mellon-tis-eyropaikis-enosis-ti-vlepoun-oi-ellines/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-29",
+      "title": "Δημοσκόπηση – Ευρωεκλογές: Πώς θα ψηφίσει κάθε γενιά – Από τη GenZ στη Silent",
+      "url": "https://www.tovima.gr/2024/05/29/politics/dimoskopisi-eyroekloges-pos-tha-psifisei-kathe-genia-apo-ti-genz-sti-silent/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση GPO: Η ακρίβεια, η αντιπολίτευση του «κανένα» και τα φαβορί για την Ευρωβουλή",
+      "url": "https://www.tovima.gr/2024/05/30/politics/dimoskopisi-gpo-i-akriveia-i-antipoliteysi-tou-kanena-kai-ta-favori-gia-tin-eyrovouli/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-31",
+      "title": "Δημοσκόπηση Marc: Η δεξαμενή των αναποφάσιστων και από πού προέρχονται",
+      "url": "https://www.tovima.gr/2024/05/31/politics/dimoskopisi-marc-i-deksameni-ton-anapofasiston-kai-apo-pou-proerxontai/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-03",
+      "title": "Δημοσκόπηση: «Πιάνει» τον στόχο η ΝΔ- Μένει πίσω η Ελληνική Λύση",
+      "url": "https://www.tovima.gr/2024/06/03/politics/dimoskopisi-pianei-ton-stoxo-i-nd-menei-piso-i-elliniki-lysi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-05",
+      "title": "Δημοσκόπηση Alco: Κοντά στον «στόχο» η ΝΔ – Το προφίλ των αναποφάσιστων",
+      "url": "https://www.tovima.gr/2024/06/05/politics/dimoskopisi-alco-konta-ston-stoxo-i-nd-to-profil-ton-anapofasiston/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-06",
+      "title": "Δημοσκόπηση: Στον στόχο της η ΝΔ – Πέντε κόμματα παλεύουν για την Ευρωβουλή",
+      "url": "https://www.tovima.gr/2024/06/06/politics/dimoskopisi-ston-stoxo-tis-i-nd-pente-kommata-paleyoun-gia-tin-eyrovouli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-06",
+      "title": "Δημοσκόπηση: «Τρομάζει» η γκρίζα ζώνη τρεις ημέρες πριν τις ευρωεκλογές",
+      "url": "https://www.tovima.gr/2024/06/06/politics/dimoskopisi-tromazei-i-gkriza-zoni-treis-imeres-prin-tis-eyroekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στα «Mega Γεγονότα»",
+      "url": "https://www.tovima.gr/2024/06/07/media/i-megali-dimoskopisi-tis-metron-analysis-apopse-sta-mega-gegonota-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Δημοσκόπηση Metron Analysis: Με αέρα double score η ΝΔ – Σκληρή μάχη στο 3%",
+      "url": "https://www.tovima.gr/2024/06/07/politics/dimoskopisi-metron-analysis-me-aera-double-score-i-nd-skliri-maxi-sto-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Δημοσκόπηση MRB: Μήνυμα δυσαρέσκειας η ψήφος στις ευρωεκλογές",
+      "url": "https://www.tovima.gr/2024/06/07/politics/dimoskopisi-mrb-minyma-dysareskeias-i-psifos-stis-eyroekloges/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Δημοσκόπηση Pulse: Διατηρεί τη μεγάλη διαφορά η ΝΔ – Τέσσερα κόμματα στο 3%",
+      "url": "https://www.tovima.gr/2024/06/07/politics/dimoskopisi-pulse-diatirei-ti-megali-diafora-i-nd-tessera-kommata-sto-3/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-13",
+      "title": "Δημοσκόπηση: Ο Τραμπ απέκτησε προβάδισμα δύο μονάδων επί του Μπάιντεν",
+      "url": "https://www.tovima.gr/2024/06/13/world/dimoskopisi-o-tramp-apektise-provadisma-dyo-monadon-epi-tou-mpainten/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-20",
+      "title": "Δημοσκόπηση: Συνεργασία ΣΥΡΙΖΑ-ΠαΣοΚ θέλουν οι ψηφοφόροι τους",
+      "url": "https://www.tovima.gr/2024/06/20/politics/dimoskopisi-synergasia-syriza-pasok-theloun-oi-psifoforoi-tous/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-28",
+      "title": "Δημοσκόπηση Interview: Μικρό προβάδισμα Δούκα στη «μάχη» για την ηγεσία του ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/06/28/politics/dimoskopisi-interview-mikro-provadisma-douka-sti-maxi-gia-tin-igesia-tou-pasok/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-28",
+      "title": "Δημοσκόπηση μετά το debate: Ποιον θέλουν τελικά για πρόεδρο",
+      "url": "https://www.tovima.gr/2024/06/28/world/dimoskopisi-meta-to-debate-poion-theloun-telika-gia-proedro/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-28",
+      "title": "Γαλλικές εκλογές – Δημοσκόπηση: Στο 37% η ακροδεξιά της Λεπέν στον α’ γύρο",
+      "url": "https://www.tovima.gr/2024/06/28/world/gallikes-ekloges-to-akrodeksio-komma-sygkentronei-37-ston-proto-gyro/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-02",
+      "title": "Δημοσκόπηση για ΠαΣοΚ: Ποιος προηγείται για την ηγεσία",
+      "url": "https://www.tovima.gr/2024/07/02/politics/dimoskopisi-gia-pasok-poios-proigeitai-gia-tin-igesia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-03",
+      "title": "Βρετανικές εκλογές: Αλλαγή ζητούν οι Βρετανοί-Τι δείχνει νέα δημοσκόπηση-Η ανησυχία",
+      "url": "https://www.tovima.gr/2024/07/03/world/vretanikes-ekloges-o-xronos-metra-antistrofa-gia-tous-syntiritikous/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο MEGA",
+      "url": "https://www.tovima.gr/2024/07/04/media/i-megali-dimoskopisi-tis-metron-analysis-sto-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "Δημοσκόπηση Metron Analysis: Πως βλέπουν οι πολίτες την αναταραχή σε ΝΔ,ΣΥΡΙΖΑ,ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/07/04/politics/dimoskopisi-metron-analysis-pos-vlepoun-oi-polites-tin-anataraxi-se-ndsyrizapasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "Εκλογές Γαλλία – Δημοσκόπηση: Το 47% δεν επιθυμεί κυβέρνηση της Λεπέν",
+      "url": "https://www.tovima.gr/2024/07/04/world/ekloges-gallia-dimoskopisi-to-47-den-epithymei-kyvernisi-tis-lepen/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-06",
+      "title": "Δημοσκόπηση GPO: Προηγείται ο Ανδρουλάκης στο ΠαΣοΚ – Τα ποσοστά Δούκα, Γερουλάνου",
+      "url": "https://www.tovima.gr/2024/07/06/politics/dimoskopisi-gpo-proigeitai-o-androulakis-sto-pasok-ta-pososta-douka-geroulanou/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-23",
+      "title": "ΗΠΑ: Προβάδισμα Χάρις έναντι Τραμπ σύμφωνα με νέα δημοσκόπηση",
+      "url": "https://www.tovima.gr/2024/07/23/world/ipa-provadisma-xaris-enanti-tramp-symfona-me-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-24",
+      "title": "Δημοσκόπηση για τη Μεταπολίτευση: Τι πιστεύουν οι Ελληνες 50 χρόνια μετά",
+      "url": "https://www.tovima.gr/2024/07/24/politics/dimoskopisi-gia-ti-metapoliteysi-ti-pisteyoun-ellines-50-xronia-meta/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-02",
+      "title": "Δημοσκόπηση MRB: Χαμηλές πτήσεις για ΝΔ – Στη δεύτερη θέση το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/09/02/politics/dimoskopisi-mrb-xamiles-ptiseis-gia-nd-sti-deyteri-thesi-to-pasok/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-03",
+      "title": "Δημοσκόπηση Opinion Poll: Κοντά στα ποσοστά των ευροεκλογών η ΝΔ – Ντέρμπι οι εκλογές στο ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/09/03/politics/dimoskopisi-opinion-poll-konta-sta-pososta-ton-eyroeklogon-i-nd-mikro-provadisma-douka-sto-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-10",
+      "title": "ΠαΣοΚ – Δημοσκόπηση: Προβάδισμα Δούκα – Τα σενάρια του β’ γύρου",
+      "url": "https://www.tovima.gr/2024/09/10/society/pasok-dimoskopisi-provadisma-douka-ta-senaria-tou-v-gyrou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση GPO: Δεν έπεισε ο Μητσοτάκης στη ΔΕΘ – Το φάντασμα του Τσίπρα «τρώει» τον Κασσελάκη",
+      "url": "https://www.tovima.gr/2024/09/11/politics/dimoskopisi-gpo-den-epeise-o-mitsotakis-sti-deth-to-fantasma-tou-tsipra-troei-ton-kasselaki/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "Δημοσκόπηση της Metron Analysis απόψε στο «Mega Γεγονότα»",
+      "url": "https://www.tovima.gr/2024/09/12/media/dimoskopisi-tis-metron-analysis-apopse-sto-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "Δημοσκόπηση Metron Analysis: Στο 29,8% η ΝΔ, καθαρά δεύτερο το ΠαΣοΚ, πέμπτος ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/09/12/politics/dimoskopisi-metron-analysis-apoleies-gia-nd-kathara-deytero-to-pasok-pemptos-o-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-16",
+      "title": "Δημοσκόπηση ALCO: Καθαρά δεύτερο το ΠαΣοΚ, τέταρτος ο ΣΥΡΙΖΑ – Προβάδισμα για Ανδρουλάκη",
+      "url": "https://www.tovima.gr/2024/09/16/politics/dimoskopisi-alco-kathara-deytero-to-pasok-tetartos-o-syriza-provadisma-gia-androulaki/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-18",
+      "title": "Δημοσκόπηση Pulse: Η μάχη για την προεδρία στο ΠαΣοΚ και η δυσαρέσκεια για ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/09/18/politics/dimoskopisi-pulse-i-maxi-gia-tin-proedria-sto-pasok-kai-i-dysareskeia-gia-syriza/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-19",
+      "title": "Δημοσκόπηση MRB: Κοντά στα ποσοστά των ευρωεκλογών η ΝΔ – Πέμπτο κόμμα ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/09/19/politics/dimoskopisi-mrb-konta-sta-pososta-ton-eyroeklogon-i-nd-pempto-komma-o-syriza/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-24",
+      "title": "Δημοσκόπηση Interview: Ντέρμπι Ανδρουλάκη με Δούκα στο ΠαΣοΚ – Προβάδισμα Κασσελάκη στον ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/09/24/politics/dimoskopisi-interview-ntermpi-androulaki-me-douka-sto-pasok-provadisma-kasselaki-ston-syriza/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-24",
+      "title": "Εκλογές ΗΠΑ: Προβάδισμα της Χάρις έναντι του Τραμπ σε νέα δημοσκόπηση",
+      "url": "https://www.tovima.gr/2024/09/24/world/ekloges-ipa-provadisma-tis-xaris-enanti-tou-tramp-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-25",
+      "title": "Δημοσκόπηση PRORATA: Υπέρ της συνεργασίας οι ψηφοφόροι ΠαΣοΚ και ΣΥΡΙΖΑ – Άνοδος για την ακροδεξιά",
+      "url": "https://www.tovima.gr/2024/09/25/politics/dimoskopisi-prorata-yper-tis-synergasias-oi-psifoforoi-pasok-kai-syriza-anodos-gia-tin-akrodeksia/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Δημοσκόπηση της Metron Analysis απόψε στο «Mega Γεγονότα»",
+      "url": "https://www.tovima.gr/2024/09/26/media/dimoskopisi-tis-metron-analysis-apopse-sto-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Δημοσκόπηση Metron Analysis: Σταθερά μπροστά η ΝΔ – Δεύτερο το ΠαΣοΚ- «Κατρακυλάει» ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/09/26/politics/dimoskopisi-metron-analysis-stathera-mprosta-i-nd-deytero-to-pasok-katrakylaei-o-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-30",
+      "title": "Δημοσκόπηση Opinion Poll: Ντέρμπι Ανδρουλάκη – Δούκα στο ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/09/30/politics/dimoskopisi-opinion-poll-ntermpi-androulaki-douka-sto-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-03",
+      "title": "Δημοσκόπηση MRB: Θρίλερ μεταξύ Ανδρουλάκη και Δούκα στο ΠαΣοΚ – 5ος ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/10/03/politics/dimoskopisi-mrb-thriler-metaksy-androulaki-kai-douka-sto-pasok-5os-o-syriza/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Μεγάλη δημοσκόπηση της Metron Analysis απόψε στο «Mega Γεγονότα»",
+      "url": "https://www.tovima.gr/2024/10/04/media/megali-dimoskopisi-tis-metron-analysis-apopse-sto-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση Metron Analysis: Προβάδισμα σε όλες τις κατηγορίες ο Ανδρουλάκης, 2η σε επιρροή η Διαμαντοπούλου",
+      "url": "https://www.tovima.gr/2024/10/04/politics/dimoskopisi-metron-analysis-provadisma-androulaki-sto-pasok-ta-senaria-gia-ton-v-gyro/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση GPO: Πόσο ανέβηκε το ΠαΣοΚ μετά τη νίκη Ανδρουλάκη – Υποχωρεί ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/10/17/politics/dimoskopisi-gpo-to-pososto-tou-pasok-meta-ti-niki-androulaki/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-21",
+      "title": "Δημοσκόπηση ALCO: Άνοδος για το ΠαΣοΚ – Συνεχίζεται η κατηφόρα του ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/10/21/politics/dimoskopisi-alco-anodos-gia-to-pasok-synexizetai-i-katifora-tou-syriza/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "Δημοσκόπηση Metron Analysis απόψε στο Mega",
+      "url": "https://www.tovima.gr/2024/10/24/media/dimoskopisi-metron-analysis-apopse-sto-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "Δημοσκόπηση Metron Analysis: Σταθερά πρώτη η ΝΔ – Κοντά στο 20% το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/10/24/politics/dimoskopisi-metron-analysis-stathera-proti-i-nd-konta-sto-20-to-pasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Δημοσκόπηση MRB: Ο Ανδρουλάκης ο ηγέτης της αντιπολίτευσης – Μονοψήφια η διαφορά ΝΔ-ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2024/10/25/politics/dimoskopisi-mrb-o-androulakis-o-igetis-tis-antipoliteysis-monopsifia-i-diafora-nd-pasok/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "ΣΥΡΙΖΑ: Προβάδισμα Πολάκη σε νέα δημοσκόπηση",
+      "url": "https://www.tovima.gr/2024/10/25/politics/syriza-provadisma-polaki-se-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-29",
+      "title": "Δημοσκόπηση MARC: Σταθερά δεύτερο το ΠαΣοΚ – Πρωτιά Κασσελάκη στον ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/10/29/politics/dimoskopisi-marc-stathera-deytero-to-pasok-protia-kasselaki-ston-syriza/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-05",
+      "title": "Μέση Ανατολή: Θα γενικευθεί ο πόλεμος; – Τι δείχνει δημοσκόπηση για Ισραήλ-Ιράν",
+      "url": "https://www.tovima.gr/2024/11/05/world/mesi-anatoli-dimoskopisi-deixnei-an-tha-genikeythei-o-polemos-iran-israil/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-13",
+      "title": "Δημοσκόπηση Opinion Poll: Μικραίνει η διαφορά ΝΔ – ΠαΣοΚ – Δημοφιλέστερος ο Ανδρουλάκης",
+      "url": "https://www.tovima.gr/2024/11/13/politics/dimoskopisi-opinion-poll-mikrainei-i-diafora-nd-pasok-dimofilesteros-o-androulakis/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-13",
+      "title": "ΣΥΡΙΖΑ – Δημοσκόπηση: «Μάχη» Φάμελλου με Πολάκη – Ο Κασσελάκης υπεύθυνος για την κρίση",
+      "url": "https://www.tovima.gr/2024/11/13/politics/syriza-dimoskopisi-maxi-famellou-me-polaki-o-kasselakis-ypeythynos-gia-tin-krisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Δημοσκόπηση: Σταθερά προς «τα βράχια» η χώρα – Πέμπτος ο Κασσελάκης, τι λένε για επιστροφή Τσίπρα",
+      "url": "https://www.tovima.gr/2024/11/26/politics/dimoskopisi-stathera-pros-ta-vraxia-i-xora-pemptos-o-kasselakis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-27",
+      "title": "Δημοσκόπηση Pulse: Πρωτιά ΝΔ, δεύτερο το ΠαΣοΚ – «Τελείωσαν οι ευκαιρίες για τον ΣΥΡΙΖΑ»",
+      "url": "https://www.tovima.gr/2024/11/27/politics/dimoskopisi-pulse-protia-nd-deytero-to-pasok-teleiosan-oi-eykairies-gia-ton-syriza/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "Μεγάλη δημοσκόπηση της Metron Analysis απόψε στο MEGA",
+      "url": "https://www.tovima.gr/2024/11/28/media/megali-dimoskopisi-tis-metron-analysis-apopse-sto-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "Δημοσκόπηση Metron Analysis: Μονοψήφια η διαφορά ΝΔ – ΠαΣοΚ, «χαμηλές πτήσεις» για το κόμμα Κασσελάκη",
+      "url": "https://www.tovima.gr/2024/11/28/politics/dimoskopisi-metron-analysis-monopsifia-i-diafora-nd-pasok-xamiles-ptiseis-gia-to-komma-kasselaki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-09",
+      "title": "Δημοσκόπηση Alco: Κερδίζει το ΠαΣοΚ τη μάχη των κεντρώων – Προς εννιακομματική βουλή",
+      "url": "https://www.tovima.gr/2024/12/09/politics/dimoskopisi-alco-kerdizei-to-pasok-ti-maxi-ton-kentroon-pros-eniakommatiki-vouli/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-12",
+      "title": "Δημοσκόπηση Prorata: Η απογοήτευση κυριαρχεί ανάμεσα στους ψηφοφόρους – Αγκάθι πάντα η ακρίβεια",
+      "url": "https://www.tovima.gr/2024/12/12/politics/dimoskopisi-prorata-i-apogoiteysi-kyriarxei-anamesa-stous-psifoforous-agkathi-panta-i-akriveia/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-16",
+      "title": "Δημοσκόπηση Opinion Poll: Προβάδισμα 11,2 μονάδων της ΝΔ – Πληγώνει την Κυβέρνηση η ακρίβεια",
+      "url": "https://www.tovima.gr/2024/12/16/politics/dimoskopisi-opinion-poll-provadisma-112-monadon-tis-nd-pligonei-tin-kyvernisi-i-akriveia/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-19",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tovima.gr/2024/12/19/media/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-19",
+      "title": "Δημοσκόπηση Metron Analysis για το MEGA: Διψήφια διαφορά της ΝΔ, δημοφιλέστερος υπουργός ο Δένδιας",
+      "url": "https://www.tovima.gr/2024/12/19/politics/dimoskopisi-metron-analysis-gia-to-mega-dipsifia-diafora-tis-nd-dimofilesteros-ypourgos-o-dendias/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-28",
+      "title": "Διαβάστε στο Βήμα της Κυριακής: «Τι πιστεύουν οι Ελληνες» – Μεγάλη δημοσκόπηση",
+      "url": "https://www.tovima.gr/2024/12/28/media/diavaste-sto-vima-tis-kyriakis-ti-pisteyoun-oi-ellines/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-13",
+      "title": "Δημοσκόπηση Opinion Poll: Διακομματική συναίνεση για τον ΠτΔ θέλει το 76%",
+      "url": "https://www.tovima.gr/2025/01/13/politics/dimoskopisi-opinion-poll-diakommatiki-synainesi-thelei-to-76-pos-ypodextikan-oi-polites-to-2025/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-19",
+      "title": "Δημοσκόπηση Opinion Poll: Μοιρασμένη η κοινή γνώμη για την επιλογή Τασούλα",
+      "url": "https://www.tovima.gr/2025/01/19/politics/dimoskopisi-opinion-poll-moirasmeni-i-koini-gnomi-gia-tin-epilogi-tasoula/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-22",
+      "title": "Metron Analysis: Στο κεντρικό δελτίο ειδήσεων του MEGA η μεγάλη δημοσκόπηση",
+      "url": "https://www.tovima.gr/2025/01/22/media/metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-i-megali-dimoskopisi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-22",
+      "title": "Δημοσκόπηση Metron Analysis: Στα ίδια ποσοστά ΝΔ και ΠαΣοΚ – Άνοδος για Βελόπουλο και Λατινοπούλου",
+      "url": "https://www.tovima.gr/2025/01/22/politics/dimoskopisi-metron-analysis-sta-idia-pososta-nd-kai-pasok-anodos-gia-velopoulo-kai-latinopoulou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-23",
+      "title": "Δημοσκόπηση Pulse: Ανησυχία για τον Τραμπ, δεν ικανοποιεί η επιλογή Τασούλα",
+      "url": "https://www.tovima.gr/2025/01/23/politics/dimoskopisi-pulse-anisyxia-gia-ton-tramp-den-ikanopoiei-i-epilogi-tasoula/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Metron Analysis: Η μεγάλη δημοσκόπηση στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.tovima.gr/2025/02/20/media/metron-analysis-i-megali-dimoskopisi-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Δημοσκόπηση Metron Analysis: Τα Τέμπη πληγώνουν κυβέρνηση και θεσμούς – Βουτιά τριών μονάδων για ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2025/02/20/politics/dimoskopisi-metron-analysis-ta-tempi-pligonoun-kyvernisi-kai-thesmous-voutia-trion-monadon-gia-pasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-25",
+      "title": "Δημοσκόπηση Interview: Πτώση για ΝΔ και ΠαΣοΚ – 6 στους 10 στους δρόμους για τα Τέμπη",
+      "url": "https://www.tovima.gr/2025/02/25/politics/dimoskopisi-interview-ptosi-gia-nd-kai-pasok-6-stous-10-stous-dromous-gia-ta-tempi/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-26",
+      "title": "Δημοσκόπηση Pulse – Τέμπη: Οι 2/3 αμφισβητούν τους χειρισμούς – Διψήφια η διαφορά ΝΔ – ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2025/02/26/politics/dimoskopisi-pulse-tempi-oi-2-3-amfisvitoun-tous-xeirismous-dipsifia-i-diafora-nd-pasok/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση GPO: Υπέρ των πρόωρων εκλογών η πλειοψηφία – Συγκάλυψη στα Τέμπη βλέπει το 71,9%",
+      "url": "https://www.tovima.gr/2025/03/05/politics/dimoskopisi-gpo-yper-ton-prooron-eklogon-i-pleiopsifia-sygkalypsi-sta-tempi-vlepei-to-719/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-07",
+      "title": "Δημοσκόπηση MRB: Πρώτη με απώλειες η ΝΔ – Τρίτο κόμμα η Πλεύση Ελευθερίας",
+      "url": "https://www.tovima.gr/2025/03/07/politics/dimoskopisi-mrb-proti-me-apoleies-i-nd-trito-komma-i-pleysi-eleytherias/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-13",
+      "title": "Δημοσκόπηση Interview: Πρώτη η ΝΔ, στη 2η θέση η Κωνσταντοπούλου με απόσταση 10 μονάδων",
+      "url": "https://www.tovima.gr/2025/03/13/politics/dimoskopisi-interview-proti-i-nd-sti-2i-thesi-i-konstantopoulou-me-apostasi-10-monadon/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-14",
+      "title": "Δημοσκόπηση GPO: Επέστρεψε δεύτερο το ΠαΣοΚ – Τα Τέμπη καθορίζουν τις ισορροπίες",
+      "url": "https://www.tovima.gr/2025/03/14/politics/dimoskopisi-gpo-epestrepse-deytero-to-pasok-ta-tempi-kathorizoun-tis-isorropies/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-18",
+      "title": "Δημοσκόπηση Alco: Μπροστά η ΝΔ, το ΠαΣοΚ νιώθει την ανάσα της «διψήφιας» Ζωής",
+      "url": "https://www.tovima.gr/2025/03/18/politics/dimoskopisi-alco-mprosta-i-nd-to-pasok-niothei-tin-anasa-tis-dipsifias-zois/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-19",
+      "title": "Δημοσκόπηση Opinion Poll: Η Ζωή προσπέρασε το ΠαΣοΚ – Καταλληλότερος πρωθυπουργός ο «κανένας»",
+      "url": "https://www.tovima.gr/2025/03/19/politics/dimoskopisi-opinion-poll-i-zoi-prosperase-to-pasok-katalliloteros-prothypourgos-o-kanenas/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-20",
+      "title": "H μεγάλη δημοσκόπηση της Metron Analysis στο αποψινό κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tovima.gr/2025/03/20/media/h-megali-dimoskopisi-tis-metron-analysis-sto-apopsino-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-20",
+      "title": "Δημοσκόπηση Metron Analysis: Στην δεύτερη θέση η Κωνσταντοπούλου – Δεν έπεισε ο ανασχηματισμός",
+      "url": "https://www.tovima.gr/2025/03/20/politics/dimoskopisi-metron-analysis-stin-deyteri-thesi-i-konstantopoulou-den-epeise-o-anasximatismos/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-02",
+      "title": "Δημοσκόπηση Marc: Εδραιώνεται στη δεύτερη θέση η Κωνσταντοπούλου – Άκαρπος ο ανασχηματισμός",
+      "url": "https://www.tovima.gr/2025/04/02/politics/dimoskopisi-marc-edraionetai-sti-deyteri-thesi-i-konstantopoulou-akarpos-o-anasximatismos/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-04",
+      "title": "Δημοσκόπηση-Γερμανία: Καλπάζει η ακροδεξιά με 24% – Στις 2 μονάδες η διαφορά CDU-ΑfD",
+      "url": "https://www.tovima.gr/2025/04/04/world/dimoskopisi-germania-kalpazei-i-akrodeksia-me-24-stis-2-monades-i-diafora-cdu-afd/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-07",
+      "title": "Δημοσκόπηση GPO: Η ερμηνεία των παρεμβάσεων Σαμαρά και Καραμανλή – Το μέλλον Τσίπρα",
+      "url": "https://www.tovima.gr/2025/04/07/politics/dimoskopisi-gpo-i-ermineia-ton-paremvaseon-samara-kai-karamanli-to-mellon-tsipra/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση Metron Analysis: Απόψε στις 19:45 στο Mega",
+      "url": "https://www.tovima.gr/2025/04/10/media/dimoskopisi-metron-analysis-apopse-stis-1945-sto-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση Interview: Μπροστά η ΝΔ, σταθερά δεύτερη η Κωνσταντοπούλου – Συστημικά κόμματα ΝΔ, ΠαΣοΚ, ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2025/04/10/politics/dimoskopisi-interview-mprosta-me-124-i-nd-stathera-deyteri-i-zoi-ta-systimika-kai-antisystimika-kommata/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση Metron Analysis: Απογοήτευση για κυβέρνηση και αντιπολίτευση – Σταθερά δεύτερη η Πλεύση",
+      "url": "https://www.tovima.gr/2025/04/10/politics/dimoskopisi-metron-analysis-apogoiteysi-gia-kyvernisi-kai-antipoliteysi-stathera-deyteri-i-pleysi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση Metron Analysis: Οι δασμοί Τραμπ ανησυχούν τους Έλληνες – Τι ζητούν από την ΕΕ",
+      "url": "https://www.tovima.gr/2025/04/10/world/dimoskopisi-metron-analysis-oi-dasmoi-tramp-fovizoun-tous-ellines-ti-zitoun-apo-tin-ee/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-27",
+      "title": "Δημοσκόπηση CNN: Ο Τραμπ έχει τη χαμηλότερη αποδοχή προέδρου εδώ και τουλάχιστον 70 χρόνια",
+      "url": "https://www.tovima.gr/2025/04/27/world/dimoskopisi-cnn-o-tramp-exei-ti-xamiloteri-apodoxi-proedrou-edo-kai-toulaxiston-70-xronia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-29",
+      "title": "Δημοσκόπηση Pulse: Αυξάνει το προβάδισμα η ΝΔ, σωστά τα μέτρα για τη μεσαία τάξη αλλά δεν φτάνουν",
+      "url": "https://www.tovima.gr/2025/04/29/politics/dimoskopisi-pulse-ayksanei-to-provadisma-i-nd-sosta-ta-metra-gia-ti-mesaia-taksi-alla-den-ftanoun/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Δημοσκόπηση Alco: Ο κόσμος δηλώνει απογοητευμένος απ’ όλους, αλλά η ΝΔ ενισχύεται",
+      "url": "https://www.tovima.gr/2025/05/05/politics/dimoskopisi-alco-o-kosmos-dilonei-apogoiteymenos-ap-olous-kai-i-nd-enisxyetai/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Δημοσκόπηση Opinion Poll: «Τσιμπάει» η ΝΔ, παγιώνεται δεύτερη η Πλεύση",
+      "url": "https://www.tovima.gr/2025/05/05/politics/dimoskopisi-opinion-poll-tsimpaei-i-nd-pagionetai-deyteri-i-pleysi/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-06",
+      "title": "Δημοσκόπηση Opinion Poll: Ενας στους έξι δίνει το μισό εισόδημά του στο ενοίκιο – «Δεν αρκούν» τα μέτρα της κυβέρνησης",
+      "url": "https://www.tovima.gr/2025/05/06/politics/dimoskopisi-opinion-poll-enas-stous-eksi-dinei-to-miso-eisodima-tou-sto-enoikio-den-arkoun-ta-metra-tis-kyvernisis/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-13",
+      "title": "Δημοσκόπηση Interview: Ανοδος για τη ΝΔ – Δεύτερο το ΠαΣοΚ,  4η η Κωνσταντοπούλου",
+      "url": "https://www.tovima.gr/2025/05/13/politics/dimoskopisi-interview-anodos-gia-ti-nd-2o-to-pasok-4i-i-konstantopoulou/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-14",
+      "title": "Δημοσκόπηση Realpolls: Ενισχύονται ΝΔ και Πλεύση Ελευθερίας – Τι θα ψήφιζαν οι πολίτες αν τα κόμματα είχαν διαφορετικούς αρχηγούς",
+      "url": "https://www.tovima.gr/2025/05/14/politics/dimoskopisi-realpolls-anevazei-pososta-i-nd-konta-sto-19-i-pleysi-eleytherias/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-22",
+      "title": "Μεγάλη δημοσκόπηση της Metron Analysis: Βρίσκουν οι πολίτες φωνή στα υπάρχοντα κόμματα;",
+      "url": "https://www.tovima.gr/2025/05/22/media/megali-dimoskopisi-tis-metron-analysis-vriskoun-oi-polites-foni-sta-yparxonta-kommata/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-22",
+      "title": "Δημοσκόπηση Metron Analysis: Κέρδη για τη ΝΔ, ισοπαλία για ΠαΣοΚ και Πλεύση",
+      "url": "https://www.tovima.gr/2025/05/22/politics/dimoskopisi-metron-analysis-kerdi-gia-ti-nd-isopalia-gia-pasok-kai-pleysi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-22",
+      "title": "Δημοσκόπηση Opinion Poll: Η γνώμη των πολιτών για Τέμπη, οι πολιτικές ευθύνες, οι χειρισμοί και η δικαιοσύνη",
+      "url": "https://www.tovima.gr/2025/05/22/politics/dimoskopisi-opinion-poll-i-gnomi-ton-politon-gia-tempi-oi-politikes-eythynes-oi-xeirismoi-kai-i-dikaiosyni/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-27",
+      "title": "Δημοσκόπηση Interview: Τι λένε οι πολίτες για το κόμμα Σαμαρά – Δεύτερο το ΠαΣοΚ, στο 30% η ΝΔ",
+      "url": "https://www.tovima.gr/2025/05/27/politics/dimoskopisi-interview-ti-lene-oi-polites-gia-to-komma-samara-deytero-to-pasok-sto-30-i-nd/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-29",
+      "title": "Δημοσκόπηση MRB: Ανοδος για τη ΝΔ – Πρώτη η Πλεύση Ελευθερίας στους κάτω των 34 ετών",
+      "url": "https://www.tovima.gr/2025/05/29/politics/dimoskopisi-mrb-anodos-gia-ti-nd-proti-i-pleysi-eleytherias-stous-kato-ton-34-eton/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-30",
+      "title": "Δημοσκόπηση MRB: «Ναι» σε Τσίπρα για κεντροαριστερά, «όχι» σε κόμμα Σαμαρά",
+      "url": "https://www.tovima.gr/2025/05/30/politics/dimoskopisi-mrb-nai-se-tsipra-gia-kentroaristera-oxi-se-komma-samara/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-04",
+      "title": "Δημοσκόπηση GPO: Ακρίβεια και άνοδος της εγκληματικότητας απασχολούν τους πολίτες",
+      "url": "https://www.tovima.gr/2025/06/04/society/dimoskopisi-gpo-akriveia-kai-anodos-tis-egklimatikotitas-apasxoloun-tous-polites/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-10",
+      "title": "Δημοσκόπηση Opinion Poll: «Όχι» στον Τσίπρα, «ναι» σε σύγκλιση στην κεντροαριστερά",
+      "url": "https://www.tovima.gr/2025/06/10/politics/dimoskopisi-opinion-poll-oxi-ston-tsipra-nai-se-sygklisi-stin-kentroaristera/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-11",
+      "title": "Δημοσκόπηση Interview: Ξεκάθαρο «όχι» σε Σαμαρά και Τσίπρα, δεύτερο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2025/06/11/politics/dimoskopisi-interview-ksekatharo-oxi-se-samara-kai-tsipra-deytero-to-pasok/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση Alco: Ένας στους δύο δηλώνει ότι δε θα πάει διακοπές, βραχνάς η ακρίβεια",
+      "url": "https://www.tovima.gr/2025/06/16/society/dimoskopisi-alco-enas-stous-dyo-dilonei-oti-de-tha-paei-diakopes-vraxnas-i-akriveia/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-19",
+      "title": "Ανατροπή για Νετανιάχου: Η δημοσκόπηση που αλλάζει τα δεδομένα, ο παράγοντας Ιράν",
+      "url": "https://www.tovima.gr/2025/06/19/world/anatropi-gia-netaniaxou-i-dimoskopisi-pou-allazei-ta-dedomena-o-paragontas-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-24",
+      "title": "Δημοσκόπηση: Τι πιστεύουν οι Ελληνες για το Ιράν – Πώς διαμορφώνονται οι εσωτερικοί συσχετισμοί",
+      "url": "https://www.tovima.gr/2025/06/24/politics/dimoskopisi-ti-pisteyoun-oi-ellines-gia-to-iran-pos-diamorfonontai-oi-esoterikoi-sysxetismoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Mega Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tovima.gr/2025/06/26/media/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-4/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Δημοσκόπηση Metron Analysis: Πρωτιά παρά τη φθορά για ΝΔ, δεύτερο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2025/06/26/politics/dimoskopisi-metron-analysis-protia-para-ti-fthora-gia-nd-deytero-to-pasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Δημοσκόπηση MRB: Σταθερά διψήφια διαφορά η ΝΔ, δεύτερο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2025/06/26/politics/dimoskopisi-mrb-stathera-dipsifia-diafora-i-nd-deytero-to-pasok/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Δημοσκόπηση Metron Analysis: Αρνητική αξιολόγηση για Τραμπ, απαράδεκτη η επίθεση του Ισραήλ στο Ιράν",
+      "url": "https://www.tovima.gr/2025/06/26/world/dimoskopisi-metron-analysis-arnitiki-aksiologisi-gia-tramp-aparadekti-i-epithesi-tou-israil-sto-iran/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-02",
+      "title": "Δημοσκόπηση Pulse: Βαρύ το αποτύπωμα του ΟΠΕΚΕΠΕ στη γνώμη των πολιτών",
+      "url": "https://www.tovima.gr/2025/07/02/politics/dimoskopisi-pulse-vary-to-apotypoma-tou-opekepe-sti-gnomi-ton-politon/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-03",
+      "title": "ΣΥΡΙΖΑ: Από τη συμμετοχή στη δημοσκόπηση – Τι έγινε με Φαραντούρη",
+      "url": "https://www.tovima.gr/2025/07/03/politics/syriza-oi-dyo-arithmoi-pou-aresan-kai-o-farantouris/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-07",
+      "title": "Δημοσκόπηση Opinion Poll: Πολιτικές ευθύνες της κυβέρνησης για ΟΠΕΚΕΠΕ βλέπουν 9 στους 10 – Το δίλημμα για πρόωρες εκλογές",
+      "url": "https://www.tovima.gr/2025/07/07/politics/dimoskopisi-opinion-poll-politikes-eythynes-gia-opekepe-vlepoun-9-10-to-dilimma-gia-proores-ekloges/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-16",
+      "title": "Δημοσκόπηση Real Polls: Ηχηρό μήνυμα σε κυβέρνηση και Μητσοτάκη για το σκάνδαλο του ΟΠΕΚΕΠΕ",
+      "url": "https://www.tovima.gr/2025/07/16/politics/dimoskopisi-real-polls-ixiro-minyma-se-kyvernisi-kai-mitsotaki-gia-opekepe/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-26",
+      "title": "Δημοσκόπηση: Ο ΟΠΕΚΕΠΕ κλονίζει την εμπιστοσύνη και την ψήφο προς την κυβέρνηση",
+      "url": "https://www.tovima.gr/2025/07/26/politics/dimoskopisi-o-opekepe-klonizei-tin-empistosyni-kai-tin-psifo-pros-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-12",
+      "title": "Γερμανία: Πρώτο κόμμα η AfD σε νέα δημοσκόπηση – Δυσαρέσκεια για κυβέρνηση και Μερτς",
+      "url": "https://www.tovima.gr/2025/08/12/world/germania-proto-komma-i-afd-se-nea-dimoskopisi-dysareskeia-gia-kyvernisi-kai-merts/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-26",
+      "title": "Δημοσκόπηση Interview: Σημαντική πτώση για ΝΔ, τι λένε οι πολίτες για το δίπολο Μητσοτάκης-Τσίπρας",
+      "url": "https://www.tovima.gr/2025/08/26/politics/dimoskopisi-interview-simantiki-ptosi-gia-nd-ti-lene-oi-polites-gia-to-dipolo-mitsotakis-tsipras/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-11",
+      "title": "Δημοσκόπηση Opinion Poll: Η γνώμη των πολιτών για τα μέτρα ΔΕΘ και το κόμμα Τσίπρα",
+      "url": "https://www.tovima.gr/2025/09/11/politics/dimoskopisi-opinion-poll-i-gnomi-ton-politon-gia-ta-metra-deth-kai-to-komma-tsipra/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-11",
+      "title": "Δημοσκόπηση: Σαμαράς, Τσίπρας ή Καρυστιανού για αρχηγός νέου κόμματος; Οι χαμηλές πτήσεις, η έκπληξη",
+      "url": "https://www.tovima.gr/2025/09/11/politics/dimoskopisi-samaras-tsipras-i-karystianou-gia-arxigos-neou-kommatos-oi-xamiles-ptiseis-i-ekpliksi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-13",
+      "title": "Δημοσκόπηση Real Polls: Οριακή άνοδος για ΝΔ μετά τη ΔΕΘ – Τι δείχνει για Σαμαρά-Τσίπρα",
+      "url": "https://www.tovima.gr/2025/09/13/politics/dimoskopisi-real-polls-oriaki-anodos-gia-nd-meta-ti-deth-ti-deixnei-gia-samara-tsipra/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-17",
+      "title": "Δημοσκόπηση Pulse: Μικρά κέρδη από τα «μεγάλα» μέτρα της ΔΕΘ για τη ΝΔ  και η «γκρίζα ζώνη» του 17%",
+      "url": "https://www.tovima.gr/2025/09/17/politics/dimoskopisi-pulse-mikra-kerdi-gia-ti-nd-apo-ta-megala-metra-tis-deth-kai-i-gkriza-zoni-tou-17/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-18",
+      "title": "Δημοσκόπηση Metron Analysis: Απόψε στα «Mega Γεγονότα»",
+      "url": "https://www.tovima.gr/2025/09/18/media/dimoskopisi-metron-analysis-apopse-sta-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-18",
+      "title": "Δημοσκόπηση Metron Analysis: Η πλειοψηφία θέλει πολιτική αλλαγή και πρόωρες εκλογές",
+      "url": "https://www.tovima.gr/2025/09/18/politics/dimoskopisi-metron-analysis-oi-polites-theloun-politiki-allagi-kai-proores-ekloges/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-19",
+      "title": "Δημοσκόπηση Metron Analysis: 42 έδρες θα έχανε η ΝΔ αν διεξάγονταν τώρα εκλογές – Δεν περνούν τον πήχη τα μέτρα της ΔΕΘ",
+      "url": "https://www.tovima.gr/2025/09/19/stiles/pov/dimoskopisi-metron-analysis-42-edres-tha-exane-i-nd-an-ginontousan-tora-ekloges-den-pernoun-ton-pixi-ta-metra-tis-deth/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-20",
+      "title": "Δημοσκόπηση: Το «άλλο κόμμα» που «τρώει» ψήφους και η «γκρίζα ζώνη» που μεγαλώνει",
+      "url": "https://www.tovima.gr/2025/09/20/politics/dimoskopisi-to-allo-komma-pou-troei-psifous-kai-i-gkriza-zoni-pou-megalonei/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-20",
+      "title": "Φθορά της κυβέρνησης Τραμπ καταγράφει δημοσκόπηση της Washington Post",
+      "url": "https://www.tovima.gr/2025/09/20/world/fthora-tis-kyvernisis-tramp-katagrafei-dimoskopisi-tis-washington-post/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-23",
+      "title": "Δημοσκόπηση Interview: Διαφθορά και σκάνδαλα «πληγώνουν» το πολιτικό σύστημα",
+      "url": "https://www.tovima.gr/2025/09/23/politics/dimoskopisi-interview-diafthora-kai-skandala-pligonoun-to-politiko-systima/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-23",
+      "title": "ΗΠΑ: Θετική γνώμη για Τραμπ έχει το 41% των Αμερικανών – Δημοσκόπηση",
+      "url": "https://www.tovima.gr/2025/09/23/world/ipa-thetiki-gnomi-gia-tramp-exei-to-41-ton-amerikanon-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-24",
+      "title": "Γερμανία – Δημοσκόπηση σεισμός: Πρωτιά για το AfD,  στο ναδίρ ο Μερτς",
+      "url": "https://www.tovima.gr/2025/09/24/world/germania-dimoskopisi-sok-protia-gia-to-afd-sto-nadir-o-merts/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-25",
+      "title": "Δημοσκόπηση GPO: Η ακρίβεια το πρώτο πρόβλημα των πολιτών – Άνοδος για ΠαΣοΚ και Βελόπουλο",
+      "url": "https://www.tovima.gr/2025/09/25/politics/dimoskopisi-gpo-i-akriveia-to-proto-provlima-ton-politon-anodos-gia-pasok-kai-velopoulo/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-29",
+      "title": "Δημοσκόπηση Alco: Συγκάλυψη, διαφθορά και αναποτελεσματικότητα καταλογίζουν οι πολίτες στην Κυβέρνηση",
+      "url": "https://www.tovima.gr/2025/09/29/politics/dimoskopisi-alco-sygkalypsi-diafthora-kai-anapotelesmatikotita-katalogizoun-oi-polites-stin-kyvernisi/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-30",
+      "title": "Δημοσκόπηση: Ο Δένδιας πιο επιτυχημένος υπουργός – Κακή η εικόνα της κυβέρνησης και μετά τη ΔΕΘ",
+      "url": "https://www.tovima.gr/2025/09/30/politics/dimoskopisi-o-dendias-pio-epityximenos-ypourgos-kaki-i-eikona-tis-kyvernisis-kai-meta-ti-deth/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-02",
+      "title": "Δημοσκόπηση στη Γερμανία: Ακροδεξιά και Συντηρητικοί «συγκατοικούν» στην κορυφή",
+      "url": "https://www.tovima.gr/2025/10/02/world/dimoskopisi-sti-germania-akrodeksia-kai-syntiritikoi-sygkatoikoun-stin-koryfi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-07",
+      "title": "Δημοσκόπηση βγάζει δημοφιλέστερο τον Κίμελ από τον Τραμπ",
+      "url": "https://www.tovima.gr/2025/10/07/world/dimoskopisi-vgazei-dimofilestero-ton-kimel-apo-ton-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-09",
+      "title": "Δημοσκόπηση: 8 στους 10 δε θα ψήφιζαν ποτέ Τσίπρα",
+      "url": "https://www.tovima.gr/2025/10/09/politics/dimoskopisi-8-stous-10-de-tha-psifizan-pote-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα της ΝΔ, τι λένε οι πολίτες για Τσίπρα και Σαμαρά",
+      "url": "https://www.tovima.gr/2025/10/13/politics/dimoskopisi-gpo-provadisma-tis-nd-ti-lene-gia-tsipra-kai-samara/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση Opinion Poll: Tο 70% κρίνει αρνητικά το έργο της κυβέρνησης – Τι λένε για Τσίπρα",
+      "url": "https://www.tovima.gr/2025/10/13/politics/dimoskopisi-opinion-poll-to-70-krinei-arnitika-to-ergo-tis-kyvernisis-ti-lene-gia-tsipra/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-16",
+      "title": "Δημοσκόπηση MRB: Διατηρεί το προβάδισμα η ΝΔ – Τι πιστεύουν για Τσίπρα, Σαμαρά και Καρυστιανού",
+      "url": "https://www.tovima.gr/2025/10/16/politics/dimoskopisi-mrb-diatirei-to-provadisma-i-nd-ti-pisteyoun-gia-tsipra-samara-kai-karystianou/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-17",
+      "title": "Δημοσκόπηση MRB: 7 στους 10 δεν θέλουν τρίτη θητεία Μητσοτάκη – Τι περιμένουν από Τσίπρα",
+      "url": "https://www.tovima.gr/2025/10/17/politics/dimoskopisi-mrb-7-stous-10-den-theloun-triti-thiteia-mitsotaki-ti-perimenoun-apo-tsipra/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-20",
+      "title": "Δημοσκόπηση Marc: Ακρίβεια, Τέμπη και ΟΠΕΚΕΠΕ τα “αγκάθια” για την κυβέρνηση – Ποιοι εκφράζουν Κεντροδεξιά και Κεντροαριστερά",
+      "url": "https://www.tovima.gr/2025/10/20/politics/dimoskopisi-marc-akriveia-tempi-kai-opekepe-ta-agkathia-gia-tin-kyvernisi-poioi-ekfrazoun-kentrodeksia-kai-kentroaristera/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-21",
+      "title": "Δημοσκόπηση Marc Β’ Μέρος: Πόσοι θα ψήφιζαν κόμμα με αρχηγό Καρυστιανού, Τσίπρα, Σαμαρά",
+      "url": "https://www.tovima.gr/2025/10/21/politics/dimoskopisi-marc-v-meros-posoi-tha-psifizan-komma-me-arxigo-karystianou-tsipra-samaras/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-21",
+      "title": "Στο έλεος του «βασιλιά» Τραμπ η τσέπη, το παρόν και το μέλλον των Αμερικανών – Νέα δημοσκόπηση",
+      "url": "https://www.tovima.gr/2025/10/21/world/sto-eleos-tou-vasilia-tramp-i-tsepi-to-paron-kai-to-mellon-ton-amerikanon-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Απόψε στα «Mega Γεγονότα» στις 19:45",
+      "url": "https://www.tovima.gr/2025/10/22/media/dimoskopisi-metron-analysis-apopse-sta-mega-gegonota-stis-1945/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: H χώρα βαδίζει σε λάθος κατεύθυνση λένε οι 7 στους 10",
+      "url": "https://www.tovima.gr/2025/10/22/politics/dimoskopisi-metron-analysis-h-xora-vadizei-se-lathos-kateythynsi-lene-oi-7-stous-10/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Δημοσκόπηση Metron: Πού μετριέται το κόμμα Τσίπρα – Ποιους κερδίζει και ποιους όχι",
+      "url": "https://www.tovima.gr/2025/10/22/politics/dimoskopisi-metron-pou-metrietai-to-komma-tsipra-poious-kerdizei-kai-poious-oxi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Άνοδος στη δημοφιλία Τραμπ μεταξύ των Ελλήνων",
+      "url": "https://www.tovima.gr/2025/10/22/world/dimoskopisi-metron-analysis-anodos-sti-dimofilia-tramp-metaksy-ton-ellinon/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-23",
+      "title": "Δημοσκόπηση Pulse: Μοιρασμένη η κοινή γνώμη για τον Άγνωστο Στρατιώτη",
+      "url": "https://www.tovima.gr/2025/10/23/politics/dimoskopisi-pulse-moirasmeni-i-koini-gnomi-gia-ton-agnosto-stratioti/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-23",
+      "title": "ΠαΣοΚ: Τα θετικά και τα αρνητικά της δημοσκόπησης",
+      "url": "https://www.tovima.gr/2025/10/23/politics/pasok-ta-thetika-kai-ta-arnitika-tis-dimoskopisis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-03",
+      "title": "Δημοσκόπηση ALCO: Οι αναποφάσιστοι αυξάνονται με γεωμετρική και κεντροδεξιά πρόοδο",
+      "url": "https://www.tovima.gr/2025/11/03/politics/dimoskopisi-alco-xanoun-oloi-kerdizoun-oi-anapofasistoi/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-04",
+      "title": "Δημοσκόπηση ALCO: Καθόλου ικανοποιημένο από τον Μητσοτάκη το 51% – Τι λένε για Τσίπρα",
+      "url": "https://www.tovima.gr/2025/11/04/politics/dimoskopisi-alco-katholou-ikanopoiimeno-apo-ton-mitsotaki-to-51-ti-lene-gia-tsipra/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-10",
+      "title": "Γερμανία: Δημοσκόπηση κόλαφος για τον Μερτς",
+      "url": "https://www.tovima.gr/2025/11/10/world/germania-dimoskopisi-kolafos-gia-ton-merts/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-11",
+      "title": "Δημοσκόπηση: Χάνει 4 περιφέρειες από το ΠαΣοΚ η ΝΔ – Οι γνώμες για την επιστροφή Τσίπρα",
+      "url": "https://www.tovima.gr/2025/11/11/politics/dimoskopisi-xanei-4-perifereies-apo-to-pasok-i-nd-oi-gnomes-gia-tin-epistrofi-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-12",
+      "title": "Δημοσκόπηση: Σταθερά μπροστά η ΝΔ – Θετικοί σε γεωτρήσεις και LNG οι πολίτες",
+      "url": "https://www.tovima.gr/2025/11/12/politics/dimoskopisi-stathera-mprosta-i-nd-thetikoi-se-geotriseis-kai-lng-oi-polites/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Δημοσκόπηση Opinion Poll: Αμετάβλητοι οι πολιτικοί συσχετισμοί – Θετικό κλίμα για τις ενεργειακές συμφωνίες",
+      "url": "https://www.tovima.gr/2025/11/13/politics/dimoskopisi-opinion-poll-ametavlitoi-oi-politikoi-sysxetismoi-thetiko-klima-gia-tis-energeiakes-symfonies/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "ΗΠΑ – δημοσκόπηση: Νίκες όπως του Μαμντάνι αναπτερώνουν το ηθικό των Δημοκρατικών",
+      "url": "https://www.tovima.gr/2025/11/13/world/ipa-dimoskopisi-nikes-opos-tou-mamntani-anapteronoun-to-ithiko-ton-dimokratikon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-19",
+      "title": "Δημοσκόπηση: Κατρακυλά το ποσοστό του Τραμπ – «Αγκάθια» η υπόθεση Επστάιν και η ακρίβεια",
+      "url": "https://www.tovima.gr/2025/11/19/world/dimoskopisi-katrakyla-to-pososto-tou-tramp-agkathia-i-ypothesi-epstain-kai-i-akriveia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Είναι οι πολίτες ανοικτοί στην ίδρυση κομμάτων από Τσίπρα, Σαμαρά;",
+      "url": "https://www.tovima.gr/2025/11/20/media/dimoskopisi-metron-analysis-sto-mega-einai-oi-polites-anoiktoi-stin-idrysi-kommaton-apo-tsipra-samara/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Metron Analysis: Στο 29,3% η ΝΔ, 13,5% το ΠαΣοΚ, 6,1% ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2025/11/20/politics/dimoskopisi-arnitiki-aksiologisi-kyvernisis-kai-mitsotaki-xeirotera-apo-perysi-leei-to-46/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση MRB: Δυσαρέσκεια για ΕΛΤΑ και ΟΠΕΚΕΠΕ – «Αγκάθι» η ακρίβεια",
+      "url": "https://www.tovima.gr/2025/11/20/politics/dimoskopisi-mrb-dysareskeia-gia-elta-kai-opekepe-agkathi-i-akriveia/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Pulse: Θετική γνώμη για τις ενεργειακές συμφωνίες – Μικρή άνοδος για ΝΔ και ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2025/11/20/politics/dimoskopisi-pulse-thetiki-gnomi-gia-tis-energeiakes-symfonies-mikri-anodos-gia-nd-kai-pasok/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-21",
+      "title": "Δημοσκόπηση MRB: «Ναι» σε νέα κόμματα λένε 2 στους 3 – Προβάδισμα Καρυστιανού έναντι Τσίπρα και Σαμαρά",
+      "url": "https://www.tovima.gr/2025/11/21/politics/dimoskopisi-mrb-nai-se-nea-kommata-lene-2-stous-3-provadisma-karystianou-enanti-tsipra-kai-samara/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Δημοσκόπηση Interview: Καθοριστικός παράγοντας οι αναποφάσιστοι, κόβουν το κρέας οι Έλληνες",
+      "url": "https://www.tovima.gr/2025/11/25/politics/dimoskopisi-interview-kathoristikos-paragontas-oi-anapofastistoi-kovoun-to-kreas-oi-ellines/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση GPO: Το double σκορ της ΝΔ και η επιθυμία για άλλη κυβέρνηση",
+      "url": "https://www.tovima.gr/2025/11/27/politics/dimoskopisi-gpo-to-double-skor-tis-nd-kai-i-epithymia-gia-alli-kyvernisi/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-28",
+      "title": "Γαλλία: Φαβορί ο διάδοχος της ακροδεξιάς Λεπέν σε δημοσκόπηση για τις προεδρικές εκλογές",
+      "url": "https://www.tovima.gr/2025/11/28/world/gallia-favori-o-diadoxos-tis-akrodeksias-lepen-se-dimoskopisi-gia-tis-proedrikes-ekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-04",
+      "title": "Δημοσκόπηση: Οι Ευρωπαίοι ανησυχούν για Ρωσία και Τραμπ",
+      "url": "https://www.tovima.gr/2025/12/04/world/dimoskopisi-oi-eyropaioi-anisyxoun-gia-rosia-kai-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-09",
+      "title": "Δημοσκόπηση: Ο «κανένας» για Πρωθυπουργός, ο Τσίπρας χάνει από την Καρυστιανού",
+      "url": "https://www.tovima.gr/2025/12/09/politics/dimoskopisi-o-kanenas-o-katalliloteros-prothypourgos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-09",
+      "title": "Δημοσκόπηση Interview: Δίκιο στους αγρότες, διχάζουν τα μπλόκα",
+      "url": "https://www.tovima.gr/2025/12/09/society/dimoskopisi-interview-exoun-dikio-oi-agrotes-dixazoun-ta-mploka/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-10",
+      "title": "Δημοσκόπηση Palmos Analysis: Το 83% πιστεύει ότι υπάρχει διαφθορά στην Ελλάδα",
+      "url": "https://www.tovima.gr/2025/12/10/society/dimoskopisi-palmos-analysis-to-83-pisteyei-oti-yparxei-diafthora-stin-ellada/",
+      "pollsters": [
+        "palmos"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-11",
+      "title": "Δημοσκόπηση: Μπροστά ΝΔ και Μητσοτάκης, τι λένε για Τσίπρα Σαμαρά",
+      "url": "https://www.tovima.gr/2025/12/11/politics/dimoskopisi-mprosta-nd-kai-mitsotakis-ti-lene-gia-tsipra-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση Alco: Στο πλευρό των αγροτών οι πολίτες – Τι λένε για κυβέρνηση και Τσίπρα",
+      "url": "https://www.tovima.gr/2025/12/15/politics/dimoskopisi-alco-sto-pleyro-ton-agroton-oi-polites-ti-lene-gia-kyvernisi-kai-tsipra/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "Ουκρανία: Αντίθετοι σε παραχώρηση εδαφών και εκλογές οι πολίτες – Δημοσκόπηση",
+      "url": "https://www.tovima.gr/2025/12/15/world/oukrania-antithetoi-se-paraxorisi-edafon-kai-ekloges-oi-polites-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-17",
+      "title": "Δημοσκόπηση: 29,2% η ΝΔ, Κωνσταντοπούλου η πλέον δημοφιλής",
+      "url": "https://www.tovima.gr/2025/12/17/politics/dimoskopisi-292-i-nd-konstantopoulou-i-pleon-dimofilis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-17",
+      "title": "Δημοσκόπηση Opinion Poll: Ακρίβεια και ΟΠΕΚΕΠΕ απασχολούν τους πολίτες, στήριξη στους αγρότες",
+      "url": "https://www.tovima.gr/2025/12/17/politics/dimoskopisi-opinion-poll-akriveia-kai-opekepe-apasxoloun-tous-polites-stiriksi-stous-agrotes/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Θέλουν οι πολίτες κόμμα Καρυστιανού και κόμμα Τσίπρα;",
+      "url": "https://www.tovima.gr/2025/12/18/media/dimoskopisi-metron-analysis-sto-mega-theloun-oi-polites-komma-karystianou-kai-komma-tsipra/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Δημοσκόπηση Metron Analysis: Απογοήτευση για Τραμπ, αγωνία για ΕΕ και ΗΠΑ",
+      "url": "https://www.tovima.gr/2025/12/18/politics/dimoskopisi-metron-analysis-apogoiteysi-gia-tramp-agonia-gia-ee-kai-ipa/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Δημοσκόπηση Metron Analysis: Πτώση για ΝΔ, «τσίμπησε» το ΠΑΣΟΚ, κερδισμένη η Πλεύση",
+      "url": "https://www.tovima.gr/2025/12/18/politics/dimoskopisi-metron-analysis-ptosi-gia-nd-tsimpise-to-pasok-kerdismeni-i-pleysi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Δημοσκόπηση Metron Analysis: Θέλουν αλλαγή οι πολίτες – Πόσοι θα ψήφιζαν Τσίπρα, Σαμαρά, Καρυστιανού",
+      "url": "https://www.tovima.gr/2025/12/18/politics/dimoskopisi-metron-analysis-theloun-allagi-oi-polites-posoi-tha-psifizan-tsipra-samara-karystianou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-22",
+      "title": "Δημοσκόπηση Metron: Δυσαρέσκεια για την ΕΕ – «Ανάγκη για μεγαλύτερη ενοποίηση»",
+      "url": "https://www.tovima.gr/2025/12/22/world/dimoskopisi-metron-dysareskeia-gia-tin-ee-alla-megalyteri-enopoiisi-theloun-oi-polites/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-05",
+      "title": "Δημοσκόπηση Palmos: Στο 23,9% η ΝΔ, στο 10% το ΠαΣοΚ στην πρόθεση ψήφου",
+      "url": "https://www.tovima.gr/2026/01/05/politics/dimoskopisi-palmos-to-62-ton-politon-theorei-oti-i-xora-kineitai-pros-ti-lathos-kateythynsi/",
+      "pollsters": [
+        "palmos"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-05",
+      "title": "Δημοσκόπηση Reuters: Πόσοι και ποιοι Αμερικανοί επικροτούν την επίθεση στη Βενεζουέλα",
+      "url": "https://www.tovima.gr/2026/01/05/world/dimoskopisi-reuters-posoi-kai-poioi-amerikanoi-epikrotoun-tin-epithesi-sti-venezouela/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-13",
+      "title": "Δημοσκόπηση Interview: Πώς Καρυστιανού και Τσίπρας αλλάζουν το πολιτικό σκηνικό – Από που παίρνουν ψήφους",
+      "url": "https://www.tovima.gr/2026/01/13/politics/dimoskopisi-interview-pos-karystianou-kai-tsipras-allazoun-to-politiko-skiniko-apo-pou-pairnoun-psifous/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-19",
+      "title": "Δημοσκόπηση Opinion Poll: Το 83,8% ανησυχεί με τις παγκόσμιες αναταράξεις",
+      "url": "https://www.tovima.gr/2026/01/19/politics/dimoskopisi-opinion-poll-to-838-anisyxei-me-tis-pagkosmies-anatarakseis/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-21",
+      "title": "Δημοσκόπηση Pulse: Ενισχύεται η ΝΔ, απώλειες για την αντιπολίτευση",
+      "url": "https://www.tovima.gr/2026/01/21/politics/dimoskopisi-pulse-enisxyetai-i-nd-apoleies-gia-tin-antipoliteysi/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-21",
+      "title": "Δημοσκόπηση – Γαλλία: «Ο Τραμπ απειλή για την παγκόσμια ειρήνη» λέει το 84%",
+      "url": "https://www.tovima.gr/2026/01/21/world/dimoskopisi-gallia-o-tramp-apeili-gia-tin-pagkosmia-eirini-leei-to-84/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "Δημοσκόπηση Metron Analysis: Ανησυχία για τις σχέσεις ΕΕ–ΗΠΑ και αρνητική εικόνα για Τραμπ",
+      "url": "https://www.tovima.gr/2026/01/22/%ce%b1%cf%84%ce%b1%ce%be%ce%b9%ce%bd%cf%8c%ce%bc%ce%b7%cf%84%ce%b1/dimoskopisi-metron-analysis-anisyxia-gia-tis-sxeseis-ee-ipa-kai-arnitiki-eikona-gia-tramp/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Τι πιστεύουν οι πολίτες για την ίδρυση κομμάτων από Καρυστιανού και Τσίπρα",
+      "url": "https://www.tovima.gr/2026/01/22/media/dimoskopisi-metron-analysis-sto-mega-ti-pisteyoun-oi-polites-gia-tin-idrysi-kommaton-apo-karystianou-kai-tsipra/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "Δημοσκόπηση Metron Analysis: Δίκαια τα μπλόκα και τα αιτήματα των αγροτών",
+      "url": "https://www.tovima.gr/2026/01/22/politics/dimoskopisi-metron-analysis-dikaia-ta-mploka-kai-ta-aitimata-ton-agroton/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "Δημοσκόπηση Metron Analysis: Βελτιωμένη «πρόθεση» για τη ΝΔ, πτώση για το ΠαΣοΚ – Η δημοφιλία Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/01/22/politics/dimoskopisi-metron-analysis-veltiomeni-prothesi-gia-ti-nd-ptosi-gia-to-pasok-i-dimofilia-karystianou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-27",
+      "title": "Δημοσκόπηση Interview: Ανέτοιμη η Καρυστιανού για την πολιτική – Δεν αλλάζει το σκηνικό το κόμμα Τσίπρα",
+      "url": "https://www.tovima.gr/2026/01/27/politics/dimoskopisi-interview-anetoimi-i-karystianou-gia-tin-politiki-den-allazei-to-skiniko-to-komma-tsipra/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-28",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ με 24,5% – Στο 13,7% η διαφορά από το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/01/28/politics/dimoskopisi-gpo-proti-i-nd-me-245-sto-137-i-diafora-apo-to-pasok/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-29",
+      "title": "Δημοσκόπηση MRB: Πέρασε δεύτερη η Πλεύση Ελευθερίας – Τρίτο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/01/29/politics/dimoskopisi-mrb-perase-deyteri-i-pleysi-eleytherias-trito-to-pasok/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-02",
+      "title": "Δημοσκόπηση Alco: 23,5% για τη ΝΔ, στο 10,5% το ΠαΣοΚ στην πρόθεση ψήφου",
+      "url": "https://www.tovima.gr/2026/02/02/politics/dimoskopisi-alco-235-gia-ti-nd-sto-105-to-pasok-stin-prothesi-psifou/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-10",
+      "title": "Δημοσκόπηση Interview: Οπισθοχώρηση Καρυστιανού – Τι λένε οι πολίτες για Τσίπρα και Παύλο Ντε Γκρες",
+      "url": "https://www.tovima.gr/2026/02/10/politics/dimoskopisi-interview-opisthoxorisi-karystianou-ti-lene-oi-polites-gia-tsipra-kai-paylo-nte-gkres/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-10",
+      "title": "ΗΠΑ, Ρωσία ή Κίνα απειλούν την ειρήνη; Τι πιστεύουν οι Γερμανοί, τι δείχνει δημοσκόπηση",
+      "url": "https://www.tovima.gr/2026/02/10/world/ipa-rosia-i-kina-apeiloun-tin-eirini-ti-pisteyoun-oi-germanoi-ti-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-13",
+      "title": "Δημοσκόπηση Politico: Οι πολίτες της Δύσης βλέπουν τρίτο Παγκόσμιο Πόλεμο",
+      "url": "https://www.tovima.gr/2026/02/13/world/dimoskopisi-politico-oi-polites-tis-dysis-vlepoun-trito-pagkosmio-polemo/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tovima.gr/2026/02/19/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "Δημοσκόπηση Metron Analysis: Αμετάβλητο το πολιτικό σκηνικό – Πάνω από τους μισούς λένε «καλύτερα το 2019»",
+      "url": "https://www.tovima.gr/2026/02/19/politics/dimoskopisi-metron-analysis-ametavlito-to-politiko-skiniko-pano-apo-tous-misous-lene-kalytera-to-2019/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "Δημοσκόπηση Metron Analysis: Φοβικοί οι Έλληνες απέναντι στη μετανάστευση",
+      "url": "https://www.tovima.gr/2026/02/19/politics/dimoskopisi-metron-analysis-fovikoi-oi-ellines-apenanti-sti-metanasteysi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "Δημοσκόπηση Metron Analysis: Προβάδισμα για κόμμα Καρυστιανού – Τα ποσοστά για Τσίπρα, Σαμαρά",
+      "url": "https://www.tovima.gr/2026/02/19/politics/dimoskopisi-metron-analysis-provadisma-gia-komma-karystianou-ta-pososta-gia-tsipra-samara/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "Δημοσκόπηση Metron Analysis: Διχασμός για το μέλλον ΕΕ-ΗΠΑ και αρνητική «ψήφος» στον Τραμπ",
+      "url": "https://www.tovima.gr/2026/02/19/world/dimoskopisi-metron-analysis-dixasmos-gia-to-mellon-ee-ipa-kai-arnitiki-psifos-ston-tramp/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-02-26",
+      "title": "Γαλλία: Σημαντική διαφορά μεταξύ ακροδεξιάς- Αριστεράς καταγράφει δημοσκόπηση",
+      "url": "https://www.tovima.gr/2026/02/26/world/gallia-simantiki-diafora-metaksy-akrodeksias-aristeras-katagrafei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-09",
+      "title": "Δημοσκόπηση Opinion Poll: Πόσο ανησυχούν οι πολίτες για τον πόλεμο και πόσο κερδίζει η σταθερότητα",
+      "url": "https://www.tovima.gr/2026/03/09/politics/dimoskopisi-opinion-poll-poso-anisyxoun-oi-polites-gia-ton-polemo-kai-poso-kerdizei-i-statherotita/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-10",
+      "title": "Δημοσκόπηση Alco: Συγκάλυψη βλέπουν οι πολίτες στα Τέμπη – Οι δημοφιλέστεροι υπουργοί",
+      "url": "https://www.tovima.gr/2026/03/10/politics/dimoskopisi-alco-sygkalypsi-vlepoun-oi-polites-sta-tempi-oi-dimofilesteroi-ypourgoi/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Ποια είναι η επικρατούσα άποψη σχετικά με την αξιοποίηση πυρηνικής ενέργειας στην Ελλάδα;",
+      "url": "https://www.tovima.gr/2026/03/19/media/dimoskopisi-metron-analysis-sto-mega-poia-einai-i-epikratousa-apopsi-sxetika-me-tin-aksiopoiisi-pyrinikis-energeias-stin-ellada/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση Metron Analysis: Κέρδη για τη ΝΔ, πέφτουν τα «αντισυστημικά» κόμματα – Θέλουν οι Ελληνες πυρηνική ενέργεια;",
+      "url": "https://www.tovima.gr/2026/03/19/politics/dimoskopisi-metron-analysis-kerdi-gia-ti-nd-peftoun-ta-antisystimika-kommata-theloun-oi-ellines-pyriniki-energeia/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση Metron Analysis: «Όχι» στον πόλεμο στο Ιράν, «όχι» στον Τραμπ",
+      "url": "https://www.tovima.gr/2026/03/19/politics/dimoskopisi-metron-analysis-oxi-ston-polemo-sto-iran-oxi-ston-tramp/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση Metron Analysis – Υποκλοπές: Το 81% ζητά να ανοίξει ξανά η έρευνα για τα πολιτικά πρόσωπα",
+      "url": "https://www.tovima.gr/2026/03/19/politics/dimoskopisi-metron-analysis-ypoklopes-to-81-zita-na-anoiksei-ksana-i-ereyna-gia-ta-politika-prosopa/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-31",
+      "title": "Δημοσκόπηση GPO: Σταθερό προβάδισμα της ΝΔ, τα ποσοστά για Καρυστιανού και Τσίπρα",
+      "url": "https://www.tovima.gr/2026/03/31/politics/dimoskopisi-gpo-stathero-provadisma-tis-nd-ta-pososta-gia-karystianou-kai-tsipra/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-02",
+      "title": "Δημοσκόπηση Pulse: Σταθερό προβάδισμα ΝΔ – Η αντίδραση των πολιτών για τα μέτρα κατά της ακρίβειας",
+      "url": "https://www.tovima.gr/2026/04/02/politics/dimoskopisi-pulse-stathero-provadisma-nd-i-antidrasi-ton-politon-gia-ta-metra-kata-tis-akriveias/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-06",
+      "title": "Δημοσκόπηση Alco: Φθορά για τη ΝΔ μετά τις εξελίξεις στον ΟΠΕΚΕΠΕ – Στις 11,8 μονάδες η διαφορά με το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/04/06/politics/dimoskopisi-alco-fthora-gia-ti-nd-meta-tis-ekselikseis-ston-opekepe-stis-118-monades-i-diafora-me-to-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού, «διαλύει» τη Κωνσταντοπούλου – Πώς αλλάζουν οι ισορροπίες",
+      "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystianou-dialyei-ti-konstantopoulou-pos-allazoun-oi-isorropies/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Δημοσκόπηση Real Polls: Ο ΟΠΕΚΕΠΕ «ψαλιδίζει» τη ΝΔ, τα κριτήρια ψήφου ενόψει εκλογών",
+      "url": "https://www.tovima.gr/2026/04/21/politics/dimoskopisi-real-polls-o-opekepe-psalidizei-ti-nd-ta-kritiria-psifou-enopsei-eklogon/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Δημοσκόπηση: Χαμηλά ποσοστά για Τραμπ – Ανησυχούν οι πολίτες για την πνευματική του κατάσταση",
+      "url": "https://www.tovima.gr/2026/04/21/world/dimoskopisi-xamila-pososta-gia-tramp-anisyxoun-oi-polites-gia-tin-pneymatiki-tou-katastasi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-25",
+      "title": "Δημοσκόπηση GPO: Νέα πτώση για τη Νέα Δημοκρατία, άνοδος των αναποφάσιστων",
+      "url": "https://www.tovima.gr/2026/04/25/politics/dimoskopisi-gpo-nea-ptosi-gia-ti-nea-dimokratia-anodos-ton-anapofasiston/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Πώς καθορίζουν την ψήφο ΟΠΕΚΕΠΕ και υποκλοπές;",
+      "url": "https://www.tovima.gr/2026/04/29/media/dimoskopisi-metron-analysis-sto-mega-pos-kathorizoun-tin-psifo-opekepe-kai-ypoklopes/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Δημοσκόπηση Metron Analysis: Η γεωπολιτική «στροφή» των Ελλήνων – «Όχι» σε Ουάσιγκτον, «ναι» σε Παρίσι, βλέμμα σε Πεκίνο",
+      "url": "https://www.tovima.gr/2026/04/29/politics/dimoskopisi-metron-analysis-i-geopolitiki-strofi-ton-ellinon-oxi-se-ouasigkton-nai-se-parisi-vlemma-se-pekino/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Δημοσκόπηση Metron Analysis: Πτώση 2,5 μονάδων της ΝΔ – 1 στους 4 στην «γκρίζα ζώνη»",
+      "url": "https://www.tovima.gr/2026/04/29/politics/dimoskopisi-metron-analysis-ptosi-25-monadon-tis-nd-1-stous-4-stin-gkriza-zoni/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-04",
+      "title": "Δημοσκόπηση Opinion Poll: Προβάδισμα ΝΔ με απώλειες, άνοδος ΠαΣοΚ και στο 21,5% η «γκρίζα ζώνη»",
+      "url": "https://www.tovima.gr/2026/05/04/politics/dimoskopisi-opinion-poll-provadisma-nd-me-apoleies-anodos-pasok-kai-sto-215-i-gkriza-zoni/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "Δημοσκόπηση MRB: Στήριξη των πολιτών στην Κοβέσι, η πλειοψηφία θέλει πολιτική αλλαγή",
+      "url": "https://www.tovima.gr/2026/05/07/politics/dimoskopisi-mrb-stiriksi-ton-politon-stin-kovesi-i-pleiopsifia-thelei-politiki-allagi/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-11",
+      "title": "Δημοσκόπηση ALCO: Ανύπαρκτο το Κράτος Δικαίου λένε οι πολίτες – Σε πτώση η ΝΔ",
+      "url": "https://www.tovima.gr/2026/05/11/politics/dimoskopisi-alco-anyparkto-to-kratos-dikaiou-lene-oi-polites-se-ptosi-i-nd/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-12",
+      "title": "Δημοσκόπηση ALCO: «Η κυβέρνηση φταίει για την ακρίβεια» – Δημοφιλέστερος υπουργός ο Δένδιας",
+      "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-alco-i-kyvernisi-ftaiei-gia-tin-akriveia-dimofilesteros-ypourgos-o-dendias/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-12",
+      "title": "Δημοσκόπηση Interview: Δεύτερο το ΠαΣοΚ, ακολουθεί ο Τσίπρας – Το μήνυμα των πολιτών",
+      "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-interview-deytero-to-pasok-akolouthei-o-tsipras-to-minyma-ton-politon/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-26",
+      "title": "Δημοσκόπηση: Μάχη Ανδρουλάκη, Τσίπρα για τη 2η θέση –  Ο Σαμαράς και η Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/05/26/politics/dimoskopisi-maxi-androulaki-tsipra-gia-ti-2i-thesi-o-samaras-kai-i-karystianou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-27",
+      "title": "Δημοσκόπηση RealPolls: Ο Τσίπρας αλλάζει τις ισορροπίες, η ΝΔ διατηρεί προβάδισμα, το ΠαΣοΚ υποχωρεί",
+      "url": "https://www.tovima.gr/2026/05/27/politics/dimoskopisi-realpolls-o-tsipras-allazei-tis-isorropies-i-nd-diatirei-provadisma-to-pasok-ypoxorei/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-29",
+      "title": "Δημοσκόπηση ALCO: Στο 23,5% η ΝΔ, στο 12,8% ο Τσίπρας – Μάχη ΠαΣοΚ με Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/05/29/politics/dimoskopisi-alco-sto-235-i-nd-sto-128-o-tsipras-maxi-pasok-me-karystanou/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Δημοσκόπηση Opinion Poll: Στη 2η θέση η ΕΛ.Α.Σ του Τσίπρα, στην 1η με 15 μονάδες διαφορά η ΝΔ",
+      "url": "https://www.tovima.gr/2026/06/01/politics/dimoskopisi-opinion-poll-sti-2i-thesi-i-el-a-s-tou-tsipra-stin-1i-me-15-monades-diafora-i-nd/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-02",
+      "title": "Δημοσκόπηση Pulse: Ανακατατάξεις στο πολιτικό σκηνικό με ΝΔ στο 29,5% και Τσίπρα στη δεύτερη θέση",
+      "url": "https://www.tovima.gr/2026/06/02/politics/dimoskopisi-pulse-anakatatakseis-sto-politiko-skiniko-me-nd-sto-295-kai-tsipra-sti-deyteri-thesi/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση GPO: Δύο στους τρεις Έλληνες θέλουν αλλαγή – Από πού παίρνουν ψήφους Τσίπρας και Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/06/03/politics/dimoskopisi-gpo-dyo-stous-treis-ellines-theloun-allagi-apo-pou-pairnoun-psifous-tsipras-kai-karystianou/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "Δημοσκόπηση Metron Analysis: Ποιοι πάνε σε Τσίπρα και Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/06/04/media/dimoskopisi-metron-analysis-poioi-pane-se-tsipra-kai-karystianou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "Δημοσκόπηση Metron Analysis: Σταθερά πρώτη η ΝΔ – Πώς αλλάζουν τις πολιτικές ισορροπίες Τσίπρας και Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/06/04/politics/dimoskopisi-metron-analysis-stathera-proti-i-nd-pos-allazoun-tis-politikes-isorropies-tsipras-kai-karystianou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "Δημοσκόπηση Metron: Καταδίκη της επίθεσης στο Ιράν, αβεβαιότητα για τις σχέσεις ΗΠΑ – ΕΕ",
+      "url": "https://www.tovima.gr/2026/06/04/world/dimoskopisi-metron-katadiki-tis-epithesis-sto-iran-avevaiotita-gia-tis-sxeseis-ipa-ee/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-08",
+      "title": "Δημοσκόπηση: Οι ανατροπές στη Θεσσαλονίκη με την είσοδο Τσίπρα – Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/06/08/politics/dimoskopisi-oi-anatropes-sti-thessaloniki-me-tin-eisodo-tsipra-karystianou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-09",
+      "title": "Δημοσκόπηση: «Προσωρινοί» Τσίπρας, Καρυστιανού, «όχι» σε Σαμαρά",
+      "url": "https://www.tovima.gr/2026/06/09/politics/dimoskopisi-prosorinoi-tsipras-karystianou-oxi-se-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-15",
+      "title": "Δημοσκόπηση Alco: Στις 9,1 μονάδες η διαφορά ΝΔ με ΕΛ.Α.Σ – Οι εκπλήξεις Καρυστιανού, το «όχι» για Γιωτόπουλο",
+      "url": "https://www.tovima.gr/2026/06/15/politics/dimoskopisi-alco-stis-91-monades-i-diafora-nd-me-el-a-s-oi-ekplikseis-karystianou-to-oxi-gia-giotopoulo/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-16",
+      "title": "Δημοσκόπηση Alcο: Χωρίς διακοπές φέτος το 47% των Ελλήνων λόγω ακρίβειας",
+      "url": "https://www.tovima.gr/2026/06/16/society/dimoskopisi-alco-xoris-diakopes-fetos-to-47-ton-ellinon-logo-akriveias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-19",
+      "title": "Δημοσκόπηση – «Βατερλό» για Τραμπ – Οι Αμερικανοί γυρίζουν την πλάτη στους χειρισμούς για Ιράν",
+      "url": "https://www.tovima.gr/2026/06/19/world/dimoskopisi-vaterlo-gia-tramp-oi-amerikanoi-gyrizoun-tin-plati-stous-xeirismous-gia-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-23",
+      "title": "Δημοσκόπηση Interview: Δυσπιστία για στελέχη «ΕΛΑΣ», «Ελπίδας» – 12% θα ψήφιζε Σαμαρά",
+      "url": "https://www.tovima.gr/2026/06/23/politics/dimoskopisi-interview-dyspistia-gia-stelexi-elas-elpidas-12-tha-psifize-samara/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-23",
+      "title": "ΗΠΑ: Κόστος ζωής και πόλεμος με το Ιράν, ρίχνουν τα ποσοστά του Τραμπ – Δημοσκόπηση",
+      "url": "https://www.tovima.gr/2026/06/23/world/ipa-kostos-zois-kai-polemos-me-to-iran-rixnoun-ta-pososta-tou-tramp-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-24",
+      "title": "Δημοσκόπηση Real Polls: Μονοψήφια η διαφορά ΝΔ – ΕΛΑΣ, 3η η Ελπίδα, 4ο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/06/24/politics/dimoskopisi-real-polls-monopsifia-i-diafora-nd-elas-3i-i-elpida-4o-to-pasok/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "Δημοσκόπηση Metron Analysis: Προς ποια κατεύθυνση μετακινούνται οι ψηφοφόροι",
+      "url": "https://www.tovima.gr/2026/07/02/media/dimoskopisi-metron-analysis-pros-poia-kateythynsi-metakinountai-oi-psifoforoi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "Δημοσκόπηση Metron Analysis: Σταθερή πρωτιά της ΝΔ μακριά από την αυτοδυναμία, αναδιάταξη της αντιπολίτευσης και επτακομματική Βουλή",
+      "url": "https://www.tovima.gr/2026/07/02/politics/dimoskopisi-metron-analysis-statheri-protia-tis-nd-makria-apo-tin-aytodynamia-anadiataksi-tis-antipoliteysis-kai-eptakommatiki-vouli/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-06",
+      "title": "Δημοσκόπηση: «Σε λάθος κατεύθυνση η χώρα», αποτίμηση για κυβερνήσεις Μητσοτάκη – Τσίπρα",
+      "url": "https://www.tovima.gr/2026/07/06/politics/dimoskopisi-se-lathos-kateythynsi-i-xora-pos-apotimontai-oi-kyverniseis-mitsotaki-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-07",
+      "title": "Δημοσκόπηση: Πρόωρες εκλογές βλέπει το 50% των πολιτών",
+      "url": "https://www.tovima.gr/2026/07/07/politics/dimoskopisi-proores-ekloges-vlepei-to-50-ton-politon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Δημοσκόπηση MRB: Μονοψήφια η διαφορά ΝΔ – ΕΛ.Α.Σ, 3ο το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/07/09/politics/dimoskopisi-mrb-monopsifia-i-diafora-nd-elas-3o-to-pasok/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Δημοσκόπηση Pulse: Διψήφιο προβάδισμα της ΝΔ – Στη 2η θέση η ΕΛ.Α.Σ. του Αλέξη Τσίπρα",
+      "url": "https://www.tovima.gr/2026/07/09/politics/dimoskopisi-pulse-dipsifio-provadisma-tis-nd-sti-2i-thesi-i-el-a-s-tou-aleksi-tsipra/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-21",
+      "title": "Δημοσκόπηση: Καταρρέει η εμπιστοσύνη των πολιτών, το μήνυμα σε Μαξίμου, η δυναμική Σαμαρά",
+      "url": "https://www.tovima.gr/2026/07/21/politics/dimoskopisi-interview-ptosi-empistosynis-ton-politon-se-thesmous-dynamiki-gia-samara/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-11",
+      "title": "Δημοσκόπηση Κάπα Research: Η «Οδύσσεια» του Νόλαν κερδίζει επτά στους δέκα Έλληνες θεατές",
+      "url": "https://www.tovima.gr/2026/08/11/society/dimoskopisi-tis-kapa-research-i-odysseia-tou-nolan-kerdizei-epta-stous-deka-ellines-theates/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-18",
+      "title": "Δημοσκόπηση: Ιστορικό χαμηλό για τον Τραμπ – Πληγή ο πόλεμος στο Ιράν",
+      "url": "https://www.tovima.gr/2026/08/18/world/dimoskopisi-istoriko-xamilo-gia-ton-tramp-pligi-o-polemos-sto-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-25",
+      "title": "Δημοσκόπηση Interview: Σταθερή η ΝΔ, η εκτίμηση για Τσίπρα και η πρόθεση για Σαμαρά",
+      "url": "https://www.tovima.gr/2026/08/25/politics/dimoskopisi-interview-statheri-i-nd-i-ektimisi-gia-tsipra-kai-i-prothesi-gia-samara/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-03",
+      "title": "Δημοσκόπηση: Αυτοδυναμία ή συνεργασία; Τι απαντούν οι πολίτες για ΔΕΘ – 13% ψήφο σε Σαμαρά",
+      "url": "https://www.tovima.gr/2026/09/03/politics/dimoskopisi-aytodynamia-i-synergasia-ti-apantoun-oi-polites-gia-deth-13-psifo-se-samara/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Στο 30,6% η ΝΔ, στο 16% η ΕΛ.Α.Σ. – Τι λένε οι πολίτες για τα μέτρα της ΔΕΘ",
+      "url": "https://www.tovima.gr/2026/09/09/politics/dimoskopisi-gpo-sto-306-i-nd-sto-16-i-el-a-s-ti-lene-oi-polites-gia-ta-metra-tis-deth/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Δημοσκόπηση Opinion Poll: Πρώτη η ΝΔ με 31%, δεύτερη η ΕΛΑΣ με 15,9% και τρίτο το ΠαΣοΚ με 12,1%",
+      "url": "https://www.tovima.gr/2026/09/16/politics/dimoskopisi-opinion-poll-proti-i-nd-me-31-deyteri-i-elas-me-159-kai-trito-to-pasok-me-121/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Δημοσκόπηση Pulse: Ο απολογισμός της ΔΕΘ – Η αποτίμηση των εξαγγελιών Μητσοτάκη, Τσίπρα και Ανδρουλάκη",
+      "url": "https://www.tovima.gr/2026/09/16/politics/dimoskopisi-pulse-o-apologismos-tis-deth-i-apotimisi-ton-eksaggelion-mitsotaki-tsipra-kai-androulaki/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-17",
+      "title": "Δημοσκόπηση Marc: Στο 31% η ΝΔ, στο 16% η ΕΛΑΣ, στο 11,5% το ΠαΣοΚ – Η δυναμική Σαμαρά",
+      "url": "https://www.tovima.gr/2026/09/17/politics/dimoskopisi-marc-sto-31-i-nd-sto-16-i-elas-sto-115-to-pasok-i-dynamiki-samara/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-17",
+      "title": "Δημοσκόπηση MRB: ΝΔ 23,8%, ΕΛΑΣ 14,3%, ΠαΣοΚ 10,2% μετά τη ΔΕΘ",
+      "url": "https://www.tovima.gr/2026/09/17/politics/dimoskopisi-mrb-nd-238-elas-143-pasok-102-meta-ti-deth/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-21",
+      "title": "Δημοσκόπηση ALCO: Προβάδισμα 9,9 μονάδων για τη ΝΔ – Τι λένε οι πολίτες για ΔΕΘ, ακρίβεια",
+      "url": "https://www.tovima.gr/2026/09/21/politics/dimoskopisi-alco-provadisma-99-monadon-gia-ti-nd-ti-lene-oi-polites-gia-deth-akriveia/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Δημοσκόπηση Alco για υπουργούς: Κυριαρχία Δένδια και Πιερρακάκη – «Κανένας» το 54%",
+      "url": "https://www.tovima.gr/2026/09/22/politics/dimoskopisi-alco-gia-ypourgous-kyriarxia-dendia-kai-pierrakaki-kanenas-to-54/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Δημοσκόπηση POLITICO: Οι πολίτες φοβούνται την ΑΙ",
+      "url": "https://www.tovima.gr/2026/09/23/world/dimoskopisi-politico-oi-polites-fovountai-tin-ai/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Δημοσκόπηση Metron Analysis: Μπροστά με 14 μονάδες η ΝΔ – Υποχωρεί ο Τσίπρας, κέρδη για ΠαΣοΚ και Ανδρουλάκη",
+      "url": "https://www.tovima.gr/2026/09/24/politics/dimoskopisi-metron-analysis-mprosta-me-14-monades-i-nd-ypoxorei-o-tsipras-anodos-gia-pasok-kai-androulaki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-25",
+      "title": "5 το πρωί: Συνάντηση κορυφής Τραμπ με Σι – Δημοσκόπηση Metron Analysis – Νίκες για Ολυμπιακό, ΠΑΟ, Εθνική",
+      "url": "https://www.tovima.gr/2026/09/25/5-to-proi/5-to-proi-synantisi-koryfis-tramp-me-si-dimoskopisi-metron-analysis-nikes-gia-olympiako-pao-ethniki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Δημοσκόπηση: Το 61% θέλει «πολιτική αλλαγή» – Ποιος μπορεί να την εκφράσει;",
+      "url": "https://www.tovima.gr/2026/10/03/to-vima-intelligence/dimoskopisi-to-61-thelei-politiki-allagi-poios-mporei-na-tin-ekfrasei/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "Δημοσκόπηση Metron Analysis για την Αθήνα: Άγχος, ανασφάλεια και τάσεις φυγής",
+      "url": "https://www.tovima.gr/2026/10/07/to-vima-intelligence/dimoskopisi-metron-analysis-gia-tin-athina-agxos-anasfaleia-kai-taseis-fygis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "Δημοσκόπηση Metron Analysis στο Mega News 104,6: Τι βλέπουν οι Έλληνες για την ακρίβεια",
+      "url": "https://www.tovima.gr/2026/10/12/media/dimoskopisi-metron-analysis-sto-mega-news-1046-ti-vlepoun-oi-ellines-gia-tin-akriveia/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Opinion Poll: Η αποτίμηση της επίσκεψης Ρούμπιο και η ενεργειακή σχέση με ΗΠΑ",
+      "url": "https://www.tovima.gr/2026/10/13/diplomatia/dimoskopisi-opinion-poll-i-apotimisi-tis-episkepsis-roumpio-kai-i-energeiaki-sxesi-me-ipa/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Metron Analysis: Ο Στράτος Φαναράς παρουσίασε τα ευρήματα στο Mega News 104,6",
+      "url": "https://www.tovima.gr/2026/10/13/politics/dimoskopisi-metron-analysis-o-stratos-fanaras-parousiazei-ta-eyrimata-sto-mega-news-1046/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Metron Analysis για Mega News: «Γονατίζει» το 82% η ακρίβεια, η προσδοκία για εκλογές",
+      "url": "https://www.tovima.gr/2026/10/13/politics/dimoskopisi-metron-analysis-sta-kagkela-to-82-gia-kostos-zois-i-prosdokia-gia-ekloges/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Opinion Poll: Σταθερά πρώτη η ΝΔ, μείωσε τη διαφορά από την ΕΛ.Α.Σ. το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/10/13/society/dimoskopisi-opinion-poll-stathera-proti-i-nd-meiose-ti-diafora-apo-tin-el-a-s-to-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Δημοσκόπηση ALCO: Μικρή πτώση για ΝΔ και ΕΛ.Α.Σ, μείωσε την ψαλίδα το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/10/15/politics/dimoskopisi-alco-mikri-ptosi-gia-nd-kai-el-a-s-meiose-tin-psalida-to-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Δημοσκόπηση Marc: Σταθερό προβάδισμα για ΝΔ παρά τις απώλειες, άνοδος για ΠαΣοΚ, μικρή πτώση για ΕΛ.Α.Σ.",
+      "url": "https://www.tovima.gr/2026/10/15/politics/dimoskopisi-marc-stathero-provadisma-para-tis-apoleias-gia-nd-anodos-gia-pasok/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Δημοσκόπηση ALCO: Το 81% θεωρεί ότι δεν ελέγχονται σωστά τα ιδιωτικά ιατρεία",
+      "url": "https://www.tovima.gr/2026/10/15/society/dimoskopisi-alco-to-81-theorei-oti-den-elegxontai-sosta-ta-idiotika-iatreia/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Δημοσκόπηση Opinion Poll: Προβάδισμα ΝΔ στην Αττική – «Καίει» η ακρίβεια",
+      "url": "https://www.tovima.gr/2026/10/20/politics/dimoskopisi-opinion-poll-provadisma-nd-stin-attiki-kaiei-i-akriveia/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "ΗΠΑ: Νέο χαμηλό για δημοτικότητα Τραμπ πριν τις ενδιάμεσες εκλογές – Δημοσκόπηση NYT",
+      "url": "https://www.tovima.gr/2026/10/21/world/ipa-neo-xamilo-gia-dimotikotita-tramp-prin-tis-endiameses-ekloges-dimoskopisi-nyt/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Ποιος είναι ο βασικός πόλος απέναντι στη ΝΔ",
+      "url": "https://www.tovima.gr/2026/10/22/media/dimoskopisi-metron-analysis-poios-einai-o-vasikos-polos-apenanti-sti-nd/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Ούτε Ουάσιγκτον ούτε Βρυξέλλες – Η διπλή δυσπιστία των Ελλήνων",
+      "url": "https://www.tovima.gr/2026/10/22/politics/dimoskopisi-metron-analysis-oute-ouasigkton-oute-vrykselles-i-dipli-dyspistia-ton-ellinon/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Σταθερότητα για ΝΔ – Ξεκολλάει η βελόνα ΠαΣοΚ – Απώλειες για ΕΛ.Α.Σ.",
+      "url": "https://www.tovima.gr/2026/10/22/politics/dimoskopisi-metron-analysis-statherotita-gia-ti-nd-ksekollaei-i-velona-tou-pasok-apoleies-gia-elas/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Βελτίωση της εικόνας της αξιωματικής αντιπολίτευσης – Πώς αξιολογούν το έργο της κυβέρνησης",
+      "url": "https://www.tovima.gr/2026/10/22/politics/dimoskopisi-metron-analysis-veltiosi-tis-eikonas-tis-aksiomatikis-antipoliteysis-pos-aksiologoun-to-ergo-tis-kyvernisis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Δημοσκόπηση Pulse: Διψήφιο προβάδισμα για ΝΔ, η ενεργειακή κρίση «καίει» τους Έλληνες",
+      "url": "https://www.tovima.gr/2026/10/23/politics/dimoskopisi-pulse-dipsifio-provadisma-gia-nd-i-energeiaki-krisi-kaiei-tous-ellines/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Δημοσκόπηση Alco: Η απογοήτευση κυριαρχεί – Στο 68% η επιθυμία για αλλαγή διακυβέρνησης",
+      "url": "https://www.tovima.gr/2026/11/02/politics/dimoskopisi-alco-i-apogoiteysi-kyriarxei-sto-68-i-epithymia-gia-allagi-diakyvernisis/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Δημοσκόπηση Alco: Ο διχασμός για την ΤΝ και η αξιολόγηση των υπουργών",
+      "url": "https://www.tovima.gr/2026/11/03/politics/dimoskopisi-alco-o-dixasmos-gia-tin-tn-kai-i-aksiologisi-ton-ypourgon/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Δημοσκόπηση Marc: Στο 27,2% η ΝΔ – Πρώτο το ΠαΣοΚ στην αξιολόγηση της αντιπολίτευσης",
+      "url": "https://www.tovima.gr/2026/11/12/politics/dimoskopisi-marc-sto-272-i-nd-proto-to-pasok-stin-aksiologisi-tis-antipoliteysis/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Δημοσκόπηση Marc: Η ακρίβεια δοκιμάζει την κυβέρνηση – Το 53,9% βλέπει ολιγωρία, τι ζητούν οι πολίτες",
+      "url": "https://www.tovima.gr/2026/11/13/politics/dimoskopisi-marc-i-akriveia-dokimazei-tin-kyvernisi-to-539-vlepei-oligoria-ti-zitoun-oi-polites/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Δημοσκόπηση Opinion Poll: Η κυβέρνηση φταίει για την ακρίβεια, λέει το 61,5% – Τα ποσοστά των κομμάτων",
+      "url": "https://www.tovima.gr/2026/11/16/politics/dimoskopisi-opinion-poll-i-kyvernisi-ftaiei-gia-tin-akriveia-leei-to-615-ta-pososta-ton-kommaton/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Δημοσκόπηση Pulse: Με 14 μονάδες διαφορά ΝΔ-ΕΛ.Α.Σ – Πόσοι θα ψήφιζαν Σαμαρά",
+      "url": "https://www.tovima.gr/2026/11/16/politics/dimoskopisi-pulse-me-14-monades-diafora-nd-el-a-s-posoi-tha-psifizan-samara/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis: Πέμπτη 19/11 στις 19:45 στο κεντρικό δελτίο ειδήσεων «Mega Γεγονότα»",
+      "url": "https://www.tovima.gr/2026/11/19/media/i-megali-dimoskopisi-tis-metron-analysis-pempti-19-11-stis-1945-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Δημοσκόπηση ALCO: Προβάδισμα με προβλήματα για ΝΔ, ο ρόλος του Σαμαρά και η μάχη κατά της διαφθοράς",
+      "url": "https://www.tovima.gr/2026/11/19/politics/dimoskopisi-alco-provadisma-me-provlimata-gia-nd-o-rolos-tou-samara-kai-i-maxi-kata-tis-diafthoras/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Δημοσκόπηση Metron: Κερδίζει έδαφος το ΠαΣοΚ, ανεβαίνει ο Ανδρουλάκης – Ενδείξεις ανάκαμψης για ΣΥΡΙΖΑ και Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/11/19/politics/dimoskopisi-metron-kerdizei-edafos-to-pasok-anevainei-o-androulakis-endeikseis-anakampsis-gia-syriza-kai-karystianou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Δημοσκόπηση Metron Analysis: Η αυτοδυναμία χάνει τη γοητεία της, οι Έλληνες φλερτάρουν με τις συγκυβερνήσεις",
+      "url": "https://www.tovima.gr/2026/11/21/politics/dimoskopisi-metron-analysis-i-aytodynamia-xanei-ti-goiteia-tis-oi-ellines-flertaroun-me-tis-sygkyverniseis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Δημοσκόπηση: «Μάχη» ΕΛ.Α.Σ. – ΠαΣοΚ, πρώτη η ακρίβεια, ισχυρό αίτημα για πολιτική αλλαγή",
+      "url": "https://www.tovima.gr/2026/11/24/politics/dimoskopisi-maxi-elas-pasok-proti-i-akriveia-isxyro-aitima-gia-politiki-allagi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Δημοσκόπηση Opinion Poll: Η γενιά της ακρίβειας, της ανασφάλειας και της πολιτικής δυσπιστίας",
+      "url": "https://www.tovima.gr/2026/11/30/politics/dimoskopisi-opinion-poll-i-genia-tis-akriveias-tis-anasfaleias-kai-tis-politikis-dyspistias/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Δημοσκόπηση ALCO: Στις 9,5 μονάδες η διαφορά ΝΔ – ΕΛ.Α.Σ., στο 66% η ψήφος διαμαρτυρίας",
+      "url": "https://www.tovima.gr/2026/12/07/politics/dimoskopisi-alco-stis-95-monades-i-diafora-nd-el-a-s-sto-66-i-psifos-diamartyrias/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "generated": "2026-12-08",
+  "note": "Poll-related articles scraped from the ten prototype outlets. Only eight outlets could be scraped in this pass; Kathimerini and ANT1 are pending.",
+  "total": 2944,
+  "outlets": [
+    {
+      "outlet": "flash",
+      "name": "Flash.gr",
+      "count": 449,
+      "first": "2023-06-30",
+      "last": "2026-12-08",
+      "greece": 283,
+      "withPollster": 222,
+      "topPollsters": {
+        "gpo": 46,
+        "alco": 39,
+        "interview": 38,
+        "pulse-rc": 27,
+        "marc": 20,
+        "mrb": 16,
+        "metron": 11,
+        "prorata": 8
+      },
+      "source": "https://www.flash.gr/search/term?q=δημοσκόπηση"
+    },
+    {
+      "outlet": "iefimerida",
+      "name": "Iefimerida",
+      "count": 650,
+      "first": "2023-06-28",
+      "last": "2026-11-16",
+      "greece": 378,
+      "withPollster": 368,
+      "topPollsters": {
+        "interview": 56,
+        "gpo": 52,
+        "alco": 45,
+        "mrb": 41,
+        "opinion-poll": 39,
+        "metron": 37,
+        "pulse-rc": 35,
+        "marc": 24
+      },
+      "source": "https://www.iefimerida.gr/tag/dimoskopisi (paginated)"
+    },
+    {
+      "outlet": "in-gr",
+      "name": "In.gr",
+      "count": 477,
+      "first": "2023-08-04",
+      "last": "2026-12-07",
+      "greece": 204,
+      "withPollster": 53,
+      "topPollsters": {
+        "metron": 41,
+        "gpo": 4,
+        "alco": 2,
+        "mrb": 2,
+        "interview": 2,
+        "palmos": 1,
+        "prorata": 1
+      },
+      "source": "https://www.in.gr/wp-json/wp/v2/posts?search=δημοσκόπηση"
+    },
+    {
+      "outlet": "naftemporiki",
+      "name": "Naftemporiki",
+      "count": 559,
+      "first": "2023-07-03",
+      "last": "2026-12-08",
+      "greece": 295,
+      "withPollster": 236,
+      "topPollsters": {
+        "interview": 50,
+        "alco": 36,
+        "mrb": 26,
+        "pulse-rc": 25,
+        "gpo": 22,
+        "opinion-poll": 21,
+        "marc": 17,
+        "prorata": 15
+      },
+      "source": "https://www.naftemporiki.gr/wp-json/wp/v2/posts?search=δημοσκόπηση"
+    },
+    {
+      "outlet": "newsbomb",
+      "name": "Newsbomb",
+      "count": 29,
+      "first": "2025-05-05",
+      "last": "2026-11-19",
+      "greece": 24,
+      "withPollster": 16,
+      "topPollsters": {
+        "pulse-rc": 6,
+        "gpo": 3,
+        "metron": 3,
+        "mrb": 2,
+        "marc": 2,
+        "alco": 1,
+        "opinion-poll": 1,
+        "interview": 1
+      },
+      "source": "https://www.newsbomb.gr/tag/dhmoskophseis"
+    },
+    {
+      "outlet": "protothema",
+      "name": "Proto Thema",
+      "count": 31,
+      "first": "2026-09-21",
+      "last": "2026-12-08",
+      "greece": 21,
+      "withPollster": 17,
+      "topPollsters": {
+        "interview": 7,
+        "alco": 3,
+        "real-polls": 2,
+        "gpo": 1,
+        "metron": 1,
+        "pulse-rc": 1,
+        "palmos": 1,
+        "veritable": 1
+      },
+      "source": "https://www.protothema.gr/tag/dimoskopisi/ (endless scroll)"
+    },
+    {
+      "outlet": "tanea",
+      "name": "Ta Nea",
+      "count": 371,
+      "first": "2023-08-04",
+      "last": "2026-12-07",
+      "greece": 242,
+      "withPollster": 183,
+      "topPollsters": {
+        "metron": 64,
+        "gpo": 24,
+        "alco": 22,
+        "mrb": 15,
+        "opinion-poll": 14,
+        "pulse-rc": 11,
+        "interview": 11,
+        "real-polls": 8
+      },
+      "source": "https://www.tanea.gr/wp-json/wp/v2/posts?search=δημοσκόπηση"
+    },
+    {
+      "outlet": "tovima",
+      "name": "To Vima",
+      "count": 378,
+      "first": "2023-07-22",
+      "last": "2026-12-07",
+      "greece": 208,
+      "withPollster": 276,
+      "topPollsters": {
+        "metron": 95,
+        "opinion-poll": 36,
+        "alco": 35,
+        "gpo": 24,
+        "pulse-rc": 23,
+        "mrb": 20,
+        "interview": 19,
+        "marc": 12
+      },
+      "source": "https://www.tovima.gr/wp-json/wp/v2/posts?search=δημοσκόπηση"
+    }
+  ]
+}

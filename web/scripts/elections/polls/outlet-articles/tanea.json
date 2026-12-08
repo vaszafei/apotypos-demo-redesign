@@ -1,0 +1,2974 @@
+{
+  "outlet": "tanea",
+  "displayName": "Ta Nea",
+  "source": "https://www.tanea.gr/wp-json/wp/v2/posts?search=δημοσκόπηση",
+  "generated": "2026-12-08",
+  "count": 371,
+  "articles": [
+    {
+      "date": "2023-08-04",
+      "title": "ΗΠΑ: Δημοσκόπηση «καταπέλτης» για τον Τραμπ – Οι μισοί Ρεπουμπλικανοί δεν θα τον ψηφίσουν αν καταδικαστεί",
+      "url": "https://www.tanea.gr/2023/08/04/world/ipa-dimoskopisi-katapeltis-gia-ton-tramp-oi-misoi-repoumplikanoi-den-tha-ton-psifisoun-an-katadikastei/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Δημοσκόπηση για Περιφέρεια Αττικής: Σημαντικό προβάδισμα Χαρδαλιά και εκλογή από τον πρώτο γύρο",
+      "url": "https://www.tanea.gr/2023/09/14/politics/dimoskopisi-gia-perifereia-attikis-simantiko-provadisma-xardalia-kai-eklogi-apo-ton-proto-gyro/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Δημοσκόπηση: «Κόκκινη κάρτα» στην κυβέρνηση – Εξαντλείται η υπομονή λόγω ακρίβειας",
+      "url": "https://www.tanea.gr/2023/09/14/politics/dimoskopisi-kokkini-karta-stin-kyvernisi-eksantleitai-i-ypomoni-logo-akriveias/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Μάχη Αχτσιόγλου – Κασσελάκη στον ΣΥΡΙΖΑ δείχνει η πρώτη δημοσκόπηση",
+      "url": "https://www.tanea.gr/2023/09/14/politics/dimoskopisi-maxi-axtsioglou-me-kasselaki-gia-tin-proedria-tou-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-14",
+      "title": "Κεντρικό Δελτίο Ειδήσεων: Η πρώτη μεγάλη δημοσκόπηση της Metron Analysis για τις εκλογές στον ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2023/09/14/politics/kentriko-deltio-eidiseon-i-proti-megali-dimoskopisi-tis-metron-analysis-gia-tis-ekloges-ston-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-15",
+      "title": "Κασσελάκης: Κάλεσμα για εγγραφή στον ΣΥΡΙΖΑ και ψήφο την Κυριακή – «Η μόνη δημοσκόπηση που μετράει»",
+      "url": "https://www.tanea.gr/2023/09/15/politics/kasselakis-kalesma-gia-eggrafi-ston-syriza-kai-psifo-tin-kyriaki-i-moni-dimoskopisi-pou-metraei/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-22",
+      "title": "ΣΥΡΙΖΑ: Δημοσκόπηση «δείχνει» νίκη Κασσελάκη την Κυριακή",
+      "url": "https://www.tanea.gr/2023/09/22/politics/syriza-dimoskopisi-deixnei-niki-kasselaki-tin-kyriaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "MEGA: Η μεγάλη δημοσκόπηση μετά την εκλογή του Στέφανου Κασσελάκη στον ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2023/09/28/media/mega-i-megali-dimoskopisi-meta-tin-eklogi-tou-stefanou-kasselaki-ston-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Δημοσκόπηση: Απώλειες για ΝΔ – Δεν «τραβάει» ακόμη ο Κασσελάκης",
+      "url": "https://www.tanea.gr/2023/09/28/politics/dimoskopisi-apoleies-gia-nd-den-travaei-akomi-o-kasselakis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Δυσαρέσκεια για κυβέρνηση – απογοήτευση από ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2023/09/28/politics/dimoskopisi-metron-analysis-sto-mega-dysareskeia-gia-kyvernisi-apogoiteysi-apo-syriza/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Τρεις δημοσκοπήσεις, ένα το συμπέρασμα: Απέτυχε το επιτελικό κράτος ΝΔ – Απογοήτευσε ο ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2023/09/28/politics/treis-dimoskopiseis-ena-to-symperasma-apetyxe-to-epiteliko-kratos-nd-apogoiteyse-o-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-09-29",
+      "title": "Φθορά της κυβέρνησης «δείχνουν» δύο νέες δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2023/09/29/politics/fthora-tis-kyvernisis-deixnoun-dyo-nees-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-03",
+      "title": "Δημοσκόπηση: Στις 19 μονάδες η διαφορά ΝΔ και ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2023/10/03/politics/dimoskopisi-stis-19-monades-i-diafora-nd-kai-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-03",
+      "title": "Στέφανος Κασσελάκης: Στην κορυφή σε likes, αλλά στον πάτο στις δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2023/10/03/politics/stefanos-kasselakis-stin-koryfi-se-likes-alla-ston-pato-stis-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-25",
+      "title": "Δημοσκοπική κυριαρχία της ΝΔ – Καταρρέει ο ΣΥΡΙΖΑ, κοντεύει να τον περάσει το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2023/10/25/politics/dimoskopiki-kyriarxia-tis-nd-katarreei-o-syriza-konteyei-na-ton-perasei-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-26",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο σημερινό κεντρικό δελτίο ειδήσεων του Mega",
+      "url": "https://www.tanea.gr/2023/10/26/media/i-megali-dimoskopisi-tis-metron-analysis-sto-simerino-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2023-10-26",
+      "title": "Δημοσκόπηση: Η κοινωνία αγωνιά, ο Κασσελάκης δεν τραβάει, η κυβέρνηση δεν ανησυχεί (ακόμη)",
+      "url": "https://www.tanea.gr/2023/10/26/politics/dimoskopisi-i-koinonia-agonia-o-kasselakis-den-travaei-i-kyvernisi-den-anisyxei-akomi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-10-31",
+      "title": "Δημοσκόπηση: Ανοίγει η ψαλίδα ΝΔ και ΣΥΡΙΖΑ – Η ακρίβεια το μεγάλο αγκάθι",
+      "url": "https://www.tanea.gr/2023/10/31/politics/dimoskopisi-anoigei-i-psalida-nd-kai-syriza-i-akriveia-to-megalo-agkathi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-02",
+      "title": "Δημοσκοπήσεις: Ανοίγει η ψαλίδα ΝΔ – ΣΥΡΙΖΑ, δεν κλείνει η ψαλίδα ΝΔ – κοινωνίας",
+      "url": "https://www.tanea.gr/2023/11/02/politics/dimoskopiseis-anoigei-i-psalida-nd-syriza-den-kleinei-i-psalida-nd-koinonias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-06",
+      "title": "Δημοσκόπηση: Κυρίαρχος ο Μητσοτάκης, χάνει και άλλο ο ΣΥΡΙΖΑ – Μεγάλο «αγκάθι» η ακρίβεια",
+      "url": "https://www.tanea.gr/2023/11/06/politics/dimoskopisi-kyriarxos-o-mitsotakis-xanei-kai-allo-o-syriza-megalo-agkathi-i-akriveia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-07",
+      "title": "Δημοσκόπηση: Συμπεριφέρεται αλαζονικά η κυβέρνηση λέει 1 στους 2 – Αυξάνεται η δυσαρέσκεια",
+      "url": "https://www.tanea.gr/2023/11/07/politics/dimoskopisi-symperiferetai-alazonika-i-kyvernisi-leei-1-stous-2-ayksanetai-i-dysareskeia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-16",
+      "title": "Δημοσκόπηση: 7 στους 10 δυσαρεστημένοι με την κυβέρνηση – Η ακρίβεια παραμένει πληγή",
+      "url": "https://www.tanea.gr/2023/11/16/politics/dimoskopisi-7-stous-10-dysarestimenoi-me-tin-kyvernisi-i-akriveia-paramenei-pligi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-16",
+      "title": "Δημοσκόπηση: Για πρώτη φορά δεύτερο το ΠΑΣΟΚ και τρίτος ο ΣΥΡΙΖΑ – Στο 38,5% η ΝΔ",
+      "url": "https://www.tanea.gr/2023/11/16/politics/dimoskopisi-gia-proti-fora-deytero-to-pasok-kai-tritos-o-syriza-sto-385-i-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Δεύτερο ξανά το ΠΑΣΟΚ σε νέα δημοσκόπηση – Τρίτος ο ΣΥΡΙΖΑ, απειλείται από το ΚΚΕ",
+      "url": "https://www.tanea.gr/2023/11/18/politics/dimoskopisi-gpo-deytero-ksana-to-pasok-se-nea-dimoskopisi-tritos-o-syriza-apeileitai-apo-to-kke/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-21",
+      "title": "Δημοσκόπηση: Εδραιώνεται δεύτερο το ΠΑΣΟΚ – «Παλεύει» με ΚΚΕ για την τρίτη θέση ο ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2023/11/21/politics/dimoskopisi-edraionetai-deytero-pasok-paleyei-me-kke-gia-tin-triti-thesi-o-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Δημοσκόπηση: Η φορολογία και η ακρίβεια πλήττουν σοβαρά την κυβέρνηση",
+      "url": "https://www.tanea.gr/2023/11/30/politics/dimoskopisi-i-forologia-kai-i-akriveia-plittoun-sovara-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-11-30",
+      "title": "Δημοσκόπηση: Οριακά πάνω από μονοψήφιο ο ΣΥΡΙΖΑ μετά την διάσπαση, μικρά κέρδη για ΠΑΣΟΚ και ΝΔ",
+      "url": "https://www.tanea.gr/2023/11/30/politics/dimoskopisi-oriaka-pano-apo-monopsifio-o-syriza-meta-tin-diaspasi-mikra-kerdi-gia-pasok-kai-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-02",
+      "title": "Η πρώτη δημοσκόπηση με το νέο κόμμα των «11»",
+      "url": "https://www.tanea.gr/2023/12/02/politics/i-proti-dimoskopisi-me-to-neo-komma-ton-11/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-09",
+      "title": "Νέα δημοσκόπηση: Κάτω από 10% ο ΣΥΡΙΖΑ – Το ποσοστό της Νέας Αριστεράς",
+      "url": "https://www.tanea.gr/2023/12/09/politics/nea-dimoskopisi-kato-apo-10-o-syriza-to-pososto-tis-neas-aristeras/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-09",
+      "title": "«Αλεξίσφαιρος» ο Τραμπ – Δημοσκοπική επέλαση που αγχώνει τον Μπάιντεν και ζορίζει το ΝΑΤΟ",
+      "url": "https://www.tanea.gr/2023/12/09/world/aleksisfairos-o-tramp-dimoskopiki-epelasi-pou-agxonei-ton-mpainten-kai-zorizei-to-nato/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-11",
+      "title": "Νέα δημοσκόπηση με εκπλήξεις – Ποια η διαφορά ΝΔ με ΣΥΡΙΖΑ, τι ποσοστό παίρνει η Νέα Αριστέρα",
+      "url": "https://www.tanea.gr/2023/12/11/politics/nea-dimoskopisi-me-ekplikseis-poia-i-diafora-nd-me-syriza-ti-pososto-pairnei-i-nea-aristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-12",
+      "title": "Ανατροπές από νέα δημοσκόπηση – Ποιο κόμμα βρίσκεται στη δεύτερη θέση, τι γίνεται με τη Νέα Αριστερά",
+      "url": "https://www.tanea.gr/2023/12/12/politics/anatropes-apo-nea-dimoskopisi-poio-komma-vrisketai-sti-deyteri-thesi-ti-ginetai-me-ti-nea-aristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-12",
+      "title": "Δημοσκοπήσεις: Ψηφοφόροι μόνοι ψάχνουν – Απώλειες για ΝΔ, φθορά για ΣΥΡΙΖΑ, χωρίς ρεύμα η Νέα Αριστερά",
+      "url": "https://www.tanea.gr/2023/12/12/politics/dimoskopiseis-psifoforoi-monoi-psaxnoun-apoleies-gia-nd-fthora-gia-syriza-xoris-reyma-i-nea-aristera/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-14",
+      "title": "Δημοσκοπήσεις: Amber alert για αντιπολίτευση – Ποιος μπορεί να αναλάβει τον ρόλο;",
+      "url": "https://www.tanea.gr/2023/12/14/politics/dimoskopiseis-amber-alert-gia-antipoliteysi-poios-mporei-na-analavei-ton-rolo/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-14",
+      "title": "Δημοσκοπήσεις: Τάσεις με μηνύματα για ΣΥΡΙΖΑ και Νέα Αριστερά",
+      "url": "https://www.tanea.gr/2023/12/14/politics/taseis-me-minymata-gia-syriza-kai-nea-aristera-online/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση: Διχασμένοι οι πολίτες για γάμο ομοφύλων και ιδιωτικά πανεπιστήμια – Τι λένε για την οπαδική βία",
+      "url": "https://www.tanea.gr/2023/12/21/greece/dimoskopisi-dixasmenoi-oi-polites-gia-gamo-omofylon-kai-idiotika-panepistimia-ti-lene-gia-tin-opadiki-via/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-21",
+      "title": "Δημοσκόπηση: Ακρίβεια, εγκληματικότητα, καταστροφές και διαφθορά τα αδύνατα σημεία της κυβέρνησης",
+      "url": "https://www.tanea.gr/2023/12/21/politics/dimoskopisi-akriveia-egklimatikotita-katastrofes-kai-diafthora-ta-adynata-simeia-tis-kyvernisis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-30",
+      "title": "Δημοσκόπηση για το Brexit: Η πλειοψηφία των Βρετανών δηλώνει ότι ήταν μια αποτυχία",
+      "url": "https://www.tanea.gr/2023/12/30/world/dimoskopisi-gia-to-brexit-i-pleiopsifia-ton-vretanon-dilonei-oti-itan-mia-apotyxia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2023-12-31",
+      "title": "Δημοσκόπηση: Πρωτιά ΝΔ, τρίτος ο ΣΥΡΙΖΑ, «άφαντη» η Νέα Αριστερά – Προβληματισμός για την ακρίβεια",
+      "url": "https://www.tanea.gr/2023/12/31/politics/dimoskopisi-protia-nd-tritos-o-syriza-afanti-i-nea-aristera-provlimatismos-gia-tin-akriveia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-08",
+      "title": "Νέα δημοσκόπηση: Περισσότεροι από τους μισούς Έλληνες περιμένουν ένα «χειρότερο» 2024",
+      "url": "https://www.tanea.gr/2024/01/08/politics/nea-dimoskopisi-perissoteroi-apo-tous-misous-ellines-perimenoun-ena-xeirotero-2024/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-09",
+      "title": "Δημοσκόπηση: Η εγκληματικότητα και η ελλιπής αστυνόμευση το νούμερο 1 πρόβλημα για τους κατοίκους της Αττικής",
+      "url": "https://www.tanea.gr/2024/01/09/greece/dimoskopisi-i-egklimatikotita-kai-i-ellipis-astynomeysi-to-noumero-1-provlima-gia-tous-katoikous-tis-attikis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-11",
+      "title": "Δημοσκόπηση: «Κλειδώνει» στη δεύτερη θέση το ΠΑΣΟΚ – Τι λένε για τα ιδιωτικά πανεπιστήμια",
+      "url": "https://www.tanea.gr/2024/01/11/politics/dimoskopisi-kleidonei-sti-deyteri-thesi-to-pasok-ti-lene-gia-ta-idiotika-panepistimia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Μπροστά 20,6% η ΝΔ από το ΠΑΣΟΚ – Οριστικά τρίτος ο ΣΥΡΙΖΑ, τι λένε για το γάμο ομοφύλων",
+      "url": "https://www.tanea.gr/2024/01/13/politics/dimoskopisi-gpo-mprosta-206-i-nd-apo-to-pasok-oristika-tritos-o-syriza-ti-lene-gia-to-gamo-omofylon/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-15",
+      "title": "Δημοσκόπηση Opinion: Ανετο προβάδισμα ΝΔ από ΠΑΣΟΚ – Διχάζει ο γάμος ομόφυλων, ανεπαρκή για τρεις στους τέσσερις τα μέτρα κατά της ακρίβειας",
+      "url": "https://www.tanea.gr/2024/01/15/politics/dimoskopisi-opinion-aneto-provadisma-nd-apo-pasok-dixazei-o-gamos-ton-omofylon/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-17",
+      "title": "Δημοσκοπήσεις: Μετεκλογική φθορά για ΝΔ – Ποιοι κερδίζουν και τα ευρήματα που προκαλούν αίσθηση",
+      "url": "https://www.tanea.gr/2024/01/17/politics/dimoskopiseis-meteklogiki-fthora-gia-nd-poioi-kerdizoun-kai-ta-eyrimata-pou-prokaloun-aisthisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-18",
+      "title": "Προβάδισμα Στουμπ στις προεδρικές εκλογές της Φινλανδίας – Νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/01/18/world/provadisma-stoump-stis-proedrikes-ekloges-tis-finlandias-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.tanea.gr/2024/01/25/media/i-megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Δημοσκόπηση: Φθορά της κυβέρνησης – «Κόκκινες κάρτες» για ακρίβεια, εγκληματικότητα, δικαιώματα",
+      "url": "https://www.tanea.gr/2024/01/25/politics/dimoskopisi-fthora-tis-kyvernisis-kokkines-kartes-gia-akriveia-egklimatikotita-dikaiomata/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-01-29",
+      "title": "Δεν αντέχει η κοινωνία άλλο την εγκληματικότητα: Δημοσκόπηση-κόλαφος για την κυβέρνηση",
+      "url": "https://www.tanea.gr/2024/01/29/politics/den-antexei-allo-tin-egklimatikotita-dimoskopisi-kolafos-gia-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-01",
+      "title": "Δημοσκόπηση: Αυτό είναι το μεγάλο πρόβλημα των πολιτών – Τι λένε για κινητοποιήσεις αγροτών και γάμο ομοφύλων",
+      "url": "https://www.tanea.gr/2024/02/01/greece/dimoskopisi-yper-ton-agroton-to-68-ton-politon-dikaia-ta-aitimata-tous/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-13",
+      "title": "Δημοσκόπηση: Πρώτη η ΝΔ με πτωτικές τάσεις – Όλο και χαμηλότερα ΣΥΡΙΖΑ και ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/02/13/politics/dimoskopisi-proti-i-nd-me-ptotikes-taseis-olo-kai-xamilotera-syriza-kai-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-19",
+      "title": "Δημοσκόπηση: Ακρίβεια και αγρότες «πληγώνουν» την κυβέρνηση",
+      "url": "https://www.tanea.gr/2024/02/19/politics/dimoskopisi-akriveia-kai-agrotes-pligonoun-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-21",
+      "title": "Δημοσκόπηση ΕΕ: Εννέα στους 10 Ευρωπαίους δεν βλέπουν νίκη της Ουκρανίας επί του πεδίου",
+      "url": "https://www.tanea.gr/2024/02/21/world/dimoskopisi-ee-ennea-stous-10-eyropaious-den-vlepoun-niki-tis-oukranias-epi-tou-pediou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.tanea.gr/2024/02/22/media/i-megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Δημοσκοπήσεις: Το πολιτικό τοπίο ενόψει των ευρωεκλογών – Οι χαμένοι, οι κερδισμένοι και τα «αγκάθια» για την κυβέρνηση",
+      "url": "https://www.tanea.gr/2024/02/22/politics/dimoskopiseis-to-politiko-topio-enopsei-ton-eyroeklogon-oi-xamenoi-oi-kerdismenoi-kai-ta-agkathia-gia-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-22",
+      "title": "Δημοσκόπηση MEGA: Αντιμέτωπη με την κοινωνική δυσαρέσκεια η κυβέρνηση – στο πλευρό των αγροτών οι πολίτες",
+      "url": "https://www.tanea.gr/2024/02/22/politics/dimoskopisi-mega-antimetopi-me-tin-koinoniki-dysareskeia-i-kyvernisi-sto-pleyro-ton-agroton-oi-polites/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-02-28",
+      "title": "Δημοσκόπηση: «Εύστοχη» η παρέμβαση Τσίπρα λένε οι ψηφοφόροι ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2024/02/28/politics/dimoskopisi-eystoxi-i-paremvasi-tsipra-lene-oi-psifoforoi-syriza/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-28",
+      "title": "Δημοσκόπηση: Συνεχής η φθορά της ΝΔ λόγω ακρίβειας – Δεν πιστεύουν στην Εξεταστική για τα Τέμπη",
+      "url": "https://www.tanea.gr/2024/02/28/politics/dimoskopisi-synexis-i-fthora-tis-nd-logo-akriveias-den-pisteyoun-stin-eksetastiki-gia-ta-tempi/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-02-29",
+      "title": "Δημοσκόπηση: Δεν θέλει ο κόσμος τα απογευματινά χειρουργεία – Οι νέοι λένε «όχι» στα ιδιωτικά πανεπιστήμια",
+      "url": "https://www.tanea.gr/2024/02/29/greece/dimoskopisi-den-thelei-o-kosmos-ta-apogeymatina-xeirourgeia-oi-neoi-lene-oxi-sta-idiotika-panepistimia/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-02",
+      "title": "New York Times: Η νέα δημοσκόπηση κόλαφος για Μπάιντεν",
+      "url": "https://www.tanea.gr/2024/03/02/world/new-york-times-i-nea-dimoskopisi-kolafos-gia-mpainten/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-04",
+      "title": "Δημοσκόπηση: Μάχη ΣΥΡΙΖΑ-ΠΑΣΟΚ για τη δεύτερη θέση – Η συντριπτική πλειοψηφία θα ψηφίσει στις ευρωεκλογές",
+      "url": "https://www.tanea.gr/2024/03/04/politics/dimoskopisi-maxi-syriza-pasok-gia-ti-deyteri-thesi-i-syntriptiki-pleiopsifia-tha-psifisei-stis-eyroekloges/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-07",
+      "title": "Δημοσκόπηση: Προσπάθεια συγκάλυψης στα Τέμπη βλέπουν σχεδόν 8 στους 10 – Φθορά ΝΔ",
+      "url": "https://www.tanea.gr/2024/03/07/greece/dimoskopisi-prospatheia-sygkalypsis-sta-tempi-vlepoun-sxedon-8-stous-10-fthora-nd/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-08",
+      "title": "Δημοσκόπηση: Κατά της παράδοσης πυραύλων Τaurus στην Ουκρανία τάσσεται η πλειοψηφία των Γερμανών",
+      "url": "https://www.tanea.gr/2024/03/08/world/dimoskopisi-kata-tis-paradosis-pyraylon-taurus-stin-oukrania-tassetai-i-pleiopsifia-ton-germanon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-12",
+      "title": "Δημοσκόπηση: Απώλειες για τη ΝΔ – Για ψήφο διαμαρτυρίας πάει 1 στους δύο – Ο «Κανένας» πλησιάζει τον Μητσοτάκη",
+      "url": "https://www.tanea.gr/2024/03/12/politics/antipoliteysi/dimoskopisi-apoleies-gia-ti-nd-gia-psifo-diamartyrias-paei-1-stous-dyo-o-kanenas-plisiazei-ton-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση: Μαύρο στην κυβέρνηση στις ευρωεκλογές – Χάνει κι άλλο έδαφος η ΝΔ",
+      "url": "https://www.tanea.gr/2024/03/14/politics/dimoskopisi-mayro-stin-kyvernisi-stis-eyroekloges-xanei-ki-allo-edafos-i-nd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-17",
+      "title": "Δημοσκόπηση: Ακρίβεια και υγεία «τρώνε τις σάρκες» της κυβέρνησης – Πέφτει το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/03/17/politics/dimoskopisi-akriveia-kai-ygeia-trone-tis-sarkes-tis-kyvernisis-peftei-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων του MEGA",
+      "url": "https://www.tanea.gr/2024/03/21/media/i-megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon-tou-mega-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-03-21",
+      "title": "Δημοσκόπηση: Μεγάλη φθορά κυβέρνησης και Μητσοτάκη – Δημοφιλέστερος ο «Κανένας»",
+      "url": "https://www.tanea.gr/2024/03/21/politics/dimoskopisi-megali-fthora-kyvernisis-kai-mitsotaki-dimofilesteros-o-kanenas/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-03-24",
+      "title": "Κυριάκος Μητσοτάκης: «Δεξιά μόνωση» μπροστά στη δημοσκοπική πίεση",
+      "url": "https://www.tanea.gr/2024/03/24/politics/deksia-monosi-mprosta-sti-dimoskopiki-piesi-online/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-03",
+      "title": "Δημοσκόπηση: «Ναι» σε Προανακριτική για τα Τέμπη, κόκκινη κάρτα για ακρίβεια",
+      "url": "https://www.tanea.gr/2024/04/03/politics/dimoskopisi-nai-se-proanakritiki-gia-ta-tempi-kokkini-karta-gia-akriveia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-04",
+      "title": "Δημοσκόπηση: Οι νικητές και οι ηττημένοι μετά την πρόταση μομφής – Πόση είναι η πολιτική «χασούρα» Μητσοτάκη;",
+      "url": "https://www.tanea.gr/2024/04/04/politics/dimoskopisi-oi-nikites-kai-oi-ittimenoi-meta-tin-protasi-momfis-posi-einai-i-politiki-xasoura-mitsotaki/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-04",
+      "title": "Δημοσκόπηση: Πέφτει η ΝΔ – Κλείνει η «ψαλίδα» με τον ΣΥΡΙΖΑ, τρίτο το ΠΑΣΟΚ – Νικητής ο «Κανένας»",
+      "url": "https://www.tanea.gr/2024/04/04/politics/dimoskopisi-peftei-i-nd-kleinei-i-psalida-me-ton-syriza-trito-to-pasok-nikitis-o-kanenas/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-05",
+      "title": "Δημοσκόπηση: Απογοήτευση και θυμός κυρίαρχα συναισθήματα – Αναζητά ελπίδα η ελληνική κοινωνία",
+      "url": "https://www.tanea.gr/2024/04/05/greece/dimoskopisi-apogoiteysi-kai-thymos-kyriarxa-synaisthimata-anazita-elpida-i-elliniki-koinonia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-08",
+      "title": "Δημοσκόπηση: Ένας στους δύο πάνε στις ευρωεκλογές για να διαμαρτυρηθούν",
+      "url": "https://www.tanea.gr/2024/04/08/politics/dimoskopisi-enas-stous-dyo-pane-stis-eyroekloges-gia-na-diamartyrithoun/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-09",
+      "title": "Δημοσκόπηση: Ο «Κανένας» έγινε και επιτυχημένος υπουργός – 6 στους 10 κατηγορούν για αλαζονεία την κυβέρνηση",
+      "url": "https://www.tanea.gr/2024/04/09/politics/dimoskopisi-o-kanenas-egine-kai-epityximenos-ypourgos-6-stous-10-katigoroun-gia-alazoneia-tin-kyvernisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-10",
+      "title": "Νέα Αριστερά και δημοσκοπήσεις – Το όριο του 3% και η αισιοδοξία για «μεγαλύτερη εκλογική καταγραφή»",
+      "url": "https://www.tanea.gr/2024/04/10/politics/nea-aristera-kai-dimoskopiseis-to-orio-tou-3-kai-i-aisiodoksia-gia-megalyteri-eklogiki-katagrafi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-16",
+      "title": "Δημοσκόπηση: Μειώνεται η ψαλίδα ΝΔ και ΣΥΡΙΖΑ – Καταλληλότερος πρωθυπουργός ξανά ο Κανένας",
+      "url": "https://www.tanea.gr/2024/04/16/politics/dimoskopisi-meionetai-i-psalida-nd-kai-syriza-katalliloteros-prothypourgos-ksana-o-kanenas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-04-22",
+      "title": "Τι δείχνουν τα μυστικά γκάλοπ – Το υπόγεια μηνύματα και οι κομματικές αναλύσεις",
+      "url": "https://www.tanea.gr/2024/04/22/politics/mystika-gkalop-crta-simeia-tis-nikis-online/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-04-25",
+      "title": "Δημοσκόπηση στην Κύπρο: συντριπτικά υπέρ της δημιουργίας παραρτήματος του ΕΚΠΑ η κοινωνία",
+      "url": "https://www.tanea.gr/2024/04/25/greece/dimoskopisi-stin-kypro-syntriptika-yper-tis-dimiourgias-parartimatos-tou-ekpa-i-koinonia/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-14",
+      "title": "Δημοσκόπηση: «Κλειδώνει» τη 2η θέση ο ΣΥΡΙΖΑ στις ευρωεκλογές – Ποιοι μπαίνουν ευρωβουλή",
+      "url": "https://www.tanea.gr/2024/05/14/politics/dimoskopisi-kleidonei-ti-2i-thesi-o-syriza-stis-eyroekloges-poioi-mpainoun-eyrovouli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-23",
+      "title": "ΗΠΑ: Τι φοβούνται δύο στους τρεις ενόψει των προεδρικών εκλογών – Αποκαλυπτική δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/05/23/world/ipa-ti-fovountai-dyo-stous-treis-amerikanous-enopsei-ton-proedrikon-eklogon-apokalyptiki-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-28",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis σήμερα στο Κεντρικό Δελτίο του MEGA",
+      "url": "https://www.tanea.gr/2024/05/28/greece/i-megali-dimoskopisi-tis-metron-analysis-simera-sto-kentriko-deltio-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-05-28",
+      "title": "Δημοσκόπηση: Η ΝΔ έχει προβάδισμα αλλά πραγματική πρώτη δύναμη είναι η δυσαρέσκεια",
+      "url": "https://www.tanea.gr/2024/05/28/politics/dimoskopisi-i-nd-exei-provadisma-alla-pragmatiki-proti-dynami-einai-i-dysareskeia/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση: Έκπληξη με το ΠΑΣΟΚ στη δεύτερη θέση – Στον «πήχη» του 33% η ΝΔ",
+      "url": "https://www.tanea.gr/2024/05/30/politics/dimoskopisi-ekpliksi-me-to-pasok-sti-deyteri-thesi-ston-pixi-tou-33-i-nd/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-05-31",
+      "title": "Δημοσκόπηση: Κάτω από τον πήχη Μητσοτάκη η ΝΔ – Άνοδος ΣΥΡΙΖΑ – Στις 15,3 μονάδες η διαφορά",
+      "url": "https://www.tanea.gr/2024/05/31/politics/dimoskopisi-kato-apo-ton-pixi-mitsotaki-i-nd-anodos-syriza-stis-153-monades-i-diafora/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-03",
+      "title": "Ευρωεκλογές: Προβάδισμα της ακροδεξιάς στη Γαλλία δείχνουν οι δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2024/06/03/world/eyroekloges-provadisma-tis-akrodeksias-sti-gallia-deixnoun-oi-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-03",
+      "title": "Βρετανία: Θρίαμβο για τους Εργατικούς και πανωλεθρία για τους Συντηρητικούς προβλέπει νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/06/03/world/vretania-thriamvo-gia-tous-ergatikous-kai-panolethria-gia-tous-syntiritikous-provlepei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-05",
+      "title": "Δημοσκόπηση: Στο 33,9% το «ταβάνι» της ΝΔ – Από τι θα κριθεί η δεύτερη θέση;",
+      "url": "https://www.tanea.gr/2024/06/05/politics/dimoskopisi-sto-339-to-tavani-tis-nd-apo-ti-tha-krithei-i-deyteri-thesi/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-06",
+      "title": "Δημοσκόπηση: Οριακά στον πήχη του 33% η ΝΔ – Καθαρά δεύτερος ο ΣΥΡΙΖΑ με διαφορά",
+      "url": "https://www.tanea.gr/2024/06/06/politics/dimoskopisi-oriaka-ston-pixi-tou-33-i-nd-kathara-deyteros-o-syriza-me-diafora/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-06",
+      "title": "Νέα δημοσκόπηση: Κάτω από το 33% η ΝΔ, σκληρή μάχη ΣΥΡΙΖΑ – ΠΑΣΟΚ για τη δεύτερη θέση",
+      "url": "https://www.tanea.gr/2024/06/06/politics/nea-dimoskopisi-kato-apo-to-33-i-nd-skliri-maxi-syriza-pasok-gia-ti-deyteri-thesi/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Δημοσκόπηση: Πρωτιά ΝΔ σε τοπίο δυσαρέσκειας – Δεν πιάνει το 33% – κλειδί η αποχή – «ντέρμπι» γύρω από το 3%",
+      "url": "https://www.tanea.gr/2024/06/07/politics/dimoskopisi-protia-nd-se-topio-dysareskeias-den-pianei-to-33-kleidi-i-apoxi-ntermpi-gyro-apo-to-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-07",
+      "title": "Τι δείχνουν οι δημοσκοπήσεις στο παρά πέντε της ευρωκάλπης",
+      "url": "https://www.tanea.gr/2024/06/07/politics/ti-deixnoun-oi-dimoskopiseis-sto-para-pente-tis-eyrokalpis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-08",
+      "title": "«Ζούμε εποχές δημοσκοπικής υστερίας»",
+      "url": "https://www.tanea.gr/2024/06/08/greece/zoume-epoxes-dimoskopikis-ysterias-online/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-06-08",
+      "title": "Οι δημοσκοπήσεις τιμωρούν τον Σούνακ για την ασέβειά του στην D-Day",
+      "url": "https://www.tanea.gr/2024/06/08/world/oi-dimoskopiseis-timoroun-ton-sounak-gia-tin-aseveia-tou-stin-d-day/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-11",
+      "title": "Βρετανία: Απειλεί τους Τόρις το κόμμα του Φάρατζ στις δημοσκοπήσεις – «Πέφτουν» οι Εργατικοί",
+      "url": "https://www.tanea.gr/2024/06/11/world/vretania-apeilei-tous-toris-to-komma-tou-faratz-stis-dimoskopiseis-peftoun-oi-ergatikoi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-15",
+      "title": "Ρίσι Σούνακ: Έρχεται πανωλεθρία στις εκλογές – Καταποντισμό με μόνο 72 έδρες δείχνει νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/06/15/world/risi-sounak-erxetai-panolethria-stis-ekloges-katapontismo-me-mono-72-edres-deixnei-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-23",
+      "title": "Γαλλικές εκλογές: Πρώτη στις δημοσκοπήσεις η ακροδεξιά – Που βρίσκεται ο Μακρόν",
+      "url": "https://www.tanea.gr/2024/06/23/world/gallikes-ekloges-proti-stis-dimoskopiseis-i-akrodeksia-pou-vrisketai-o-makron/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-06-28",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Πρόβαδισμα Δούκα έναντι Ανδρουλάκη, από κοντά ο Γερουλάνος",
+      "url": "https://www.tanea.gr/2024/06/28/politics/dimoskopisi-gia-pasok-provadisma-douka-enanti-androulaki-apo-konta-o-geroulanos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-03",
+      "title": "Γκάλοπ δείχνει τους Ελληνες σκεπτικιστές με το Ουκρανικό",
+      "url": "https://www.tanea.gr/2024/07/03/politics/mikropolitikos/gkalop-deixnei-tous-ellines-skeptikistes-me-to-oukraniko-online/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-03",
+      "title": "Τι δείχνει νέα δημοσκόπηση για τις εκλογές στις ΗΠΑ",
+      "url": "https://www.tanea.gr/2024/07/03/world/ti-deixnei-nea-dimoskopisi-gia-tis-ekloges-stis-ipa/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2024/07/04/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "Δημοσκόπηση Mega: Σε πτώση η ΝΔ, σε φάση ρευστότητας το κομματικό σύστημα και αγωνία για την ακρίβεια",
+      "url": "https://www.tanea.gr/2024/07/04/politics/dimoskopisi-mega-se-ptosi-i-nd-se-fasi-reystotitas-to-kommatiko-systima-kai-agonia-gia-tin-akriveia/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-05",
+      "title": "Γαλλία: Νέα δημοσκόπηση για τις εκλογές – Το 47% δεν επιθυμεί απόλυτη πλειοψηφία της Λεπέν",
+      "url": "https://www.tanea.gr/2024/07/05/world/gallia-nea-dimoskopisi-gia-tis-ekloges-to-47-den-epithymei-apolyti-pleiopsifia-tis-lepen/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-06",
+      "title": "Δημοσκόπηση: Δούκες και Μαρκήσιοι δεν φαίνεται να συγκινούν τον λαό του ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/07/06/politics/dimoskopisi-doukes-kai-markisioi-den-fainetai-na-sygkinoun-ton-lao-tou-pasok/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-06",
+      "title": "Γαλλικές εκλογές: Πρώτη η Λεπέν αλλά χωρίς αυτοδυναμία, δείχνουν οι δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2024/07/06/world/gallikes-ekloges-proti-i-lepen-alla-xoris-aytodynamia-deixnoun-oi-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-07",
+      "title": "Εκλογές στη Γαλλία: Οι δημοσκοπήσεις απέτυχαν παταγωδώς",
+      "url": "https://www.tanea.gr/2024/07/07/world/ekloges-sti-gallia-oi-dimoskopiseis-apetyxan-patagodos/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-07-11",
+      "title": "Δημοσκόπηση: Ντέρμπι Ανδρουλάκη – Δούκα για την ηγεσία του ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/07/11/politics/dimoskopisi-ntermpi-androulaki-douka-gia-tin-igesia-tou-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-11",
+      "title": "«Σκίζει» ο «Κανένας» σε νέα δημοσκόπηση για τον πιο δημοφιλή πρωθυπουργό – Ρωγμές στο προφίλ Μητσοτάκη",
+      "url": "https://www.tanea.gr/2024/07/11/politics/skizei-o-kanenas-se-nea-dimoskopisi-gia-ton-pio-dimofili-prothypourgo-rogmes-sto-profil-mitsotaki/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-16",
+      "title": "Δημοφιλέστερος ο Ανδρουλάκης, αλλά… καταλληλότερος ο Δούκας – Νέα δημοσκόπηση για το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/07/16/politics/antipoliteysi/dimofilesteros-o-androulakis-alla-katalliloteros-o-doukas-nea-dimoskopisi-gia-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-07-31",
+      "title": "Δημοσκοπήσεις στις ΗΠΑ: Καλύτερη η Χάρις από Μπάιντεν, αλλά ο Τραμπ είναι σκληρό καρύδι",
+      "url": "https://www.tanea.gr/2024/07/31/world/dimoskopiseis-stis-ipa-kalyteri-i-xaris-apo-mpainten-alla-o-tramp-einai-skliro-karydi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-08-06",
+      "title": "Δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/08/06/opinions/dimoskopisi-online/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-08-08",
+      "title": "Εκλογές ΗΠΑ: Μικρό προβάδισμα της Χάρις στις δημοσκοπήσεις, αμφίρροπη μάχη με τον Τραμπ",
+      "url": "https://www.tanea.gr/2024/08/08/world/ekloges-ipa-mikro-provadisma-tis-xaris-stis-dimoskopiseis-amfirropi-maxi-me-ton-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-08-27",
+      "title": "Σαρώνει ο «Κανένας» σε δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/08/27/politics/saronei-o-kanenas-se-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-02",
+      "title": "Σκληρή «μάχη» Ανδρουλάκη – Δούκα για την ηγεσία του ΠΑΣΟΚ δείχνει δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/09/02/politics/antipoliteysi/skliri-maxi-androulaki-douka-gia-tin-igesia-tou-pasok-deixnei-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-07",
+      "title": "Αυτός προηγείται στην κούρσα διαδοχής στο ΠΑΣΟΚ – Νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/09/07/politics/antipoliteysi/aytos-proigeitai-stin-koursa-diadoxis-sto-pasok-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-10",
+      "title": "Δημοσκόπηση: Απώλειες για τη ΝΔ, σε μονοψήφια ποσοστά ο ΣΥΡΙΖΑ – Στη δεύτερη θέση το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/09/10/politics/dimoskopisi-apoleies-gia-ti-nd-se-monopsifia-pososta-o-syriza-sti-deyteri-thesi-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-11",
+      "title": "Η πρώτη δημοσκόπηση μετά τη θύελλα στον ΣΥΡΙΖΑ: Ποιον θεωρούν οι ψηφοφόροι καταλληλότερο για πρόεδρο;",
+      "url": "https://www.tanea.gr/2024/09/11/politics/antipoliteysi/i-proti-dimoskopisi-meta-ti-thyella-ston-syriza-poion-theoroun-oi-psifoforoi-katallilotero-gia-proedro/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση: Πρώτη η ΝΔ στη πρόθεση ψήφου, παγιώνεται η δεύτερη θέση του ΠΑΣΟΚ – Δεν έπεισαν οι εξαγγελίες στη ΔΕΘ",
+      "url": "https://www.tanea.gr/2024/09/11/politics/dimoskopisi-proti-i-nd-sti-prothesi-psifou-pagionetai-i-deyteri-thesi-tou-pasok-den-epeisan-oi-eksaggelies-sti-deth/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "Μεγάλη δημοσκόπηση του MEGA: Φθορά για την κυβέρνηση, σταθερά «μονοψήφιος» ο ΣΥΡΙΖΑ και δεύτερο το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/09/12/politics/megali-dimoskopisi-tou-mega-fthora-gia-tin-kyvernisi-stathera-monopsifio-o-syriza-kai-deytero-to-pasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "ΗΠΑ: Διευρύνει το προβάδισμά της η Χάρις έναντι του Τραμπ μετά το debate – Νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/09/12/world/ipa-dieyrynei-to-provadisma-tis-i-xaris-enanti-tou-tramp-meta-to-debate-nea-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-14",
+      "title": "Δημοσκόπηση: Διαρροές από τη ΝΔ προς ΠΑΣΟΚ – Εκπλήξεις και ανατροπές σε όλα τα επίπεδα",
+      "url": "https://www.tanea.gr/2024/09/14/politics/diarroes-apo-nd-pros-pasok-se-skiniko-eyroeklogon-online/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-18",
+      "title": "Δημοσκόπηση: Σε πτώση η ΝΔ, «αγκάθι» για την κυβέρνηση η ακρίβεια – Ντέρμπι στο ΠΑΣΟΚ για την προεδρία",
+      "url": "https://www.tanea.gr/2024/09/18/politics/dimoskopisi-i-akriveia-rokanizei-tin-protia-mitsotaki-poion-protimoun-oi-polites-gia-proedro-tou-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-18",
+      "title": "ΗΠΑ: Νέα δημοσκόπηση για τις εκλογές – Σε τρεις πολιτείες κλειδιά προηγείται η Χάρις",
+      "url": "https://www.tanea.gr/2024/09/18/world/ipa-nea-dimoskopisi-gia-tis-ekloges-se-treis-politeies-kleidia-proigeitai-i-xaris/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-19",
+      "title": "Δημοσκόπηση: Σταθερή άνοδος για το ΠΑΣΟΚ, στην 5η θέση ο ΣΥΡΙΖΑ – Το ποσοστό της ΝΔ και οι «μάχες» των αρχηγών",
+      "url": "https://www.tanea.gr/2024/09/19/politics/dimoskopisi-statheri-anodos-gia-to-pasok-stin-5i-thesi-o-syriza-to-pososto-tis-nd-kai-oi-maxes-gia-tous-arxigous-ton-kommaton/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-21",
+      "title": "Κάμαλα Χάρις ή Ντόναλντ Τραμπ; Οι δημοσκοπήσεις δείχνουν… ανατροπή",
+      "url": "https://www.tanea.gr/2024/09/21/world/kamala-xaris-i-ntonalnt-tramp-oi-dimoskopiseis-deixnoun-anatropi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-24",
+      "title": "Εκλογές ΗΠΑ: Σε απόσταση αναπνοής η Χάρις από τον Τραμπ σύμφωνα με νέα δημοσκόπηση του CNN",
+      "url": "https://www.tanea.gr/2024/09/24/world/ekloges-ipa-se-apostasi-anapnois-i-xaris-apo-ton-tramp-symfona-me-nea-dimoskopisi-tou-cnn/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-09-25",
+      "title": "Δημοσκόπηση: Πίεση ΝΔ από τα δεξιά – Προβάδισμα Ανδρουλάκη, τι βλέπουν στο ΣΥΡΙΖΑ – Σε λάθος κατεύθυνση η χώρα",
+      "url": "https://www.tanea.gr/2024/09/25/politics/dimoskopisi-piesi-nd-apo-ta-deksia-provadisma-androulaki-ti-vlepoun-sto-syriza-se-lathos-kateythynsi-i-xora/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Προβάδισμα Ανδρουλάκη – «κλειδί» η σύνθεση του εκλογικού σώματος",
+      "url": "https://www.tanea.gr/2024/09/26/politics/dimoskopisi-gia-pasok-provadisma-androulaki-kleidi-i-synthesi-tou-eklogikou-somatos/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-09-26",
+      "title": "Δημοσκόπηση: Πρώτο κόμμα η δυσαρέσκεια – ΣΥΡΙΖΑ σε κρίση – Οι νέοι θέλουν νέα σχήματα",
+      "url": "https://www.tanea.gr/2024/09/26/politics/dimoskopisi-proto-komma-i-dysareskeia-syriza-se-krisi-oi-neoi-theloun-nea-sximata/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-03",
+      "title": "Δημοσκόπηση: Σε ιστορικά υψηλά ο δείκτης απαισιοδοξίας στη χώρα – Η πρόθεση ψήφου",
+      "url": "https://www.tanea.gr/2024/10/03/politics/dimoskopisi-se-istorika-ypsila-o-deiktis-apaisiodoksias-sti-xora-i-prothesi-psifou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "MEGA Γεγονότα: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2024/10/04/media/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση για ΠΑΣΟΚ: Το προβάδισμα Ανδρουλάκη και τα σενάρια για τον δεύτερο γύρο",
+      "url": "https://www.tanea.gr/2024/10/04/politics/dimoskopisi-gia-pasok-to-provadisma-androulaki-kai-ta-senaria-gia-ton-deytero-gyro/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση: Κοινωνική δυσαρέσκεια, κυβερνητική φθορά, κατρακύλα ΣΥΡΙΖΑ και άνοδος ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/10/04/politics/dimoskopisi-koinoniki-dysareskeia-kyvernitiki-fthora-katrakyla-syriza-kai-anodos-pasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-05",
+      "title": "ΠΑΣΟΚ: Αντίστροφη μέτρηση για τις εσωκομματικές εκλογές – Τι δείχνουν οι τελευταίες δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2024/10/05/politics/pasok-antistrofi-metrisi-gia-tis-esokommatikes-ekloges-ti-deixnoun-teleytaies-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση: Οι νέες ισορροπίες μετά την επανεκλογή Ανδρουλάκη – «Τσίμπησε» το ΠΑΣΟΚ, σταθερά μπροστά η Ν.Δ.",
+      "url": "https://www.tanea.gr/2024/10/17/politics/dimoskopisi-oi-nees-isorropies-meta-tin-epaneklogi-androulaki-tsimpise-to-pasok-stathera-mprosta-i-n-d/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-21",
+      "title": "Δημοσκόπηση: Προβάδισμα ΝΔ, ενισχυμένο το ΠΑΣΟΚ μετά τις εκλογές, συνεχίζει την καθοδική πορεία ο ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2024/10/21/politics/dimoskopisi-provadisma-nd-enisxymeno-to-pasok-meta-tis-ekloges-synexizei-tin-kathodiki-poreia-o-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-22",
+      "title": "Δημοσκόπηση: Η βαθμολογία των υπουργών και η «αδικαιολόγητη καθυστέρηση» για τα Τέμπη",
+      "url": "https://www.tanea.gr/2024/10/22/greece/dimoskopisi-i-vathmologia-ton-ypourgon-kai-i-adikaiologiti-kathysterisi-gia-ta-tempi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "Δημοσκόπηση: Φθορά ΝΔ, ενίσχυση ΠΑΣΟΚ, επιπλέον υποχώρηση ΣΥΡΙΖΑ – Καταλληλότερος πρωθυπουργός ο «Κανένας»",
+      "url": "https://www.tanea.gr/2024/10/24/politics/dimoskopisi-fthora-nd-enisxysi-pasok-epipleon-ypoxorisi-syriza-katalliloteros-prothypourgos-o-kanenas/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Δημοσκόπηση: Ρήγμα στη ΝΔ – Πόσοι συντάσσονται με τη γραμμή Καραμανλή, Σαμαρά",
+      "url": "https://www.tanea.gr/2024/10/25/politics/dimoskopisi-rigma-sti-nd-posoi-syntassontai-me-ti-grammi-karamanli-samara/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Aμερικανικές εκλογές: Τραμπ ή Χάρις; Τι δείχνει η τελευταία δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/10/25/world/amerikanikes-ekloges-tramp-i-xaris-ti-deixnei-i-teleytaia-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-03",
+      "title": "Εκλογές στις ΗΠΑ: Δημοσκόπηση – έκπληξη λίγες ώρες πριν τις κάλπες",
+      "url": "https://www.tanea.gr/2024/11/03/world/ekloges-stis-ipa-dimoskopisi-ekpliksi-liges-ores-prin-tis-kalpes/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-04",
+      "title": "Γκάλοπ",
+      "url": "https://www.tanea.gr/2024/11/04/opinions/gkalop-6-online/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-05",
+      "title": "Εκλογές ΗΠΑ: Χάος ανεξάρτητα από το ποιος θα κερδίσει – Τι λένε οι δημοσκόποι",
+      "url": "https://www.tanea.gr/2024/11/05/world/ekloges-ipa-xaos-aneksartita-apo-to-poios-tha-kerdisei-ti-lene-oi-dimoskopoi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-13",
+      "title": "Δημοσκόπηση: Πρώτο crash test για το «κόμμα Κασσελάκη» με σχεδόν διπλάσιο ποσοστό από του ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2024/11/13/politics/dimoskopisi-proto-crash-test-gia-to-komma-kasselaki-me-sxedon-diplasio-pososto-apo-tou-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-16",
+      "title": "Δημοσκόπηση: Χαμηλές πτήσεις για ΝΔ, άνοδος για το ΠΑΣΟΚ, νέα καθίζηση για ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2024/11/16/politics/dimoskopisi-xamiles-ptiseis-gia-nd-anodos-gia-to-pasok-nea-kathizisi-gia-syriza/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-16",
+      "title": "Στέφανος Κασσελάκης: Τι ποσοστό καταγράφει το κόμμα του σε νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/11/16/politics/stefanos-kasselakis-ti-pososto-katagrafei-to-komma-tou-se-nea-dimoskopisi/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-18",
+      "title": "Δημοσκόπηση: Τι νομίζουν οι Έλληνες ότι θα φέρει η νέα προεδρία Τραμπ",
+      "url": "https://www.tanea.gr/2024/11/18/world/dimoskopisi-ti-nomizoun-oi-ellines-oti-tha-ferei-i-nea-proedria-tramp/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-25",
+      "title": "Δημοσκόπηση: Χαμηλές πτήσεις για ΝΔ – Κάτω από το 9% η διαφορά με το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/11/25/politics/dimoskopisi-xamiles-ptiseis-gia-nd-kato-apo-to-9-i-diafora-me-to-pasok/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Δημοσκόπηση: Θερίζει η ακρίβεια – Το 55% δεν έχει ούτε για τα βασικά",
+      "url": "https://www.tanea.gr/2024/11/26/inbox/dimoskopisi-therizei-i-akriveia-to-55-den-exei-oute-gia-ta-vasika/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Δημοσκόπηση: Τα ποσοστά των κομμάτων και οι γνώμες για τη διαγραφή Σαμαρά",
+      "url": "https://www.tanea.gr/2024/11/26/politics/dimoskopisi-ta-pososta-ton-kommaton-kai-oi-gnomes-gia-ti-diagrafi-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-27",
+      "title": "Δημοσκόπηση: Δεν καρπώνεται το ΠΑΣΟΚ τη «βουτιά» του ΣΥΡΙΖΑ – Η δυναμική του Κινήματος Δημοκρατίας",
+      "url": "https://www.tanea.gr/2024/11/27/politics/dimoskopisi-den-karponetai-to-pasok-ti-voutia-tou-syriza-i-dynamiki-tou-kinimatos-dimokratias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "MEGA Γεγονότα: Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2024/11/28/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-11-28",
+      "title": "Δημοσκόπηση: Μονοψήφια η διαφορά ΝΔ-ΠΑΣΟΚ – Καταλληλότερος… ο Κανένας και «χλωμό» ξεκίνημα για το κόμμα Κασσελάκη",
+      "url": "https://www.tanea.gr/2024/11/28/politics/antipoliteysi/dimoskopisi-monopsifia-i-diafora-nd-pasok-katalliloteros-o-kanenas-kai-xlomo-ksekinima-gia-to-komma-kasselaki/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-11-29",
+      "title": "Προς έναν νέο δικομματισμό – Όλα όσα μάθαμε από την αποκαλυπτική δημοσκόπηση του Mega",
+      "url": "https://www.tanea.gr/2024/11/29/politics/pros-enan-neo-dikommatismo-online/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-05",
+      "title": "Δημοσκόπηση: Οι Γάλλοι θεωρούν τον Εμανουέλ Μακρόν κύριο υπεύθυνο για την πολιτική αστάθεια",
+      "url": "https://www.tanea.gr/2024/12/05/world/dimoskopisi-oi-galloi-theoroun-ton-emanouel-makron-kyrio-ypeythyno-gia-tin-politiki-astatheia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-07",
+      "title": "Ποιος είναι ο «Κανένας» που νικάει στις δημοσκοπήσεις;",
+      "url": "https://www.tanea.gr/2024/12/07/politics/poios-einai-o-kanenas-crpou-nikaei-sta-gkalop-online/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-09",
+      "title": "Δημοσκόπηση: Κλείνει η ψαλίδα ΝΔ – ΠΑΣΟΚ – Προς εννιακομματική Βουλή",
+      "url": "https://www.tanea.gr/2024/12/09/politics/dimoskopisi-kleinei-i-psalida-nd-pasok-pros-enniakommatiki-vouli/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-17",
+      "title": "Δημοσκόπηση: Σύνταγμα ή Πεδίον Άρεως; – Τι επιλέγει ο κόσμος για το ρεβεγιόν",
+      "url": "https://www.tanea.gr/2024/12/17/greece/dimoskopisi-syntagma-i-pedion-areos-ti-epilegei-o-kosmos-gia-to-revegion/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2024-12-18",
+      "title": "Δημοσκόπηση MRB: Ποιους ξένους ηγέτες θαυμάζουν οι Έλληνες;",
+      "url": "https://www.tanea.gr/2024/12/18/world/dimoskopisi-mrb-poious-ksenous-igetes-thaymazoun-oi-ellines/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2024-12-28",
+      "title": "Διαβάστε στο Βήμα της Κυριακής: «Τι πιστεύουν οι Ελληνες» – Μεγάλη δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/12/28/media/diavaste-sto-vima-tis-kyriakis-ti-pisteyoun-oi-ellines-megali-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-01-19",
+      "title": "Η πρώτη μεγάλη δημοσκόπηση για ΠτΔ",
+      "url": "https://www.tanea.gr/2025/01/19/politics/i-proti-megali-dimoskopisi-gia-ptd/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-20",
+      "title": "Δημοσκόπηση δείχνει εννιακομματική Bουλή",
+      "url": "https://www.tanea.gr/2025/01/20/politics/dimoskopisi-deixnei-enniakommatiki-bouli/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-22",
+      "title": "Δημοσκόπηση: Συμπάθειες στη Ζωή (Κωνσταντοπούλου) και «ψήφο» σε Βελόπουλο, Λατινοπούλου",
+      "url": "https://www.tanea.gr/2025/01/22/politics/dimoskopisi-sympatheies-sti-zoi-konstantopoulou-kai-psifo-se-velopoulo-latinopoulou/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-01-30",
+      "title": "Δημοσκόπηση: Δεν εμπιστεύονται κυβέρνηση και Δικαιοσύνη για τα Τέμπη – Οργισμένο το 46,8% – Διψήφια διαφορά ΝΔ-ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2025/01/30/politics/dimoskopisi-den-empisteyontai-kyvernisi-kai-dikaiosyni-gia-ta-tempi-orgismeno-to-468-dipsifia-diafora-nd-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-01",
+      "title": "Δημοσκόπηση: Πέφτουν τα ποσοστά ΝΔ, ΠΑΣΟΚ και ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2025/02/01/politics/dimoskopisi-peftoun-ta-pososta-nd-pasok-kai-syriza/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-06",
+      "title": "Δημοσκόπηση: Ανύπαρκτο το κράτος δικαίου, ζητούν αλλαγές στη Δικαιοσύνη, βλέπουν συγκάλυψη σε Τέμπη και υποκλοπές",
+      "url": "https://www.tanea.gr/2025/02/06/greece/dimoskopisi-anyparkto-to-kratos-dikaiou-zitoun-allages-sti-dikaiosyni-vlepoun-sygkalypsi-se-tempi-kai-ypoklopes/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-19",
+      "title": "Δημοσκόπηση: Κόλαφος για την κυβέρνηση – 7 στους 10 «βλέπουν» συγκάλυψη στην τραγωδία στα Τέμπη",
+      "url": "https://www.tanea.gr/2025/02/19/greece/dimoskopisi-kolafos-gia-tin-kyvernisi-7-stous-10-vlepoun-sygkalypsi-stin-tragodia-sta-tempi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-19",
+      "title": "Απώλεια δυνάμεων για ΝΔ και ΠΑΣΟΚ σε δύο νέες δημοσκοπήσεις – Πρωτιά ΝΔ – «Συστημικά» τα περισσότερα κόμματα",
+      "url": "https://www.tanea.gr/2025/02/19/politics/apoleia-dynameon-gia-nd-kai-pasok-se-dyo-nees-dimoskopiseis-protia-nd-systimika-ta-perissotera-kommata/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο Κεντρικό Δελτίο Ειδήσεων του MEGA",
+      "url": "https://www.tanea.gr/2025/02/20/media/i-megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-tou-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "Δημοσκόπηση: Αντιμέτωπη η κυβέρνηση με τείχος οργής της κοινωνίας για ακρίβεια και Τέμπη – Δεν πείθει το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2025/02/20/politics/dimoskopisi-antimetopi-i-kyvernisi-me-teixos-orgis-tis-koinonias-gia-akriveia-kai-tempi-den-peithei-to-pasok/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-21",
+      "title": "Οι κερδισμένοι και οι χαμένοι των γκάλοπ",
+      "url": "https://www.tanea.gr/2025/02/21/politics/oi-kerdismenoi-lfkai-oi-xamenoi-lfton-gkalop-online/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-23",
+      "title": "Γερμανία: Σήμερα οι κρίσιμες εκλογές – Στις κάλπες 60 εκατ. πολίτες – Τι δείχνουν οι δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2025/02/23/world/germania-simera-oi-krisimes-ekloges-stis-kalpes-60-ekat-polites-ti-deixnoun-oi-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-02-26",
+      "title": "Δημοσκόπηση: Δεν έγινε διερεύνηση και απόδοση ευθυνών για τα Τέμπη, λέει το 56% – Έως και 10 κόμματα στη Βουλή",
+      "url": "https://www.tanea.gr/2025/02/26/politics/dimoskopisi-den-egine-diereynisi-kai-apodosi-eythynon-gia-ta-tempi-leei-to-56-eos-kai-10-kommata-sti-vouli/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-02-26",
+      "title": "Δημοσκόπηση: Υποχωρούν τα ποσοστά ΝΔ και ΠΑΣΟΚ –  Έλλειψη εμπιστοσύνης στην κυβέρνηση",
+      "url": "https://www.tanea.gr/2025/02/26/politics/dimoskopisi-ypoxoroun-ta-pososta-nd-kai-pasok-elleipsi-empistosynis-stin-kyvernisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση: Πτώση για τη ΝΔ μετά τα μεγαλειώδη συλλαλητήρια – Μονοψήφια η διαφορά με το ΠΑΣΟΚ – Θέλουν πρόωρες εκλογές",
+      "url": "https://www.tanea.gr/2025/03/05/greece/dimoskopisi-ptosi-gia-ti-nd-meta-ta-megaleiodi-syllalitiria-monopsifia-i-diafora-me-to-pasok-theloun-proores-ekloges/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-03-08",
+      "title": "Δημοσκόπηση: Οι πρωτοβουλίες Στάρμερ στη διεθνή σκηνή ενισχύουν τη δημοτικότητά του",
+      "url": "https://www.tanea.gr/2025/03/08/world/dimoskopisi-oi-protovoulies-starmer-sti-diethni-skini-enisxyoun-ti-dimotikotita-tou/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-20",
+      "title": "H μεγάλη δημοσκόπηση της Metron Analysis στο αποψινό κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tanea.gr/2025/03/20/media/h-megali-dimoskopisi-tis-metron-analysis-sto-apopsino-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-20",
+      "title": "Δημοσκόπηση: Μαζική αποδοκιμασία κυβέρνησης, γιατί δεν επωφελείται η αντιπολίτευση",
+      "url": "https://www.tanea.gr/2025/03/20/politics/dimoskopisi-maziki-apodokimasia-kyvernisis-giati-den-epofeleitai-i-antipoliteysi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-03-21",
+      "title": "Η δημοσκόπηση έφερε τις μεγάλες ανατροπές",
+      "url": "https://www.tanea.gr/2025/03/21/politics/synagermos-lfapo-to-skiniko-anatropon-online/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-01",
+      "title": "Νέα δημοσκόπηση: Σε λάθος κατεύθυνση όλα τα κόμματα που έχουν κυβερνήσει",
+      "url": "https://www.tanea.gr/2025/04/01/politics/nea-dimoskopisi-se-lathos-kateythynsi-ola-ta-kommata-pou-exoun-kyvernisei/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2025/04/10/media/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-2/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση: Μπροστά σε τείχος δυσαρέσκειας η ΝΔ – απουσία εναλλακτικού πόλου διακυβέρνησης",
+      "url": "https://www.tanea.gr/2025/04/10/politics/dimoskopisi-mprosta-se-teixos-dysareskeias-i-nd-apousia-enallaktikou-polou-diakyvernisis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-12",
+      "title": "Δημοσκόπηση: Σκηνικό πολιτικής ρευστότητας",
+      "url": "https://www.tanea.gr/2025/04/12/greece/skiniko-politikis-reystotitas-online/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-04-27",
+      "title": "Καταρρέει δημοσκοπικά ο Τραμπ στις πρώτες 100 μέρες",
+      "url": "https://www.tanea.gr/2025/04/27/world/katarreei-dimoskopika-o-tramp-stis-protes-100-meres/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-01",
+      "title": "Δημοσκόπηση: Ενας στους 3 Γάλλους επιλέγει ακροδεξιά",
+      "url": "https://www.tanea.gr/2025/05/01/world/dimoskopisi-enas-stous-3-gallous-epilegei-akrodeksia/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-06",
+      "title": "Τι μάθαμε από τις δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2025/05/06/politics/ti-mathame-apo-crtis-dimoskopiseis-online/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-05-06",
+      "title": "Δημοσκόπηση: «Ο τρίτος παγκόσμιος πόλεμος είναι πιθανός εντός πέντε έως 10 ετών»",
+      "url": "https://www.tanea.gr/2025/05/06/world/dimoskopisi-o-tritos-pagkosmios-polemos-einai-pithanos-entos-pente-eos-10-eton/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-08",
+      "title": "Δημοσκόπηση: Ένας στους έξι δίνει το μισό εισόδημά του στο ενοίκιο",
+      "url": "https://www.tanea.gr/2025/05/08/economy/dimoskopisi-i-aktinografia-tou-stegastikou-stin-ellada-1-stous-6-dinei-to-miso-eisodima-tou-sto-enoikio/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-05-22",
+      "title": "Δημοσκόπηση: ΠΑΣΟΚ- Πλεύση στο νήμα της 2ης θέσης – 2η φύση και η δυσαρέσκεια για τους Ελληνες",
+      "url": "https://www.tanea.gr/2025/05/22/politics/dimoskopisi-pasok-pleysi-sto-nima-tis-2is-thesis-2i-fysi-kai-i-dysareskeia-gia-tous-ellines/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-03",
+      "title": "Δημοσκόπηση: Η δημόσια υποστήριξη προς το Ισραήλ στη Δυτική Ευρώπη στο χαμηλότερο επίπεδο που έχει καταγραφεί ποτέ",
+      "url": "https://www.tanea.gr/2025/06/03/world/dimoskopisi-i-dimosia-ypostiriksi-pros-to-israil-sti-dytiki-eyropi-sto-xamilotero-epipedo-pou-exei-katagrafei-pote/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση: Δεύτερος και μόνο με την ιδέα ότι φτιάχνει κόμμα ο Τσίπρας – Αλλαγή κυβέρνησης θέλει το 68,1%",
+      "url": "https://www.tanea.gr/2025/06/16/politics/dimoskopisi-deyteros-kai-mono-me-tin-idea-oti-ftiaxnei-komma-o-tsipras-allagi-kyvernisis-thelei-to-681/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση της GPO: Προβάδισμα ΝΔ, μάχη για τη δεύτερη θέση ανάμεσα σε ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+      "url": "https://www.tanea.gr/2025/06/16/politics/dimoskopisi-tis-gpo-provadisma-nd-maxi-gia-ti-deyteri-thesi-anamesa-se-pasok-kai-pleysi-eleytherias/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-17",
+      "title": "Δημοσκόπηση ALCO: Ανοίγει την ψαλίδα στις 14,3 μονάδες η ΝΔ έναντι του δεύτερου ΠΑΣΟΚ – Υποχωρεί η Πλεύση Ελευθερίας",
+      "url": "https://www.tanea.gr/2025/06/17/politics/dimoskopisi-alco-anoigei-tin-psalida-stis-143-monades-i-nd-enanti-tou-deyterou-pasok-ypoxorei-i-pleysi-eleytherias/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-20",
+      "title": "Δημοσκόπηση Real Polls: Μπροστά η ΝΔ με 31,5%, το ΠΑΣΟΚ στο 13% – Πτώση για την Πλεύση Ελευθερίας",
+      "url": "https://www.tanea.gr/2025/06/20/politics/dimoskopisi-real-polls-mprosta-i-nd-me-315-to-pasok-sto-13-ptosi-gia-tin-pleysi-eleytherias/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-24",
+      "title": "ΣΥΡΙΖΑ για δημοσκόπηση Interview: Είναι παντελώς αναξιόπιστη – Η ανοχή που έχουμε επιδείξει έχει και τα όριά της",
+      "url": "https://www.tanea.gr/2025/06/24/politics/syriza-gia-dimoskopisi-interview-einai-pantelos-anaksiopisti-i-anoxi-pou-exoume-epideiksei-exei-kai-ta-oria-tis/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "Δημοσκόπηση MEGA: Αυξημένη η δυσαρέσκεια των πολιτών – Ποια τα ποσοστά των κομμάτων",
+      "url": "https://www.tanea.gr/2025/06/26/politics/dimoskopisi-mega-dipsifio-provadisma-tis-nd-epi-tou-pasok-para-tin-fthora-tou-kyvernontos-kommatos/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-04",
+      "title": "Δημοσκόπηση: Καθολική αναγνώριση του Ιβάν Σαββίδη με ποσοστό 78,4%",
+      "url": "https://www.tanea.gr/2025/07/04/sports/dimoskopisi-katholiki-anagnorisi-tou-ivan-savvidi-me-pososto-784/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-07-07",
+      "title": "Δημοσκόπηση Opinion Poll: Κάμψη της ΝΔ από το σκάνδαλο του ΟΠΕΚΕΠΕ",
+      "url": "https://www.tanea.gr/2025/07/07/politics/dimoskopisi-opinion-poll-kampsi-tis-nd-apo-to-skandalo-tou-opekepe-pou-diamorfonetai-i-diafora-me-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-07-26",
+      "title": "Δημοσκόπηση GPO: Πρωτιά της ΝΔ παρά την πτώση της – Απώλειες για ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+      "url": "https://www.tanea.gr/2025/07/26/politics/dimoskopisi-gpo-protia-tis-nd-para-tin-ptosi-tis-apoleies-gia-pasok-kai-pleysi-eleytherias/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-08-15",
+      "title": "Γερμανία: «Πολύ χαμηλές προσδοκίες» για τη συνάντηση Τραμπ-Πούτιν, σύμφωνα με δημοσκόπηση του ZDF",
+      "url": "https://www.tanea.gr/2025/08/15/world/germania-poly-xamiles-prosdokies-gia-ti-synantisi-tramp-poytin-symfona-me-dimoskopisi-toy/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-26",
+      "title": "Δημοσκόπηση Interview: Ανεβαίνει ο Τσίπρας – Πέφτουν τα ποσοστά ΝΔ και Κυριάκου Μητσοτάκη",
+      "url": "https://www.tanea.gr/2025/08/26/politics/dimoskopisi-interview-anevainei-dimokopika-o-tsipras-xoris-komma-peftoun-ta-pososta-nd-kai-kyriakou-mitsotaki/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-08-27",
+      "title": "Πολιτική αβεβαιότητα στη Γαλλία: Οι περισσότεροι θέλουν διάλυση της Βουλής και νέες εκλογές, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.tanea.gr/2025/08/27/world/enteinetai-to-klima-politikis-avevaiotitas-sti-gallia-to-endexomeno-prooron-eklogon-sta-xe/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-08-31",
+      "title": "Δημοσκόπηση: Οι Ουκρανοί υπέρ της κατάπαυσης του πυρός, αλλά με εγγυήσεις ασφαλείας",
+      "url": "https://www.tanea.gr/2025/08/31/world/oi-oukranoi-yper-tis-katapaysis-tou-pyros-alla-me-eggyiseis-asfaleias/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-04",
+      "title": "Γαλλία: Μαζική απογοήτευση και πολιτική πόλωση – Αποκαλυπτική δημοσκόπηση",
+      "url": "https://www.tanea.gr/2025/09/04/world/gallia-maziki-apogoiteysi-kai-politiki-polosi-apokalyptiki-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-11",
+      "title": "Δημοσκόπηση Interview: Προβάδισμα 12,1% της ΝΔ έναντι του ΠΑΣΟΚ – Τι δείχνει για τα κόμματα Σαμαρά και Τσίπρα",
+      "url": "https://www.tanea.gr/2025/09/11/epikairotita/dimoskopisi-interview-provadisma-121-tis-nd-enanti-tou-pasok-ti-deixnei-gia-ta-kommata-samara-tsipra-kai-karystianou/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-11",
+      "title": "Δημοσκόπηση Opinion Poll: Μικρή άνοδος της ΝΔ μετά την ΔΕΘ – Πώς αξιολογούν οι πολίτες τα μέτρα που ανακοινώθηκαν",
+      "url": "https://www.tanea.gr/2025/09/11/politics/dimoskopisi-opinion-poll-mikri-anodos-tis-nd-meta-tin-deth-pos-aksiologoun-oi-polites-ta-metra-pou-anakoinothikan/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-13",
+      "title": "Δημοσκόπηση RealPolls: Οριακή άνοδος για τη ΝΔ μετά τη ΔΕΘ – Αντιπολίτευση σε μονοψήφια ποσοστά",
+      "url": "https://www.tanea.gr/2025/09/13/politics/dimoskopisi-realpolls-oriaki-anodos-gia-ti-nd-meta-ti-deth-antipoliteysi-se-monopsifia-pososta/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-17",
+      "title": "Δημοσκόπηση: Αυτή είναι η διαφορά ΝΔ και ΠΑΣΟΚ – Είσοδος έκπληξη για δύο κόμματα στη Βουλή",
+      "url": "https://www.tanea.gr/2025/09/17/politics/dimoskopisi-ayti-einai-i-diafora-nd-kai-pasok-eisodos-ekpliksi-gia-dyo-kommata-sti-vouli/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-17",
+      "title": "Άνοδος της ακροδεξιάς στη Γερμανία: Η AfD για πρώτη φορά ισχυρότερη δύναμη σε δημοσκόπηση",
+      "url": "https://www.tanea.gr/2025/09/17/world/anodos-tis-akrodeksias-sti-germania-i-afd-gia-proti-fora-isxyroteri-dynami-se-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-09-18",
+      "title": "Δημοσκόπηση Metron Analysis για το MEGA: Στο ίδιο επίπεδο η ΝΔ με τον Ιούνιο παρά τη ΔΕΘ – Νούμερο 1 πρόβλημα η ακρίβεια",
+      "url": "https://www.tanea.gr/2025/09/18/politics/dimoskopisi-metron-analysis-gia-to-mega-sto-idio-epipedo-i-nd-me-ton-iounio-para-ti-deth-ti-eipan-gia-komma-tsipra/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-25",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 12,4% της ΝΔ έναντι του ΠΑΣΟΚ – Εκλογές θέλει ένας στους δύο πολίτες",
+      "url": "https://www.tanea.gr/2025/09/25/politics/dimoskopisi-gpo-provadisma-124-tis-nd-enanti-tou-pasok-ekloges-thelei-enas-stous-dyo-polites/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-09-29",
+      "title": "Δημοσκόπηση ALCO: Στις 12,5 μονάδες το προβάδισμα της ΝΔ – Αναποφάσιστος σχεδόν ένας στους δύο πολίτες",
+      "url": "https://www.tanea.gr/2025/09/29/politics/dimoskopisi-alco-dipsifio-provadisma-me-mikres-apoleies-gia-ti-nd-enanti-tou-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-02",
+      "title": "Γερμανία: Προβάδισμα AfD και Χριστιανικής Ένωσης σε νέα δημοσκόπηση – Aυξημένη δυσαρέσκεια για την κυβέρνηση",
+      "url": "https://www.tanea.gr/2025/10/02/world/germania-provadisma-afd-kai-xristianikis-enosis-se-nea-dimoskopisi-ayksimeni-dysareskeia-g/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-06",
+      "title": "Δημοσκόπηση: «Ναι» από τους πολίτες στα πρόστιμα στα σούπερ μάρκετ",
+      "url": "https://www.tanea.gr/2025/10/06/economy/dimoskopisi-nai-apo-toys-polites-sta-prostima-sta-soyper-market/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-08",
+      "title": "Δημοσκόπηση: Οι περισσότεροι Αμερικανοί δεν θέλουν στρατό στις πόλεις των ΗΠΑ",
+      "url": "https://www.tanea.gr/2025/10/08/world/dimoskopisi-oi-perissoteroi-amerikanoi-den-theloyn-strato-stis-poleis-ton-ipa/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-09",
+      "title": "Γαλλία – Δημοσκοπήσεις: Πέφτει η δημοτικότητα του Μακρόν και συρρικνώνονται οι πολιτικές δυνάμεις που τον στηρίζουν",
+      "url": "https://www.tanea.gr/2025/10/09/world/gallia-dimoskopiseis-peftei-i-dimotikotita-toy-makron-kai-syrriknonontai-oi-politikes-dyna/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση Opinion Poll: Στο 30,1% η ΝΔ – Τι λένε οι πολίτες για το κόμμα Τσίπρα",
+      "url": "https://www.tanea.gr/2025/10/13/politics/dimoskopisi-opinion-poll-sto-301-i-nd-ti-lene-oi-polites-gia-to-komma-tsipra/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση: Το 71,6% υπέρ αλλαγής κυβέρνησης – Πώς αλλάζουν τα δεδομένα οι κινήσεις Τσίπρα και Σαμαρά",
+      "url": "https://www.tanea.gr/2025/10/13/politics/dimoskopisi-to-716-yper-allagis-kyvernisis-pos-allazoun-ta-dedomena-oi-kiniseis-tsipra-kai-samara/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-16",
+      "title": "Δημοσκόπηση MRB: Tι απαντούν οι πολίτες για ενδεχόμενα κόμματα από Τσίπρα, Σαμαρά και Καρυστιανού",
+      "url": "https://www.tanea.gr/2025/10/16/politics/dimoskopisi-mrb-ti-apantoun-oi-polites-gia-endexomena-kommata-apo-tsipra-samara-kai-karystianou/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-20",
+      "title": "Δημοσκόπηση Marc: Πού διαμορφώνεται η διαφορά ΝΔ και ΠΑΣΟΚ – Μητσοτάκη ή Τσίπρα προτιμούν οι πολίτες για πρωθυπουργό",
+      "url": "https://www.tanea.gr/2025/10/20/politics/dimoskopisi-marc-pou-diamorfonetai-i-diafora-nd-kai-pasok-mitsotaki-i-tsipra-protimoun-oi-polites-gia-prothypourgo/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-21",
+      "title": "Δημοσκόπηση MARC: Τι αποδοχή θα είχαν κόμματα από Καρυστιανού, Τσίπρα, και Σαμαρά",
+      "url": "https://www.tanea.gr/2025/10/21/politics/dimoskopisi-ti-apodoxi-tha-eixan-kommata-apo-karystianou-tsipra-kai-samara/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Η μεγάλη δημοσκόπηση της Metron Analysis την Τετάρτη 22/10 στις 19:45",
+      "url": "https://www.tanea.gr/2025/10/22/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis-tin-tetarti-22-10-stis-1945/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-10-22",
+      "title": "Δημοσκόπηση Metron Analysis: Χαμηλές «πτήσεις» για ΝΔ στην πρόθεση ψήφου – Το 24% αγγίζει το «κόμμα» Τσίπρα",
+      "url": "https://www.tanea.gr/2025/10/22/politics/dimoskopisi-metron-analysis-xamiles-ptiseis-gia-nd-stin-prothesi-psifou-to-24-aggizei-to-komma-tsipra/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-10-23",
+      "title": "Δημοσκόπηση Pulse: Υπερδιπλάσια διαφορά της ΝΔ επί του ΠΑΣΟΚ – Τι προκύπτει για τυχόν «κόμματα» Τσίπρα και Σαμαρά",
+      "url": "https://www.tanea.gr/2025/10/23/politics/dimoskopisi-pulse-yperdiplasia-diafora-tis-nd-epi-tou-pasok-ti-prokyptei-gia-tyxon-kommata-tsipra-kai-samara/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-03",
+      "title": "Δημοσκόπηση ALCO: Πτώση της Νέας Δημοκρατίας – Απογοήτευση στην κοινωνία για την «κρίση θεσμών»",
+      "url": "https://www.tanea.gr/2025/11/03/politics/dimoskopisi-ptosi-tis-neas-dimokratias-apogoiteysi-stin-koinonia-gia-tin-krisi-thesmon/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-11",
+      "title": "Δημοσκόπηση Interview: Χάνει 4 περιφέρειες η Νέα Δημοκρατία – Κοντά στο 30% η… υποδοχή για το κόμμα του Αλέξη τσίπρα",
+      "url": "https://www.tanea.gr/2025/11/11/politics/dimoskopisi-giati-xanei-4-perifereies-i-nea-dimokratia-konta-sto-30-i-ypodoxi-gia-to-komma-tou-aleksi-tsipra/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-12",
+      "title": "Δημοσκόπηση RealPolls: «Ούτε ευρώ στην τσέπη μας από τις ενεργειακές συμφωνίες» – Ανακατατάξεις στα ποσοστά των κομμάτων",
+      "url": "https://www.tanea.gr/2025/11/12/politics/dimoskopisi-realpolls-oute-eyro-stin-tsepi-mas-apo-tis-energeiakes-symfonies-anakatatakseis-sta-pososta-ton-kommaton/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Δημοσκόπηση Opinion Poll: Στο 30,2% η Νέα Δημοκρατία – Χωρίς ανατροπές οι πολιτικοί συσχετισμοί",
+      "url": "https://www.tanea.gr/2025/11/13/politics/dimoskopisi-opinion-poll-sto-302-i-nea-dimokratia-xoris-anatropes-oi-politikoi-sysxetismoi/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-18",
+      "title": "Γερμανία: Πρώτη η AfD σε νέα δημοσκόπηση – Νέο αρνητικό ρεκόρ για τη δημοτικότητα του καγκελάριου Μερτς",
+      "url": "https://www.tanea.gr/2025/11/18/world/germania-proti-i-afd-se-nea-dimoskopisi-neo-arnitiko-rekor-gia-ti-dimotikotita-toy-kagkela/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στις 19:45 στο Κεντρικό Δελτίο Ειδήσεων",
+      "url": "https://www.tanea.gr/2025/11/20/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis-apopse-stis-1945-sto-kentriko-deltio-eidiseon/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Metron Analysis: Απέχει η ΝΔ από την αυτοδυναμία – Πώς αξιολογούν οι πολίτες πιθανά νέα κόμματα Τσίπρα και Σαμαρά",
+      "url": "https://www.tanea.gr/2025/11/20/politics/dimoskopisi-metron-analysis-apexei-i-nd-apo-tin-aytodynamia-pos-aksiologoun-oi-polites-pithana-nea-kommata-tsipra-kai-samara/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση MRB: Πόσες μονάδες χωρίζουν τη ΝΔ από το δεύτερο κόμμα",
+      "url": "https://www.tanea.gr/2025/11/20/politics/dimoskopisi-mrb-poses-monades-xorizoun-ti-nd-apo-to-deytero-komma/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-22",
+      "title": "Δημοσκόπηση GPO: Πού διαμορφώνεται η διαφορά ΝΔ με ΠΑΣΟΚ – Τι λένε οι πολίτες για Καρυστιανού, Τσίπρα και Σαμαρά",
+      "url": "https://www.tanea.gr/2025/11/22/politics/dimoskopisi-gpo-pou-diamorfonetai-i-diafora-nd-me-pasok-ti-lene-oi-polites-gia-karystianou-tsipra-kai-samara/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Δημοσκόπηση-σοκ: Μεγάλη η δεξαμενή των αναποφάσιστων – 6 στους 10 θα επιλέξουν πριν τις εκλογές",
+      "url": "https://www.tanea.gr/2025/11/25/politics/dimoskopisi-sok-megali-i-deksameni-ton-anapofasiston-6-stous-10-tha-epileksoun-prin-tis-ekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα της ΝΔ με… double score από το ΠΑΣΟΚ – Τι λένε οι πολίτες για τυχόν νέο κόμμα Τσίπρα",
+      "url": "https://www.tanea.gr/2025/11/27/politics/dimoskopisi-gpo-provadisma-tis-nd-me-double-score-apo-to-pasok-ti-lene-oi-polites-gia-tyxon-neo-komma-tsipra/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-28",
+      "title": "Γαλλία: Δημοσκόπηση δείχνει φαβορί την ακροδεξιά του Ζορντάν Μπαρντελά για τις προεδρικές εκλογές 2027",
+      "url": "https://www.tanea.gr/2025/11/28/world/gallia-dimoskopisi-deixnei-favori-tin-akrodeksia-tou-zorntan-mparntela-gia-tis-proedrikes-ekloges-2027/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-04",
+      "title": "Δημοσκόπηση: Πολλοί Ευρωπαίοι πιστεύουν ότι είναι πιθανός ένας πόλεμος με τη Ρωσία",
+      "url": "https://www.tanea.gr/2025/12/04/world/dimoskopisi-polloi-eyropaioi-pisteyoyn-oti-einai-pithanos-enas-polemos-me-ti-rosia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-09",
+      "title": "Δημοσκόπηση: Πόσοι θα ψήφιζαν το κόμμα του Αλέξη Τσίπρα",
+      "url": "https://www.tanea.gr/2025/12/09/politics/dimoskopisi-posoi-tha-psifizan-to-komma-tou-aleksi-tsipra/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-11",
+      "title": "Δημοσκόπηση Real Polls: Πού διαμορφώνεται η διαφορά ΝΔ με ΠΑΣΟΚ – Τι λένε οι πολίτες για το αναμενόμενο κόμμα Τσίπρα",
+      "url": "https://www.tanea.gr/2025/12/11/politics/dimoskopisi-i-nd-proigeitai-me-285-akolouthei-to-pasok-16-monades-piso/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση Alco: Πού διαμορφώνεται η διαφορά ΝΔ με ΠΑΣΟΚ – Υπέρ των αγροτών οι πολίτες, τι λένε για τον Αλέξη Τσίπρα",
+      "url": "https://www.tanea.gr/2025/12/15/politics/dimoskopisi-alco-safes-provadisma-tis-nd-xoris-aytodynamia-ti-lene-oi-polites-gia-ton-aleksi-tsipra/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ, άνοδος της Πλεύσης Ελευθερίας – Ισχυρή υποστήριξη στους αγρότες",
+      "url": "https://www.tanea.gr/2025/12/15/politics/dimoskopisi-gpo-proti-i-nd-anodos-tis-pleysis-eleytherias-isxyri-ypostiriksi-stous-agrotes/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-17",
+      "title": "Πρωτιά της ΝΔ, αλλά με… «χαμηλές» πτήσεις δείχνουν δύο νέες δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2025/12/17/politics/protia-tis-nd-alla-me-xamiles-ptiseis-deixnoun-dyo-nees-dimoskopiseis/",
+      "pollsters": [
+        "opinion-poll",
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στο κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tanea.gr/2025/12/18/media/i-megali-dimoskopisi-tis-metron-analysis-apopse-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "Δημοσκόπηση: Οι πολίτες στο πλευρό των αγροτών – Πόσοι θα ψήφιζαν Τσίπρα, Καρυστιανού",
+      "url": "https://www.tanea.gr/2025/12/18/politics/dimoskopisi-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-22",
+      "title": "Δημοσκόπηση Interview: ΝΔ πρώτη, Καρυστιανού ξεπερνά Τσίπρα – Τέμπη και ΟΠΕΚΕΠΕ κρίνουν την πολιτική ατζέντα",
+      "url": "https://www.tanea.gr/2025/12/22/politics/dimoskopisi-interview-nd-proti-karystianou-kseperna-tsipra-tempi-kai-opekepe-krinoun-tin-politiki-atzenta/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-03",
+      "title": "Δημοσκόπηση Palmos: Πού διαμορφώνονται τα ποσοστά της ΝΔ – Η Πλεύση Ελευθερίας «πιάνει» ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/01/03/economy/dimoskopisi-palmos-pou-diamorfonontai-ta-pososta-tis-nd-i-pleysi-eleytherias-pianei-pasok/",
+      "pollsters": [
+        "palmos"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-06",
+      "title": "Καρυστιανού: Το νέο κόμμα, η δυναμική στις δημοσκοπήσεις και η κρίσιμη δεξαμενή των αναποφάσιστων",
+      "url": "https://www.tanea.gr/2026/01/06/politics/karystianou-to-neo-komma-i-dynamiki-stis-dimoskopiseis-kai-i-krisimi-deksameni-ton-anapofasiston/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-13",
+      "title": "Δημοσκόπηση Interview: Τρίτο το ΠΑΣΟΚ αν κατέβουν κόμματα Τσίπρα και Καρυστιανού στις εκλογές",
+      "url": "https://www.tanea.gr/2026/01/13/politics/dimoskopisi-interview-ti-pososta-tha-epairnan-endexomena-kommata-apo-tsipra-kai-karystianou-stis-ekloges/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-14",
+      "title": "Δημοσκόπηση RealPolls: Προβάδισμα Καρυστιανού έναντι Μητσοτάκη και Τσίπρα –  Η μεγάλη ανατροπή στα κόμματα που μπαίνουν στη Βουλή",
+      "url": "https://www.tanea.gr/2026/01/14/politics/dimoskopisi-gynaika-i-katalliloteri-gia-prothypourgos-i-megali-anatropi-sta-kommata-pou-mpainoun-sti-vouli/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-17",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 15,2 μονάδων της ΝΔ – Ανοδική πορεία για Καρυστιανού, «πιέζει» Τσίπρα και Ανδρουλάκη",
+      "url": "https://www.tanea.gr/2026/01/17/politics/dimoskopisi-gpo-provadisma-152-monadon-tis-nd-anodiki-poreia-gia-karystianou-piezei-tsipra-kai-androulaki/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-19",
+      "title": "Νέα δημοσκόπηση Opinion Poll: Πρώτη η ΝΔ – Οι τάσεις για Καρυστιανού, Τσίπρα, Σαμαρά",
+      "url": "https://www.tanea.gr/2026/01/19/politics/nea-dimoskopisi-opinion-poll-proti-i-nd-oi-taseis-gia-karystianou-tsipra-samara/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-20",
+      "title": "Δημοσκόπηση: 42% των Γάλλων θεωρεί τις ΗΠΑ εχθρική χώρα",
+      "url": "https://www.tanea.gr/2026/01/20/world/dimoskopisi-sok-42-ton-gallon-theorei-tis-ipa-exthriki-xora/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-21",
+      "title": "Δημοσκόπηση Pulse: Πώς επηρεάζει το πολιτικό σκηνικό το «κόμμα Καρυστιανού» – Προβάδισμα ΝΔ με 16,5 μονάδες",
+      "url": "https://www.tanea.gr/2026/01/21/politics/dimoskopisi-pulse-pos-epireazei-to-politiko-skiniko-to-komma-karystianou-provadisma-nd-me-165-monades/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ» – Η μεγάλη δημοσκόπηση της Metron Analysis απόψε στις 19:45",
+      "url": "https://www.tanea.gr/2026/01/22/media/mega-gegonota-i-megali-dimoskopisi-tis-metron-analysis-apopse-stis-1945/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-22",
+      "title": "Ντόναλντ Τραμπ κατά New York Times: «Οι ψευδείς και δόλιες δημοσκοπήσεις θα πρέπει να είναι εγκληματικές ενέργειες»",
+      "url": "https://www.tanea.gr/2026/01/22/world/mtonalnt-tramp-kata-new-york-times-oi-pseydeis-kai-dolies-dimoskopiseis-tha-prepei-na-eina/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-23",
+      "title": "ΠΑΣΟΚ: Οι δημοσκοπήσεις φέρνουν δημόσια κριτική – Τι λένε Γερουλάνος, Δούκας, η προειδοποίηση Διαμαντοπούλου",
+      "url": "https://www.tanea.gr/2026/01/23/politics/pasok-oi-dimoskopiseis-fernoun-dimosia-kritiki-ti-lene-geroulanos-doukas-i-proeidopoiisi-diamantopoulou/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-26",
+      "title": "Ο Τραμπ ξαναεπιτίθεται σε δημοσκοπήσεις και ΜΜΕ: «Απάτη – Θα έπρεπε να είναι ποινικό αδίκημα»",
+      "url": "https://www.tanea.gr/2026/01/26/world/o-tramp-ksanaepitithetai-se-dimoskopiseis-kai-mme-apati-tha-eprepe-na-einai-poiniko-adikim/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-01-27",
+      "title": "Δημοσκόπηση Interview: Προβάδισμα ΝΔ στο 32,3%, δεύτερο το ΠΑΣΟΚ με 15,2% – Η εικόνα των πολιτικών αρχηγών και τα ποσοστά τους",
+      "url": "https://www.tanea.gr/2026/01/27/politics/dimoskopisi-interview-provadisma-nd-sto-323-deytero-to-pasok-me-152-i-eikona-ton-politikon-arxigon-kai-ta-pososta-tous/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-27",
+      "title": "Μαρία Καρυστιανού: Τι δείχνουν πέντε δημοσκοπήσεις για το κόμμα της – Πού κινείται ο Αλέξης Τσίπρας",
+      "url": "https://www.tanea.gr/2026/01/27/politics/maria-karystianou-ti-deixnoun-pente-dimoskopiseis-gia-to-komma-tis-pou-kineitai-o-aleksis-tsipras/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-28",
+      "title": "Δημοσκόπηση: Τα πάνω κάτω στις θέσεις των κομμάτων – Αυξάνονται οι αναποφάσιστοι – Ποιοι κερδίζουν και ποιοι χάνουν",
+      "url": "https://www.tanea.gr/2026/01/28/politics/dimoskopisi-ta-pano-kato-stis-theseis-ton-kommaton-ayksanontai-oi-anapofasistoi-poioi-kerdizoun-kai-poioi-xanoun/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-01-29",
+      "title": "Δημοσκόπηση: Η Καρυστιανού ανακατεύει την τράπουλα – Θρίλερ με ισοβαθμία για την 3η θέση",
+      "url": "https://www.tanea.gr/2026/01/29/politics/dimoskopisi-i-karystianou-anakateyei-tin-trapoula-thriler-me-isovathmia-gia-tin-3i-thesi/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-02",
+      "title": "Δημοσκόπηση Alco: Πόσο πιθανό είναι οι πολίτες να στηρίξουν ένα νέο κόμμα – To ποσοστό εκείνων που θα ψηφίσουν για να εκφράσουν διαμαρτυρία",
+      "url": "https://www.tanea.gr/2026/02/02/politics/dimoskopisi-alco-poso-pithano-einai-oi-polites-na-stiriksoun-ena-neo-komma-to-pososto-ekeinon-pou-tha-psifisoun-gia-na-ekfrasoun-diamartyria/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-05",
+      "title": "Δημοσκόπηση: Το 76% των Γροιλανδών δεν θέλουν τις ΗΠΑ λόγω του συστήματος υγείας",
+      "url": "https://www.tanea.gr/2026/02/05/world/dimoskopisi-to-76-ton-groilandon-den-theloun-tis-ipa-logo-tou-systimatos-ygeias/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-09",
+      "title": "Δημοσκόπηση Interview: Η ΝΔ προηγείται με 17,9 μονάδες – Τι ποσοστό συγκεντρώνει ένα κόμμα Ντε Γκρες",
+      "url": "https://www.tanea.gr/2026/02/09/politics/dimoskopisi-interview-i-nd-proigeitai-me-179-monades-ti-pososto-sygkentronei-o-ena-komma-n/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-10",
+      "title": "H ΝΔ προηγείται με 17,9 μονάδες από το ΠΑΣΟΚ – Τι δείχνει η νέα δημοσκόπηση για τα υπόλοιπα κόμματα",
+      "url": "https://www.tanea.gr/2026/02/10/politics/nd-proigeitai-me-179-monades-apo-to-pasok-ti-deixnei-i-nea-dimoskopisi-gia-ta-ypoloipa-kommata/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-16",
+      "title": "Δημοσκόπηση GPO: Σταθερά πρώτη η ΝΔ με 30,1% – Εκτός Βουλής τρία κόμματα",
+      "url": "https://www.tanea.gr/2026/02/16/politics/dimoskopisi-gpo-stathera-proti-i-nd-me-301-ektos-voulis-tria-kommata/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-02-19",
+      "title": "MEGA ΓΕΓΟΝΟΤΑ: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2026/02/19/media/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-3/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-09",
+      "title": "Δημοσκόπηση Αlco: Άπιαστο όνειρο η αυτοδυναμία – «Επιστροφή έκπληξη» στη Βουλή και δυασαρέσκεια πολιτών για ακρίβεια και υποκλοπές",
+      "url": "https://www.tanea.gr/2026/03/09/politics/dimoskopisi-apiasto-oneiro-i-aytodynamia-epistrofi-ekpliksi-sti-vouli-kai-orgi-politon-gia-akriveia-kai-ypoklopes/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-09",
+      "title": "Δημοσκόπηση Opinion Poll: Σταθερά πρώτη η ΝΔ με 32,7% – Τι απαντούν οι πολίτες για Καρυστιανού, Τσίπρα, Σαμαρά",
+      "url": "https://www.tanea.gr/2026/03/09/politics/dimoskopisi-opinion-poll-stathera-proti-i-nd-me-327-ti-apantoun-oi-polites-gia-karystianou-tsipra-samara/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-10",
+      "title": "Δημοσκόπηση Alco: Συγκάλυψη στα Τέμπη βλέπουν οι περισσότεροι Ελληνες – Οι 2 δημοφιλέστεροι υπουργοί της κυβέρνησης",
+      "url": "https://www.tanea.gr/2026/03/10/politics/alco-dendias-pierrakakis-pio-dimofileis-ypoyrgoi-oi-polites-miloyn-gia-sygkalypsi-sta-temp/",
+      "pollsters": [
+        "opinion-poll",
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-11",
+      "title": "Δημοσκόπηση Pulse: Ποια είναι η διαφορά της ΝΔ από το ΠΑΣΟΚ – Ανατροπή ξανά στην 3η θέση",
+      "url": "https://www.tanea.gr/2026/03/11/politics/pulse-stis-145-monades-mprosta-i-nd-apo-to-pasok-i-pleysi-eleytherias-trito-komma-ksana/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Απόψε η μεγάλη δημοσκόπηση της Metron Analysis στο κεντρικό δελτίο ειδήσεων",
+      "url": "https://www.tanea.gr/2026/03/19/media/mega-gegonota-apopse-i-megali-dimoskopisi-tis-metron-analysis-sto-kentriko-deltio-eidiseon/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση Metron Analysis: Ακρίβεια και σκάνδαλα διατηρούν ψηλά την δυσαρέσκεια για την κυβέρνηση",
+      "url": "https://www.tanea.gr/2026/03/19/politics/dimoskopisi-metron-analysis-akriveia-kai-skandala-diatiroun-psila-tin-dysareskeia-gia-tin-kyvernisi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση MRB: Διατηρεί το προβάδισμα η ΝΔ – 7 στους 10 ζητούν ουδέτερη στάση στον πόλεμο με το Ιράν",
+      "url": "https://www.tanea.gr/2026/03/19/politics/dimoskopisi-mrb-sto-311-i-nd-pou-fainetai-na-kerdizei-apo-ton-polemo-7-stous-10-zitoun-oudeteri-stasi/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "ΗΠΑ-Δημοσκόπηση: Πώς βλέπουν οι πολίτες μία ενδεχόμενη χερσαία επίθεση στο Ιράν",
+      "url": "https://www.tanea.gr/2026/03/19/world/ipa-pos-vlepoyn-oi-polites-mia-endexomeni-xersaia-epithesi-sto-iran/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-31",
+      "title": "Δημοσκόπηση GPO: Αυτοδύναμη κυβέρνηση θέλουν οι πολίτες – Πού διαμορφώνεται η διαφορά μεταξύ ΝΔ-ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/03/31/politics/dimoskopisi-gpo-aytodynami-kyvernisi-theloun-oi-polites-pou-diamorfonetai-i-diafora-metaksy-nd-pasok/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-01",
+      "title": "Δημοσκόπηση Reuters/Ipsos: Οι δύο στους τρεις Αμερικανούς θέλουν να τελειώσει σύντομα ο πόλεμος εναντίον του Ιράν",
+      "url": "https://www.tanea.gr/2026/04/01/world/dimoskopisi-reuters-ipsos-oi-dyo-stous-treis-amerikanous-theloun-na-teleiosei-syntoma-o-polemos-enantion-tou-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-02",
+      "title": "Δημοσκόπηση Pulse: Στο 31% η ΝΔ, 16,5 μονάδες μπροστά από το ΠΑΣΟΚ – Πόσοι θα ψήφιζαν Καρυστιανού πριν ανακοινώσει το κόμμα",
+      "url": "https://www.tanea.gr/2026/04/02/politics/dimoskopisi-pulse-sto-31-i-nd-165-monades-mprosta-apo-to-pasok-posoi-tha-psifizan-karystianou-prin-anakoinosei-to-komma/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-06",
+      "title": "Δημοσκόπηση Alco: Απώλειες για τη ΝΔ στη σκιά του σκανδάλου ΟΠΕΚΕΠΕ – Τι απαντούν οι πολίτες για τη δίκη των Τεμπών",
+      "url": "https://www.tanea.gr/2026/04/06/politics/dimoskopisi-alco-apoleies-gia-ti-nd-sti-skia-tou-skandalou-opekepe-ti-apantoun-oi-polites-gia-ti-diki-ton-tempon/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-12",
+      "title": "Αυξάνεται ο αριθμός των αμερικανών που αντιτίθενται στον πόλεμο στο Ιράν σύμφωνα με νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2026/04/12/world/ayksanetai-o-arithmos-ton-amerikanon-poy-antitithentai-ston-polemo-sto-iran-symfona-me-nea/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Δημοσκόπηση Interview: Τρίτη η Καρυστιανού- Πτώση για τη ΝΔ",
+      "url": "https://www.tanea.gr/2026/04/21/politics/dimoskopisi-interview-triti-i-karystiano-ptosi-gia-ti-nd/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-21",
+      "title": "Δημοσκόπηση RealPolls: Το «όχι» σε συνεργασία ΝΔ και ΠΑΣΟΚ και η απήχηση Τσίπρα, Καρυστιανού – Ποιος επιστρέφει στη Βουλή",
+      "url": "https://www.tanea.gr/2026/04/21/politics/realpolls-pos-diamorfonetai-to-politiko-skiniko-meta-ton-opekepe-kai-ti-lene-gia-tsipra-ka/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-25",
+      "title": "Νέα δημοσκόπηση GPO: Στο 29,6% η ΝΔ, άνοδος για ΠΑΣΟΚ και αναποφάσιστους – Τι δείχνει για Τσίπρα, Καρυστιανού",
+      "url": "https://www.tanea.gr/2026/04/25/politics/nea-dimoskopisi-gpo-sto-296-i-nd-anodos-gia-pasok-kai-anapofasistous-ti-deixnei-gia-tsipra-karystianou/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Δημοσκόπηση Metron Analysis: Μεγάλη πτώση της ΝΔ – 8 στους 10 Έλληνες στηρίζουν την Κοβέσι",
+      "url": "https://www.tanea.gr/2026/04/29/politics/dimoskopisi-metron-analysis-megali-ptosi-tis-nd-8-stous-10-ellines-stirizoun-tin-kovesi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "«MEGA ΓΕΓΟΝΟΤΑ»: Σήμερα στις 19:45 στο κεντρικό δελτίο ειδήσεων η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2026/04/29/politics/mega-gegonota-simera-stis-1945-sto-kentriko-deltio-eidiseon-i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-02",
+      "title": "Δημοσκοπήσεις: Πού βρίσκονται Τσίπρας και Καρυστιανού – Κλιμακώνει ο Ανδρουλάκης",
+      "url": "https://www.tanea.gr/2026/05/02/politics/dimoskopiseis-pou-vriskontai-tsipras-kai-karystianou-klimakonei-o-androulakis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-02",
+      "title": "Δημοσκόπηση Marc: Στο 32,2% η ΝΔ έναντι 13,5% του ΠΑΣΟΚ – «Πληγή» η ακρίβεια",
+      "url": "https://www.tanea.gr/2026/05/02/politics/dimoskopisi-marc-sto-322-i-nd-enanti-135-tou-pasok-pligi-i-akriveia/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-04",
+      "title": "Δημοσκόπηση Οpinion Poll: Με προίκα 20% η ίδρυση του νέου κόμματος του Αλέξη Τσίπρα – Πόσο έπεσε η ΝΔ",
+      "url": "https://www.tanea.gr/2026/05/04/politics/dimoskopisi-opinion-poll-me-proika-20-i-idrysi-tou-neou-kommatos-tou-aleksi-tsipra-poso-epese-i-nd/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "Δημοσκόπηση MRB: «Χαστούκι» στην κυβέρνηση για ΟΠΕΚΕΠΕ – 7 στους 10 εμπιστεύονται την Ευρωπαϊκή Εισαγγελία",
+      "url": "https://www.tanea.gr/2026/05/07/politics/dimoskopisi-mrb-xastouki-stin-kyvernisi-gia-opekepe-7-stous-10-empisteyontai-tin-eyropaiki-eisaggelia/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "Δημοσκόπηση Pulse: Πόσοι ψηφίζουν τα κόμματα Τσίπρα, Σαμαρά και Καρυστιανού – Πώς διαμορφώνεται το πολιτικό σκηνικό",
+      "url": "https://www.tanea.gr/2026/05/07/politics/dimoskopisi-pulse-posoi-psifizoyn-ta-kommata-tsipra-samara-kai-karystianoy-pos-diamorfonet/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "Δημοσκόπηση: Οι Ευρωπαίοι έχουν το βλέμμα τους στην αυτονομία, σημαντική η μείωση στήριξης στις ΗΠΑ",
+      "url": "https://www.tanea.gr/2026/05/07/world/dimoskopisi-oi-eyropaioi-exoun-to-vlemma-tous-stin-aytonomia-simantiki-i-meiosi-stiriksis-stis-ipa/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-05-11",
+      "title": "Δημοσκόπηση Alco: Νέες απώλειες για τη ΝΔ – Τι δείχνει για Τσίπρα, Καρυστιανού",
+      "url": "https://www.tanea.gr/2026/05/11/politics/dimoskopisi-alco-nees-apoleies-gia-ti-nd-ti-deixnei-gia-tsipra-karystianou/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-12",
+      "title": "Δημοσκόπηση Alco: Η κυβέρνηση υπεύθυνη για την ακρίβεια – Ο Δένδιας δημοφιλέστερος υπουργός",
+      "url": "https://www.tanea.gr/2026/05/12/politics/dimoskopisi-alco-i-kyvernisi-ypeythyni-gia-tin-akriveia-dysarestimenoi-oi-polites-me-ta-oikonomika-metra/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-26",
+      "title": "Δημοσκόπηση Interview: Η ΝΔ μπροστά, ο Τσίπρας δεύτερος, τέταρτη η Καρυστιανού – Καταρρέει ο ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2026/05/26/politics/dimoskopisi-interview-i-nd-mprosta-o-tsipras-deyteros-tetarti-i-karystianou-katarreei-o-syriza/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-27",
+      "title": "Δημοσκόπηση RealPolls: Δεύτερος ο Τσίπρας, 3η η Καρυστιανού, κερδισμένη η ΝΔ και μονοψήφιος αριθμός για το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/05/27/politics/dimoskopisi-realpolls-deyteros-o-tsipras-3i-i-karystianou-kerdismeni-i-nd-kai-monopsifios-arithmos-gia-to-pasok/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-29",
+      "title": "Δημοσκόπηση ALCO: Προβάδισμα ΝΔ, 2ος ο Τσίπρας – «Κονταροχτυπιούνται» ΠΑΣΟΚ με Καρυστιανού για την 3η θέση",
+      "url": "https://www.tanea.gr/2026/05/29/politics/dimoskopisi-alco-mprosta-i-nd-me-235-2os-o-tsipras-me-128-kontaroxtypiountai-pasok-me-karystianou-gia-tin-3i-thesi/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-29",
+      "title": "Πολιτικές αναταράξεις μετά την ίδρυση της ΕΛ.Α.Σ. – Οι δημοσκοπήσεις και οι αντιδράσεις",
+      "url": "https://www.tanea.gr/2026/05/29/politics/politikes-anatarakseis-meta-tin-idrysi-tis-el-a-s-oi-dimoskopiseis-kai-oi-antidraseis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Δημοσκόπηση Opinion Poll: Δεύτερος ο Τσίπρας με 15,5% «κυνηγά» τον Μητσοτάκη – Στο 12,6% η Καρυστιανού, πάνω από το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/06/01/politics/opinion-poll-nd-proti-me-305-tsipras-155-karystianoy-126-tetarto-to-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Δημοσκόπηση-σοκ στη Γερμανία: Το 70% «βλέπει» τον πρώτο ακροδεξιό πρωθυπουργό σε κρατίδιο μετά τον Β’ Παγκόσμιο Πόλεμο",
+      "url": "https://www.tanea.gr/2026/06/01/world/dimoskopisi-sok-sti-germania-to-70-vlepei-ton-proto-akrodeksio-prothypourgo-se-kratidio-meta-ton-v-pagkosmio-polemo/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-02",
+      "title": "Αναταράξεις στην Κεντροαριστερά: Παραιτήσεις, μετακινήσεις και παρασκήνιο συνεργασιών – Δημοσκοπική εδραίωση ΕΛΑΣ",
+      "url": "https://www.tanea.gr/2026/06/02/politics/anatarakseis-stin-kentroaristera-paraitiseis-metakiniseis-kai-paraskinio-synergasion-dimoskopiki-edraiosi-elas/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-02",
+      "title": "Δημοσκόπηση Pulse: Στο 29,5% η ΝΔ, ΕΛΑΣ στο 15,5% – Σκληρή μάχη ΠΑΣΟΚ, Καρυστιανού για την τρίτη θέση",
+      "url": "https://www.tanea.gr/2026/06/02/politics/dimoskopisi-pulse-sto-295-i-nd-elas-sto-155-skliri-maxi-pasok-karystianou-gia-tin-triti-thesi/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση GPO: Δεύτερη η ΕΛ.Α.Σ. του Τσίπρα, 4η η «Ελπίδα» της Καρυστιανού – 7 στους 10 θέλουν αλλαγή κυβέρνησης",
+      "url": "https://www.tanea.gr/2026/06/03/politics/dimoskopisi-gpo-deyteri-i-el-a-s-toy-tsipra-4i-i-elpida-tis-karystianoy-7-stoys-10-theloyn/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis – Πέμπτη 4 Ιουνίου στις 19:45 στο κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tanea.gr/2026/06/04/lifearts/i-megali-dimoskopisi-tis-metron-analysis-pempti-4-iouniou-stis-1945-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Σταθερή πρωτιά ΝΔ – Πώς τα κόμματα Τσίπρα και Καρυστιανού αλλάζουν το πολιτικό τοπίο",
+      "url": "https://www.tanea.gr/2026/06/04/politics/metron-analysis-statheri-protia-nd-pos-ta-kommata-tsipra-kai-karystianoy-allazoyn-to-polit/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-09",
+      "title": "Δημοσκόπηση Interview: Οκτακομματική Βουλή και ανατροπές – Ο «κανένας» που κυριαρχεί",
+      "url": "https://www.tanea.gr/2026/06/09/politics/dimoskopisi-interview-oktakommatiki-vouli-kai-anatropes-o-kanenas-pou-kyriarxei/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-15",
+      "title": "Δημοσκόπηση Alco:  Πρώτη η ΝΔ με 23,3%, στη δεύτερη θέση η ΕΛΑΣ με 14,2% – Καθόλου ικανοποιημένο από την κυβέρνηση το 55%",
+      "url": "https://www.tanea.gr/2026/06/15/politics/dimoskopisi-alco-proti-i-nd-sti-deyteri-thesi-i-el-a-s-katholou-ikanopoiimeno-apo-tin-kyvernisi-to-55-ton-politon/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-16",
+      "title": "Δημοσκόπηση Alcο: Χωρίς διακοπές το 47% των Ελλήνων – Tο κόστος διαμονής και των εισιτηρίων τα κύρια «αγκάθια»",
+      "url": "https://www.tanea.gr/2026/06/16/greece/dimoskopisi-alco-xoris-diakopes-to-47-ton-ellinon-to-kostos-diamonis-kai-ton-eisitirion-ta-kyria-agkathia/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-16",
+      "title": "Από την αφάνεια στο 5,3% – Το «Εθνικό Μέλλον» κλέβει την παράσταση στις δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2026/06/16/world/apo-tin-afaneia-sto-53-to-ethniko-mellon-klevei-tin-parastasi-stis-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-21",
+      "title": "Δημοσκόπηση στο Ισραήλ: Το 92% της κοινής γνώμης πιστεύει ότι το Ιράν βγήκε κερδισμένο από τον πόλεμο",
+      "url": "https://www.tanea.gr/2026/06/21/world/dimoskopisi-sto-israil-to-92-tis-koinis-gnomis-pisteyei-oti-to-iran-vgike-kerdismeno-apo-ton-polemo/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-23",
+      "title": "Δημοσκόπηση Reuters/Ipsos:: Στο 34% η δημοτικότητα του Τραμπ – Στο χαμηλότερο επίπεδο από την έναρξη της θητείας του",
+      "url": "https://www.tanea.gr/2026/06/23/world/dimoskopisi-reuters-ipsos-sto-34-i-dimotikotita-toy-tramp-sto-xamilotero-epipedo-apo-tin-e/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-24",
+      "title": "Δημοσκόπηση Real Polls: Μονοψήφια η διαφορά ΝΔ-ΕΛΑΣ – Στην τέταρτη θέση το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/06/24/epikairotita/dimoskopisi-real-polls-monopsifia-i-diafora-nd-elas-stin-tetarti-thesi-to-pasok/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-26",
+      "title": "Δημοσκοπικές ανατροπές: Δεύτερη η ΕΛ.Α.Σ. του Τσίπρα, νέα επίθεση Ανδρουλάκη και εσωκομματική δίνη στον ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2026/06/26/politics/dimoskopikes-anatropes-deyteri-i-el-a-s-tou-tsipra-nea-epithesi-androulaki-kai-esokommatiki-dini-ston-syriza/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ με 29,4%, δεύτερος ο Τσίπρας – Πτώση για ΠΑΣΟΚ και Καρυστιανού",
+      "url": "https://www.tanea.gr/2026/06/27/politics/dimoskopisi-gpo-mprosta-i-nd-me-294-deyteros-o-tsipras-ptosi-gia-pasok-kai-karystianou/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-06-30",
+      "title": "Δημοσκόπηση Marc: Στο 12,5% η διαφορά ΝΔ έναντι της ΕΛΑΣ – Το 64% των πολιτών αξιολογούν αρνητικά την κυβέρνηση",
+      "url": "https://www.tanea.gr/2026/06/30/politics/dimoskopisi-marc-sto-125-i-diafora-nd-enanti-tis-elas-to-64-ton-politon-aksiologoun-arnitika-tin-kyvernisi/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Δημοσκόπηση Marc: Υπέρ δεύτερων εκλογών το 56,7% των πολιτών -Ποιον ψηφίζουν όσοι απείχαν από τις εκλογές το 2023",
+      "url": "https://www.tanea.gr/2026/07/01/politics/dimoskopisi-marc-yper-deyteron-eklogon-to-567-ton-politon-poion-psifizoun-osoi-apeixan-apo-tis-ekloges-to-2023/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Δημοσκόπηση-ανατροπή στη Γερμανία: Ιστορικό χαμηλό για το SPD, «κεφάλι» για το AfD και στο βάθος… συνταξιοδοτικό",
+      "url": "https://www.tanea.gr/2026/07/01/world/dimoskopisi-anatropi-sti-germania-istoriko-xamilo-gia-to-spd-kefali-gia-to-afd-kai-sto-vat/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "Δημοσκόπηση Metron Analysis για το MEGA: Πρώτη η ΝΔ – Ανοίγει την ψαλίδα με το ΠΑΣΟΚ για τη δεύτερη θέση η ΕΛ.Α.Σ.",
+      "url": "https://www.tanea.gr/2026/07/02/politics/dimoskopisi-metron-analysis-gia-to-mega-proti-i-nd-anoigei-tin-psalida-me-to-pasok-gia-ti-deyteri-thesi-i-el-a-s/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis – Σήμερα στις 19:45 στο κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tanea.gr/2026/07/02/politics/i-megali-dimoskopisi-tis-metron-analysis-simera-stis-1945-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-07-06",
+      "title": "Δημοσκόπηση Prorata: Μικραίνει η «ψαλίδα» ανάμεσα σε ΝΔ και ΕΛΑΣ, στην 3η θέση η Καρυστιανού μαζί με ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/07/06/politics/dimoskopisi-prorata-mikrainei-i-psalida-anamesa-se-nd-kai-elas-stin-3i-thesi-i-karystianou-mazi-me-pasok/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Δημοσκόπηση MRB: Μικραίνει η «ψαλίδα» μεταξύ ΝΔ και ΕΛΑΣ – 7 στους 10 θέλουν κυβερνητική αλλαγή",
+      "url": "https://www.tanea.gr/2026/07/09/politics/dimoskopisi-mrb-mikrainei-i-psalida-metaksy-nd-kai-elas-7-stous-10-theloun-kyvernitiki-allagi/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Δημοσκόπηση Pulse: Στο 11% η διαφορά ΝΔ-ΕΛΑΣ – Ποιες δεξαμενές τροφοδοτούν τα κόμματα Τσίπρα και Καρυστιανού",
+      "url": "https://www.tanea.gr/2026/07/09/politics/dimoskopisi-pulse-sto-11-i-diafora-nd-elas-poies-deksamenes-trofodotoun-ta-kommata-tsipra-kai-karystianou/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-11",
+      "title": "Δημοσκόπηση Alco: Άνοδος για ΝΔ και Ελληνική Αριστερή Συμπαράταξη – Υποχωρεί το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/07/11/politics/dimoskopisi-alco-anodos-gia-nd-kai-elliniki-aristeri-symparataksi-ypoxorei-to-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-26",
+      "title": "Στο «κόκκινο» το πολιτικό θερμόμετρο με φόντο τις εκλογές – Τι καταγράφουν οι δημοσκοπήσεις",
+      "url": "https://www.tanea.gr/2026/07/26/politics/sto-kokkino-to-politiko-thermometro-me-fonto-tis-ekloges-ti-katagrafoyn-oi-dimoskopiseis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-08-06",
+      "title": "Δημοσκόπηση Reuters/Ipsos: Αβέβαιη η επικράτηση Τραμπ στις ενδιάμεσες εκλογές – Μόλις το 35% των Αμερικανών στηρίζει τη σύγκρουση στο Ιράν",
+      "url": "https://www.tanea.gr/2026/08/06/world/dimoskopisi-reuters-ipsos-avevaii-i-epikratisi-tramp-stis-endiameses-ekloges-molis-to-35-t/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-08-06",
+      "title": "Δημοσκόπηση στη Γερμανία: Στο 28% η AfD, επτά μονάδες μπροστά από το CDU/CSU του καγκελάριου Μερτς",
+      "url": "https://www.tanea.gr/2026/08/06/world/dimoskopisi-sti-germania-sto-28-i-afd-epta-monades-mprosta-apo-to-cdu-csu-toy-kagkelarioy/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-16",
+      "title": "FT: Τι λένε οι Αμερικανοί για τον Τραμπ τρεις μήνες πρις τις εκλογές – Τι αποκαλύπτει η νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2026/08/16/world/ft-ti-lene-oi-amerikanoi-gia-ton-tramp-treis-mines-pris-tis-ekloges/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-08-18",
+      "title": "Νέα δημοσκόπηση για Τραμπ: Κατρακλύσε στο 33%, πλήγμα στην εικόνα του Ιράν και καύσιμα",
+      "url": "https://www.tanea.gr/2026/08/18/world/nea-dimoskopisi-gia-tramp-katraklyse-sto-33-pligma-stin-eikona-tou-iran-kai-kaysima/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-08",
+      "title": "Έξι στους δέκα στη Σαξονία-Άνχαλτ θέλουν την AfD στην κυβέρνηση μετά τη νίκη της σύμφωνα με δημοσκόπηση",
+      "url": "https://www.tanea.gr/2026/09/08/world/eksi-stous-deka-sti-saksonia-anxalt-theloun-tin-afd-stin-kyvernisi-meta-ti-niki-tis-symfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Πώς διαμορφώνεται το πολιτικό σκηνικό μετά τις εξαγγελίες Μητσοτάκη στη ΔΕΘ",
+      "url": "https://www.tanea.gr/2026/09/09/politics/dimoskopisi-gpo-pos-diamorfonetai-to-politiko-skiniko-meta-tis-eksaggelies-mitsotaki-sti-deth/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-10",
+      "title": "Βραζιλία: Δημοσκόπηση δίνει οριακό προβάδισμα στον Μπολσονάρου έναντι του Λούλα στον δεύτερο γύρο",
+      "url": "https://www.tanea.gr/2026/09/10/world/vrazilia-dimoskopisi-dinei-oriako-provadisma-mpolsonaroy-enanti-loyla-ston-deytero-gyro/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-12",
+      "title": "Δημοσκόπηση Prorata: Προβάδισμα 9 μονάδων για τη ΝΔ – Στο 16,5% η ΕΛ.Α.Σ. – Τι δείχνει η πρόθεση ψήφου",
+      "url": "https://www.tanea.gr/2026/09/12/politics/dimoskopisi-prorata-provadisma-9-monadon-gia-ti-nd-sto-165-i-el-as-ti-deixnei-i-prothesi-psifou/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-13",
+      "title": "Γερμανία: Στο 29% το AfD – Διευρύνει το δημοσκοπικό του προβάδισμα από τον Μερτς",
+      "url": "https://www.tanea.gr/2026/09/13/world/germania-sto-29-to-afd-dieyrynei-to-dimoskopiko-tou-provadisma-apo-ton-merts/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Δημοσκόπηση Opinion Poll: Προβάδισμα ΝΔ με 31% –  Ακολουθούν ΕΛΑΣ με 15,9% και ΠΑΣΟΚ με 12,1%",
+      "url": "https://www.tanea.gr/2026/09/16/politics/dimoskopisi-opinion-poll-provadisma-nd-me-31-akolouthoun-elas-me-159-kai-pasok-me-121/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-17",
+      "title": "Δημοσκόπηση Marc: Η εικόνα μετά τη ΔΕΘ – Ποια κυβέρνηση προτιμούν οι πολίτες και ποιον θέλουν για πρωθυπουργό",
+      "url": "https://www.tanea.gr/2026/09/17/politics/dimoskopisi-marc-i-eikona-meta-ti-deth-poia-kyvernisi-protimoun-oi-polites-kai-poion-theloun-gia-prothypourgo/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-19",
+      "title": "Δημοσκόπηση GPO:  Πού διαμορφώνεται η διαφορά ΝΔ – ΕΛΑΣ μετά την «μάχη» της ΔΕΘ",
+      "url": "https://www.tanea.gr/2026/09/19/politics/dimoskopisi-gpo-pou-diamorfonetai-i-diafora-nd-elas-meta-tin-maxi-tis-deth/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Δημοσκόπηση Alco: Δημοφιλείς υπουργοί Δένδιας-Πιερρακάκης, δημοφιλέστερος ο «κανένας» – Φόβοι των πολιτών για τα ελληνοτουρκικά",
+      "url": "https://www.tanea.gr/2026/09/22/politics/dimoskopisi-alco-dimofileis-ypourgoi-dendias-pierrakakis-dimofilesteros-o-kanenas-fovoi-ton-politon-gia-ta-ellinotourkika/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Γερμανία: Δημοσκόπηση – κόλαφος για Μερτς – Την παραίτησή του ζητεί το 55%",
+      "url": "https://www.tanea.gr/2026/09/23/world/germania-dimoskopisi-kolafos-gia-merts-tin-paraitisi-toy-zitei-to-55/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis – Πέμπτη 24/9 στις 19:45 στο κεντρικό δελτίο ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tanea.gr/2026/09/24/media/i-megali-dimoskopisi-tis-metron-analysis-pempti-24-septemvriou-stis-1945-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Δημοσκόπηση Metron Analysis για το MEGA: Πρωτιά ΝΔ, ντέρμπι ΠΑΣΟΚ-ΕΛΑΣ για τη δεύτερη θέση",
+      "url": "https://www.tanea.gr/2026/09/24/politics/dimoskopisi-metron-analysis-gia-to-mega-protia-nd-ntermpi-pasok-elas-gia-ti-deyteri-thesi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Βρετανία: Νέα δημοσκόπηση δείχνει ότι 52,4% των πολιτών θεωρεί λάθος το Brexit – Το ρίσκο του Άντι Μπέρναμ",
+      "url": "https://www.tanea.gr/2026/10/03/world/vretania-nea-dimoskopisi-deixnei-oti-524-ton-politon-theorei-lathos-to-brexit-to-risko-tou-anti-mpernam/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "Γαλλία – δημοσκόπηση: «Καλά έκανε η αστυνομία και έριξε ξύλο στις μαθητικές διαδηλώσεις»",
+      "url": "https://www.tanea.gr/2026/10/07/world/gallia-dimoskopisi-kala-ekane-i-astynomia-kai-erikse-ksylo-stis-mathitikes-diadiloseis/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Δημοσκόπηση: Ο Μπολσονάρου με μικρό προβάδισμα απέναντι στον Λούλα πριν τον β’ γύρο στις εκλογές",
+      "url": "https://www.tanea.gr/2026/10/09/world/dimoskopisi-o-mpolsonaroy-me-mikro-provadisma-apenanti-ston-loyla-prin-ton-v-gyro-stis-ekl/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Ισπανία: Προβάδισμα για δεξιά και ακροδεξιά στις δημοσκοπήσεις ενόψει των εκλογών του Νοεμβρίου",
+      "url": "https://www.tanea.gr/2026/10/09/world/ispania-provadisma-gia-deksia-kai-akrodeksia-stis-dimoskopiseis-enopsei-ton-eklogon-toy-no/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Metron Analysis για το MEGA News 104,6: «Γολγοθά» βλέπουν οι πολίτες ενόψει χειμώνα – Τι προσδοκούν να αλλάξει",
+      "url": "https://www.tanea.gr/2026/10/13/greece/dimoskopisi-metron-analysis-gia-to-mega-news-1046-golgotha-vlepoun-oi-polites-enopsei-xeimona-ti-prosdokoun-na-allaksei/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Opinion Poll: Πρωτιά για τη ΝΔ αλλά η ακρίβεια «καίει» τους πολίτες – Ποιον θεωρούν κατάλληλο για πρωθυπουργό",
+      "url": "https://www.tanea.gr/2026/10/13/politics/dimoskopisi-opinion-poll-protia-gia-ti-nd-alla-i-akriveia-kaiei-tous-polites-poion-theoroun-katallilo-gia-prothypourgo/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Live η μεγάλη δημοσκόπηση του Mega News 104.6 – Τι λένε οι πολίτες για κόστος ζωής, τα κριτήρια που κρίνουν την επόμενη ψήφο",
+      "url": "https://www.tanea.gr/2026/10/13/politics/live-i-megali-dimoskopisi-tou-mega-news-104-6-ti-lene-oi-polites-gia-kostos-zois-ta-kritiria-pou-krinoun-tin-epomeni-psifo/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Βρετανία: Υποχωρεί δημοσκοπικά το κόμμα του Φάρατζ – «Φουντώνει» ο διάλογος για το «Breturn»",
+      "url": "https://www.tanea.gr/2026/10/13/world/vretania-ypoxorei-dimoskopika-to-komma-tou-faratz-fountonei-o-dialogos-gia-to-breturn/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Γαλλία: Λεπέν και Μελανσόν αυξάνουν τη δυναμική τους ενόψει των προεδρικών εκλογών – Τι δείχνει δημοσκόπηση",
+      "url": "https://www.tanea.gr/2026/10/14/world/gallia-lepen-kai-melanson-ayksanoyn-ti-dynamiki-toys-enopsei-ton-proedrikon-eklogon-symfon/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Ισπανία: Για πρώτη φορά μπροστά οι Σοσιαλιστές του Σάντσεθ σε δημοσκόπηση – Στο 34% το ποσοστό τους",
+      "url": "https://www.tanea.gr/2026/10/14/world/ispania-gia-proti-fora-mprosta-oi-sosialistes-tou-santseth-se-dimoskopisi-sto-34-to-pososto-tous/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Δημοσκόπηση Marc: Στο 30,4% η ΝΔ με διαφορά 14,6 μονάδες από την ΕΛ.Α.Σ και εννιακομματική Βουλή",
+      "url": "https://www.tanea.gr/2026/10/15/politics/dimoskopisi-marc-sto-304-i-nd-me-diafora-146-monades-apo-tin-el-a-s-kai-enniakommatiki-vouli/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Δημοσκόπηση Opinion Poll για την Αττική: Πρώτη η ΝΔ στην πρόθεση ψήφου – Δυσαρέσκεια για τα κυβερνητικά μέτρα κατά της ακρίβειας",
+      "url": "https://www.tanea.gr/2026/10/20/politics/dimoskopisi-opinion-poll-gia-tin-attiki-proti-i-nd-stin-prothesi-psifou-dysareskeia-gia-ta-kyvernitika-metra-kata-tis-akriveias/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Η μεγάλη δημοσκόπηση της Metron Analysis",
+      "url": "https://www.tanea.gr/2026/10/22/greece/i-megali-dimoskopisi-tis-metron-analysis/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Δημοσκόπηση Metron Analysis στο MEGA: Οριακή πτώση για ΝΔ – Ντέρμπι ΕΛΑΣ-ΠΑΣΟΚ για τη δεύτερη θέση",
+      "url": "https://www.tanea.gr/2026/10/22/politics/dimoskopisi-metron-analysis-gia-to-mega-stathera-proti-h-nd-derby-elas-pasok-gia-ti-deuteri-thesi/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Δημοσκόπηση στη Γαλλία: Διχασμένοι οι πολίτες για τη συνέχιση των κινητοποιήσεων",
+      "url": "https://www.tanea.gr/2026/10/29/world/gallia-dixasmenoi-oi-polites-gia-ti-synexisi-ton-kinitopoiiseon-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Δημοσκόπηση ALCO: Στις 10 μονάδες το προβάδισμα της ΝΔ – Η ακρίβεια πιέζει, 68% ζητά αλλαγή διακυβέρνησης",
+      "url": "https://www.tanea.gr/2026/11/02/politics/dimoskopisi-alco-stis-10-monades-to-provadisma-tis-nd-i-akriveia-piezei-68-zita-allagi-diakyvernisis/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Γαλλία: Προβάδισμα Λεπέν και Μελανσόν δείχνουν οι δημοσκοπήσεις για το 2027",
+      "url": "https://www.tanea.gr/2026/11/09/world/gallia-provadisma-lepen-kai-melanson-deixnoun-oi-dimoskopiseis-gia-to-2027/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Δημοσκόπηση Reuters/Ipsos: Το 71% των Αμερικανών ζητά από το νέο Κογκρέσο να βάλει τέλος στον πόλεμο με το Ιράν",
+      "url": "https://www.tanea.gr/2026/11/10/world/dimoskopisi-reuters-ipsos-to-71-ton-amerikanon-zita-apo-to-neo-kogkreso-na-valei-telos-ston-polemo-me-to-iran/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Δημοσκόπηση MARC: Πρώτη η ΝΔ στην πρόθεση ψήφου – Το 63,5% δυσαρεστημένο από το κυβερνητικό έργο",
+      "url": "https://www.tanea.gr/2026/11/12/politics/dimoskopisi-marc-proti-i-nd-stin-prothesi-psifou-dysarestimeno-to-63-5-apo-tin-kyvernisi/",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Βρετανία: Δημοσκόπηση δείχνει ότι το 52% των πολιτών τάσσεται υπέρ της επιστροφής των Γλυπτών του Παρθενώνα στην Αθήνα",
+      "url": "https://www.tanea.gr/2026/11/14/world/vretania-dimoskopisi-deixnei-oti-to-52-ton-politon-tassetai-yper-tis-epistrofis-ton-glypton-tou-parthenona-stin-athina/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Δημοσκόπηση Opinion Poll: Στις 12,1 μονάδες η διαφορά ΝΔ-ΕΛΑΣ στην πρόθεση ψήφου – Το 61,5% χρεώνει στην κυβέρνηση την ευθύνη για την ακρίβεια",
+      "url": "https://www.tanea.gr/2026/11/16/politics/dimoskopisi-opinion-poll-mprosta-stin-prothesi-psifou-i-nd-to-61-5-xreonei-stin-kyvernisi-tin-eythyni-gia-tin-akriveia/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Δημοσκόπηση Pulse: Στο 30% η ΝΔ – «Κονταροχτυπιούνται» για τη 2η θέση ΕΛΑΣ και ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2026/11/16/politics/dimoskopisi-pulse-sto-30-i-nd-kontaroxtypiountai-gia-ti-2i-thesi-elas-kai-pasok/",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Ισπανία: Προβάδισμα διατηρεί η δεξιά στις δημοσκοπήσεις, αυξάνονται όμως τα ποσοστά των Σοσιαλιστών",
+      "url": "https://www.tanea.gr/2026/11/16/world/ispania-provadisma-diatirei-i-deksia-stis-dimoskopiseis-ayksanontai-omos-ta-pososta-ton-sosialiston/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "H μεγάλη δημοσκόπηση της Metron Analysis – Πέμπτη 19 Νοεμβρίου στις 19:45 στο κεντρικό δελτίο Ειδήσεων «MEGA ΓΕΓΟΝΟΤΑ»",
+      "url": "https://www.tanea.gr/2026/11/19/media/h-megali-dimoskopisi-tis-metron-analysis-pempti-19-noemvriou-stis-19-45-sto-kentriko-deltio-eidiseon-mega-gegonota/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Δημοσκόπηση Alco: Προβάδισμα 10,2 μονάδων για τη ΝΔ και ανησυχία για τη διαφθορά στον αθλητισμό",
+      "url": "https://www.tanea.gr/2026/11/19/politics/dimoskopisi-alco-provadisma-10-2-monadon-gia-ti-nd-kai-anisyxia-gia-ti-diafthora-ston-athlitismo/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Δημοσκόπηση Metron Analysis στο Mega: Οριακά κάτω από 30% η εκτίμηση για ΝΔ – Επτά στους δέκα δυσαρεστημένοι με την πορεία της χώρας",
+      "url": "https://www.tanea.gr/2026/11/19/politics/dimoskopisi-metron-analysis-sto-mega-sto-30-i-ektimisi-gia-nd-epta-stous-deka-dysarestimenoi-me-tin-poreia-tis-xoras/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Στροφή για κυβερνήσεις συνεργασίας – Τι κατέγραψε η νέα πανελλαδική δημοσκόπηση της Μetron Analysis για το MEGA",
+      "url": "https://www.tanea.gr/2026/11/20/politics/strofi-gia-kyverniseis-synergasias-ti-kategrapse-i-nea-panelladiki-dimoskopisi-tis-metron-analysis-gia-to-mega/",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Δημοσκόπηση Palmos Analysis: Σταθερό διψήφιο προβάδισμα της ΝΔ – 51% υπέρ των χειρισμών της κυβέρνησης για το καλώδιο",
+      "url": "https://www.tanea.gr/2026/11/22/politics/dimoskopisi-palmos-analysis-stathero-dipsifio-provadisma-tis-nd-i-maxi-gia-ti-deyteri-thesi/",
+      "pollsters": [
+        "palmos"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Πρόωρες εκλογές στην Ισπανία: Μπροστά το Λαϊκό Κόμμα στις δημοσκοπήσεις, σε ρόλο-κλειδί το ακροδεξιό Vox",
+      "url": "https://www.tanea.gr/2026/11/22/world/proores-ekloges-stin-ispania-mprosta-to-laiko-komma-stis-dimoskopiseis-se-rolo-kleidi-to-akrodeksio-vox/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Δημοσκόπηση MRB: Προβάδισμα 10,5 μονάδων για τη ΝΔ – Ακρίβεια και χαμηλά εισοδήματα τα μεγαλύτερα προβλήματα για τους πολίτες",
+      "url": "https://www.tanea.gr/2026/12/03/politics/dimoskopisi-mrb-provadisma-10-5-monadon-gia-ti-nd-akriveia-kai-xamila-eisodimata-ta-megalytera-provlimata-gia-tous-polites/",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Δημοσκόπηση Prorata: Στο 25% η ΝΔ, δεύτερη η ΕΛΑΣ με 14,5% – Η ακρίβεια παραμένει το μεγαλύτερο πρόβλημα",
+      "url": "https://www.tanea.gr/2026/12/05/politics/dimoskopisi-prorata-sto-25-i-nd-deyteri-i-elas-me-14-5-i-akriveia-paramenei-to-megalytero-provlima/",
+      "pollsters": [
+        "prorata"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Δημοσκόπηση ALCO: Στις 9,5 μονάδες η διαφορά ΝΔ- ΕΛΑΣ – Πώς επηρεάζουν τους ψηφοφόρους τα σκάνδαλα και η ακρίβεια",
+      "url": "https://www.tanea.gr/2026/12/07/politics/dimoskopisi-alco-apoleies-gia-ti-nd-anodos-gia-tin-el-a-s-pos-epierazoun-tous-psifoforous-ta-skandala-kai-i-akriveia/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    }
+  ]
+}

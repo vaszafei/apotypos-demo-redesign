@@ -1,0 +1,2778 @@
+{
+  "generated": "2026-12-08",
+  "note": "GPO lead articles with pollster chart images or PDF links found in the article HTML. Documents are locators; figures still need extraction.",
+  "count": 157,
+  "leads": [
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2023-06-30",
+      "title": "Δημοσκόπηση GPO: Μόλις το 20% των ψηφοφόρων του ΣΥΡΙΖΑ υπέρ της παραίτησης Τσίπρα",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-molis-to-20-ton-psifoforon-tou-syriza-yper-tis-paraitisis-tsipra-888029",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-06-30",
+      "title": "Δημοσκόπηση GPO: Μόλις 2 στους 10 ψηφοφόρους του ΣΥΡΙΖΑ συμφωνούν με την παραίτηση Τσίπρα",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-paraitisi-tsipra",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-10-03",
+      "title": "Δημοσκόπηση GPO για τον Δήμο Φιλοθέης-Ψυχικού: Ισχυρό προβάδισμα Γαλάνη -Τα κύρια προβλήματα των δημοτών",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-gia-dimo-filotheis-psyhikoy",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2023-10-25",
+      "title": "Δημοσκόπηση GPO:  Με 36,6% μπροστά η ΝΔ- «Ντέρμπι» ΣΥΡΙΖΑ-ΠΑΣΟΚ -Τι λένε για Κασσελάκη",
+      "url": "https://www.naftemporiki.gr/politics/1529393/dimoskopisi-gpo-me-366-mprosta-i-nd-ntermpi-syriza-pasok-ti-lene-gia-kasselaki/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-10-25",
+      "title": "Δημοσκόπηση GPO: Η ΝΔ... μόνη πρώτη με 36,6% -Μεγάλη πτώση ΣΥΡΙΖΑ στο 12,9%, παραμένει στο 11,9% το ΠΑΣΟΚ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-syriza-pasok",
+      "status": 200,
+      "documents": [
+        {
+          "type": "pdf",
+          "url": "https://www.iefimerida.gr/sites/default/files/2023-10/%CE%94%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CE%BF%CC%81%CF%80%CE%B7%CF%83%CE%B7%20GPO%20-%20%CE%A4%CE%B5%CF%84%CE%B1%CC%81%CF%81%CF%84%CE%B7%2025.10.2023%281%29.pdf"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-prothesi.png?itok=WBWG3cIU"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-katalliloteros.png?itok=6_XRstdy"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-syriza-kass2.png?itok=Mfcu6OXs"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-kass-1.png?itok=jH3EJvCy"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-kasselakis-kentro.png?itok=dIsvCPid"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-mesanatoliko.png?itok=rMSM3GUw"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-ellada-mesanatoliko.png?itok=UPF9wq1M"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-kyvernisi.png?itok=V53uGmMM"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-akribeia.png?itok=hRS7fRSe"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2023-10-25",
+      "title": "Δημοσκόπηση GPO: Σταθερή η ΝΔ – Πτώση για τον ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2023/10/25/politics/dimoskopisi-gpo-statheri-i-nd-ptosi-gia-ton-syriza/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2021/11/13/dimoskopisi-fakelos-450x253.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-10-26",
+      "title": "Δημοσκόπηση GPO: Πτώση 5 μονάδων για ΣΥΡΙΖΑ -Στήριξη σε Κασσελάκη μόνο από ψηφοφόρους του κόμματος",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-se-katiforo-o-syriza-oi-psifoforoi-den-empisteyontai-kasselaki",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-prothesi.png?itok=WBWG3cIU"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-katalliloteros.png?itok=6_XRstdy"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-kasselakis-kentro.png?itok=dIsvCPid"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-kass-1.png?itok=jH3EJvCy"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-10/gpo-syriza-kass2.png?itok=Mfcu6OXs"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Πρώτη η Νέα Δημοκρατία – Πέρασε δεύτερο το ΠΑΣΟΚ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-proti-i-nea-dimokratia-perase-deytero-to-pasok-tritos-o-syriza-904086",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Σταθερά πρώτο κόμμα η ΝΔ με 36% -Τρίτος ο ΣΥΡΙΖΑ με 11%, δεύτερο το ΠΑΣΟΚ με 12,1%",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-stathera-proto-komma-i-nd-me-36-tritos-o-syriza-me-11-deytero-pasok-me-121",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-11/dimoskopisi-gpo-parapolitika.png?itok=nyAAfMJt"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Δεύτερο ξανά το ΠΑΣΟΚ σε νέα δημοσκόπηση – Τρίτος ο ΣΥΡΙΖΑ, απειλείται από το ΚΚΕ",
+      "url": "https://www.tanea.gr/2023/11/18/politics/dimoskopisi-gpo-deytero-ksana-to-pasok-se-nea-dimoskopisi-tritos-o-syriza-apeileitai-apo-to-kke/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "In.gr",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Ξανά τρίτο κόμμα ο ΣΥΡΙΖΑ – Κυρίαρχη η ΝΔ με 36%",
+      "url": "https://www.in.gr/2023/11/18/politics/epikairotita/dimoskopisi-gpo-ksana-trito-komma-o-syriza-kyriarxi-nd-36/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Δένδιας, Πιερρακάκης και Κεφαλογιάννη οι πιο δημοφιλείς υπουργοί",
+      "url": "https://www.tovima.gr/2023/11/18/politics/dimoskopisi-gpo-dendias-pierrakakis-kai-kefalogianni-oi-pio-dimofileis-ypourgoi/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Τρίτος ξανά ο ΣΥΡΙΖΑ – Κυρίαρχη με 36% η ΝΔ",
+      "url": "https://www.tovima.gr/2023/11/18/politics/dimoskopisi-gpo-tritos-ksana-syriza-kyriarxi-me-36-i-nd/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2023-12-02",
+      "title": "Δημοσκόπηση GPO για φοροδιαφυγή: Τι λένε οι πολίτες για ελεύθερους επαγγελματίες",
+      "url": "https://www.flash.gr/eforia-dimoskopisi-tis-gpo-gia-tin-forodiafygi-ti-pisteyoyn-oi-polites-kai-ti-eleytheroi-epaggelmaties-906978",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-12-02",
+      "title": "Δημοσκόπηση της GPO για το φορολογικό: Το 84,7% πιστεύει ότι οι ελεύθεροι επαγγελµατίες φοροδιαφεύγουν",
+      "url": "https://www.iefimerida.gr/ellada/dimoskopisi-tis-gpo-gia-forologiko-847-pisteyei-oti-oi-eleytheroi-epaggelmaties",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Οι πρώτες εκτιμήσεις για τις ευρωεκλογές",
+      "url": "https://www.naftemporiki.gr/politics/1545483/dimoskopisi-gpo-oi-protes-ektimiseis-gia-tis-eyroekloges/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/dimoskopisi_opinion_poll-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ - Μονοψήφιος ο ΣΥΡΙΖΑ, το ποσοστό των «11»",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-protia-gia-ti-nea-dimokratia-se-monopsifio-pososto-o-syriza-908194",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 23,6 μονάδων για ΝΔ -Δεύτερο το ΠΑΣΟΚ, σε μονοψήφιο ο ΣΥΡΙΖΑ, πού μετρήθηκε η Νέα Αριστερά",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-probadisma-236-monadon-gia-nd",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2023-12/gpo-parapolitika.png?itok=IDxJj_Ct"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "In.gr",
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Στο 2,5% η Νέα Αριστερά – Παραμένει πρώτη η ΝΔ, κάτω από 10% ο ΣΥΡΙΖΑ",
+      "url": "https://www.in.gr/2023/12/09/politics/epikairotita/dimoskopisi-gpo-sto-25-nea-aristera-paramenei-proti-nd-kato-apo-10-o-syriza/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Σε μονοψήφια ποσοστά ο ΣΥΡΙΖΑ – Στο 2,5% η Νέα Αριστερά",
+      "url": "https://www.tovima.gr/2023/12/09/politics/dimoskopisi-gpo-se-monopsifia-pososta-o-syriza-sto-25-i-nea-aristera/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2023/12/09/dimoskopisi-fakelos.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Στο 20,6% η διαφορά ΝΔ-ΠΑΣΟΚ -Οριακά τρίτος ο ΣΥΡΙΖΑ, τι λένε για γάμο ομοφυλοφίλων",
+      "url": "https://www.iefimerida.gr/ellada/dimoskopisi-gpo-sto-206-i-psalida-metaxy-nd-kai-pasok",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Μπροστά 20,6% η ΝΔ από το ΠΑΣΟΚ – Οριστικά τρίτος ο ΣΥΡΙΖΑ, τι λένε για το γάμο ομοφύλων",
+      "url": "https://www.tanea.gr/2024/01/13/politics/dimoskopisi-gpo-mprosta-206-i-nd-apo-to-pasok-oristika-tritos-o-syriza-ti-lene-gia-to-gamo-omofylon/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "In.gr",
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Μπροστά 20,6% η ΝΔ από το ΠΑΣΟΚ – Οριστικά τρίτος ο ΣΥΡΙΖΑ, τι λένε για το γάμο ομοφύλων",
+      "url": "https://www.in.gr/2024/01/13/politics/epikairotita/dimoskopisi-gpo-mprosta-206-nd-apo-pasok-oristika-tritos-o-syriza-ti-lene-gia-gamo-omofylon/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-01-13",
+      "title": "Δημοσκόπηση GPO: Στο 20,6% η ψαλίδα μεταξύ ΝΔ και ΠαΣοΚ – Tρίτο κόμμα ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/01/13/politics/dimoskopisi-gpo-sto-206-i-psalida-metaksy-nd-kai-pasok-trito-komma-o-syriza/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-01-25",
+      "title": "Δημοσκόπηση GPO: Άνετο προβάδισμα για ΝΔ-Μητσοτάκη -Συμφωνούν με τον γάμο ομοφύλων, διαφωνούν με τεκνοθεσία",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-aneto-probadisma-gia-nd-mitsotaki-symfonoyn-me-ton-gamo-omofylon-diafonoyn",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-03-04",
+      "title": "Δημοσκόπηση GPO: Σταθερή κυριαρχία της ΝΔ με 22 μονάδες διαφορά -Οριακά δεύτερο το ΠΑΣΟΚ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-statheri-kyriarhia-tis-nd",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/katalliloteros_prothipourgos-gpo-parapol.jpeg?itok=c-TW5j-M"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση GPO: Ντέρμπι ΣΥΡΙΖΑ-ΠΑΣΟΚ και μηνύματα αποδοκιμασίας στην κυβέρνηση",
+      "url": "https://www.naftemporiki.gr/politics/1616101/dimoskopisi-gpo-ntermpi-syriza-pasok-kai-minymata-apodokimasias-stin-kyvernisi/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/dimoskopisi_opinion_poll-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση GPO: Με μεγάλο προβάδισμα η ΝΔ, 2ος ο ΣΥΡΙΖΑ, «έκπληξη» με Λοβέρδο",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-megalo-provadisma-tis-nd-sti-deyteri-thesi-epestrepse-o-syriza-926002",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/03/gpo1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/03/gpo2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/03/gpo3.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/03/gpo4.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/03/gpo5.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/03/gpo6.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση GPO: Στο 34,8% η ΝΔ με 20,5 μονάδες προβάδισμα -Πέρασε δεύτερος ξανά ο ΣΥΡΙΖΑ, έκπληξη με Λοβέρδο",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-syriza-0",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-anagogi.jpg?itok=iNGryPxz"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-prothesi1.jpg?itok=fJiIhkmH"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-katalliloteros.jpg?itok=knz7t-Dx"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-kasselakis-synedrio.jpg?itok=8P9owbNB"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-kasselakis-syriza-synedrio.jpg?itok=VfDlBnXx"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-tsipras.jpg?itok=ss14nZ4V"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-tsipras-21.jpg?itok=pCon8ppg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-allo-komma.jpg?itok=Ld0thFEF"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-03/gpo-minyma-euroekloges_0.jpg?itok=87Jipg9i"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-03-14",
+      "title": "Δημοσκόπηση GPO: Οριακό προβάδισμα ΣΥΡΙΖΑ για τη δεύτερη θέση",
+      "url": "https://www.tovima.gr/2024/03/14/politics/dimoskopisi-gpo-oriako-provadisma-syriza-gia-ti-deyteri-thesi/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-04-06",
+      "title": "Δημοσκόπηση GPO: Το 49,2% καταλογίζει στη κυβέρνηση τη κύρια ευθύνη για τα Τέμπη",
+      "url": "https://www.tovima.gr/2024/04/06/politics/dimoskopisi-gpo-to-492-katalogizei-sti-kyvernisi-ti-kyria-eythyni-gia-ta-tempi/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-04-27",
+      "title": "Δημοσκόπηση GPO για Ευρωεκλογές: Προβάδισμα ΝΔ - Ποιοι πολιτικοί προηγούνται",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-gia-eyroekloges-ischyro-provadisma-tis-nd-poioi-proigoyntai-sto-psifodeltio-933610",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-04-27",
+      "title": "Δημοσκόπηση GPO: Πάνω από 33% η ΝΔ -Ισχυρό προβάδισμα με διαφορά 17,3 μονάδων από τον ΣΥΡΙΖΑ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-pano-apo-33-i-nd-ishyro-probadisma-me-diafora-173-monadon-apo-ton-syriza",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-04/parapolitika-dimoskopisi-gpo.jpg?itok=r8AkiQkp"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-05-25",
+      "title": "Δημοσκόπηση GPO: Ποιον θέλουν για αρχηγό στην Κεντροαριστερά",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-poion-theloyn-gia-archigo-stin-kentroaristera-938155",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/05/gpo.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-05-25",
+      "title": "Δημοσκόπηση GPO: Ο ηγέτης της Κεντροαριστεράς και ο αντίπαλος του Μητσοτάκη",
+      "url": "https://www.tovima.gr/2024/05/25/politics/dimoskopisi-gpo-o-igetis-tis-kentroaristeras-kai-o-antipalos-tou-mitsotaki/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση GPO: Στις 16,9 μονάδες η διαφορά ΝΔ- ΣΥΡΙΖΑ",
+      "url": "https://www.naftemporiki.gr/politics/1675552/dimoskopisi-gpo-stis-169-monades-i-diafora-nd-syriza/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2024/05/gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/dimoskopisi_opinion_poll-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση GPO: Οι πρωτιές στα ευρωψηφοδέλτια για ΝΔ, ΣΥΡΙΖΑ και ΠΑΣΟΚ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-oi-proties-sta-efropsifodeltia-ghia-nd-syriza-kai-pasok-gia-tin-akriveia-tha-psifisoyn-oi-polites-939181",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση GPO: Στο 33,1% η ΝΔ, διαφορά 16,9 μονάδων από ΣΥΡΙΖΑ -Ποιοι ευρωβουλευτές προηγούνται στα κόμματα",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-syriza-eyroboyleytes",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-05/prothesi-psifou_0.jpg?itok=C9qIE8ku"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-05-30",
+      "title": "Δημοσκόπηση GPO: Η ακρίβεια, η αντιπολίτευση του «κανένα» και τα φαβορί για την Ευρωβουλή",
+      "url": "https://www.tovima.gr/2024/05/30/politics/dimoskopisi-gpo-i-akriveia-i-antipoliteysi-tou-kanena-kai-ta-favori-gia-tin-eyrovouli/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2024-06-08",
+      "title": "«Ζούμε εποχές δημοσκοπικής υστερίας»",
+      "url": "https://www.tanea.gr/2024/06/08/greece/zoume-epoxes-dimoskopikis-ysterias-online/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-06-20",
+      "title": "Δημοσκόπηση GPO: «Ναι» σε συνεργασία με ΠΑΣΟΚ λένε 7 στους 10 ψηφοφόρους του ΣΥΡΙΖΑ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-nai-se-synergasia-me-to-pasok-lene-7-stoys-10-psifoforoys-toy-syriza-943068",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/06/pasok-gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/06/sipras-gpo.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-06-20",
+      "title": "Δημοσκόπηση GPO: Ανεβασμένη η ΝΔ, πέφτει ο ΣΥΡΙΖΑ -Απαντήσεις έκπληξη για ηγέτη Κεντροαριστεράς και πρόεδρο ΠΑΣΟΚ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-kentroaristera-proedro-pasok",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-07-06",
+      "title": "GPO: Άνετη «πρωτιά» Ανδρουλάκη «βλέπει» δημοσκόπηση – Ποιοι ακολουθούν",
+      "url": "https://www.flash.gr/gpo-aneti-protia-androylaki-vlepei-dimoskopisi-poioi-akoloythoun-945775",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-07-06",
+      "title": "Δημοσκόπηση GPO για το ΠΑΣΟΚ: Προηγείται ο Ανδρουλάκης με 39,4% -Στο 22,3% ο Δούκας, στο 19,9% ο Γερουλάνος",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-gia-parapolitika",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-07/gpo-parapolitika.jpg?itok=uTjW6qkN"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2024-07-06",
+      "title": "Δημοσκόπηση: Δούκες και Μαρκήσιοι δεν φαίνεται να συγκινούν τον λαό του ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/07/06/politics/dimoskopisi-doukes-kai-markisioi-den-fainetai-na-sygkinoun-ton-lao-tou-pasok/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-07-06",
+      "title": "Δημοσκόπηση GPO: Προηγείται ο Ανδρουλάκης στο ΠαΣοΚ – Τα ποσοστά Δούκα, Γερουλάνου",
+      "url": "https://www.tovima.gr/2024/07/06/politics/dimoskopisi-gpo-proigeitai-o-androulakis-sto-pasok-ta-pososta-douka-geroulanou/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-07-07",
+      "title": "ΠΑΣΟΚ: Στις 17 μονάδες η ψαλίδα υπέρ Ανδρουλάκη σε νέα δημοσκόπηση",
+      "url": "https://www.naftemporiki.gr/politics/1707913/pasok-kinima-allagis-stis-17-monades-i-psalida-yper-toy-androylaki-se-nea-dimoskopisi/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-09-07",
+      "title": "Δημοσκόπηση GPO: 6 στους 10 ψηφορόρους του ΣΥΡΙΖΑ θέλουν κάλπες",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-6-stoys-10-psifororoys-toy-syriza-theloyn-kalpes-956225",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση GPO: Σε ποσοστά ευρωεκλογών η ΝΔ, ρευστό τοπίο στο ΠΑΣΟΚ, «σκιά» Τσίπρα στον ΣΥΡΙΖΑ",
+      "url": "https://www.naftemporiki.gr/politics/1764328/dimoskopisi-gpo-se-pososta-eyroeklogon-i-nd-reysto-topio-sto-pasok-skia-tsipra-ston-syriza/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 15,4% για ΝΔ - «Ψήφος» στον Τσίπρα - Πιο δημοφιλής ο Κουτσούμπας",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-i-nd-proigeitai-15-4-ti-lene-oi-polites-gia-ti-exelixeis-se-syriza-pasok-957072",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/09/gpo-star-prothesi-psifou.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/09/gpo-star-momfi-syriza.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/09/gpo-star-pasok.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση GPO: Στο 27,2% η ΝΔ, στο 11,8% το ΠΑΣΟΚ -Καταλληλότερος ο Τσίπρας για αρχηγός ΣΥΡΙΖΑ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-tsipras-syriza",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση GPO: Δεν έπεισε ο Μητσοτάκης στη ΔΕΘ – Το φάντασμα του Τσίπρα «τρώει» τον Κασσελάκη",
+      "url": "https://www.tovima.gr/2024/09/11/politics/dimoskopisi-gpo-den-epeise-o-mitsotakis-sti-deth-to-fantasma-tou-tsipra-troei-ton-kasselaki/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo2-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo8.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo3.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo9-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo6.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo5.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2024/09/11/gpo9.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-09-21",
+      "title": "Δημοσκόπηση GPO για εκλογές ΠΑΣΟΚ: Υποψήφιος «έκπληξη» στη δεύτερη θέση - Μπροστά ο Ανδρουλάκης",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-gia-ekloges-pasok-ypopsifios-ekplixi-sti-deyteri-thesi-mprosta-o-androylakis-958796",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-09-21",
+      "title": "Δημοσκόπηση GPO για το ΠΑΣΟΚ: Προβάδισμα Ανδρουλάκη και μονομαχία Δούκα-Διαµαντοπούλου για τη δεύτερη θέση",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-gia-pasok",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-09/pasok-gpo-dimoskopisi-parapolitika.jpg?itok=h7E3PxTs"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-10-04",
+      "title": "Δημοσκόπηση GPO: Προηγείται ο Ανδρουλάκης, ντέρμπι για τρεις η δεύτερη θέση στο ΠΑΣΟΚ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-androylakis-pasok-deyteri-thesi",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-10/gpo-pasok-katalliloteros.png?itok=82GfZYY_"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-10/gpo-proedros.png?itok=6c7s-N-K"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-10/gpo-proedros1.png?itok=TtXYvLer"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-10/gpo-proedros23.png?itok=JgnDyH00"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση GPO: Ενισχύθηκε το ΠΑΣΟΚ μετά τις εσωκομματικές εκλογές",
+      "url": "https://www.naftemporiki.gr/politics/1799829/dimoskopisi-gpo-enischymeno-to-pasok-meta-tis-esokommatikes-ekloges/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/05/dimoskopisi_opinion_220525-485x360.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/11/dimoskopisi_alco_diafthora_samaras-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση GPO: Πήρε... πόντους το ΠΑΣΟΚ μετά την εσωκομματική κάλπη",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-pire-pontoys-to-pasok-meta-tin-esokommatiki-kalpi-963403",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση GPO: Στο 26,5% η ΝΔ, ανεβασμένο στο 14,3% το ΠΑΣΟΚ μετά την εκλογή Ανδρουλάκη, πέμπτος ο ΣΥΡΙΖΑ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-syriza",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-10/prothesi-psifou.jpg?itok=4OqTo8d7"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση GPO: Πόσο ανέβηκε το ΠαΣοΚ μετά τη νίκη Ανδρουλάκη – Υποχωρεί ο ΣΥΡΙΖΑ",
+      "url": "https://www.tovima.gr/2024/10/17/politics/dimoskopisi-gpo-to-pososto-tou-pasok-meta-ti-niki-androulaki/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-11-16",
+      "title": "Δημοσκόπηση GPO: Εκτός Βουλής το κόμμα Κασσελάκη - Στο 5,8% ο ΣΥΡΙΖΑ, δεύτερο το ΠΑΣΟΚ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-ektos-voylis-to-komma-kasselaki-sto-5-8-o-syriza-deytero-to-pasok-968897",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-11-16",
+      "title": "Δημοσκόπηση GPO: Σταθερά πρώτη η ΝΔ, ανεβαίνει το ΠΑΣΟΚ -Κατρακυλά ο ΣΥΡΙΖΑ, στο 2,6% ο Κασσελάκης",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-pososta",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2024-11-16",
+      "title": "Δημοσκόπηση: Χαμηλές πτήσεις για ΝΔ, άνοδος για το ΠΑΣΟΚ, νέα καθίζηση για ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2024/11/16/politics/dimoskopisi-xamiles-ptiseis-gia-nd-anodos-gia-to-pasok-nea-kathizisi-gia-syriza/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2024-11-16",
+      "title": "Στέφανος Κασσελάκης: Τι ποσοστό καταγράφει το κόμμα του σε νέα δημοσκόπηση",
+      "url": "https://www.tanea.gr/2024/11/16/politics/stefanos-kasselakis-ti-pososto-katagrafei-to-komma-tou-se-nea-dimoskopisi/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-11-25",
+      "title": "Δημοσκόπηση: Μονοψήφια η διαφορά Ν.Δ. – ΠΑΣΟΚ, στην 5η θέση ο ΣΥΡΙΖΑ",
+      "url": "https://www.naftemporiki.gr/politics/1836850/dimoskopisi-monopsifia-i-diafora-n-d-pasok-stin-5i-thesi-o-syriza/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2024-11-25",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ, μειώνει τη διαφορά το ΠΑΣΟΚ, καταρρέει στη 5η θέση ο ΣΥΡΙΖΑ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-proti-i-nd-meionei-ti-diafora-to-pasok-katarreei-sti-5i-thesi-o-syriza-970386",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/11/gpo-parapolitika.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/11/gpo-parapolitika1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2024/11/gpo-parapolitika2.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-11-25",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ με 25,8%, δεύτερο το ΠΑΣΟΚ -Στην 5η θέση με 5,8% ο ΣΥΡΙΖΑ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-proti-i-nd-me-258-deytero-pasok-stin-5i-thesi-me-58-o-syriza",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-11/dimoskopisi-parapolitika-ektimisi-psifou.jpg?itok=qCKo_1hG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-11/dimoskopisi-parapolitika-autodunames-kuverniseis.jpg?itok=qZdunSqd"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-11/dimoskopisi-parapolitika-diagrafi-samara1.jpg?itok=5Nb08WBL"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-11/dimoskopisi-parapolitika-diagrafi-samara.jpg?itok=BlRNQOgi"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-11/dimoskopisi-syriza.jpg?itok=L_gdWlFf"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2024-11-25",
+      "title": "Δημοσκόπηση: Χαμηλές πτήσεις για ΝΔ – Κάτω από το 9% η διαφορά με το ΠΑΣΟΚ",
+      "url": "https://www.tanea.gr/2024/11/25/politics/dimoskopisi-xamiles-ptiseis-gia-nd-kato-apo-to-9-i-diafora-me-to-pasok/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.in.gr/wp-content/uploads/2024/11/prothesi-600x486.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "In.gr",
+      "date": "2024-11-26",
+      "title": "Κόλαφος η δημοσκόπηση της GPO για την ακρίβεια: Το 55% δεν έχει ούτε για τα βασικά",
+      "url": "https://www.in.gr/2024/11/26/economy/kolafos-dimoskopisi-tis-gpo-gia-tin-akriveia-55-den-exei-oute-gia-ta-vasika/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2024-12-18",
+      "title": "Δημοσκόπηση GPO: Σταθερό προβάδισμα της ΝΔ -Τι λένει οι ψηφοφόροι για την εκλογή Προέδρου της Δημοκρατίας",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-stathera-dipsifio-probadisma-tis-nd",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-12/gpo-parapolitika-dimoskopisi-1.jpg?itok=H638Wll9"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-12/gpo-parapolitika-dimoskopisi-3.jpg?itok=n86kOtIy"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-12/gpo-parapolitika-dimoskopisi-4.jpg?itok=0vYxJaFu"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-12/gpo-parapolitika-dimoskopisi-5.jpg?itok=nWK7LgK0"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-01-23",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 10 μονάδων στη ΝΔ - Ποιος ο καταλληλότερος για Πρόεδρος Δημοκρατίας",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-provadisma-10-monadon-sti-nd-poios-o-katalliloteros-gia-proedros-dimokratias-980639",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-01-23",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 10,1 μονάδων για ΝΔ -Ακόμη και αν συνεργαστούν στην Κεντροαριστερά, δεν κερδίζουν Μητσοτάκη",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-kentroaristera",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-01/prothesi.jpg?itok=A7rRMt4C"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-01/gpo.png?itok=7qIQD_yn"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-02-01",
+      "title": "Δημοσκόπηση GPO για τα Παραπολιτικά: Οι εξελίξεις στα Τέμπη «φρενάρουν» την ΝΔ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-gia-ta-parapolitika-oi-exelixeis-sta-tempi-frenaroyn-tin-nd-982241",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-02-01",
+      "title": "Δημοσκόπηση GPO: Φθορά για ΝΔ, ΠΑΣΟΚ και ΣΥΡΙΖΑ μετά τα Τέμπη -Σε άνοδο Πλεύση, Λύση, Φωνή Λογικής",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-fthora-gia-nd-pasok-kai-syriza-meta-ta-tempi",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/vouli_prothesi__2_.webp?itok=DYQaeFUV"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-02-01",
+      "title": "Δημοσκόπηση: Πέφτουν τα ποσοστά ΝΔ, ΠΑΣΟΚ και ΣΥΡΙΖΑ",
+      "url": "https://www.tanea.gr/2025/02/01/politics/dimoskopisi-peftoun-ta-pososta-nd-pasok-kai-syriza/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-02-19",
+      "title": "Δημοσκόπηση GPO: Πτώση για ΝΔ και ΠΑΣΟΚ – Ενίσχυση του αντισυστημισμού «βλέπουν» οι πολίτες λόγω Τεμπών",
+      "url": "https://www.naftemporiki.gr/politics/1917161/dimoskopisi-gpo-ptosi-gia-nd-kai-pasok-enischysi-toy-antisystimismoy-vlepoyn-oi-polites-logo-tempon/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/02/gpo_ptosi_nd_pasok_tempi-696x464.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/02/gpo_prothesi_190225.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/02/gpo_anodos_antisystimismou_190225.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/02/gpo_antisystimismos_diakybernisi.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/02/gpo_antisystimismos_tempi.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/02/gpo_fysiognomia_kommaton.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/05/dimoskopisi_opinion_220525-485x360.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/11/dimoskopisi_alco_diafthora_samaras-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-02-19",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα αλλά με πτώση για τη ΝΔ - Τα Τέμπη ενίσχυσαν τον αντισυστημισμό",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-provadisma-alla-me-ptosi-gia-ti-nd-ta-tempi-enischysan-ton-antisystimismo-985444",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/02/ghpo-prothesi.PNG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/02/tempi-gpo-antisystimismos.PNG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/02/gpo-antisystimismos-eksusia.PNG"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-02-19",
+      "title": "Δημοσκόπηση GPO: Σταθερό το προβάδισμα της ΝΔ, πτώση για ΠΑΣΟΚ και ΣΥΡΙΖΑ -Ενίσχυση του αντισυστημισμού",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-syriza-0",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-7.jpg?itok=q2uWnWl0"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-1.jpg?itok=MPH9qhIE"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-2.jpg?itok=zUWtovhW"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-3.jpg?itok=bsXBiyWw"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-4.jpg?itok=6dr0YFJi"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-5.jpg?itok=Nf-3KaBp"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-02/gpo-parapol-6.jpg?itok=044siqSt"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση GPO: Ένας στους δύο πολίτες θέλει πρόωρες εκλογές – «Ευθύνη της κυβέρνησης» στα Τέμπη βλέπει το 85%",
+      "url": "https://www.naftemporiki.gr/politics/1929648/dimoskopisi-gpo-enas-stoys-dyo-polites-thelei-proores-ekloges-sygkalypsi-vlepei-sta-tempi-i-pleiopsifia/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/dimoskopisi_gpo_proores_euthini_tempi-696x464.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_prothesi_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_katalliloteros_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_proores_ekloges_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_elliniki_dikaiosyni_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_sygkalipsi_tempi_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_euthini_kybernisi_tempi_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_euthini_kybernisi_nd_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_poinikes_geniko.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_poinikes_euthines_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_kommata_antipoliteysis_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/03/gpo_tempi_diadiloseis_050325.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/dimoskopisi_opinion_poll-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση GPO: Τα Τέμπη σπάνε το «ταμπού» των πρόωρων εκλογών - Καλπάζουν Βελόπουλος και Ζωή",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-ta-tempi-spane-to-tampoy-ton-prooron-eklogon-kalpazoyn-velopoylos-kai-zoi-988060",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/prothesi-gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/prothipourgos-gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/proores-gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/nomimopoiisi-gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/dikaiosini-gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/kybernisi-prospathei-gpo.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση GPO: Πτώση για ΝΔ, ΠΑΣΟΚ, ΣΥΡΙΖΑ, κέρδη για Πλεύση, Λύση -Τι λένε οι πολίτες για Τέμπη, πρόωρες εκλογές",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-syriza-ptosi-gia-tempi",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20prothesi%20psifou%205.3.25.jpg?itok=PMct6Hjo"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20katalliloteros%205.3.25.jpg?itok=bYujeBSI"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20ekloges%205.3.25.jpg?itok=24EopkKW"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20nomimopoiisi%205.3.25.jpg?itok=q3QnDcSC"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20sygalipsi%205.3.25.jpg?itok=rL04ACOJ"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20efthyni%20kyv%205.3.25.jpg?itok=r1uEi1Ku"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20efthyni%20politikon%20prosopon%205.3.25.jpg?itok=Nq89q3jF"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20efthyni%20kyv%20psi%20ND%205.3.25.jpg?itok=-_UCKC3S"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20empistosyni%20dikaiosyni%205.3.25.jpg?itok=U5yb-Gdz"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20efthyni%20politikon%20prosopon%20psi%20ND%205.3.25.jpg?itok=salzeUp6"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20ekmetallefsi%20kommata%205.3.25.jpg?itok=LwHIn_FC"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-03/Star%20GPO%20symmetoxi%20kinitro%205.3.25.jpg?itok=kouNPdVH"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση: Πτώση για τη ΝΔ μετά τα μεγαλειώδη συλλαλητήρια – Μονοψήφια η διαφορά με το ΠΑΣΟΚ – Θέλουν πρόωρες εκλογές",
+      "url": "https://www.tanea.gr/2025/03/05/greece/dimoskopisi-ptosi-gia-ti-nd-meta-ta-megaleiodi-syllalitiria-monopsifia-i-diafora-me-to-pasok-theloun-proores-ekloges/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-03-05",
+      "title": "Δημοσκόπηση GPO: Υπέρ των πρόωρων εκλογών η πλειοψηφία – Συγκάλυψη στα Τέμπη βλέπει το 71,9%",
+      "url": "https://www.tovima.gr/2025/03/05/politics/dimoskopisi-gpo-yper-ton-prooron-eklogon-i-pleiopsifia-sygkalypsi-sta-tempi-vlepei-to-719/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-13",
+      "title": "FLASH TV: Η  μεγάλη δημοσκόπηση του Flash.gr και της GPO λίγο πριν τον ανασχηματισμό",
+      "url": "https://www.flash.gr/i-proti-megali-dimoskopisi-toy-flash-tv-kai-tis-gpo-ligo-prin-ton-anaschimatismo-989512",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-14",
+      "title": "Δημοσκόπηση Flash - GPO: Ποιο πρόσωπο μπορεί να ενώσει την κεντροαριστερά, τι ζητούν από το ΠΑΣΟΚ",
+      "url": "https://www.flash.gr/dimoskopisi-flash-gpo-poio-prosopo-mpori-na-enosei-tin-kentroaristera-ti-zitoun-apo-to-pasok-989585",
+      "status": 200,
+      "documents": [
+        {
+          "type": "pdf",
+          "url": "https://www.flash.gr/uploads/2025/03/paroysiasi-erefnas-flashgr.pdf"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-10-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-5-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-6-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-7-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-11-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-12-gpo-flashgr.JPG"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-14",
+      "title": "Δημοσκόπηση Flash - GPO: Τα Τέμπη «τραυματίζουν» το πολιτικό σκηνικό, 1 στους 2 ζητά πρόωρες εκλογές",
+      "url": "https://www.flash.gr/dimoskopisi-flash-gpo-ta-tempi-traumatizoyn-to-politiko-skiniko-1-stoys-2-zita-proores-ekloghes-989573",
+      "status": 200,
+      "documents": [
+        {
+          "type": "pdf",
+          "url": "https://www.flash.gr/uploads/2025/03/paroysiasi-erefnas-flashgr.pdf"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-16-dimoskopisi.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-17-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-8-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-9-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-10-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-1-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-2-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-3-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-4-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-5-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-6-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-7-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-11-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-12-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-13-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-14-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-15-gpo-flashgr.JPG"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-14",
+      "title": "Δημοσκόπηση Flash - GPO: Τι ζητούν οι πολίτες από τον Αλέξη Τσίπρα",
+      "url": "https://www.flash.gr/dimoskopisi-flash-gpo-ti-zitoun-oi-polites-apo-ton-aleksi-tsipra-989586",
+      "status": 200,
+      "documents": [
+        {
+          "type": "pdf",
+          "url": "https://www.flash.gr/uploads/2025/03/paroysiasi-erefnas-flashgr.pdf"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-12-gpo-flashgr.JPG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/03/karta-13-gpo-flashgr.JPG"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-03-14",
+      "title": "Δημοσκόπηση GPO: Επέστρεψε δεύτερο το ΠαΣοΚ – Τα Τέμπη καθορίζουν τις ισορροπίες",
+      "url": "https://www.tovima.gr/2025/03/14/politics/dimoskopisi-gpo-epestrepse-deytero-to-pasok-ta-tempi-kathorizoun-tis-isorropies/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash3.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash4.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash5.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash6.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash7.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/03/14/gpo-flash8.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-15",
+      "title": "Έρευνα GPO για το Flash.gr: Τα δημοσκοπικά «μυστήρια» της Κεντροαριστεράς και ο γρίφος Τσίπρα",
+      "url": "https://www.flash.gr/ereyna-gpo-gia-to-flash-gr-ta-dimoskopika-mystiria-tis-kentroaristeras-kai-o-grifos-tsipra-989841",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-03-22",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 9,9 μονάδες η ΝΔ - «Μάχη» ΠΑΣΟΚ, Πλεύσης για την δεύτερη θέση",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-provadisma-9-9-monades-i-nd-machi-pasok-pleysis-gia-tin-deyteri-thesi-991178",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-03-22",
+      "title": "Δημοσκόπηση GPO: Σταθερά πρώτη η ΝΔ με 23,5% -Μάχη ΠΑΣΟΚ-Πλεύσης για τη 2η θέση",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-stathera-proti-i-nd-me-235-mahi-pasok-pleysis-gia-ti-2i-thesi",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-04-07",
+      "title": "Δημοσκόπηση GPO: Δεύτερο κόμμα η Ζωή - Απλό βουλευτή θέλει τον Τσίπρα η πλειονότητα των πολιτών",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-deytero-komma-i-zoi-aplo-voyleyti-thelei-ton-tsipra-i-pleionotita-ton-politon-993935",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-04-07",
+      "title": "Δημοσκόπηση GPO: Η ερμηνεία των παρεμβάσεων Σαμαρά και Καραμανλή – Το μέλλον Τσίπρα",
+      "url": "https://www.tovima.gr/2025/04/07/politics/dimoskopisi-gpo-i-ermineia-ton-paremvaseon-samara-kai-karamanli-to-mellon-tsipra/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/04/07/prothesi.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-05-03",
+      "title": "Δημοσκόπηση της GPO: Αυξάνει τα ποσοστά της η ΝΔ, μάχη για τη δεύτερη θέση",
+      "url": "https://www.flash.gr/dimoskopisi-tis-gpo-ayxanei-ta-pososta-tis-i-nd-machi-gia-ti-deyteri-thesi-998589",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-05-03",
+      "title": "Δημοσκόπηση GPO: Η ΝΔ αυξάνει τα ποσοστά της, σταθερά διψήφια διαφορά -Δεύτερη η Πλεύση, τρίτο το ΠΑΣΟΚ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-i-nd-ayxanei-pososto-tis-stathera-dipsifia-diafora-deyteri-i-pleysi-trito",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Newsbomb",
+      "date": "2025-05-05",
+      "title": "Η ακτινογραφία των δημοσκοπήσεων: Πολιτική κυριαρχία ΝΔ σε νέο σκηνικό με τέσσερις αναγνώσεις",
+      "url": "https://www.newsbomb.gr/politikh/story/1752443/i-aktinografia-ton-dimoskopiseon-politiki-kyriarxia-nd-se-neo-skiniko-me-tesseris-anagnoseis",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://img.bbmd.gr/img/640/max/90/2025/04/21/1718377304731-308725546-dimoskopisi.jpg?t=JYb7h_tvShFD_cHgtwgKlw"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-06-04",
+      "title": "Δημοσκόπηση GPO: Ανοίγει την «ψαλίδα» η ΝΔ – Μάχη για δύο η δεύτερη θέση",
+      "url": "https://www.naftemporiki.gr/politics/1964955/dimoskopisi-gpo-anoigei-tin-psalida-i-nd-machi-gia-dyo-i-deyteri-thesi/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2024/12/dimoskopisi_alco-696x464.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_prothesinew_040625.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_komma_antipoliteysinew_040625.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_katalliloteros_prothypourgos_040625.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_katalliloteros_prothypourgos2_040625.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_ypourgoi_kybernisis1_040625.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_ypourgoi_kybernisis2_040625.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/gpo_ypourgoi_kybernisis3_040625.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-06-04",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα ΝΔ, στα...σημεία η 2η θέση, ποιος κάνει αποτελεσματικότερη αντιπολίτευση",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-diatirei-tin-protia-i-nd-sta-simeia-i-2i-thesi-metaxy-pasok-pleysis-eleytherias-1004984",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-06-04",
+      "title": "Δημοσκόπηση GPO: Αυξάνει τα ποσοστά της η ΝΔ, σκληρή μάχη ΠΑΣΟΚ-Πλεύσης για τη δεύτερη θέση -Οι δημοφιλέστεροι υπουργοί",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-dimofilesteroi-ypoyrgoi",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo8.png?itok=wpZ2rjfX"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo.png?itok=t4rsOHJR"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo1.png?itok=YYGZ1lVy"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo3.png?itok=J_4-EY08"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo4.png?itok=bHYz3BXH"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo5.png?itok=b69hkewi"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo6.png?itok=2eavqQzW"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-06-04",
+      "title": "Δημοσκόπηση GPO: Ακρίβεια και άνοδος της εγκληματικότητας απασχολούν τους πολίτες",
+      "url": "https://www.tovima.gr/2025/06/04/society/dimoskopisi-gpo-akriveia-kai-anodos-tis-egklimatikotitas-apasxoloun-tous-polites/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/06/04/prothesi.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα της ΝΔ με 26% – Μάχη μεταξύ ΠΑΣΟΚ και Πλεύσης Ελευθερίας για την δεύτερη θέση",
+      "url": "https://www.naftemporiki.gr/politics/1968467/dimoskopisi-gpo-provadisma-tis-nd-me-26-machi-metaxy-pasok-kai-pleysi-eleytherias-gia-tin-deyteri-thesi/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "pdf",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi.pdf"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi3.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi4.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi5.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi6.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi7.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi8.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi9.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi10.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi11.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi12.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/06/dimoskopisi13.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση GPO: «Κατάληψη» από τη ΝΔ στην πρώτη θέση, μάχη ΠΑΣΟΚ με Πλεύση, κατάρρευση ΣΥΡΙΖΑ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-katalipsi-apo-ti-nd-stin-proti-thesi-machi-pasok-me-pleysi-katarreysi-syriza-1006833",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/06/gpo-1662025.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/06/gpo1-1662025.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/06/gpo2-1662025.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/06/gpo3-1662025.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα της ΝΔ με 26% -Mάχη ΠΑΣΟΚ με Πλεύση Ελευθερίας για τη 2η θέση, πτώση για ΣΥΡΙΖΑ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-pleysi-syriza",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/prothesi-psifou-gpo-1.jpg?itok=6aN_j97G"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/ektimisi-gpo.jpg?itok=7cfwiisG"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo-poios-na-nikisei.jpg?itok=tpPXqgj8"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo-kyvernisi-alli.jpg?itok=xOCGfunN"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo-epomeni-kybernisi.jpg?itok=KC8h3vcB"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo-epomenos-prwthypourgos.jpg?itok=iiFXhjHD"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-06/gpo-oikonomiki-katastasi.jpg?itok=DSXItnEQ"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-06-16",
+      "title": "Δημοσκόπηση της GPO: Προβάδισμα ΝΔ, μάχη για τη δεύτερη θέση ανάμεσα σε ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+      "url": "https://www.tanea.gr/2025/06/16/politics/dimoskopisi-tis-gpo-provadisma-nd-maxi-gia-ti-deyteri-thesi-anamesa-se-pasok-kai-pleysi-eleytherias/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_1_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_2_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_3_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_4_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-90-1-iounios-2025-sel-5-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-90-1-iounios-2025-sel-6-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_5_-logo-final.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_6_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_7_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_8_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_9_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_10_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_11_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_12_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_13_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_14_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_15_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_16_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_17_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://s.parapolitika.gr/images/w1130/jpg/files/2025-06-16/dimoskopisi-parapolitika-iounios-2025_18_-logo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-07-26",
+      "title": "Δημοσκόπηση GPO: ΟΠΕΚΕΠΕ όπως Τέμπη - Ισχυρή πτώση για τη ΝΔ, κανένα κέρδος για την αντιπολίτευση",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-opekepe-opos-tempi-ischyri-ptosi-gia-ti-nd-kanena-kerdos-gia-tin-antipoliteysi-1014635",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-07-26",
+      "title": "Δημοσκόπηση GPO: Πρωτιά για ΝΔ και διψήφια διαφορά, αλλά με πτώση -Χάνουν έδαφος ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-protia-gia-nd-kai-dipsifia-diafora-alla-me-ptosi-hanoyn-edafos-pasok-kai",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-07/dimoskopisi-gpo-parapolitika.jpg?itok=ySmtvHZ6"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-07-26",
+      "title": "Δημοσκόπηση GPO: Πρωτιά της ΝΔ παρά την πτώση της – Απώλειες για ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+      "url": "https://www.tanea.gr/2025/07/26/politics/dimoskopisi-gpo-protia-tis-nd-para-tin-ptosi-tis-apoleies-gia-pasok-kai-pleysi-eleytherias/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-09-13",
+      "title": "Δημοσκόπηση GPO: Μερική ανάκαμψη για ΝΔ παρά την αρνητική υποδοχή των μέτρων της ΔΕΘ",
+      "url": "https://www.naftemporiki.gr/politics/2005394/dimoskopisi-meriki-anakampsi-gia-nd-para-tin-arnitiki-ypodochi-ton-metron-deth/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2024/06/dimoskopisi-alco-696x464.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-09-13",
+      "title": "Δημοσκόπηση GPO: Σταθερά πρώτη η Νέα Δημοκρατία – Θετικό πρόσημο από τις εξαγγελίες Μητσοτάκη",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-stathera-proti-i-nea-dimokratia-thetiko-prosimo-apo-tis-exaggelies-mitsotaki-1022078",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-09-13",
+      "title": "Δημοσκόπηση GPO: Βελτίωση στα ποσοστά της ΝΔ μετά την ανακοίνωση των μέτρων της ΔΕΘ -Καθηλωμένη η αντιπολίτευση",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-meta-ti-deth",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-09-25",
+      "title": "Δημοσκόπηση GPO: Άμεσες κάλπες θέλει η πλειονόητα των πολιτών – Προβάδισμα 12 μονάδων για ΝΔ",
+      "url": "https://www.naftemporiki.gr/politics/2011293/dimoskopisi-gpo-kefali-tis-ellinikis-lysis-enanti-tis-pleysis-ischyro-to-ochi-se-komma-tsipra/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/05/dimoskopisi_opinion_220525-696x464.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-09-25",
+      "title": "Δημοσκόπηση GPO: Σταθερό προβάδισμα ΝΔ - Ένας στους δύο λέει «ναι» σε άμεσες κάλπες",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-provadisma-12-4-tis-nd-enas-stoys-dyo-leei-nai-se-ameses-kalpes-1024391",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/09/gpo-prothesi-AnlVt.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/09/gpo-aitimapasok.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/09/gpo-synergasies2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/09/gpo-tsipras.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/09/gpo-akriveia-y4svW.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2025/09/gpo-synergasies-NNYNg.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-09-25",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 12,4% της ΝΔ έναντι του ΠΑΣΟΚ – Εκλογές θέλει ένας στους δύο πολίτες",
+      "url": "https://www.tanea.gr/2025/09/25/politics/dimoskopisi-gpo-provadisma-124-tis-nd-enanti-tou-pasok-ekloges-thelei-enas-stous-dyo-polites/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-09-25",
+      "title": "Δημοσκόπηση GPO: Η ακρίβεια το πρώτο πρόβλημα των πολιτών – Άνοδος για ΠαΣοΚ και Βελόπουλο",
+      "url": "https://www.tovima.gr/2025/09/25/politics/dimoskopisi-gpo-i-akriveia-to-proto-provlima-ton-politon-anodos-gia-pasok-kai-velopoulo/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/19/ekloges-mitsotakis-dimoskopisi-450x300.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-3.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-4.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-5.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-6.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-7.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-8.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-9.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-10.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/09/25/dimoskopisi-11.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 13 μονάδων για τη ΝΔ – Το 20% δηλώνει ότι μπορεί να ψηφίσει κόμμα Τσίπρα, πώς βλέπουν ένα κόμμα Σαμαρά",
+      "url": "https://www.naftemporiki.gr/politics/2019102/dimoskopisi-gpo-provadisma-13-monadon-gia-ti-nd-to-20-dilonei-oti-mporei-na-psifisei-komma-tsipra-pos-vlepoyn-ena-komma-samara/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/10/prothesimono.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/10/prothesipsifou.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/dimoskopisi_opinion_poll-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση GPO: Μπροστά 13,2% η ΝΔ, αυτοδύναμη κυβέρνηση θέλει το 50% -Τι πιστεύουν για κόμμα Τσίπρα, Σαμαρά",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-aytodynami-komma-tsipra-samara",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-anagogi-mexa.jpg?itok=Z9r-JYur"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi.jpg?itok=LcIX_RSz"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-mitsotakis-epideinosi.jpg?itok=vCMBwxyJ"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-synergasia.jpg?itok=4zSrRxTR"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-synergasia-prothypoyrgos.jpg?itok=3r0SUDAo"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-pasok-tsipras.jpg?itok=TnQ6ikfo"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-tsipras-keno.jpg?itok=xQq9zJCh"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-tsipras.jpg?itok=jjvDYfHQ"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-tsipras-syriza.jpg?itok=l6H7DIow"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-tsipras-near.jpg?itok=RYCwls1X"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-10/dimoskopisi-gpo-samaras-keno.jpg?itok=00e1KWHo"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-10-13",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα της ΝΔ, τι λένε οι πολίτες για Τσίπρα και Σαμαρά",
+      "url": "https://www.tovima.gr/2025/10/13/politics/dimoskopisi-gpo-provadisma-tis-nd-ti-lene-gia-tsipra-kai-samara/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/10/13/prothesi-komma-tsipra.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/10/13/prothesi-samara.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/10/13/prothesi.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-10-18",
+      "title": "Δημοσκόπηση GPO: Χαμηλές πτήσεις για τα «κόμματα» Τσίπρα και Σαμαρά, η ακρίβεια το πρώτο πρόβλημα",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-hamiles-ptiseis-gia-ta-kommata-tsipra-kai-samara-i-akribeia-proto-problima",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-11-22",
+      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ, δεύτερο το ΠΑΣΟΚ - Πού φτάνουν Τσίπρας, Σαμαράς και Καρυστιανού",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-mprosta-i-nd-deytero-to-pasok-poy-ftanoyn-tsipras-samaras-kai-karystianoy-1034676",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-11-22",
+      "title": "Δημοσκόπηση GPO: Στο 29,1% η ΝΔ μετά τις ενεργειακές συμφωνίες -Στο 15,2% το ΠΑΣΟΚ, τρίτη η «Ελληνική Λύση»",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-291-i-nd-energeiakes-symfonies",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-11-22",
+      "title": "Δημοσκόπηση GPO: Πού διαμορφώνεται η διαφορά ΝΔ με ΠΑΣΟΚ – Τι λένε οι πολίτες για Καρυστιανού, Τσίπρα και Σαμαρά",
+      "url": "https://www.tanea.gr/2025/11/22/politics/dimoskopisi-gpo-pou-diamorfonetai-i-diafora-nd-me-pasok-ti-lene-oi-polites-gia-karystianou-tsipra-kai-samara/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση GPO: Πάνω από 70% θέλει αλλαγή κυβέρνησης – «Πληγώνει» τη ΝΔ το σκάνδαλο του ΟΠΕΚΕΠΕ",
+      "url": "https://www.naftemporiki.gr/politics/2039530/dimoskopisi-gpo-pano-apo-70-thelei-allagi-kyvernisis-pligonei-ti-nd-to-skandalo-toy-opekepe/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2024/06/dimoskopisi-alco-696x464.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα ΝΔ με 25,2% - Τι πιστεύουν οι Έλληνες για νέο κόμμα Τσίπρα",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-provadisma-nd-me-25-2-ti-pisteyoyn-oi-ellines-gia-to-neo-komma-tsipra-1035656",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα της ΝΔ με… double score από το ΠΑΣΟΚ – Τι λένε οι πολίτες για τυχόν νέο κόμμα Τσίπρα",
+      "url": "https://www.tanea.gr/2025/11/27/politics/dimoskopisi-gpo-provadisma-tis-nd-me-double-score-apo-to-pasok-ti-lene-oi-polites-gia-tyxon-neo-komma-tsipra/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2025-11-27",
+      "title": "Δημοσκόπηση GPO: Το double σκορ της ΝΔ και η επιθυμία για άλλη κυβέρνηση",
+      "url": "https://www.tovima.gr/2025/11/27/politics/dimoskopisi-gpo-to-double-skor-tis-nd-kai-i-epithymia-gia-alli-kyvernisi/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/11/27/dimoskopisi.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2025/11/27/dimoskopisi-problimata.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2025-11-28",
+      "title": "Δημοσκόπηση GPO: Τα ποσοστά Τσίπρα μετά την κυκλοφορία του βιβλίου του -Τι λένε οι πολίτες για ΟΠΕΚΕΠΕ και ακρίβεια",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-ta-pososta-tsipra-meta-tin-kykloforia-toy-biblioy-toy",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/article-images/2025-11/gpo13.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/article-images/2025-11/gpo12.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-11/gpo1.jpg?itok=weSNERef"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-11/gpo2%20-%20%CE%91%CE%BD%CF%84%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AE%20%282%29.jpg?itok=svfYdAOI"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-11/gpoopekepe.jpg?itok=Pifkceb-"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-11/gpo9_0.jpg?itok=TFJ4suHM"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2025-11/gpo3%20-%20%CE%91%CE%BD%CF%84%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AE.jpg?itok=99EHDMhe"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση GPO: Κάμψη για τα ποσοστά της ΝΔ, υψηλή αποδοχή για τις αγροτικές κινητοποιήσεις",
+      "url": "https://www.naftemporiki.gr/politics/2046918/dimoskopisi-gpo-kampsi-gia-ta-pososta-tis-nd-ypsili-apodochi-gia-tis-agrotikes-kinitopoiiseis/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/12/dimoskopiisi.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2025/05/dimoskopisi_opinion_220525-485x360.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/11/dimoskopisi_alco_diafthora_samaras-485x360.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση GPO: «Ναι» στους αγρότες, «ναι» στα μπλόκα",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-nai-stoys-agrotes-nai-sta-mploka-1038389",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2025-12-15",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ, άνοδος της Πλεύσης Ελευθερίας – Ισχυρή υποστήριξη στους αγρότες",
+      "url": "https://www.tanea.gr/2025/12/15/politics/dimoskopisi-gpo-proti-i-nd-anodos-tis-pleysis-eleytherias-isxyri-ypostiriksi-stous-agrotes/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Newsbomb",
+      "date": "2025-12-17",
+      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ και ανατροπή πολιτικού σκηνικού στην αντιπολίτευση",
+      "url": "https://www.newsbomb.gr/politikh/story/1740240/dimoskopisi-gpo-brosta-i-nd-kai-anatropi-politikoy-skinikoy-stin-antipolitefsi",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://img.bbmd.gr/img/640/max/90/2025/12/17/dimoskopisi-metron.jpg?t=lOv_jxPFm3h76laic5_c6Q"
+        },
+        {
+          "type": "image",
+          "url": "https://img.bbmd.gr/img/900/max/90/2026/06/03/gpo.jpg?t=RYvDhtq3gFESuRRZZ3L_cg"
+        },
+        {
+          "type": "image",
+          "url": "https://img.bbmd.gr/img/640/max/90/2025/11/20/66ec5e88-dimoskopiseis.jpg?t=LAXNkvBh_InkmWrCFeNCmA"
+        },
+        {
+          "type": "image",
+          "url": "https://img.bbmd.gr/img/640/max/90/2026/03/19/d4a95035-dimoskophsh-marc-kalpes-ekloges.jpg?t=L5OkZZz4KMpHHtebUKo3EA"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-01-09",
+      "title": "Δημοσκόπηση GPO: Ποιους απειλεί περισσότερο το κόμμα Καρυστιανού – Από πού παίρνει ψήφους",
+      "url": "https://www.naftemporiki.gr/politics/2056475/dimoskopisi-gpo-poioys-apeilei-perissotero-to-komma-karystianoy-apo-poy-pairnei-psifoys/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/01/gpo1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/01/gpo2.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2026-01-09",
+      "title": "Δημοσκόπηση GPO: Ποια κόμματα «δίνουν» ψηφοφόρους στη Μαρία Καρυστιανού",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-poia-kommata-dinoyn-psifoforoys-sti-maria-karystianoy-1042045",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2026/01/gpo-karystianou.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.flash.gr/uploads/2026/01/gpo-karystianou1.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-01-09",
+      "title": "Δημοσκόπηση GPO: Ποιοι θα ψήφιζαν ένα κόμμα Καρυστιανού -Από Πλεύση, Νίκη και Ελληνική Λύση οι μεγαλύτερες διαρροές",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-poioi-tha-psifisan-ena-komma-karystiano",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2026-01/dimoskopisi-karystianoy-new%20%281%29.jpg?itok=f7snOp5B"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2026-01/dimoskopisi-karystianoy-new.jpg?itok=sjOOrnMf"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2026-01-17",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ με 28,9% - «Διχασμός» για την Καρυστιανού, πίσω ο Τσίπρας",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-proti-i-nd-me-28-9-dichasmos-gia-tin-karystianoy-piso-o-tsipras-1043412",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-01-17",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 15,2% η ΝΔ στην εκτίμηση -Η Καρυστιανού… πιέζει ΠΑΣΟΚ και Τσίπρα",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-probadisma-152-i-nd-stin-ektimisi",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2026-01-17",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 15,2 μονάδων της ΝΔ – Ανοδική πορεία για Καρυστιανού, «πιέζει» Τσίπρα και Ανδρουλάκη",
+      "url": "https://www.tanea.gr/2026/01/17/politics/dimoskopisi-gpo-provadisma-152-monadon-tis-nd-anodiki-poreia-gia-karystianou-piezei-tsipra-kai-androulaki/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-01-28",
+      "title": "Δημοσκόπηση GPO: Προβάδισμα 13,7 μονάδων για ΝΔ -Τα ποσοστά για Τσίπρα και Καρυστιανού",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-probadisma-137-monadon-gia-nd-ta-pososta-gia-tsipra-kai-karystianoy",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2026-01-28",
+      "title": "Δημοσκόπηση: Τα πάνω κάτω στις θέσεις των κομμάτων – Αυξάνονται οι αναποφάσιστοι – Ποιοι κερδίζουν και ποιοι χάνουν",
+      "url": "https://www.tanea.gr/2026/01/28/politics/dimoskopisi-ta-pano-kato-stis-theseis-ton-kommaton-ayksanontai-oi-anapofasistoi-poioi-kerdizoun-kai-poioi-xanoun/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/wp-content/uploads/2026/01/dimoskopisi-1.-jpeg.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/wp-content/uploads/2026/01/dimoskopisi-2.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2026-01-28",
+      "title": "Δημοσκόπηση GPO: Πρώτη η ΝΔ με 24,5% – Στο 13,7% η διαφορά από το ΠαΣοΚ",
+      "url": "https://www.tovima.gr/2026/01/28/politics/dimoskopisi-gpo-proti-i-nd-me-245-sto-137-i-diafora-apo-to-pasok/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση GPO: Επτά στους 10 θέλουν πολιτική αλλαγή – Η ΕΛΑΣ ως εναλλακτική κυβερνητική πρόταση",
+      "url": "https://www.naftemporiki.gr/politics/2119196/dimoskopisi-gpo-epta-stoys-10-theloyn-politiki-allagi-i-elas-os-enallaktiki-kyvernitiki-protasi/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/dimoskopisi_pulse_ptosi_nd_anisixia_epiptoseis_polemos-696x463.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/06/gpo_prothesi.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/06/gpo_ektimisi.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση GPO: Στο 28,6% η ΝΔ - Σταθεροποιείται στη 2η θέση η ΕΛΑΣ του Τσίπρα",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-sto-28-6-i-nd-statheropoieitai-sti-2i-thesi-i-elas-toy-tsipra-1065449",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση GPO: Δεύτερη η ΕΛ.Α.Σ. του Τσίπρα, 4η η «Ελπίδα» της Καρυστιανού – 7 στους 10 θέλουν αλλαγή κυβέρνησης",
+      "url": "https://www.tanea.gr/2026/06/03/politics/dimoskopisi-gpo-deyteri-i-el-a-s-toy-tsipra-4i-i-elpida-tis-karystianoy-7-stoys-10-theloyn/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2026-06-03",
+      "title": "Δημοσκόπηση GPO: Δύο στους τρεις Έλληνες θέλουν αλλαγή – Από πού παίρνουν ψήφους Τσίπρας και Καρυστιανού",
+      "url": "https://www.tovima.gr/2026/06/03/politics/dimoskopisi-gpo-dyo-stous-treis-ellines-theloun-allagi-apo-pou-pairnoun-psifous-tsipras-kai-karystianou/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση GPO: Ανεβαίνει στο 29,4% η ΝΔ, κέρδη και για τον Τσίπρα, πέφτει το ΠΑΣΟΚ, ξεφούσκωσε η Καρυστιανού",
+      "url": "https://www.naftemporiki.gr/politics/2129988/dimoskopisi-gpo-anevainei-sto-294-i-nd-kerdi-kai-gia-ton-tsipra-peftei-to-pasok-xefoyskose-i-karystianoy/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση GPO: Άνοδος για ΝΔ στο 29,4% και 2η η ΕΛΑΣ του Τσίπρα – Υποχωρούν ΠΑΣΟΚ και Καρυστιανού",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-anodos-gia-nd-sto-29-4-kai-2i-i-elas-toy-tsipra-ypochoroyn-pasok-kai-karystianoy-1069152",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση GPO: Ανοδικά η ΝΔ στο 29,4%, ενισχύεται η ΕΛΑΣ του Τσίπρα -Χάνουν έδαφος ΠΑΣΟΚ και Καρυστιανού",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-anodika-i-nd-sto-294-enishyetai-i-elas-toy-tsipra",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2026-06/dhmoskophsh-prothesi-ektimisi-psifou-parap.jpg?itok=RaxsPlDx"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ με 29,4%, δεύτερος ο Τσίπρας – Πτώση για ΠΑΣΟΚ και Καρυστιανού",
+      "url": "https://www.tanea.gr/2026/06/27/politics/dimoskopisi-gpo-mprosta-i-nd-me-294-deyteros-o-tsipras-ptosi-gia-pasok-kai-karystianou/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Έξι στους 10 αξιολογούν αρνητικά τις εξαγγελίες του Κ. Μητσοτάκη στη ΔΕΘ",
+      "url": "https://www.naftemporiki.gr/politics/2159639/dimoskopisi-gpo-exi-stoys-10-axiologoyn-arnitika-tis-exaggelies-toy-k-mitsotaki-sti-deth/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/09/dimoskopisi_gpo_mitsotakis_deth-696x464.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/09/prothesi_gpo_090926.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/09/ektimisi_gpo_090926.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/09/oikonomiko_programma_elas_gpo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/09/gpo_peitho_arxigos.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://www.naftemporiki.gr/wp-content/uploads/2026/09/gpo_toyrkia.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Κερδισμένη η ΝΔ μετά τη ΔΕΘ που «πάτησε» το 30,6% - Διαφορά 14,6 μονάδες με ΕΛΑΣ",
+      "url": "https://www.flash.gr/dimoskopisi-mrb-1080599",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Στο 30,6% η ΝΔ στην εκτίμηση ψήφου -Τι λένε οι πολίτες για τα μέτρα που ανακοίνωσε ο πρωθυπουργός στη ΔΕΘ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-sto-306-i-nd-stin-ektimisi-psifoy",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2026-09/prothesi.jpg?itok=bkEpU9FI"
+        },
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2026-09/prothesi-2.jpg?itok=Ntpk-_8s"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Πώς διαμορφώνεται το πολιτικό σκηνικό μετά τις εξαγγελίες Μητσοτάκη στη ΔΕΘ",
+      "url": "https://www.tanea.gr/2026/09/09/politics/dimoskopisi-gpo-pos-diamorfonetai-to-politiko-skiniko-meta-tis-eksaggelies-mitsotaki-sti-deth/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "To Vima",
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Στο 30,6% η ΝΔ, στο 16% η ΕΛ.Α.Σ. – Τι λένε οι πολίτες για τα μέτρα της ΔΕΘ",
+      "url": "https://www.tovima.gr/2026/09/09/politics/dimoskopisi-gpo-sto-306-i-nd-sto-16-i-el-a-s-ti-lene-oi-polites-gia-ta-metra-tis-deth/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tovima.gr/wp-content/uploads/2026/01/29/dimoskopisi1-1024x683.jpg"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-09-10",
+      "title": "ΠΑΣΟΚ: Ακόμη και την άνοδο του στις δημοσκοπήσεις, θα την αποκρύψουν από την κοινή γνώμη",
+      "url": "https://www.naftemporiki.gr/politics/2159739/pasok-akomi-kai-tin-anodo-toy-stis-dimoskopiseis-tha-tin-apokrypsoyn-apo-tin-koini-gnomi/",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-09-10",
+      "title": "Δημοσκόπηση GPO: Παραμένει πρώτο πρόβλημα η ακρίβεια, δεν πείθει η αντιπολίτευση",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-den-peithei-i-antipoliteysi",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2024-10/ekloges-eforeytiki-epitropi-dimoskopisi.jpg?itok=Si0UjRPG"
+        }
+      ]
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-09-10",
+      "title": "Δρυμιώτης για δημοσκόπηση GPO: Βλέπουμε τη Χιονάτη και τους επτά νάνους - 14 μονάδες διαφορά, αυτό λέγεται double score",
+      "url": "https://www.iefimerida.gr/politiki/drymiotis-gia-dimoskopisi-gpo",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Flash.gr",
+      "date": "2026-09-19",
+      "title": "Δημοσκόπηση GPO: Σταθεροποιείται πάνω από 30% η ΝΔ - «Ξεκόλλησε» η βελόνα του ΠΑΣΟΚ",
+      "url": "https://www.flash.gr/dimoskopisi-gpo-statheropoieitai-pano-apo-30-i-nd-xekollise-i-velona-toy-pasok-1081972",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Iefimerida",
+      "date": "2026-09-19",
+      "title": "Δημοσκόπηση GPO: Πάνω από το 30% η ΝΔ στην εκτίμηση ψήφου, μετά τη ΔΕΘ -Δεύτερη με απώλειες η ΕΛΑΣ, κλείνει την ψαλίδα το ΠΑΣΟΚ",
+      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-statheropoieitai-pano-apo-30",
+      "status": 200,
+      "documents": []
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2026-09-19",
+      "title": "Δημοσκόπηση GPO:  Πού διαμορφώνεται η διαφορά ΝΔ – ΕΛΑΣ μετά την «μάχη» της ΔΕΘ",
+      "url": "https://www.tanea.gr/2026/09/19/politics/dimoskopisi-gpo-pou-diamorfonetai-i-diafora-nd-elas-meta-tin-maxi-tis-deth/",
+      "status": 200,
+      "documents": [
+        {
+          "type": "image",
+          "url": "https://www.tanea.gr/app/uploads/2026/12/dimoskopisi-2-1024x683-1-990x660.jpg"
+        }
+      ]
+    }
+  ]
+}

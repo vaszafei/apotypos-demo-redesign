@@ -1,0 +1,247 @@
+{
+  "outlet": "newsbomb",
+  "displayName": "Newsbomb",
+  "source": "https://www.newsbomb.gr/tag/dhmoskophseis",
+  "generated": "2026-12-08",
+  "count": 29,
+  "articles": [
+    {
+      "date": "2025-05-05",
+      "title": "Η ακτινογραφία των δημοσκοπήσεων: Πολιτική κυριαρχία ΝΔ σε νέο σκηνικό με τέσσερις αναγνώσεις",
+      "url": "https://www.newsbomb.gr/politikh/story/1752443/i-aktinografia-ton-dimoskopiseon-politiki-kyriarxia-nd-se-neo-skiniko-me-tesseris-anagnoseis",
+      "pollsters": [
+        "mrb",
+        "gpo",
+        "marc",
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Δημοσκόπηση Metron Analysis: Πρωτιά ΝΔ, οι ανατροπές, οι έδρες και η κυβερνητική εξίσωση",
+      "url": "https://www.newsbomb.gr/politikh/story/1740508/dimoskopisi-metron-analysis-protia-nd-oi-anatropes-oi-edres-kai-i-kyvernitiki-eksisosi",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Δημοσκόπηση Pulse: Προβάδισμα ΝΔ - Νέα πολιτική μονομαχία - Αυτοδυναμία ή συνεργασίες",
+      "url": "https://www.newsbomb.gr/politikh/story/1748705/dimoskopisi-pulse-provadisma-nd-nea-politiki-monomaxia-aftodynamia-i-synergasies",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Pulse μετά τα αποκαλύπτηρια κομμάτων Τσίπρα και Καρυστιανού -Ανατροπή στο πολιτικό τοπίο",
+      "url": "https://www.newsbomb.gr/politikh/story/1739958/dimoskopisi-pulse-meta-ta-apokalyptiria-kommaton-tsipra-kai-karystianoy-anatropi-sto-politiko-topio",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Metron Analysis: Άνοδος για ΝΔ και ΕΛΑΣ - Ανακατατάξεις στη δημοτικότητα",
+      "url": "https://www.newsbomb.gr/politikh/story/1747066/dimoskopisi-metron-analysis-enisxymenoi-nd-kai-elas-anakatatakseis-sti-dimotikotita",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση Pulse: Μικρά κέρδη για ΝΔ και ΠΑΣΟΚ, φρενάρισμα Τσίπρα - Η απήχηση Σαμαρά",
+      "url": "https://www.newsbomb.gr/politikh/story/1763853/dimoskopisi-pulse-mikra-kerdi-gia-nd-kai-pasok-frenarisma-tsipra-i-apixisi-samara",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-11-20",
+      "title": "Δημοσκόπηση MARC: Μικρή άνοδος για ΝΔ και ΠΑΣΟΚ, ελαφρά πτώση για ΕΛΑΣ και απώλειες για την Ελπίδα",
+      "url": "https://www.newsbomb.gr/politikh/story/1764093/dimoskopisi-marc-mikri-anodos-gia-nd-kai-pasok-elafra-ptosi-gia-elas-kai-megali-gia-tin-elpida",
+      "pollsters": [
+        "marc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2025-12-17",
+      "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ και ανατροπή πολιτικού σκηνικού στην αντιπολίτευση",
+      "url": "https://www.newsbomb.gr/politikh/story/1740240/dimoskopisi-gpo-brosta-i-nd-kai-anatropi-politikoy-skinikoy-stin-antipolitefsi",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Δημοσκόπηση Metron Analysis: Στο 30,2% η ΝΔ - Μειώνεται η διαφορά ΕΛΑΣ και ΠΑΣΟΚ",
+      "url": "https://www.newsbomb.gr/politikh/story/1765736/dimoskopisi-metron-analysis-sto-30-2-i-nd-ptosi-gia-elas-anodos-gia-pasok",
+      "pollsters": [
+        "metron"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "Δημοσκόπηση Pulse: Σαφές προβάδισμα ΝΔ - Δυναμική ισορροπία - Ντέρμπι στη 2η θέση με φρένο Τσίπρα",
+      "url": "https://www.newsbomb.gr/politikh/story/1776955/dimoskopisi-pulse-safes-provadisma-nd-dynamiki-isorropia-dermpi-sti-2i-thesi-me-freno-tsipra",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-12",
+      "title": "Δημοσκόπηση ALCO: Η δημοφιλία των υπουργών - Ποιος ευθύνεται για την ακρίβεια",
+      "url": "https://www.newsbomb.gr/politikh/story/1735332/dimoskopisi-alco-o-dendias-paramenei-makran-o-pio-epityximenos-ypourgos-akolouthei-o-pierrakakis",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-05-28",
+      "title": "Ρευστό πολιτικό σκηνικό – Όλοι στην τσίτα περιμένοντας τις δημοσκοπήσεις",
+      "url": "https://www.newsbomb.gr/meeting-point-olga-tremi/story/1738849/refsto-politiko-skiniko-oloi-stin-tsita-perimenontas-tis-dimoskopiseis",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Δημοσκόπηση Opinion Poll: Σταθερότητα ζητούν οι πολίτες και όχι διαμαρτυρία- Προβάδισμα ΝΔ με 12,6% - Ποια η δυναμική Τσίπρα και Καρυστιανού",
+      "url": "https://www.newsbomb.gr/politikh/story/1739681/dimoskopisi-opinion-poll-statherotita-zitoyn-oi-polites-kai-oxi-diamartyria-ti-lene-gia-nea-kommata",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Μαρίν Λεπέν: Αυξημένα ποσοστά στις δημοσκοπήσεις - Της δίνουν νίκη στο δεύτερο γύρο",
+      "url": "https://www.newsbomb.gr/kosmos/story/1748600/marin-lepen-afksimena-pososta-stis-dimoskopiseis-tis-dinoun-niki-sto-deytero-gyro",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-07-13",
+      "title": "Δημοσκόπηση GPO: Σταθερά μεγάλο προβάδισμα για τη ΝΔ– Βραχνάς η ακρίβεια, πώς θα ψηφίσουν οι πολίτες",
+      "url": "https://www.newsbomb.gr/politikh/story/1749363/dimoskopisi-gpo-stathera-megalo-provadisma-gia-ti-nd-vraxnas-i-akriveia-pos-tha-psifisoun-oi-polites",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-04",
+      "title": "ΠΑΣΟΚ: Τι αλλάζουν και τι σχεδιάζουν μετά την ανοδική δημοσκοπική τάση",
+      "url": "https://www.newsbomb.gr/politikh/story/1765769/pasok-emfasi-stin-paragogi-kai-tin-kathimerinotita-vlepontas-tin-anodiki-dimoskopiki-tasi",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-15",
+      "title": "Θετικές οι δημοσκοπήσεις που δείχνουν τη ΝΔ μετά τη ΔΕΘ από 25,5 μέχρι 30,6%, λένε στο Μαξίμου",
+      "url": "https://www.newsbomb.gr/politikh/story/1763595/thetikes-oi-dimoskopiseis-pou-deixnoun-ti-nd-meta-ti-deth-apo-25-5-mexri-30-6-lene-sto-maksimou",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Τα ευρήματα των δημοσκοπήσεων: Η ΝΔ πάνω από το 30%, αλλά η κάλπη παραμένει ρευστή",
+      "url": "https://www.newsbomb.gr/politikh/story/1763876/ta-evrimata-ton-dimoskopiseon-i-nd-pano-apo-to-30-alla-i-kalpi-paramenei-refsti",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-18",
+      "title": "Δημοσκόπηση MRB: Τι λένε οι πολίτες για Ισραήλ, Τουρκία, καλώδιο, θαλάσσια πάρκα και Σαμαρά",
+      "url": "https://www.newsbomb.gr/politikh/story/1764366/dimoskopisi-mrb-ti-lene-oi-polites-gia-israil-tourkia-kalodio-thalassia-parka-kai-samara",
+      "pollsters": [
+        "mrb"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "Γαλλία: Πρώτοι στις δημοσκοπήσεις Λεπέν και Μελανσόν",
+      "url": "https://www.newsbomb.gr/kosmos/story/1775225/gallia-protoi-stis-dimoskopiseis-lepen-kai-melanson",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Έχει κάνει το ΠΑΣΟΚ bullying σε ερευνητές κοινής γνώμης; Αποκάλυψη Μοσχονά, Άνω κάτω οι δημοσκόποι μετά από καταγγελία στο ΕΣΡ",
+      "url": "https://www.newsbomb.gr/manteio/story/1766820/exei-kanei-to-pasok-bullying-se-erevnites-koinis-gnomis-apokalypsi-mosxona-ano-kato-oi-dimoskopoi",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Η δημοσκόπηση «φάντασμα» που έβαλε φωτιά στο πολιτικό σκηνικό",
+      "url": "https://www.newsbomb.gr/politikh/story/1766856/i-dimoskopisi-fantasma-pou-evale-fotia-sto-politiko-skiniko",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Pulse: Προβάδισμα ΝΔ, φρενάρισμα ΕΛΑΣ και ενίσχυση ΠΑΣΟΚ",
+      "url": "https://www.newsbomb.gr/politikh/story/1771668/dimoskopisi-pulse-provadisma-nd-frenarisma-elas-kai-enisxysi-pasok",
+      "pollsters": [
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Τα άνω και τα κάτω των κομμάτων, μπορεί ο Χατζηπαντελής να  βγάλει τις σκιές απ’ τις δημοσκοπήσεις;",
+      "url": "https://www.newsbomb.gr/manteio/story/1769727/ta-ano-kai-ta-kato-ton-kommaton-borei-o-xatzipantelis-na-vgalei-tis-skies-ap-tis-dimoskopiseis",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "Πώς οι δημοσκοπήσεις που έχει το Μαξίμου οδηγούν σε αναθεώρηση της εκλογικής τακτικής - Η Τεχνητή Νοημοσύνη στο κυνήγι της ακρίβειας",
+      "url": "https://www.newsbomb.gr/politikh/story/1770244/pos-oi-dimoskopiseis-pou-exei-to-maksimou-odigoyn-se-anatheorisi-tis-eklogikis-taktikis",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Δημοσκοπήσεις: Η κοινωνία δυσανασχετεί, αλλά δεν ψηφίζει με θυμό – Το πλεονέκτημα Μητσοτάκη και το στοίχημα της αυτοδυναμίας",
+      "url": "https://www.newsbomb.gr/politikh/story/1771894/dimoskopiseis-i-koinonia-dysanasxetei-alla-den-psifizei-me-thymo-to-pleonektima-mitsotaki",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Αμερικανικές εκλογές: Είναι σωστές οι δημοσκοπήσεις για τους Δημοκρατικούς; Τι απαντούν οι New York Times",
+      "url": "https://www.newsbomb.gr/kosmos/story/1774090/amerikanikes-ekloges-einai-sostes-oi-dimoskopiseis-gia-tous-dimokratikoys-ti-lene-oi-new-york-times",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Το Μαξίμου διαβάζει τις δημοσκοπήσεις και κρατά μικρό καλάθι – Πρωτιά χωρίς αυτοδυναμία, χαμόγελα με αστερίσκους",
+      "url": "https://www.newsbomb.gr/politikh/story/1777445/to-maksimou-diavazei-tis-dimoskopiseis-kai-krata-mikro-kalathi",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Το παράδοξο των δημοσκοπήσεων: Η κοινωνία ζητά αλλαγή, αλλά ο Μητσοτάκης δεν έχει αντίπαλο",
+      "url": "https://www.newsbomb.gr/politikh/story/1777721/to-paradokso-ton-dimoskopiseon-i-koinonia-zita-allagi-alla-o-mitsotakis-den-exei-antipalo",
+      "pollsters": [],
+      "scope": "greece"
+    }
+  ]
+}
