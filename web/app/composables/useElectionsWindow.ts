@@ -1,0 +1,83 @@
+import { useElementSize } from '@vueuse/core'
+
+// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
+// (it stays where it is when the view changes). `M` are the margins of the chart; the strip of all the years stands in the bottom margin.
+export const ELW_FULL = { from: elwDay('2019-03-01'), to: elwDay('2027-06-01') }
+export const ELW_STRIP = { top: 46, h: 22 }
+const MIN_SPAN = 120
+
+export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void) => {
+  const { t, locale } = useI18n()
+  const tooltip = useTooltipStore()
+  const box = ref<HTMLElement | null>(null)
+  const svgEl = ref<SVGSVGElement>()
+  const { width, height } = useElementSize(box)
+  const view = useState('elw-window', () => ({ from: elwDay('2023-04-01'), to: elwDay('2027-04-01') }))
+  const W = computed(() => Math.max(320, width.value))
+  const H = computed(() => Math.max(260, height.value))
+  const PW = computed(() => W.value - M.l - M.r)
+  const span = computed(() => view.value.to - view.value.from)
+  const x = (day: number) => M.l + (day - view.value.from) / span.value * PW.value
+  const mx = (day: number) => M.l + (day - ELW_FULL.from) / (ELW_FULL.to - ELW_FULL.from) * PW.value
+  const inside = (px: number, pad = 0) => px >= M.l - pad && px <= W.value - M.r + pad
+  const clamp = (from: number, to: number) => {
+    const s = Math.min(ELW_FULL.to - ELW_FULL.from, Math.max(MIN_SPAN, to - from))
+    const f = Math.min(ELW_FULL.to - s, Math.max(ELW_FULL.from, from))
+    view.value = { from: f, to: f + s }
+  }
+
+  // Drag the window; `dragMove` tells whether the move was the window's (else it is a hover).
+  const dragging = ref(false)
+  let drag: { x: number, from: number, to: number, moved: boolean } | null = null
+  const onDown = (e: PointerEvent) => {
+    if (e.button !== 0) return
+    const r = svgEl.value!.getBoundingClientRect()
+    if (e.clientY - r.top > H.value - M.b + 6) return
+    drag = { x: e.clientX, from: view.value.from, to: view.value.to, moved: false }
+  }
+  const dragMove = (e: PointerEvent) => {
+    if (!drag) return false
+    const dx = e.clientX - drag.x
+    if (!drag.moved && Math.abs(dx) < 4) return true
+    if (!drag.moved) { drag.moved = true; dragging.value = true; svgEl.value?.setPointerCapture(e.pointerId); onGrab(); tooltip.hide() }
+    const days = dx / PW.value * (drag.to - drag.from)
+    clamp(drag.from - days, drag.to - days)
+    return true
+  }
+  const up = () => { drag = null; dragging.value = false }
+  const onWheel = (e: WheelEvent) => {
+    e.preventDefault()
+    tooltip.hide()
+    const r = svgEl.value!.getBoundingClientRect()
+    const at = view.value.from + (e.clientX - r.left - M.l) / PW.value * span.value
+    const k = Math.exp(e.deltaY * (e.ctrlKey ? 0.012 : 0.0016))
+    const s = Math.min(ELW_FULL.to - ELW_FULL.from, Math.max(MIN_SPAN, span.value * k))
+    const f = at - (at - view.value.from) / span.value * s
+    clamp(f, f + s)
+  }
+
+  // The strip of all the years: a press moves the window there, and a drag goes on moving it.
+  let strip = false
+  const toStrip = (e: PointerEvent) => {
+    const r = svgEl.value!.getBoundingClientRect()
+    const day = ELW_FULL.from + (e.clientX - r.left - M.l) / PW.value * (ELW_FULL.to - ELW_FULL.from)
+    clamp(day - span.value / 2, day + span.value / 2)
+  }
+  const stripDown = (e: PointerEvent) => { strip = true; svgEl.value?.setPointerCapture(e.pointerId); tooltip.hide(); toStrip(e) }
+  const stripMove = (e: PointerEvent) => { if (strip) toStrip(e) }
+  const stripUp = () => { strip = false }
+
+  // The axis: a tick every six months of a wide window, every three of a middle one, every month of a narrow one; the year at January.
+  const monthName = (yr: number, m: number) => new Intl.DateTimeFormat(locale.value, { month: 'short', timeZone: 'UTC' }).format(Date.UTC(yr, m, 1))
+  const ticks = computed(() => {
+    const step = span.value > 1500 ? 6 : span.value > 520 ? 3 : 1
+    const out: { day: number, yr: number, m: number }[] = []
+    const y0 = new Date(view.value.from * 86400000).getUTCFullYear()
+    const y1 = new Date(view.value.to * 86400000).getUTCFullYear()
+    for (let yr = y0; yr <= y1; yr++) for (let m = 0; m < 12; m += step) { const day = Date.UTC(yr, m, 1) / 86400000; if (day >= view.value.from && day <= view.value.to) out.push({ day, yr, m }) }
+    return out
+  })
+  const electionLabel = (e: ElwElection) => `${t(`elw.election.${e.type}.short`)} ${new Intl.DateTimeFormat(locale.value, { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(Date.parse(`${e.date}T00:00:00Z`))}`
+
+  return { box, svgEl, W, H, PW, view, span, x, mx, inside, clamp, dragging, onDown, dragMove, up, onWheel, stripDown, stripMove, stripUp, ticks, monthName, electionLabel }
+}

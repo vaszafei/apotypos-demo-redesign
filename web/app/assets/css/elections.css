@@ -103,3 +103,7 @@ b.elw-dot { margin-left: 2px; }
 .elw-mini-year { stroke: var(--border); }
 .elw-mini-election { stroke: var(--ink); stroke-width: 1.4; opacity: 0.7; }
 .elw-mini-window { fill: var(--card-tint); fill-opacity: 0.55; stroke: var(--ink); stroke-opacity: 0.55; cursor: grab; }
+.elw-lane-count { font-size: 11px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.elw-lane.is-hover .elw-lane-name { font-weight: 700; }
+.elw-polls circle.is-hover, .elw-polls rect.is-hover { stroke-width: 2; }
+.elw .is-dim { opacity: 0.35; transition: opacity 120ms; }

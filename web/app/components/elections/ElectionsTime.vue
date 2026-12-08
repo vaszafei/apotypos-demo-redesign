@@ -1,32 +1,16 @@
 <script setup lang="ts">
-import { useElementSize } from '@vueuse/core'
 // Εκλογές › Στον χρόνο: the date is the axis, and the axis is a window on the years since 2019 that is dragged (and zoomed with the wheel). Every election is a line with its date; its vote for each party is a large dot on it.
 // Every poll is a small dot on the day its fieldwork ended, at what it says for the party (filled: the vote estimate; a ring: the intention over the valid vote; a square: the European question).
 // The soft line is the median of the polls, named at its end; the dashed line carries the last parliamentary vote forward. Under the chart the whole range stands small, with the window on it.
 const props = defineProps<{ data: ElwData, picked: string[] }>()
-const { t, locale } = useI18n()
+const { t } = useI18n()
 const tooltip = useTooltipStore()
 const { pollTip, electionTip } = useElectionsTip()
-const box = ref<HTMLElement | null>(null)
-const { width, height } = useElementSize(box)
 const M = { l: 46, r: 24, t: 44, b: 84 }
-const MINI = { top: 46, h: 22 }
-const FULL = { from: elwDay('2019-03-01'), to: elwDay('2027-06-01') }
-const MIN_SPAN = 120
-const view = reactive({ from: elwDay('2023-04-01'), to: elwDay('2027-04-01') })
-const W = computed(() => Math.max(320, width.value))
-const H = computed(() => Math.max(260, height.value))
-const PW = computed(() => W.value - M.l - M.r)
-const span = computed(() => view.to - view.from)
-const x = (day: number) => M.l + (day - view.from) / span.value * PW.value
-const mx = (day: number) => M.l + (day - FULL.from) / (FULL.to - FULL.from) * PW.value
-const inside = (px: number, pad = 0) => px >= M.l - pad && px <= W.value - M.r + pad
-const clamp = (from: number, to: number) => {
-  const s = Math.min(FULL.to - FULL.from, Math.max(MIN_SPAN, to - from))
-  const f = Math.min(FULL.to - s, Math.max(FULL.from, from))
-  view.from = f
-  view.to = f + s
-}
+const hover = ref<Spot | null>(null)
+const focusPollster = ref<string | null>(null)
+const win = useElectionsWindow(M, () => { hover.value = null; focusPollster.value = null })
+const { box, svgEl, W, H, PW, view, x, inside, dragging, ticks, monthName, electionLabel } = win
 const max = computed(() => {
   let m = 0
   for (const k of props.picked) {
@@ -43,7 +27,7 @@ const lines = computed(() => props.picked.map((key) => {
   const series = elwSeries(polls.value.filter(p => p.scope === 'parliament'), key)
   const trend = series.length ? elwTrend(series, series[0]!.day, series[series.length - 1]!.day) : []
   const last = lastParliament.value
-  const seen = trend.filter(s => s.day >= view.from && s.day <= view.to)
+  const seen = trend.filter(s => s.day >= view.value.from && s.day <= view.value.to)
   const end = seen[seen.length - 1]
   return {
     key,
@@ -75,8 +59,6 @@ const spots = computed<Spot[]>(() => {
   }
   return out
 })
-const hover = ref<Spot | null>(null)
-const focusPollster = ref<string | null>(null)
 const near = (e: PointerEvent) => {
   const r = (e.currentTarget as SVGElement).getBoundingClientRect()
   const mxp = e.clientX - r.left
@@ -91,76 +73,22 @@ const near = (e: PointerEvent) => {
   return best
 }
 
-// Drag the window in time, the wheel zooms it at the pointer; on the small strip a press moves the window there.
-const svgEl = ref<SVGSVGElement>()
-let drag: { x: number, from: number, to: number, moved: boolean } | null = null
-const dragging = ref(false)
-const onDown = (e: PointerEvent) => {
-  if (e.button !== 0) return
-  const r = svgEl.value!.getBoundingClientRect()
-  if (e.clientY - r.top > H.value - M.b + 6) return
-  drag = { x: e.clientX, from: view.from, to: view.to, moved: false }
-}
 const move = (e: PointerEvent) => {
-  if (drag) {
-    const dx = e.clientX - drag.x
-    if (!drag.moved && Math.abs(dx) < 4) return
-    if (!drag.moved) { drag.moved = true; dragging.value = true; svgEl.value?.setPointerCapture(e.pointerId); hover.value = null; focusPollster.value = null; tooltip.hide() }
-    const days = dx / PW.value * (drag.to - drag.from)
-    clamp(drag.from - days, drag.to - days)
-    return
-  }
+  if (win.dragMove(e)) return
   const s = near(e)
   hover.value = s
   focusPollster.value = s?.poll?.pollster ?? null
   if (s) tooltip.show(s.poll ? pollTip(s.poll, s.key) : electionTip(s.election!, s.key), e)
   else tooltip.hide()
 }
-const up = () => { drag = null; dragging.value = false }
-const leave = () => { if (drag) return; hover.value = null; focusPollster.value = null; tooltip.hide() }
-const onWheel = (e: WheelEvent) => {
-  e.preventDefault()
-  tooltip.hide()
-  const r = svgEl.value!.getBoundingClientRect()
-  const at = view.from + (e.clientX - r.left - M.l) / PW.value * span.value
-  const k = Math.exp(e.deltaY * (e.ctrlKey ? 0.012 : 0.0016))
-  const s = Math.min(FULL.to - FULL.from, Math.max(MIN_SPAN, span.value * k))
-  const f = at - (at - view.from) / span.value * s
-  clamp(f, f + s)
-}
-let mini = false
-const toMini = (e: PointerEvent) => {
-  const r = svgEl.value!.getBoundingClientRect()
-  const day = FULL.from + (e.clientX - r.left - M.l) / PW.value * (FULL.to - FULL.from)
-  clamp(day - span.value / 2, day + span.value / 2)
-}
-const miniDown = (e: PointerEvent) => { mini = true; svgEl.value?.setPointerCapture(e.pointerId); tooltip.hide(); toMini(e) }
-const miniMove = (e: PointerEvent) => { if (mini) toMini(e) }
-const miniUp = () => { mini = false }
-
+const leave = () => { if (win.dragging.value) return; hover.value = null; focusPollster.value = null; tooltip.hide() }
 const dim = (p: ElwPoll) => (focusPollster.value && p.pollster !== focusPollster.value ? 0.1 : 0.7)
 const thread = computed(() => {
   if (!focusPollster.value) return []
   return props.picked.map((key) => ({ key, d: elwSeries(polls.value.filter(p => p.pollster === focusPollster.value), key).map((s, i) => `${i ? 'L' : 'M'}${x(s.day).toFixed(1)} ${y(s.v).toFixed(1)}`).join('') }))
 })
 
-// The axis: a tick every three months of a wide window, every month of a narrow one, the year at January.
-const monthName = (yr: number, m: number) => new Intl.DateTimeFormat(locale.value, { month: 'short', timeZone: 'UTC' }).format(Date.UTC(yr, m, 1))
-const ticks = computed(() => {
-  const step = span.value > 1500 ? 6 : span.value > 520 ? 3 : 1
-  const out: { day: number, yr: number, m: number }[] = []
-  const y0 = new Date(view.from * 86400000).getUTCFullYear()
-  const y1 = new Date(view.to * 86400000).getUTCFullYear()
-  for (let yr = y0; yr <= y1; yr++) for (let m = 0; m < 12; m += step) { const day = Date.UTC(yr, m, 1) / 86400000; if (day >= view.from && day <= view.to) out.push({ day, yr, m }) }
-  return out
-})
-const years = computed(() => {
-  const out: number[] = []
-  for (let yr = new Date(FULL.from * 86400000).getUTCFullYear(); yr <= 2027; yr++) out.push(yr)
-  return out
-})
 const yTicks = computed(() => elwTicks(max.value))
-const electionLabel = (e: ElwElection) => `${t(`elw.election.${e.type}.short`)} ${new Intl.DateTimeFormat(locale.value, { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(Date.parse(`${e.date}T00:00:00Z`))}`
 // The name and the votes of an election stand on the right of its line, on the left when the next election is close behind it.
 const sideOf = (e: ElwElection) => {
   const i = props.data.elections.indexOf(e)
@@ -168,13 +96,12 @@ const sideOf = (e: ElwElection) => {
   return next && x(elwDay(next.date)) - x(elwDay(e.date)) < 150 ? 'end' : 'start'
 }
 const shown = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
-const pollsMini = computed(() => polls.value.map(p => mx(elwDay(p.to))))
 </script>
 
 <template>
   <div class="elw-time">
     <div ref="box" class="elw-canvas" :class="{ 'is-dragging': dragging }">
-      <svg ref="svgEl" :width="W" :height="H" :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="t('elw.view.time')" @pointerdown="onDown" @pointermove="move" @pointerup="up" @pointercancel="up" @pointerleave="leave" @wheel="onWheel">
+      <svg ref="svgEl" :width="W" :height="H" :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="t('elw.view.time')" @pointerdown="win.onDown" @pointermove="move" @pointerup="win.up" @pointercancel="win.up" @pointerleave="leave" @wheel="win.onWheel">
         <defs><clipPath id="elw-plot"><rect :x="M.l" :y="0" :width="PW" :height="H - M.b + 2" /></clipPath></defs>
         <g class="elw-grid">
           <g v-for="v in yTicks" :key="v">
@@ -217,17 +144,7 @@ const pollsMini = computed(() => polls.value.map(p => mx(elwDay(p.to))))
             </g>
           </template>
         </g>
-        <g class="elw-mini" @pointerdown.stop="miniDown" @pointermove="miniMove" @pointerup="miniUp" @pointercancel="miniUp">
-          <rect class="elw-mini-hit" :x="M.l" :y="H - MINI.top - 6" :width="PW" :height="MINI.h + 12" />
-          <line class="elw-mini-base" :x1="M.l" :x2="W - M.r" :y1="H - MINI.top + MINI.h" :y2="H - MINI.top + MINI.h" />
-          <line v-for="(px, i) in pollsMini" :key="i" class="elw-mini-poll" :x1="px" :x2="px" :y1="H - MINI.top + MINI.h - 7" :y2="H - MINI.top + MINI.h" />
-          <g v-for="yr in years" :key="yr">
-            <line class="elw-mini-year" :x1="mx(Date.UTC(yr, 0, 1) / 86400000)" :x2="mx(Date.UTC(yr, 0, 1) / 86400000)" :y1="H - MINI.top + MINI.h" :y2="H - MINI.top + MINI.h + 4" />
-            <text class="elw-axis" :x="mx(Date.UTC(yr, 0, 1) / 86400000) + 3" :y="H - MINI.top + MINI.h + 14">{{ yr }}</text>
-          </g>
-          <line v-for="e in data.elections" :key="e.id" class="elw-mini-election" :x1="mx(elwDay(e.date))" :x2="mx(elwDay(e.date))" :y1="H - MINI.top" :y2="H - MINI.top + MINI.h" />
-          <rect class="elw-mini-window" :x="mx(view.from)" :y="H - MINI.top - 2" :width="Math.max(6, mx(view.to) - mx(view.from))" :height="MINI.h + 4" rx="3" />
-        </g>
+        <ElectionsStrip :win="win" :polls="polls" :elections="data.elections" />
       </svg>
     </div>
     <aside class="elw-side">

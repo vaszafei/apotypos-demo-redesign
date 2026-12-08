@@ -1352,6 +1352,9 @@ Object.assign(window.MESSAGES.en, {
 Object.assign(window.MESSAGES.el, {
   'elw.view.label': 'Προβολή',
   'elw.view.time': 'Στον χρόνο',
+  'elw.view.houses': 'Ανά εταιρεία',
+  'elw.houses.thread': 'Οι δημοσκοπήσεις της ίδιας εταιρείας',
+  'elw.houses.hint': 'Μια λωρίδα για κάθε εταιρεία, όλες στην ίδια κλίμακα ({lo}–{hi}%). Σύρε για να κινηθείς στον χρόνο· η ροδέλα κάνει ζουμ.',
   'elw.view.lanes': 'Από την ψήφο',
   'elw.pick.button': 'Κόμματα',
   'elw.pick.count': '{n} κόμματα',
@@ -1416,6 +1419,9 @@ Object.assign(window.MESSAGES.el, {
 Object.assign(window.MESSAGES.en, {
   'elw.view.label': 'View',
   'elw.view.time': 'Over time',
+  'elw.view.houses': 'By pollster',
+  'elw.houses.thread': 'The polls of the same pollster',
+  'elw.houses.hint': 'One lane for each pollster, all on the same scale ({lo}–{hi}%). Drag to move in time; the wheel zooms.',
   'elw.view.lanes': 'From the vote',
   'elw.pick.button': 'Parties',
   'elw.pick.count': '{n} parties',
