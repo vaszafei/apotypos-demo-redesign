@@ -55,3 +55,14 @@ export const elwSum = (list: ElwVotes[]): ElwVotes => {
   }
   return out
 }
+
+// The outlet that a poll was made for (its `client`), without the notes in brackets and the second names of the same outlet; null when the file does not say. The polls that a company paid itself are one outlet: «Αυτοχρηματοδοτούμενη».
+export const ELW_SELF = 'Αυτοχρηματοδοτούμενη'
+export function elwOutlet(p: ElwPoll): string | null {
+  if (!p.client) return null
+  const c = p.client.replace(/\s*\(.*\)$/, '').trim()
+  if (c.startsWith(ELW_SELF)) return ELW_SELF
+  if (c.startsWith('Παραπολιτικά')) return 'Παραπολιτικά'
+  if (c.startsWith('ΤΑΣΕΙΣ')) return 'ΤΑΣΕΙΣ'
+  return c.toUpperCase() === 'ALPHA' ? 'Alpha' : c
+}

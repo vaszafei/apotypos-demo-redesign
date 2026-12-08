@@ -15,9 +15,11 @@ const IN = { t: 12, b: 8 }
 interface Spot { id: string, px: number, py: number, key: string, poll: ElwPoll }
 const hover = ref<Spot | null>(null)
 const focus = ref<string | null>(null)
+// A company and one of its outlets, pointed at in the second ring.
+const focusPair = ref<{ c: string, o: string } | null>(null)
 // The window opens on the last four months (a company polls about once a month; all of them together every three days); the strip below goes to the earlier ones.
 const lastPoll = props.data.polls.reduce((m, p) => Math.max(m, elwDay(p.to)), 0)
-const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null }, { from: lastPoll + 10 - ELW_MAX_SPAN, to: lastPoll + 10 })
+const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null; focusPair.value = null }, { from: lastPoll + 10 - ELW_MAX_SPAN, to: lastPoll + 10 })
 const { box, svgEl, W, H, CW, x, inside, dragging, ticks, electionLabel } = win
 
 const inWindow = (day: number) => day >= win.view.value.from && day <= win.view.value.to
@@ -46,9 +48,28 @@ const ringParts = computed<RingPart[]>(() => {
 })
 const ringMiddle = computed<RingMiddle>(() => ({ big: String(shownPolls.value.length), bigCap: t('elw.ring.polls'), line: '', cap: '' }))
 const ringPointed = (p: RingPart): RingMiddle => ({ big: String(p.n), bigCap: t('elw.ring.polls'), line: p.name, cap: `${Math.round(p.n / Math.max(1, shownPolls.value.length) * 100)}%` })
-const onRing = (p: RingPart | null) => { focus.value = p?.key ?? null }
-const anyFocus = computed(() => !!focus.value)
-const isLit = (p: ElwPoll) => p.pollster === focus.value
+const onRing = (p: RingPart | null) => { focus.value = p?.key ?? null; focusPair.value = null }
+// The second ring: the outlets the polls of the window were made for, an arc for each outlet of each company, in the shade of its company and next to the arcs of the same company.
+const outletName = (o: string) => (o === ELW_SELF ? t('elw.ring.self') : o)
+const outletParts = computed<RingPart[]>(() => {
+  const by = new Map<string, { c: string, o: string, n: number }>()
+  for (const p of shownPolls.value) {
+    const o = elwOutlet(p)
+    if (!o) continue
+    const key = `${p.pollster}\u0000${o}`
+    const e = by.get(key) ?? { c: p.pollster, o, n: 0 }
+    e.n++
+    by.set(key, e)
+  }
+  const rank = new Map(ringParts.value.map((r, i) => [r.key, i]))
+  return [...by].sort((a, b) => (rank.get(a[1].c)! - rank.get(b[1].c)!) || b[1].n - a[1].n)
+    .map(([key, e]) => ({ key, name: outletName(e.o), group: e.c, n: e.n, color: ringParts.value[rank.get(e.c)!]!.color }))
+})
+const outletMiddle = computed<RingMiddle>(() => ({ big: String(new Set(outletParts.value.map(p => p.name)).size), bigCap: t('elw.ring.outlet'), line: '', cap: '' }))
+const outletPointed = (p: RingPart): RingMiddle => ({ big: String(p.n), bigCap: t('elw.ring.polls'), line: p.name, cap: p.group ?? '' })
+const onOutlet = (p: RingPart | null) => { focus.value = null; focusPair.value = p ? { c: p.group!, o: p.key.split('\u0000')[1]! } : null }
+const anyFocus = computed(() => !!focus.value || !!focusPair.value)
+const isLit = (p: ElwPoll) => (focus.value ? p.pollster === focus.value : !!focusPair.value && p.pollster === focusPair.value.c && elwOutlet(p) === focusPair.value.o)
 
 // MOCK: the name of the company along a vertical line at each poll (not closer than 12 px to the one before).
 const labels = computed(() => {
@@ -114,11 +135,12 @@ const move = (e: PointerEvent) => {
   const { dot, election } = near(e)
   hover.value = dot
   focus.value = dot?.poll.pollster ?? null
+  focusPair.value = null
   if (dot) tooltip.show(pollTip(dot.poll, dot.key), e)
   else if (election) tooltip.show(electionTip(election), e)
   else tooltip.hide()
 }
-const leave = () => { if (dragging.value) return; hover.value = null; focus.value = null; tooltip.hide() }
+const leave = () => { if (dragging.value) return; hover.value = null; focus.value = null; focusPair.value = null; tooltip.hide() }
 const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
 </script>
 
@@ -169,6 +191,11 @@ const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
       <div class="elw-map-ringbox"><PlegmaRing :min-r="36" :max-r="54" :parts="ringParts" :middle="ringMiddle" :pointed="ringPointed" @hover="onRing" /></div>
       <ul class="elw-map-legend is-column">
         <li v-for="p in ringParts" :key="p.key" :class="{ 'is-on': focus === p.key }" @pointerenter="focus = p.key" @pointerleave="focus = null"><i class="elw-dot" :style="{ background: p.color }" />{{ p.name }} <b>{{ p.n }}</b></li>
+      </ul>
+      <h3 class="plegma-view-title">{{ t('elw.ring.outlets') }}</h3>
+      <div class="elw-map-ringbox"><PlegmaRing :sorted="false" :min-r="36" :max-r="54" :parts="outletParts" :middle="outletMiddle" :pointed="outletPointed" @hover="onOutlet" /></div>
+      <ul class="elw-map-legend is-column">
+        <li v-for="p in outletParts" :key="p.key" :class="{ 'is-on': focusPair?.c === p.group && focusPair?.o === p.key.split('\u0000')[1] }" @pointerenter="focusPair = { c: p.group!, o: p.key.split('\u0000')[1]! }; focus = null" @pointerleave="focusPair = null"><i class="elw-dot" :style="{ background: p.color }" />{{ p.name }} <small>{{ p.group }}</small> <b>{{ p.n }}</b></li>
       </ul>
     </aside>
   </div>
