@@ -1,15 +1,18 @@
 <script setup lang="ts">
-// The parties to follow, one or more: every chart of Εκλογές shows only them, each in its own color. It opens as the picker of the speeches does (assets/date-range.css).
-defineProps<{ parties: { key: string, n: number }[] }>()
+// The parties and the polling companies to follow, one or more of each: the chart of Εκλογές shows only their polls, each party in its own color. It opens as the picker of the speeches does (assets/date-range.css).
+defineProps<{ parties: { key: string, n: number }[], companies: string[] }>()
 const picked = defineModel<Set<string>>({ required: true })
+const houses = defineModel<Set<string>>('houses', { required: true })
 const { t } = useI18n()
 const open = ref(false)
-const toggle = (key: string) => {
-  const next = new Set(picked.value)
+const flip = (set: Set<string>, key: string) => {
+  const next = new Set(set)
   if (!next.delete(key)) next.add(key)
-  picked.value = next
+  return next
 }
-const label = computed(() => (picked.value.size === 1 ? t(`elw.party.${[...picked.value][0]}`) : picked.value.size ? t('elw.pick.count', { n: fmtInt(picked.value.size) }) : t('elw.pick.button')))
+const toggle = (key: string) => { picked.value = flip(picked.value, key) }
+const toggleHouse = (name: string) => { houses.value = flip(houses.value, name) }
+const label = computed(() => t('elw.pick.both', { n: fmtInt(picked.value.size), m: fmtInt(houses.value.size) }))
 const root = ref<HTMLElement | null>(null)
 onMounted(() => {
   const away = (e: PointerEvent) => { if (open.value && root.value && !root.value.contains(e.target as Node)) open.value = false }
@@ -37,9 +40,17 @@ onMounted(() => {
             </button>
           </li>
         </ul>
+        <p class="story-pick-head">{{ t('elw.pick.companies') }}</p>
+        <ul class="story-pick-outlets">
+          <li v-for="c in companies" :key="c">
+            <button type="button" class="story-pick-outlet" :aria-pressed="tf(houses.has(c))" @click="toggleHouse(c)">
+              <i class="story-pick-check" :style="{ '--c': 'var(--ink)' }" /><span class="story-pick-name">{{ c }}</span>
+            </button>
+          </li>
+        </ul>
         <div class="story-pick-foot">
           <span>{{ t('elw.pick.hint') }}</span>
-          <button type="button" class="button story-pick-clear" :disabled="!picked.size" @click="picked = new Set()">{{ t('elw.pick.clear') }}</button>
+          <button type="button" class="button story-pick-clear" :disabled="!picked.size && !houses.size" @click="picked = new Set(); houses = new Set()">{{ t('elw.pick.clear') }}</button>
         </div>
       </div>
     </div>

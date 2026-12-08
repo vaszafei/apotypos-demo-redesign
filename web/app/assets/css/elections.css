@@ -1,7 +1,9 @@
 /* Εκλογές as a plegma (components/elections): the world behind, the chart on it, glass cards at the side. */
-.plegma-orbit.elw { position: relative; inset: auto; z-index: 1; height: calc(100svh - 120px); min-height: 620px; padding: 0 0 var(--space-3); display: grid; grid-template-columns: minmax(0, 1fr) 270px; grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "bar bar" "main side"; gap: var(--space-3) var(--space-4); }
-.elw .elw-bar { grid-area: bar; display: flex; align-items: center; justify-content: flex-end; gap: var(--space-3); pointer-events: auto; }
-.elw .elw-pick .story-pick-pop { left: auto; right: 0; }
+.plegma-orbit.elw { position: relative; inset: auto; z-index: 1; height: calc(100svh - 120px); min-height: 620px; padding: 0 0 var(--space-3); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "bar" "main"; gap: var(--space-3) var(--space-4); }
+.elw .elw-bar { grid-area: bar; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); pointer-events: auto; }
+.elw .elw-pick .story-pick-pop { left: auto; right: 0; grid-template-columns: 540px; }
+.elw .elw-pick .story-pick-outlets { grid-template-columns: repeat(3, minmax(0, 1fr)); max-height: none; overflow: visible; }
+.elw .elw-pick .story-pick-head + .story-pick-outlets + .story-pick-head { margin-top: var(--space-3); }
 .elw .elw-time { display: contents; }
 .elw .elw-canvas { grid-area: main; min-width: 0; min-height: 0; pointer-events: auto; position: relative; }
 .elw .elw-canvas svg { position: absolute; inset: 0; display: block; overflow: visible; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }

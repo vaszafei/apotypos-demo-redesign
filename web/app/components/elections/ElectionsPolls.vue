@@ -3,7 +3,7 @@ import { ELW_MAX_SPAN } from '~/composables/useElectionsWindow'
 import type { Tip } from '~/stores/tooltip'
 // Εκλογές › Δημοσκοπήσεις: one chart, the date on the axis (a window of four months at most, dragged and zoomed, with the strip of all the years under it) and the share on the other. Every poll of the kind of the tab is a dot for each party, in the color
 // of the party; there are no lines between them. The scale is stretched for the small parties (the square root of the share), so they stand apart. The name of each party stands at the right, at the median of its polls in the window. A line for every election in the window (the votes of the parties are in its tooltip).
-// Pointing at a dot (or a company of the list) lights the dots of that company.
+// Pointing at a dot lights the dots of that company.
 const props = defineProps<{ data: ElwData, picked: string[] }>()
 const { t } = useI18n()
 const tooltip = useTooltipStore()
@@ -59,7 +59,6 @@ const names = computed(() => {
   }
   return list
 })
-const companies = computed(() => props.data.pollsters.map(h => ({ name: h.name, n: seen.value.filter(p => p.pollster === h.name).length })).filter(h => h.n > 0))
 
 const inWin = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
 function sideOf(e: ElwElection) {
@@ -132,13 +131,5 @@ const fade = (name: string) => (focus.value && focus.value !== name ? 0.1 : 0.9)
         <ElectionsStrip :win="win" :polls="data.polls" :elections="data.elections" :height="M.b" />
       </svg>
     </div>
-    <aside class="elw-side">
-      <section class="elw-card">
-        <h3 class="plegma-view-title">{{ t('elw.pollsters.title') }} · {{ companies.length }}</h3>
-        <ul class="elw-pollsters">
-          <li v-for="c in companies" :key="c.name" :class="{ 'is-focus': focus === c.name }" @pointerenter="focus = c.name" @pointerleave="focus = null"><span>{{ c.name }}</span><b>{{ fmtInt(c.n) }}</b></li>
-        </ul>
-      </section>
-    </aside>
   </div>
 </template>
