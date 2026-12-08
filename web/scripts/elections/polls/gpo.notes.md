@@ -4,14 +4,14 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 ## Result
 
-- 22 national polls, 2024-01-11 → 2026-10-19. Eighteen are parliamentary, four are European Parliament questions (January, February, April and May 2024).
+- 23 national polls, 2024-01-11 → 2026-10-19. Nineteen are parliamentary, four are European Parliament questions (January, February, April and May 2024).
 - Clients: Parapolitika / Παραπολιτικά 90,1 FM, Flash.gr and iefimerida. Source tier: `pollster-document` — GPO's own PDF or GPO-branded chart image, hosted by the client and linked from its article.
 - Every record carries GPO's printed ταυτότητα, either in the PDF, in a `tautotita` image published with the article, or in the identity block printed in the article text. The 2026 PDFs leave the εντολέας field blank on some pages; the article and the second part name iefimerida. The 2025-03 PDF names Flash.gr as client.
 - The June 2025 PDF's p.23 intention chart was read in this pass, so `gpo-2025-06-13` now has both intention and estimate. The earlier pass had stored the estimate only.
 
-## Added in the second GPO pass
+## Added in the second and third GPO passes
 
-Eight records from Parapolitika chart images plus a printed ταυτότητα:
+Nine records from Parapolitika/Iefimerida chart images plus a printed ταυτότητα:
 
 - **2024-04-22, European, n=1,400.** Identity printed in the article text (`ΧΡΟΝΙΚΗ ΠΕΡΙΟΔΟΣ 17-22/04/2024`). Intention and estimate.
 - **2025-01-29, parliament, n=1,000.** Ταυτότητα image in the 2025-02-03 article. Intention only.
@@ -20,6 +20,7 @@ Eight records from Parapolitika chart images plus a printed ταυτότητα:
 - **2025-10-11, parliament, n=1,000.** Ταυτότητα image in the 2025-10-13 article. Intention and estimate.
 - **2025-12-13, parliament, n=1,000.** Βαρόμετρο 2025; ταυτότητα image. Intention and estimate.
 - **2026-01-15, parliament, n=1,000.** Ταυτότητα image in the 2026-01-18 article. Intention and estimate.
+- **2026-06-25, parliament, n=1,000.** GPO/Parapolitika chart hosted by Iefimerida (also on Flash.gr as a screenshot). The printed ταυτότητα reads 23-25 June 2026, n=1,000, 65% CATI / 35% online, ±2.95%. Intention and estimate.
 - **2026-09-16, parliament, n=1,000.** Ταυτότητα image in the 2026-09-21 article. Intention and estimate.
 
 ## Gaps
@@ -27,7 +28,7 @@ Eight records from Parapolitika chart images plus a printed ταυτότητα:
 - **2023:** the October 2023 PDF is image-only and has no ταυτότητα page. The November and December 2023 chart images are readable, but no pollster-printed sample was found. They are not records yet.
 - **2024:** January, February, April, May and November are in the file. September, October and December 2024 chart images and article leads exist, but no printed ταυτότητα was found in the Parapolitika article galleries or text.
 - **2025:** January, February, March, April (two releases), June, September, October and December are in the file. A 2025-06-04 article reports a GPO poll but prints no identity; July, August and November 2025 also lack a printed ταυτότητα in the available articles.
-- **2026:** January, February, March, April, July, September and October are in the file. The 2026-01-28, 2026-06-27, May, August, November and December 2026 releases are missing or lack a printed ταυτότητα. The 2026-09-09 and 2026-09-19 articles report the 8 September and 14-16 September fieldwork respectively; only the latter carries a ταυτότητα image.
+- **2026:** January, February, March, April, June, July, September and October are in the file. The 2026-01-28, May, August, November and December 2026 releases are missing or lack a printed ταυτότητα. The 2026-09-09 and 2026-09-19 articles report the 8 September and 14-16 September fieldwork respectively; only the latter carries a ταυτότητα image.
 - `gpo.gr` has no posts or media after 2020. The outlet corpus and the Parapolitika article pages are the route to the missing releases.
 
 ## Format quirks
@@ -40,7 +41,7 @@ Eight records from Parapolitika chart images plus a printed ταυτότητα:
 
 ## Sum checks
 
-- All stored intention/estimate sets sum to 99.5–100.5, except the April 2025 intention chart (101.0 as printed) and the September 2026 intention chart (100.3 as printed, from rounding).
+- All stored intention/estimate sets sum to 99.5–100.5, except the April 2025 intention chart (101.0 as printed). The June 2026 intention chart sums to 100.5 and the September 2026 intention chart to 100.3, both as printed (rounding).
 
 ## New keys
 
@@ -48,4 +49,4 @@ Eight records from Parapolitika chart images plus a printed ταυτότητα:
 
 ## Effort
 
-- 22 releases: 6 PDFs parsed with `pdftotext -layout` and 16 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika article pages. Party order and a few truncated labels checked by eye.
+- 23 releases: 6 PDFs parsed with `pdftotext -layout` and 17 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika/Iefimerida article pages. Party order and a few truncated labels checked by eye.
