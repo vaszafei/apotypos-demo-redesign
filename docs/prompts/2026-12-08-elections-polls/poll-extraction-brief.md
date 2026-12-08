@@ -43,7 +43,7 @@ Be polite in general:
 The file's top level is `{ "pollster": "<slug>", "generated": "<ISO date>", "polls": [...] }`, sorted by `fieldworkEnd`. Each poll is:
 
 ```
-{ "id": "<slug>-<fieldworkEnd>", "pollster": "<Display Name>", "client": "...",
+{ "id": "<slug>-<fieldworkEnd>", "pollster": "<Display Name>", "client": "...", "clientSlug": "<slug in outlets.meta.json>" | null,
   "fieldworkStart": "YYYY-MM-DD", "fieldworkEnd": "YYYY-MM-DD", "published": "YYYY-MM-DD" | null,
   "sample": 1000, "method": "CATI" | "CAWI" | "CATI+CAWI" | "F2F" | ... | null, "scope": "national",
   "sourceTier": "pollster-site" | "pollster-document",
@@ -55,6 +55,7 @@ The file's top level is `{ "pollster": "<slug>", "generated": "<ISO date>", "pol
   "notes": "..." | null }
 ```
 
+- `client` is the outlet the poll was made for, in a normalised spelling. `clientSlug` is its entry in `outlets.meta.json`; it is `null` only when the document prints no client. When the printed client spelling differs from the normalised one (for example the `Αυτοχρηματοδοτούμενη …` variants, `ALPHA`, `ΠΡΩΤΟ ΘΕΜΑ`), keep the printed text in `notes`.
 - Store values exactly as printed. Don't rescale, round, or compute one figure set from the other.
 - If "Άκυρο/Λευκό/Αποχή" is printed as one figure, store it under `blank_invalid` and say so in `notes`.
 - If only the valid-vote chart ("επί των εγκύρων") exists, store it as `intention` and flag it in `notes`.

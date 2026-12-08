@@ -5,7 +5,8 @@
     {
       "id": "opinion-poll-2023-09-26",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2023-09-21",
       "fieldworkEnd": "2023-09-26",
       "published": "2023-09-28",
@@ -63,7 +64,8 @@
     {
       "id": "opinion-poll-2023-11-15",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2023-11-13",
       "fieldworkEnd": "2023-11-15",
       "published": "2023-11-17",
@@ -124,7 +126,8 @@
     {
       "id": "opinion-poll-2023-12-15",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2023-12-13",
       "fieldworkEnd": "2023-12-15",
       "published": "2023-12-19",
@@ -185,6 +188,7 @@
       "id": "opinion-poll-2024-01-12",
       "pollster": "Opinion Poll",
       "client": "THE TOC",
+      "clientSlug": "the-toc",
       "fieldworkStart": "2024-01-09",
       "fieldworkEnd": "2024-01-12",
       "published": "2024-01-15",
@@ -246,7 +250,8 @@
     {
       "id": "opinion-poll-2024-02-16",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-02-13",
       "fieldworkEnd": "2024-02-16",
       "published": "2024-02-21",
@@ -308,7 +313,8 @@
     {
       "id": "opinion-poll-2024-02-27",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-02-26",
       "fieldworkEnd": "2024-02-27",
       "published": "2024-03-02",
@@ -366,7 +372,8 @@
     {
       "id": "opinion-poll-2024-03-20",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-03-15",
       "fieldworkEnd": "2024-03-20",
       "published": "2024-03-22",
@@ -431,7 +438,8 @@
     {
       "id": "opinion-poll-2024-04-10",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-04-08",
       "fieldworkEnd": "2024-04-10",
       "published": "2024-04-12",
@@ -495,7 +503,8 @@
     {
       "id": "opinion-poll-2024-05-16",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-05-15",
       "fieldworkEnd": "2024-05-16",
       "published": "2024-05-21",
@@ -556,7 +565,8 @@
     {
       "id": "opinion-poll-2024-06-01",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-05-29",
       "fieldworkEnd": "2024-06-01",
       "published": "2024-06-04",
@@ -617,7 +627,8 @@
     {
       "id": "opinion-poll-2024-09-03",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-08-27",
       "fieldworkEnd": "2024-09-03",
       "published": "2024-09-04",
@@ -667,7 +678,8 @@
     {
       "id": "opinion-poll-2024-09-27",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-09-24",
       "fieldworkEnd": "2024-09-27",
       "published": "2024-10-01",
@@ -717,7 +729,8 @@
     {
       "id": "opinion-poll-2024-11-12",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2024-11-07",
       "fieldworkEnd": "2024-11-12",
       "published": "2024-11-15",
@@ -782,7 +795,8 @@
     {
       "id": "opinion-poll-2024-12-13",
       "pollster": "Opinion Poll",
-      "client": "tomanifesto",
+      "client": "toManifesto",
+      "clientSlug": "tomanifesto",
       "fieldworkStart": "2024-12-11",
       "fieldworkEnd": "2024-12-13",
       "published": "2024-12-17",
@@ -850,7 +864,8 @@
     {
       "id": "opinion-poll-2025-01-10",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-01-08",
       "fieldworkEnd": "2025-01-10",
       "published": "2025-01-15",
@@ -918,7 +933,8 @@
     {
       "id": "opinion-poll-2025-03-18",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-03-14",
       "fieldworkEnd": "2025-03-18",
       "published": "2025-03-20",
@@ -986,7 +1002,8 @@
     {
       "id": "opinion-poll-2025-05-02",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-04-28",
       "fieldworkEnd": "2025-05-02",
       "published": "2025-05-06",
@@ -1051,7 +1068,8 @@
     {
       "id": "opinion-poll-2025-05-21",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-05-19",
       "fieldworkEnd": "2025-05-21",
       "published": "2025-05-23",
@@ -1119,7 +1137,8 @@
     {
       "id": "opinion-poll-2025-06-05",
       "pollster": "Opinion Poll",
-      "client": "LIBRE",
+      "client": "Libre",
+      "clientSlug": "libre",
       "fieldworkStart": "2025-06-02",
       "fieldworkEnd": "2025-06-05",
       "published": "2025-06-10",
@@ -1187,7 +1206,8 @@
     {
       "id": "opinion-poll-2025-07-04",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-07-02",
       "fieldworkEnd": "2025-07-04",
       "published": "2025-07-08",
@@ -1255,7 +1275,8 @@
     {
       "id": "opinion-poll-2025-09-10",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-09-08",
       "fieldworkEnd": "2025-09-10",
       "published": "2025-09-12",
@@ -1323,7 +1344,8 @@
     {
       "id": "opinion-poll-2025-10-10",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-10-07",
       "fieldworkEnd": "2025-10-10",
       "published": "2025-10-14",
@@ -1384,7 +1406,8 @@
     {
       "id": "opinion-poll-2025-12-16",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2025-12-11",
       "fieldworkEnd": "2025-12-16",
       "published": "2025-12-18",
@@ -1452,7 +1475,8 @@
     {
       "id": "opinion-poll-2026-01-16",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-01-14",
       "fieldworkEnd": "2026-01-16",
       "published": "2026-01-20",
@@ -1520,7 +1544,8 @@
     {
       "id": "opinion-poll-2026-03-06",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-03-04",
       "fieldworkEnd": "2026-03-06",
       "published": "2026-03-12",
@@ -1588,7 +1613,8 @@
     {
       "id": "opinion-poll-2026-04-30",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-04-27",
       "fieldworkEnd": "2026-04-30",
       "published": "2026-04-30",
@@ -1656,7 +1682,8 @@
     {
       "id": "opinion-poll-2026-05-29",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-05-27",
       "fieldworkEnd": "2026-05-29",
       "published": "2026-06-02",
@@ -1730,7 +1757,8 @@
     {
       "id": "opinion-poll-2026-09-15",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-09-11",
       "fieldworkEnd": "2026-09-15",
       "published": "2026-09-16",
@@ -1804,7 +1832,8 @@
     {
       "id": "opinion-poll-2026-10-12",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-10-07",
       "fieldworkEnd": "2026-10-12",
       "published": "2026-10-13",
@@ -1872,7 +1901,8 @@
     {
       "id": "opinion-poll-2026-11-13",
       "pollster": "Opinion Poll",
-      "client": "ACTION 24",
+      "client": "Action 24",
+      "clientSlug": "action-24",
       "fieldworkStart": "2026-11-10",
       "fieldworkEnd": "2026-11-13",
       "published": "2026-11-17",
