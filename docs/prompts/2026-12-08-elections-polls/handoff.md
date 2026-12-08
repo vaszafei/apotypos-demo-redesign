@@ -1,15 +1,15 @@
 ---
 artifact_contract: "ce-handoff/v1"
 created_at: "2026-12-08T17:30:00Z"
-title: "Εκλογές: 261 poll records; MRB 15, Marc 9, Pulse 27; 2,622 links; 155 leads"
-summary: "Seven MRB, one Marc and seven Pulse records were added from the pollsters' branded charts. Coverage is 260 of 261 records with 2,622 links. Leads fell from 240 to 155: Marc 53, GPO 50, MRB 34, Prorata 6, Pulse 4, Interview 3, Real Polls 3, Opinion Poll 2. The next session should start with the Marc later releases and their missing printed ταυτότητα."
+title: "Εκλογές: 264 poll records; GPO 23, Pulse 28, Real Polls 21; 2,638 links; 146 leads"
+summary: "Eight MRB/Pulse/GPO/Real Polls records were added across two continuation passes from the pollsters' branded charts. Coverage is 263 of 264 records with 2,638 links. Leads fell from 240 to 146: Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Pulse has no leads left. The next session should start with the Marc later releases and their missing printed ταυτότητα."
 keywords: ["elections", "ekloges", "polls", "dimoskopiseis", "metron-analysis", "opinion-poll", "mrb", "alco", "gpo", "interview", "parapolitika", "marc", "prorata", "pulse-rc", "real-polls", "ownership", "outlets", "coverage", "leads"]
 cwd: "/home/zafnitlab/Documents/apotypos-demo-redesign"
-resume_focus: "Work the 155 leads: Marc's Dec 2024 → Nov 2026 releases need a printed ταυτότητα; then GPO and MRB gaps, then the remaining Pulse 2025 releases. After that, build the two-layer ownership/commission view for the Εκλογές page."
+resume_focus: "Work the 146 leads: Marc's Dec 2024 → Nov 2026 releases need a printed ταυτότητα; then the GPO and MRB gaps. Pulse and Real Polls have only a few leads left. After that, build the two-layer ownership/commission view for the Εκλογές page."
 repository: "github.com/vaszafei/apotypos-demo-redesign"
 repo_root_sha: "7e07496eb580d9bb6dcf0c9d72f5c103f293bd53"
 branch: "claude/analyses-restyle"
-head: "7a2b369"
+head: "673e156"
 ---
 
 # Εκλογές: polls, ownership, outlet coverage
@@ -31,13 +31,13 @@ head: "7a2b369"
 | Opinion Poll | 30 | 2023-09-26 | 2026-11-13 | complete as found |
 | MRB | 15 | 2024-01-24 | 2026-11-27 | seven later releases added; 2023 and parts of 2024–2026 still missing |
 | Alco | 32 | 2023-09-28 | 2026-11-17 | complete as published |
-| GPO | 22 | 2024-01-11 | 2026-10-19 | 2023 and parts of 2024–2026 still missing |
+| GPO | 23 | 2024-01-11 | 2026-10-19 | June 2026 added; 2023 and parts of 2024–2026 still missing |
 | Marc | 9 | 2023-11-16 | 2024-10-26 | October 2024 added; later releases lack a printed ταυτότητα |
 | Interview | 55 | 2023-12-08 | 2026-11-22 | Dec 2026 lead pending |
 | Prorata | 16 | 2023-11-20 | 2026-12-02 | as published |
-| Pulse RC | 27 | 2023-09-27 | 2026-11-14 | seven 2026 releases added; Nov 2025–Jan 2026 and May 2026 still missing |
-| Real Polls | 20 | 2023-11-29 | 2026-11-09 | partial; one side of the pair often missing |
-| **Total** | **261** | | | 10 pollsters |
+| Pulse RC | 28 | 2023-09-27 | 2026-11-14 | January and seven later 2026 releases added; Nov/Dec 2025 and May 2026 still missing |
+| Real Polls | 21 | 2023-11-29 | 2026-11-09 | November 2024 added; some polls have only one side of the pair |
+| **Total** | **264** | | | 10 pollsters |
 
 Counts are records, not distinct polls: MRB and Prorata have separate European/parliamentary records from the same fieldwork; Metron, Opinion Poll, GPO and Pulse also have EU records.
 
@@ -71,14 +71,22 @@ Later Marc releases were found as Marc-branded charts on client sites, but none 
 - 2026-10-20, n=1,107 — intention and estimate.
 - 2026-11-14, n=1,109 — intention and estimate; estimate sums to 99.5 as printed.
 
-Pulse is at 27 records. Nov/Dec 2025, Jan 2026 and May 2026 still need a deck with a printed ταυτότητα.
+Pulse is at 27 records at this stage. Nov/Dec 2025 and May 2026 still need a deck with a printed ταυτότητα.
+
+### Other leads (+3)
+
+- **GPO 2026-06-25, n=1,000, Παραπολιτικά.** GPO/Parapolitika chart hosted by Iefimerida and Flash.gr, with the printed ταυτότητα: 23-25 June 2026, 65% CATI / 35% online, ±2.95%. Intention 100.5 and estimate 100.0 as printed.
+- **Pulse 2026-01-19, n=1,123, ΣΚΑΪ.** Full Pulse deck on Ta Nea (`pulse-dimoskopisi-22/23.webp`), footer ταυτότητα 16-19 January 2026. Intention and estimate both 100.0. This clears the last Pulse lead.
+- **Real Polls 2024-11-13, n=1,759, ALPHA.** Iefimerida gallery with intention (`real-poll3.png`), estimate (`real-poll1.png`) and the printed `real-poll8.png` ταυτότητα: 12-13 Nov 2024, telephone interviews, ±3%. Estimate 99.7 as printed.
+
+GPO is at 23, Pulse at 28 and Real Polls at 21. The remaining Prorata, Interview and Opinion Poll leads are local/party-primary or thematic surveys, not national vote-intention polls.
 
 ### Coverage and leads
 
-- Coverage: **260 of 261 records**, **2,622 article links**. `real-polls-2023-11-29` is still the only record without coverage.
-- Leads: **155** articles nested under the eight scraped outlets, still naming a pollster but outside every matching poll window:
-  - Marc 53, GPO 50, MRB 34, Prorata 6, Pulse 4, Interview 3, Real Polls 3, Opinion Poll 2.
-- The lead drop (240 → 155) is from the new MRB/Pulse windows and the October 2024 Marc record. Marc is now the biggest set because its later charts lack a printed ταυτότητα.
+- Coverage: **263 of 264 records**, **2,638 article links**. `real-polls-2023-11-29` is still the only record without coverage.
+- Leads: **146** articles nested under the eight scraped outlets, still naming a pollster but outside every matching poll window:
+  - Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2.
+- The lead drop (240 → 146) is from the new MRB/Pulse/Real Polls windows, the GPO June release and the October 2024 Marc record. Marc is now the biggest set because its later charts lack a printed ταυτότητα. Pulse has no leads left.
 
 ## Previous work carried forward
 
@@ -129,7 +137,7 @@ web/scripts/elections/polls/
     README.md
 ```
 
-The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; this pass is `0d89155` (MRB), `f88fa7b` (Marc), `abe77ca` (Pulse), `ea631e6` (coverage/leads) and `7a2b369` (docs) on `claude/analyses-restyle`.
+The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; this pass is `0d89155` (MRB), `f88fa7b` (Marc), `abe77ca` (Pulse), `ea631e6` (coverage/leads), `7a2b369` (docs), `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024) and `673e156` (coverage/leads) on `claude/analyses-restyle`.
 
 ## Important data caveats
 
@@ -159,14 +167,15 @@ The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second 
 ## Next session starts here
 
 1. **Marc (53 leads; 9 records through 2024-10-26).** The Dec 2024 → Nov 2026 charts are on Iefimerida, Flash.gr and Naftemporiki, but no checked article carries the printed ταυτότητα. Look for the full deck or the ταυτότητα on the client pages (ANT1, Proto Thema), or on Marc's social accounts. The Sept 2026 chart set is complete; it is the best next candidate.
-2. **GPO (50 leads).** Still missing: 2023; September, October and December 2024; the late-May/early-June release behind the 2025-06-04 article, July, August and November 2025; 2026-01-28, May, June, August, November and December 2026. The Parapolitika galleries for these leads were checked for `tautotita` images; none were found.
+2. **GPO (46 leads).** Still missing: 2023; September, October and December 2024; the late-May/early-June release behind the 2025-06-04 article, July, August and November 2025; 2026-01-28, May, August, November and December 2026. The Parapolitika galleries for these leads were checked for `tautotita` images; none were found. The June 2026 release is now in.
 3. **MRB (34 leads).** Mostly 2023, early 2024 and the 2025-2026 thematic releases. The nearest full records are the 2024-12-18 intention first half and the 2026-05-07 estimate second half.
-4. **Pulse (4 leads).** Nov/Dec 2025, Jan 2026 and May 2026. The Pulse posts do not print dates/sample and the SKAI links do not resolve to the decks; find the full decks.
-5. **Interview December 2026 (3 leads).** The 2026-12-08 release is reported by Flash.gr and Proto Thema but had no presentation PDF on the `ereynes-2026` page. Re-check before leaving it as a gap.
-6. **Complete the outlet scrape:** Kathimerini (403; `webfetch` can reach the tag page, scripted requests cannot) and ANT1/antenna.gr (no usable poll tag).
-7. **Then build the page layer:** compact fixture from results + polls; two-layer ownership/commission graph; coverage overlay; 2–3 Εκλογές mocks.
+4. **Pulse (no leads).** The remaining gaps are Nov/Dec 2025 and May 2026; their posts do not print dates/sample and the SKAI links do not resolve to the decks.
+5. **Real Polls (2 leads).** Both are local/party-primary or already-covered dates; the November 2024 ALPHA deck is now in.
+6. **Interview December 2026 (3 leads).** The 2026-12-08 release is reported by Flash.gr and Proto Thema but had no presentation PDF on the `ereynes-2026` page. Re-check before leaving it as a gap.
+7. **Complete the outlet scrape:** Kathimerini (403; `webfetch` can reach the tag page, scripted requests cannot) and ANT1/antenna.gr (no usable poll tag).
+8. **Then build the page layer:** compact fixture from results + polls; two-layer ownership/commission graph; coverage overlay; 2–3 Εκλογές mocks.
 
-Commit/PR status: the MRB pass is `0d89155`, the Marc pass is `f88fa7b`, the Pulse pass is `abe77ca`, the coverage/leads refresh is `ea631e6`, and the docs are `7a2b369`. Nothing has been pushed, and no PR is open for this branch yet.
+Commit/PR status: the MRB pass is `0d89155`, the Marc pass is `f88fa7b`, the Pulse pass is `abe77ca`, the coverage/leads refresh is `ea631e6`, the docs are `7a2b369`, the GPO June add is `0fbef40`, the Pulse January add is `758a29a`, the Real Polls November add is `c0be8c8`, and the latest coverage/leads refresh is `673e156`. Nothing has been pushed, and no PR is open for this branch yet.
 
 ## How to resume
 
