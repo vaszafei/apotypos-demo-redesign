@@ -2,7 +2,7 @@
 artifact_contract: "ce-handoff/v1"
 created_at: "2026-12-08T17:30:00Z"
 title: "Εκλογές: 264 poll records; GPO 23, Pulse 28, Real Polls 21; 2,638 links; 146 leads"
-summary: "Eight MRB/Pulse/GPO/Real Polls records were added across two continuation passes from the pollsters' branded charts. Coverage is 263 of 264 records with 2,638 links. Leads fell from 240 to 146: Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Pulse has no leads left. The next session should start with the Marc later releases and their missing printed ταυτότητα."
+summary: "Eighteen records were added across two continuation passes: seven MRB, one Marc, eight Pulse, one GPO and one Real Polls. Coverage is 263 of 264 records with 2,638 links. Leads fell from 240 to 146: Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Pulse has no leads left. The next session should start with the Marc later releases and their missing printed ταυτότητα."
 keywords: ["elections", "ekloges", "polls", "dimoskopiseis", "metron-analysis", "opinion-poll", "mrb", "alco", "gpo", "interview", "parapolitika", "marc", "prorata", "pulse-rc", "real-polls", "ownership", "outlets", "coverage", "leads"]
 cwd: "/home/zafnitlab/Documents/apotypos-demo-redesign"
 resume_focus: "Work the 146 leads: Marc's Dec 2024 → Nov 2026 releases need a printed ταυτότητα; then the GPO and MRB gaps. Pulse and Real Polls have only a few leads left. After that, build the two-layer ownership/commission view for the Εκλογές page."
