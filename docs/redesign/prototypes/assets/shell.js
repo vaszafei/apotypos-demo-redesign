@@ -56,7 +56,7 @@
     { key: 'world', tabs: [['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
       ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
       ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
-      ['elections', '/elections-overview', [['elections.overview', '/elections-overview'], ['elections.world', '/elections-world'], ['elections.reach', '/elections'], ['elections.outlets', '/elections/outlets'], ['elections.owners', '/elections/owners'], ['elections.topics', '/elections/topics'], ['elections.bylines', '/elections/bylines']]]] }
+      ['elections', '/elections-overview', [['elections.overview', '/elections-overview'], ['elections.world', '/elections-world']]]] }
   ]
   const FOOTER = [['methodology', '/methodology'], ['about', '/about']]
   // The icons of the sections and the tabs: Material Symbols Sharp, drawn with the straight, flat-ended strokes of the logo.

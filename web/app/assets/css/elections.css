@@ -58,7 +58,11 @@
 .elw-map-rings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
 .elw-map-ring { display: flex; flex-direction: column; gap: 4px; }
 .elw-map-ring .plegma-view-title { margin: 0; }
-.elw-map-ringbox { height: 230px; display: flex; }
+.elw-map-ringbox { height: 214px; display: flex; }
+.elw-map-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 8px; font-size: var(--text-caption); color: var(--ink); }
+.elw-map-legend li { display: inline-flex; align-items: center; padding: 1px 4px; border-radius: 4px; cursor: pointer; white-space: nowrap; }
+.elw-map-legend li:hover, .elw-map-legend li.is-on { background: var(--card-tint); }
+.elw-map-legend b { font-weight: 600; margin-left: 5px; font-variant-numeric: tabular-nums; }
 .elw-map-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
 .elw-map-rows li { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: var(--text-caption); color: var(--ink); cursor: pointer; padding: 1px 4px; margin: 0 -4px; border-radius: 4px; }
 .elw-map-rows li i { font-style: normal; color: var(--text-secondary); font-variant-numeric: tabular-nums; }

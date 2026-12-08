@@ -87,7 +87,8 @@ const go = (to: GrView) => {
 }
 onBeforeUnmount(() => cancelAnimationFrame(raf))
 const { height: winH } = useWindowSize()
-const MAX_HEIGHT = computed(() => Math.max(460, winH.value - 200 - 200))
+// The map takes the height the window leaves under the title, less the note and the elections under it.
+const MAX_HEIGHT = computed(() => Math.max(460, winH.value - 270))
 const mapEl = ref<HTMLElement>()
 const svgEl = ref<SVGSVGElement>()
 const { width: mapWidth } = useElementSize(mapEl)
@@ -215,14 +216,13 @@ const districtTip = (id: string): Tip => {
 // The rings: the votes of the place and the seats of the country. A part under the pointer lights the districts it won; a click picks the party of the layers of share and change.
 const REST = '\u0000rest'
 const FEW = 1.4
-const short = (name: string) => (name.length > 12 ? `${name.slice(0, 11)}…` : name)
 const voteParts = computed<RingPart[]>(() => {
   const main = scope.value.ranked.filter(([, v]) => v >= FEW)
   const other = scope.value.ranked.filter(([, v]) => v < FEW).reduce((s, [, v]) => s + v, 0) + elwPct(scope.value.x.v, scope.value.x.valid, 'other')
   const rest = t('elw.map.others')
-  return [...main.map(([k, v]) => ({ key: k, name: t(`elw.party.${k}`), label: `${short(t(`elw.party.${k}`))} · ${pct(v)}`, group: null, n: v, color: elwColor(k) })), ...(other > 0.05 ? [{ key: REST, name: rest, label: `${rest} · ${pct(other)}`, group: null, n: other, color: 'var(--bar-track)' }] : [])]
+  return [...main.map(([k, v]) => ({ key: k, name: t(`elw.party.${k}`), group: null, n: v, color: elwColor(k) })), ...(other > 0.05 ? [{ key: REST, name: rest, group: null, n: other, color: 'var(--bar-track)' }] : [])]
 })
-const seatParts = computed<RingPart[]>(() => Object.entries(election.value.seats).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ key: k, name: t(`elw.party.${k}`), label: `${short(t(`elw.party.${k}`))} · ${fmtInt(n)}`, group: null, n, color: elwColor(k) })))
+const seatParts = computed<RingPart[]>(() => Object.entries(election.value.seats).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ key: k, name: t(`elw.party.${k}`), group: null, n, color: elwColor(k) })))
 const totalSeats = computed(() => seatParts.value.reduce((s, p) => s + p.n, 0))
 const voteMiddle = computed<RingMiddle>(() => ({ big: fmtInt(scope.value.x.valid), bigCap: t('elw.tip.valid'), line: focus.value ? scope.value.name : '', cap: '' }))
 const seatMiddle = computed<RingMiddle>(() => ({ big: fmtInt(totalSeats.value), bigCap: t('elw.map.seats'), line: '', cap: '' }))
@@ -288,11 +288,17 @@ const swingClass = (v: number) => (v >= 0 ? 'is-up' : 'is-down')
         <div class="elw-map-rings">
           <section class="elw-map-ring">
             <h3 class="plegma-view-title">{{ t('elw.map.ring.vote') }}</h3>
-            <div class="elw-map-ringbox"><PlegmaRing labels :min-r="40" :parts="voteParts" :middle="voteMiddle" :pointed="votePointed" @hover="onRing" @pick="pick" /></div>
+            <div class="elw-map-ringbox"><PlegmaRing :min-r="40" :max-r="110" :parts="voteParts" :middle="voteMiddle" :pointed="votePointed" @hover="onRing" @pick="pick" /></div>
+            <ul class="elw-map-legend">
+              <li v-for="p in voteParts" :key="p.key" :class="{ 'is-on': ringOn === p.key }" @pointerenter="ringOn = p.key === REST ? null : p.key" @pointerleave="ringOn = null" @click="pick(p)"><i class="elw-dot" :style="{ background: p.color }" />{{ p.name }} <b>{{ pct(p.n) }}</b></li>
+            </ul>
           </section>
           <section class="elw-map-ring">
             <h3 class="plegma-view-title">{{ t('elw.map.ring.seats') }} · {{ t('elw.map.country') }}</h3>
-            <div class="elw-map-ringbox"><PlegmaRing labels :min-r="40" :parts="seatParts" :middle="seatMiddle" :pointed="seatPointed" @hover="onRing" @pick="pick" /></div>
+            <div class="elw-map-ringbox"><PlegmaRing :min-r="40" :max-r="110" :parts="seatParts" :middle="seatMiddle" :pointed="seatPointed" @hover="onRing" @pick="pick" /></div>
+            <ul class="elw-map-legend">
+              <li v-for="p in seatParts" :key="p.key" :class="{ 'is-on': ringOn === p.key }" @pointerenter="ringOn = p.key" @pointerleave="ringOn = null" @click="pick(p)"><i class="elw-dot" :style="{ background: p.color }" />{{ p.name }} <b>{{ fmtInt(p.n) }}</b></li>
+            </ul>
           </section>
         </div>
 

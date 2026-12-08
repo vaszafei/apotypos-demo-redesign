@@ -21,7 +21,7 @@ export const NAV: NavSection[] = [
     { key: 'coverage', to: '/coverage', icon: 'find_in_page' },
     { key: 'france', to: '/france-riots', icon: 'language' },
     { key: 'rouvikonas', to: '/cases', icon: 'search' },
-    { key: 'elections', to: '/elections-overview', icon: 'how_to_vote', children: [{ key: 'elections.overview', to: '/elections-overview', icon: 'how_to_vote' }, { key: 'elections.world', to: '/elections-world', icon: 'tune' }, { key: 'elections.reach', to: '/elections', icon: 'how_to_vote' }, { key: 'elections.outlets', to: '/elections/outlets', icon: 'newspaper' }, { key: 'elections.owners', to: '/elections/owners', icon: 'account_balance' }, { key: 'elections.topics', to: '/elections/topics', icon: 'sell' }, { key: 'elections.bylines', to: '/elections/bylines', icon: 'edit' }] }
+    { key: 'elections', to: '/elections-overview', icon: 'how_to_vote', children: [{ key: 'elections.overview', to: '/elections-overview', icon: 'how_to_vote' }, { key: 'elections.world', to: '/elections-world', icon: 'tune' }] }
   ] }
 ]
 export const FOOTER_LINKS = [
