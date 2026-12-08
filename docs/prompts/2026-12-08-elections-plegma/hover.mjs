@@ -1,0 +1,16 @@
+// node hover.mjs <out.png> <path> <selector> <index>
+import { createRequire } from 'node:module'
+const require = createRequire('/home/zafnitlab/Documents/apotypos-demo-redesign/web/package.json')
+const { chromium } = require('playwright-core')
+const [out, path, sel, idx] = process.argv.slice(2)
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' })
+const p = await b.newPage({ viewport: { width: 1916, height: 1000 } })
+await p.addInitScript(() => localStorage.setItem('proto-user', 'lolovios'))
+await p.goto('http://localhost:3123' + path, { waitUntil: 'networkidle' })
+await p.waitForTimeout(3000)
+const box = await p.locator(sel).nth(+idx).boundingBox()
+await p.mouse.move(box.x + box.width / 2 - 20, box.y + box.height / 2)
+await p.mouse.move(box.x + box.width / 2, box.y + box.height / 2, { steps: 4 })
+await p.waitForTimeout(600)
+await p.screenshot({ path: out })
+await b.close()

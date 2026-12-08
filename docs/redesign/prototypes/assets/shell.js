@@ -31,6 +31,7 @@
     '/israel': 'israel-v2.html',
     '/gaza-language': 'language-v2.html',
     '/un-israel-palestine': 'un-israel-v2.html',
+    '/elections-world': 'elections-world.html',
     '/methodology': 'methodology.html'
   }
 
@@ -54,7 +55,7 @@
     { key: 'world', tabs: [['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
       ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
       ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
-      ['elections', '/elections', [['elections.reach', '/elections'], ['elections.outlets', '/elections/outlets'], ['elections.owners', '/elections/owners'], ['elections.topics', '/elections/topics'], ['elections.bylines', '/elections/bylines']]]] }
+      ['elections', '/elections', [['elections.reach', '/elections'], ['elections.outlets', '/elections/outlets'], ['elections.owners', '/elections/owners'], ['elections.topics', '/elections/topics'], ['elections.bylines', '/elections/bylines'], ['elections.world', '/elections-world']]]] }
   ]
   const FOOTER = [['methodology', '/methodology'], ['about', '/about']]
   // The icons of the sections and the tabs: Material Symbols Sharp, drawn with the straight, flat-ended strokes of the logo.
@@ -62,7 +63,7 @@
   const ROUTE_ICONS = {
     '/media': 'grid_view', '/groups': 'account_balance', '/media/topics': 'sell', '/stories': 'sensors', '/media/writing': 'edit', '/similarity': 'content_copy',
     '/fingerprints': 'view_list', '/fingerprints/spread': 'tune',
-    '/elections': 'how_to_vote', '/elections/outlets': 'newspaper', '/elections/owners': 'account_balance', '/elections/topics': 'sell', '/elections/bylines': 'edit',
+    '/elections': 'how_to_vote', '/elections/outlets': 'newspaper', '/elections/owners': 'account_balance', '/elections/topics': 'sell', '/elections/bylines': 'edit', '/elections-world': 'tune',
     '/speeches': 'mic', '/un-israel-palestine': 'flag', '/narrative': 'space_dashboard', '/gaza': 'newspaper', '/israel': 'visibility', '/gaza-language': 'translate',
     '/war': 'local_fire_department', '/coverage': 'find_in_page', '/france-riots': 'language', '/cases': 'search'
   }

@@ -12,6 +12,7 @@
   { "html": "outlet-v2.html", "route": "/outlet" },
   { "html": "speeches-v2.html", "route": "/speeches" },
   { "html": "un-israel-v2.html", "route": "/un-israel-palestine" },
+  { "html": "elections-world.html", "route": "/elections-world" },
   { "html": "fingerprints-v2.html", "route": "/fingerprints" },
   { "html": "fingerprints-v2.html", "query": "tab=spread", "route": "/fingerprints/spread" }
 ]
