@@ -130,6 +130,7 @@ const toWorld = () => (zoom.value ? nav({ zoom: undefined }) : go(WORLD))
 const hovered = ref<string | null>(null)
 const dayOn = ref<number | null>(null)
 const regionOn = ref<string | null>(null)
+// A pointer on a ring (or on the name of a region) lights the land of the region and does three more things: the countries of the region are named, its attacks on Israel draw in, and a card of the column lists its countries.
 const lit = (r: UnMapRow) => (dayOn.value !== null ? r.day === dayOn.value : regionOn.value ? r.region === regionOn.value : true)
 const dotR = (m: number) => 2.6 + Math.sqrt(m) * 1.7
 interface Dot { r: UnMapRow, a3: string, x: number, y: number, ox: number, oy: number, rr: number }
@@ -159,7 +160,7 @@ const relaxed = computed<Dot[]>(() => {
 const dots = computed(() => relaxed.value.filter(d => d.r.share && (zoom.value ? inBox(d, boxOf(zoom.value)) : tiny(d))))
 const attackers = computed(() => relaxed.value.filter(d => d.r.il))
 const arcFrom = (d: Dot) => { const mx = (d.x + IL.x) / 2, my = (d.y + IL.y) / 2; const dist = Math.hypot(IL.x - d.x, IL.y - d.y); return `M${d.x.toFixed(1)} ${d.y.toFixed(1)} Q${mx.toFixed(1)} ${(my - dist * 0.22).toFixed(1)} ${IL.x} ${IL.y}` }
-const arcOn = (d: Dot) => (layer.value === 'attacks' && drawn.value) || hovered.value === d.r.country
+const arcOn = (d: Dot) => (layer.value === 'attacks' && drawn.value && !(regionOn.value && d.r.region !== regionOn.value)) || hovered.value === d.r.country || (!!regionOn.value && d.r.region === regionOn.value && d.r.il > 0)
 // The arcs draw in from the nearest to Israel to the farthest, spread over ARC_SPREAD ms; one that a pointer asks for comes at once.
 const arcRank = computed(() => new Map([...attackers.value].sort((a, b) => Math.hypot(a.x - IL.x, a.y - IL.y) - Math.hypot(b.x - IL.x, b.y - IL.y)).map((d, i, all) => [d.r.country, i / Math.max(1, all.length - 1)])))
 const arcDelay = (d: Dot) => (layer.value === 'attacks' && drawn.value && hovered.value !== d.r.country ? Math.round((arcRank.value.get(d.r.country) ?? 0) * ARC_SPREAD) : 0)
@@ -215,6 +216,7 @@ const names = computed(() => {
   if (zoom.value) return placeNames(dots.value.filter(d => lit(d.r)).map(d => ({ d, text: layer.value === 'attacks' && d.r.il ? `${countryName(d.r.country)} · ${d.r.il}` : countryName(d.r.country) })), u)
   // Zoomed in with the wheel: the countries in view that spoke on the topic (or attacked Israel, on that layer), by their capitals.
   if (scale.value >= NAMES_AT) return placeNames(base.value.filter(d => lit(d.r) && (layer.value === 'attacks' ? d.r.il : d.r.share) && inBox(d, view)).map(d => ({ d, text: layer.value === 'attacks' ? `${countryName(d.r.country)} · ${d.r.il}` : countryName(d.r.country), r: 2 })), u)
+  if (regionOn.value) return placeNames(base.value.filter(d => d.r.region === regionOn.value && (layer.value === 'attacks' ? d.r.il : d.r.share)).sort((a, b) => (layer.value === 'attacks' ? b.r.il - a.r.il : b.r.minutes - a.r.minutes)).slice(0, 9).map(d => ({ d, text: layer.value === 'attacks' ? `${countryName(d.r.country)} · ${d.r.il}` : `${countryName(d.r.country)} · ${fmtDec(d.r.minutes)}′`, r: 3 })), u)
   if (layer.value === 'attacks') return placeNames(attackers.value.filter(d => lit(d.r) && Math.hypot(d.x - IL.x, d.y - IL.y) > 170).map(d => ({ d, text: `${countryName(d.r.country)} · ${d.r.il}`, r: 3 })), u)
   return []
 })
@@ -223,6 +225,7 @@ const names = computed(() => {
 const dayName = (d: string) => new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8)))
 const regions = computed(() => unMapRegions(rows.value))
 const regionAnchors = computed(() => Object.fromEntries(UN_REGIONS.map((g) => { const a = regionAnchor(g); const s = UN_MAP_LABEL_SHIFT[g]; return [g, a && s ? { x: a.x + s.x, y: a.y + s.y } : a] })) as Record<string, { x: number, y: number } | null>)
+const regionList = computed(() => rows.value.filter(r => r.region === regionOn.value && (layer.value === 'attacks' ? r.il : r.share)).sort((a, b) => (layer.value === 'attacks' ? b.il - a.il : b.minutes - a.minutes)).slice(0, 7))
 const dayStats = computed(() => unMapDayStats(rows.value, days.value))
 const silent = computed(() => rows.value.filter(r => r.share === 0))
 const offTopic = computed(() => rows.value.filter(r => r.share === 0 && r.il))
@@ -359,6 +362,16 @@ const onRing = (p: RingPart | null) => { if (zoom.value) hovered.value = p && p.
             <div class="un-il-ringbox"><PlegmaRing :min-r="40" :parts="attackParts" :middle="attackMiddle" :pointed="attackPointed" @hover="onRing" /></div>
           </section>
         </div>
+        <section v-if="!zoom && regionOn" class="un-il-card">
+          <h3 class="plegma-view-title">{{ regionName(regionOn) }}</h3>
+          <p class="un-il-note">{{ regionTip(regionOn).rows!.map(r => `${r.label}: ${r.value}`).join(' · ') }}</p>
+          <div class="un-il-rows">
+            <div v-for="r in regionList" :key="r.country" class="un-il-row" @pointerenter="hovered = r.country" @pointerleave="hovered = null">
+              <span>{{ countryName(r.country) }}</span><i>{{ layer === 'attacks' ? t('unil.centrality.value', { n: r.il, all: r.attacks }) : `${fmtDec(r.minutes)}′ · ${fmtPct(r.share)}` }}</i>
+              <span class="un-il-track"><u :style="{ width: `${(layer === 'attacks' ? r.il / Math.max(1, r.attacks) : r.share) * 100}%`, background: layer === 'attacks' ? 'var(--stance-critical)' : unRegionColor(r.region) }" /></span>
+            </div>
+          </div>
+        </section>
         <p v-if="!zoom" class="un-il-legend"><span v-for="g in UN_REGIONS" :key="g"><i class="un-il-dot" :style="{ background: unRegionColor(g) }" />{{ regionName(g) }}</span></p>
         <section v-if="zoom" class="un-il-card">
           <h3 class="plegma-view-title">{{ t('unil.speakers.title', { region: regionName(zoom) }) }}</h3>
