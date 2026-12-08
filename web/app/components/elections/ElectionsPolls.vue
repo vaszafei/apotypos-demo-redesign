@@ -30,7 +30,26 @@ const top = computed(() => {
   for (const p of seen.value) for (const k of props.picked) m = Math.max(m, elwValue(p, k) ?? 0)
   return Math.max(10, Math.ceil((m + 1) / 5) * 5)
 })
-const y = (v: number) => IN.t + (1 - Math.sqrt(Math.max(0, v) / top.value)) * (H.value - IN.t - IN.b)
+// The scale. «sqrt»: the height follows the square root of the share. «smart» (the default): the same, mixed with the order of the parties, so that the parties which crowd together (the medians of the window) are spread apart and the empty
+// stretches between the big ones are shortened; the medians, not every dot, shape it, so it does not shake while the window moves. (?stretch=sqrt shows the first.)
+const stretch = computed(() => String(useRoute().query.stretch ?? 'smart'))
+const medians = computed(() => props.picked.flatMap((key) => {
+  const vs = seen.value.map(p => elwValue(p, key)).filter((v): v is number => v !== undefined).sort((a, b) => a - b)
+  if (!vs.length) return []
+  const mid = vs.length >> 1
+  return [{ key, v: vs.length % 2 ? vs[mid]! : (vs[mid - 1]! + vs[mid]!) / 2 }]
+}))
+const rank = computed(() => {
+  const knots = [0, ...medians.value.map(m => m.v).filter(v => v > 0 && v < top.value).sort((a, b) => a - b), top.value].filter((v, i, a) => i === 0 || v - a[i - 1]! > 0.05)
+  return (v: number) => {
+    const c = Math.min(top.value, Math.max(0, v))
+    let i = 1
+    while (i < knots.length - 1 && knots[i]! < c) i++
+    return ((i - 1) + (c - knots[i - 1]!) / (knots[i]! - knots[i - 1]!)) / (knots.length - 1)
+  }
+})
+const level = (v: number) => (stretch.value === 'sqrt' ? Math.sqrt(Math.max(0, v) / top.value) : 0.4 * Math.sqrt(Math.max(0, v) / top.value) + 0.6 * rank.value(v))
+const y = (v: number) => IN.t + (1 - level(v)) * (H.value - IN.t - IN.b)
 // The ticks of the stretched scale: 0, 1, 2, 3, 5, 8, 10 and every 5 after, as many as stand 22 px apart.
 const yTicks = computed(() => {
   const out: number[] = []
