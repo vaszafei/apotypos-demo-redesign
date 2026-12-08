@@ -12950,6 +12950,12 @@
    ]
   },
   {
+   "pollId": "marc-2026-02-22",
+   "pollster": "Marc",
+   "fieldworkEnd": "2026-02-18",
+   "articles": []
+  },
+  {
    "pollId": "interview-2026-02-23",
    "pollster": "Interview",
    "fieldworkEnd": "2026-02-23",
