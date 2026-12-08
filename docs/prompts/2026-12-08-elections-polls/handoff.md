@@ -1,6 +1,6 @@
 ---
 artifact_contract: "ce-handoff/v1"
-created_at: "2026-12-08T17:30:00Z"
+created_at: "2026-12-08T18:45:00Z"
 title: "Εκλογές: 264 poll records; GPO 23, Pulse 28, Real Polls 21; 2,638 links; 146 leads"
 summary: "Eighteen records were added across two continuation passes: seven MRB, one Marc, eight Pulse, one GPO and one Real Polls. Coverage is 263 of 264 records with 2,638 links. Leads fell from 240 to 146: Marc 53, GPO 46, MRB 34, Prorata 6, Interview 3, Opinion Poll 2, Real Polls 2. Pulse has no leads left. The next session should start with the Marc later releases and their missing printed ταυτότητα."
 keywords: ["elections", "ekloges", "polls", "dimoskopiseis", "metron-analysis", "opinion-poll", "mrb", "alco", "gpo", "interview", "parapolitika", "marc", "prorata", "pulse-rc", "real-polls", "ownership", "outlets", "coverage", "leads"]
@@ -9,7 +9,7 @@ resume_focus: "Work the 146 leads: Marc's Dec 2024 → Nov 2026 releases need a 
 repository: "github.com/vaszafei/apotypos-demo-redesign"
 repo_root_sha: "7e07496eb580d9bb6dcf0c9d72f5c103f293bd53"
 branch: "claude/analyses-restyle"
-head: "db89553"
+head: "fb15b88"
 ---
 
 # Εκλογές: polls, ownership, outlet coverage
@@ -71,7 +71,7 @@ Later Marc releases were found as Marc-branded charts on client sites, but none 
 - 2026-10-20, n=1,107 — intention and estimate.
 - 2026-11-14, n=1,109 — intention and estimate; estimate sums to 99.5 as printed.
 
-Pulse is at 27 records at this stage. Nov/Dec 2025 and May 2026 still need a deck with a printed ταυτότητα.
+Pulse is at 27 records after the first Pulse pass; the January 2026 add below brings it to 28. Nov/Dec 2025 and May 2026 still need a deck with a printed ταυτότητα.
 
 ### Other leads (+3)
 
@@ -79,7 +79,7 @@ Pulse is at 27 records at this stage. Nov/Dec 2025 and May 2026 still need a dec
 - **Pulse 2026-01-19, n=1,123, ΣΚΑΪ.** Full Pulse deck on Ta Nea (`pulse-dimoskopisi-22/23.webp`), footer ταυτότητα 16-19 January 2026. Intention and estimate both 100.0. This clears the last Pulse lead.
 - **Real Polls 2024-11-13, n=1,759, ALPHA.** Iefimerida gallery with intention (`real-poll3.png`), estimate (`real-poll1.png`) and the printed `real-poll8.png` ταυτότητα: 12-13 Nov 2024, telephone interviews, ±3%. Estimate 99.7 as printed.
 
-GPO is at 23, Pulse at 28 and Real Polls at 21. The remaining Prorata, Interview and Opinion Poll leads are local/party-primary or thematic surveys, not national vote-intention polls.
+GPO is at 23, Pulse at 28 and Real Polls at 21. The remaining Prorata, Interview, Opinion Poll and Real Polls leads are local/party-primary or thematic surveys, not national vote-intention polls.
 
 ### Coverage and leads
 
@@ -95,7 +95,7 @@ GPO is at 23, Pulse at 28 and Real Polls at 21. The remaining Prorata, Interview
 - **Iefimerida correction:** the prototype had Iefimerida as Marinakis-owned. It passed to **Intelext/Wide Media (Bakos, Kaymenakis, Exarchou) in January 2026**. Corrected in `web/public/data/elections.json`; that file is **not tracked by git**, so the change is local.
 - **Outlet article corpus:** 2,944 poll-related articles from 8 of the 10 outlets:
   - Iefimerida 650, Flash.gr 449, In.gr 477, Ta Nea 371, To Vima 378, Naftemporiki 559, Proto Thema 31, Newsbomb 29.
-- **GPO document discovery:** `lead-documents-gpo.json` follows the pre-continuation GPO leads. It still contains 157 articles; it is a discovery artifact, not a live index of the 50 current leads.
+- **GPO document discovery:** `lead-documents-gpo.json` follows the pre-continuation GPO leads. It still contains 157 articles; it is a discovery artifact, not a live index of the 46 current GPO leads.
 - **Interview:** 55 weekly records through 2026-11-22. The 2026-12-08 release is still a lead with no presentation PDF.
 
 ## Files
@@ -103,6 +103,7 @@ GPO is at 23, Pulse at 28 and Real Polls at 21. The remaining Prorata, Interview
 ```
 docs/prompts/2026-12-08-elections-polls/
   prompt.md
+  prompt-next.md              <- the prompt for the next session
   report.md
   pollster-ownership.md
   poll-extraction-brief.md
@@ -137,7 +138,7 @@ web/scripts/elections/polls/
     README.md
 ```
 
-The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; this pass is `0d89155` (MRB), `f88fa7b` (Marc), `abe77ca` (Pulse), `ea631e6` (coverage/leads), `7a2b369` (docs), `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024), `673e156` (coverage/leads) and `db89553` (docs) on `claude/analyses-restyle`.
+The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; this pass is `0d89155` (MRB), `f88fa7b` (Marc), `abe77ca` (Pulse), `ea631e6` (coverage/leads), `7a2b369` (docs), `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024), `673e156` (coverage/leads), `db89553` (docs), `1aa325c` (handoff pointers) and `fb15b88` (count fix) on `claude/analyses-restyle`.
 
 ## Important data caveats
 
@@ -175,7 +176,7 @@ The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second 
 7. **Complete the outlet scrape:** Kathimerini (403; `webfetch` can reach the tag page, scripted requests cannot) and ANT1/antenna.gr (no usable poll tag).
 8. **Then build the page layer:** compact fixture from results + polls; two-layer ownership/commission graph; coverage overlay; 2–3 Εκλογές mocks.
 
-Commit/PR status: the MRB pass is `0d89155`, the Marc pass is `f88fa7b`, the Pulse pass is `abe77ca`, the coverage/leads refresh is `ea631e6`, the docs are `7a2b369`, the GPO June add is `0fbef40`, the Pulse January add is `758a29a`, the Real Polls November add is `c0be8c8`, the latest coverage/leads refresh is `673e156`, and the docs are `db89553`. Nothing has been pushed, and no PR is open for this branch yet.
+Commit/PR status: the MRB pass is `0d89155`, the Marc pass is `f88fa7b`, the Pulse pass is `abe77ca`, the coverage/leads refresh is `ea631e6`, the docs are `7a2b369`, the GPO June add is `0fbef40`, the Pulse January add is `758a29a`, the Real Polls November add is `c0be8c8`, the latest coverage/leads refresh is `673e156`, the docs are `db89553`, and the final cleanup is `1aa325c` / `fb15b88`. Nothing has been pushed, and no PR is open for this branch yet.
 
 ## How to resume
 
