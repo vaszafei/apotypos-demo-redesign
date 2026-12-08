@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-08",
  "note": "Articles from the 8 scraped outlets matched to poll records by pollster mention and publication date within 3 days before / 60 days after fieldwork end.",
- "pollsWithCoverage": 280,
+ "pollsWithCoverage": 281,
  "coverage": [
   {
    "pollId": "metron-analysis-2023-09-26",
@@ -9297,6 +9297,49 @@
      "date": "2025-07-19",
      "title": "Δημοσκόπηση Prorata: Προβάδισμα της ΝΔ με 13,5% -Οριακή υποχώρηση για ΠΑΣΟΚ, σημαντική πτώση για Πλεύση",
      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-prorata-probadisma-tis-nd-me-135-oriaki-ypohorisi-gia-pasok-simantiki-ptosi"
+    }
+   ]
+  },
+  {
+   "pollId": "gpo-2025-07-23",
+   "pollster": "GPO",
+   "fieldworkEnd": "2025-07-23",
+   "articles": [
+    {
+     "outlet": "Flash.gr",
+     "date": "2025-07-26",
+     "title": "Δημοσκόπηση GPO: ΟΠΕΚΕΠΕ όπως Τέμπη - Ισχυρή πτώση για τη ΝΔ, κανένα κέρδος για την αντιπολίτευση",
+     "url": "https://www.flash.gr/dimoskopisi-gpo-opekepe-opos-tempi-ischyri-ptosi-gia-ti-nd-kanena-kerdos-gia-tin-antipoliteysi-1014635"
+    },
+    {
+     "outlet": "Iefimerida",
+     "date": "2025-07-26",
+     "title": "Δημοσκόπηση GPO: Πρωτιά για ΝΔ και διψήφια διαφορά, αλλά με πτώση -Χάνουν έδαφος ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-protia-gia-nd-kai-dipsifia-diafora-alla-me-ptosi-hanoyn-edafos-pasok-kai"
+    },
+    {
+     "outlet": "Ta Nea",
+     "date": "2025-07-26",
+     "title": "Δημοσκόπηση GPO: Πρωτιά της ΝΔ παρά την πτώση της – Απώλειες για ΠΑΣΟΚ και Πλεύση Ελευθερίας",
+     "url": "https://www.tanea.gr/2025/07/26/politics/dimoskopisi-gpo-protia-tis-nd-para-tin-ptosi-tis-apoleies-gia-pasok-kai-pleysi-eleytherias/"
+    },
+    {
+     "outlet": "Flash.gr",
+     "date": "2025-09-13",
+     "title": "Δημοσκόπηση GPO: Σταθερά πρώτη η Νέα Δημοκρατία – Θετικό πρόσημο από τις εξαγγελίες Μητσοτάκη",
+     "url": "https://www.flash.gr/dimoskopisi-gpo-stathera-proti-i-nea-dimokratia-thetiko-prosimo-apo-tis-exaggelies-mitsotaki-1022078"
+    },
+    {
+     "outlet": "Iefimerida",
+     "date": "2025-09-13",
+     "title": "Δημοσκόπηση GPO: Βελτίωση στα ποσοστά της ΝΔ μετά την ανακοίνωση των μέτρων της ΔΕΘ -Καθηλωμένη η αντιπολίτευση",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-meta-ti-deth"
+    },
+    {
+     "outlet": "Naftemporiki",
+     "date": "2025-09-13",
+     "title": "Δημοσκόπηση GPO: Μερική ανάκαμψη για ΝΔ παρά την αρνητική υποδοχή των μέτρων της ΔΕΘ",
+     "url": "https://www.naftemporiki.gr/politics/2005394/dimoskopisi-meriki-anakampsi-gia-nd-para-tin-arnitiki-ypodochi-ton-metron-deth/"
     }
    ]
   },
