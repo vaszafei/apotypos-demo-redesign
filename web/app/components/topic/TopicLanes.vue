@@ -10,7 +10,9 @@ import { athensMidnight } from '~/utils/plegma/plegma-branches'
 // reads from top to bottom; a node for each story at its first article of the period (data/story-times), in the colour of the group whose outlet wrote its first article, the largest
 // filled. The full name of the topic at the start of its lane, with its share and its change against the period of the same length before it. The pointer on a lane greys the others,
 // names its larger stories, joins it to the topics with stories about the same thing (data/story-related) and shows its numbers; a click opens the topic.
-const props = defineProps<{ rows: TopicRow[], dates: string[], range: readonly [number, number] }>()
+// `lit`: stories (their ids) the rings of an outlet's page point at: their nodes and the lanes of their topics stay, the rest fade.
+// `only`: the place (in the outlets of storyDetail) of one outlet, whose articles alone are counted (an outlet's page).
+const props = defineProps<{ rows: TopicRow[], dates: string[], range: readonly [number, number], only?: number, lit?: Set<number> | null }>()
 const { t } = useI18n()
 const tooltip = useTooltipStore()
 const list = useFixtureLazy<StoriesData>('stories', { required: ['issues', 'stories'], isEmpty: b => b.stories.length === 0 })
@@ -58,9 +60,9 @@ const stories = computed(() => {
     if (!row) continue
     let n = 0
     let first = Infinity
-    for (let k = 2; k < row.length; k += 2) { const m = row[0]! + row[k]!; if (m >= s.from && m < s.to) { n++; if (m < first) first = m } }
+    for (let k = 2; k < row.length; k += 2) { if (props.only !== undefined && row[k - 1] !== props.only) continue; const m = row[0]! + row[k]!; if (m >= s.from && m < s.to) { n++; if (m < first) first = m } }
     if (!n) continue
-    const group = dd.outlets[row[1]!]?.group ?? null
+    const group = dd.outlets[props.only ?? row[1]!]?.group ?? null
     const lane = out.get(st.issue) ?? []
     lane.push({ id: st.id, name: storyName(st), t: first, n, color: (group && colorOfGroup.value.get(group)) || NO_GROUP })
     out.set(st.issue, lane)
@@ -68,6 +70,7 @@ const stories = computed(() => {
   for (const lane of out.values()) lane.sort((a, b) => a.n - b.n)
   return out
 })
+const hit = (k: number) => !!props.lit && (stories.value.get(k) ?? []).some(s => props.lit!.has(s.id))
 const issueOf = computed(() => new Map((list.data.value?.stories ?? []).map(s => [s.id, s.issue])))
 
 const total = computed(() => props.rows.reduce((s, r) => s + r.count, 0))
@@ -160,18 +163,18 @@ onBeforeUnmount(leave)
 </script>
 
 <template>
-  <div ref="box" class="topic-lanes" :aria-label="t('topics3.lanes.label')" role="img" :class="{ 'is-on': on !== null }">
+  <div ref="box" class="topic-lanes" :aria-label="t('topics3.lanes.label')" role="img" :class="{ 'is-on': on !== null, 'is-lit': !!lit }">
     <div class="topic-lanes-scroll">
       <div class="topic-lanes-body" :style="{ height: `${height}px` }">
         <svg :width="width" :height="height" class="topic-lanes-svg">
           <line v-for="d in days" :key="d.d" :x1="d.x" :x2="d.x" y1="0" :y2="height" class="tl-day" />
-          <g v-for="l in drawn" :key="l.r.k" class="tl-lane" :class="{ 'is-on': on === l.r.k }" @pointerenter="enter(l, $event)" @pointermove="move(l, $event)" @pointerleave="leave" @click="navigateTo(topicHref(l.r.k))">
+          <g v-for="l in drawn" :key="l.r.k" class="tl-lane" :class="{ 'is-on': on === l.r.k, 'is-hit': hit(l.r.k) }" @pointerenter="enter(l, $event)" @pointermove="move(l, $event)" @pointerleave="leave" @click="navigateTo(topicHref(l.r.k))">
             <rect :x="0" :y="l.y - ROW / 2" :width="width" :height="ROW" class="tl-hit" />
             <path :d="l.ribbon" class="tl-ribbon" />
             <line :x1="l.x0" :x2="l.x1" :y1="l.y" :y2="l.y" class="tl-axis" />
             <template v-for="s in l.nodes" :key="s.id">
               <circle v-if="s.n >= 50" :cx="s.cx" :cy="s.cy" :r="s.r * 2.3" :fill="s.color" class="tl-glow" />
-              <circle :cx="s.cx" :cy="s.cy" :r="s.r" :stroke="s.color" :fill="s.n >= 50 ? s.color : 'var(--surface-page)'" class="tl-node" />
+              <circle :cx="s.cx" :cy="s.cy" :r="lit?.has(s.id) ? s.r * 1.5 : s.r" :stroke="s.color" :fill="s.n >= 50 || lit?.has(s.id) ? s.color : 'var(--surface-page)'" class="tl-node" :class="{ 'is-hit': lit?.has(s.id) }" />
             </template>
             <template v-for="s in l.nodes" :key="`n${s.id}`">
               <text v-if="(on === null && named.has(s.id)) || (on === l.r.k && namedOn.has(s.id))" :x="s.cx + s.r + 5" :y="s.cy + (on === l.r.k ? namedOn.get(s.id)! * 13 : 0)" class="tl-story">{{ s.name.length > 52 ? `${s.name.slice(0, 51)}…` : s.name }}</text>
@@ -188,6 +191,7 @@ onBeforeUnmount(leave)
     <svg :width="width" height="22" class="topic-lanes-days">
       <text v-for="d in days" :key="d.d" :x="d.mid" y="14" class="tl-day-name">{{ fmtDay(d.d) }}</text>
     </svg>
+    <slot />
     <p class="plegma-nodes-note">{{ t('topics3.lanes.note') }}</p>
   </div>
 </template>

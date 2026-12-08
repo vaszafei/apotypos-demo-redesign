@@ -49,7 +49,7 @@ export const createStageCore = (st: StageState, deps: StageDeps) => {
   const focusStory = () => (st.world && plegma.focus?.kind === 'story' ? st.world.byId.get(plegma.focus.id) ?? null : null)
   const focusIssue = () => (plegma.focus?.kind === 'theme' ? plegma.focus.issue : null)
   // Lanes are drawn for a theme, for a page of Μέσα that hands its own (Ιστορίες: the stories of the period), and for Home's «Η επικαιρότητα» in view (the stories of the day).
-  const lanesOn = () => !!plegma.themeLanes && (focusIssue() !== null || plegma.backdrop || plegma.homeDay !== null)
+  const lanesOn = () => !!plegma.themeLanes && (focusIssue() !== null || plegma.focus?.kind === 'outlet' || plegma.backdrop || plegma.homeDay !== null)
   // The outlet or the group in focus: a group's web is an outlet's (its stories around it), with the outlets of the group where an outlet's has its days.
   const focusOutlet = () => (plegma.focus?.kind === 'outlet' || plegma.focus?.kind === 'group' ? plegma.focus.slug : null)
   // The web in the middle of the map: a group's (utils/plegma/plegma-theme.ts); `seed` shapes it.
