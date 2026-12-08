@@ -1,13 +1,16 @@
 <script setup lang="ts">
 import { useElementSize } from '@vueuse/core'
 import type { Series } from '~/types/topics'
+import type { Tip } from '~/stores/tooltip'
 
 // Dash.LinesChart of assets/dash.js, same layout and arithmetic: the names sit at the line ends where there is room, else a legend names the lines.
 // band: the indexes of a period that is tinted. tall: the height on a wide card. sparse: the lines are 0 most of the time (stories), so the tooltip leaves out the lines that are 0 on the day and cuts long names.
 // opacity: the opacity of the lines (1 by default). lit: the key of a line that comes forward (thicker, on top) while the others step back.
 // roomy: more room for the names at the line ends (wider, further apart). With `lit` the name of that line is written in ink and bold, the others step back.
 // plain: one line that the title of the card already names, so no name at its end and no legend. sqrt: the vertical axis is the square root of the value. hrefOf: the page of a line (the topic page by default).
-const props = defineProps<{ dates: string[], series: Series[], caption: string, band?: { from: number, to: number }, tall?: number, sparse?: boolean, sqrt?: boolean, plain?: boolean, opacity?: number, lit?: string | null, roomy?: boolean, hrefOf?: (s: Series) => string }>()
+// tipOf: what the tooltip of a day reads, instead of the values of the lines. The day under the pointer is emitted as `hover` (null when the pointer leaves).
+const props = defineProps<{ dates: string[], series: Series[], caption: string, band?: { from: number, to: number }, tall?: number, sparse?: boolean, sqrt?: boolean, plain?: boolean, opacity?: number, lit?: string | null, roomy?: boolean, hrefOf?: (s: Series) => string, tipOf?: (i: number) => Tip }>()
+const emit = defineEmits<{ hover: [i: number | null] }>()
 const linkOf = (s: Series) => (props.hrefOf ? props.hrefOf(s) : topicHref(s.key))
 const tooltip = useTooltipStore()
 
@@ -87,14 +90,16 @@ const hover = ref<number | null>(null)
 const read = (e: PointerEvent) => {
   const box = (e.currentTarget as SVGElement).ownerSVGElement!.getBoundingClientRect()
   const i = Math.max(0, Math.min(n.value - 1, Math.round(((e.clientX - box.left - pad.value.left) / plotW.value) * (n.value - 1))))
+  if (hover.value !== i) emit('hover', i)
   hover.value = i
+  if (props.tipOf) { tooltip.show(props.tipOf(i), e); return }
   tooltip.show({
     title: fmtDate(props.dates[i]!),
     rows: props.series.filter(s => !props.sparse || (s.values[i] ?? 0) > 0).map(s => ({ label: props.sparse && s.name.length > 44 ? `${s.name.slice(0, 43)}…` : s.name, value: fmtInt(Math.round(s.values[i] ?? 0)), color: s.color }))
       .sort((a, b) => Number(b.value.replace(/\D/g, '')) - Number(a.value.replace(/\D/g, '')))
   }, e)
 }
-const leave = () => { hover.value = null; tooltip.hide() }
+const leave = () => { hover.value = null; tooltip.hide(); emit('hover', null) }
 </script>
 
 <template>

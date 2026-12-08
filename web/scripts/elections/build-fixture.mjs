@@ -32,13 +32,38 @@ const elections = raws.map((d) => {
   return { id: d.election.id, date: d.election.date, type: d.election.type === 'european' ? 'european' : 'parliament', registered: res.Gramenoi, valid: res.Egkyra, blank: res.Leyka, invalid: res.Akyra, official: res.official === 1 || d.election.type === 'european', results: shares(res.party), seats }
 }).sort((a, b) => a.date.localeCompare(b.date))
 
-// The districts (the 59 of the map and the votes abroad): for each election the valid votes, the registered and the share of each party.
+// The votes of each party (the ones the polls name) and the rest as `other`, from a list of parties with VOTES, for the valid votes `valid`.
+const votes = (parties, valid) => {
+  const v = {}
+  for (const p of parties) if (PARTY[p.PARTY_ID]) v[PARTY[p.PARTY_ID]] = (v[PARTY[p.PARTY_ID]] ?? 0) + (p.VOTES ?? p.PVOTES ?? 0)
+  v.other = Math.max(0, valid - Object.values(v).reduce((s, n) => s + n, 0))
+  return v
+}
+const asList = (prev) => Object.entries(prev ?? {}).map(([id, x]) => ({ PARTY_ID: +id, VOTES: x.PVOTES }))
+// The election each one of the Ministry's files compares with (its `prev`): the national election of 2019, May 2023 and the European election of 2019.
+const PREV = { 'gr-national-2023-05': 'national-2019', 'gr-national-2023-06': 'gr-national-2023-05', 'gr-european-2024-06': 'european-2019' }
+for (const e of elections) {
+  const d = raws.find(r => r.election.id === e.id)
+  e.prev = PREV[e.id]
+  e.pvalid = d.national.meta.PEgkyra
+  e.pv = votes(asList(d.national.meta.prev), e.pvalid)
+  e.v = votes(d.national.result.party, e.valid)
+}
+
+// The districts (the 59 of the map and the votes abroad), the regions they belong to (SNOM_ID of the Ministry, the 13 Περιφέρειες) and the municipalities, for the map of the overview.
 const districts = {}
 for (const d of raws) {
   for (const [id, x] of Object.entries(d.districts)) {
-    const r = x.result
-    const row = districts[id] ??= { name: x.meta.Descr, seats: x.meta.Edres ?? null, e: {} }
-    row.e[d.election.id] = { valid: r.Egkyra, reg: r.Gramenoi, blank: r.Leyka, invalid: r.Akyra, r: shares(r.party) }
+    const r = x.result, m = x.meta
+    const row = districts[id] ??= { name: m.Descr, area: m.ElectionAreaGr ?? null, region: m.SNOM_ID || null, nomos: m.NOMOS_ID || null, population: m.Population || null, seats: m.Edres ?? null, towns: Object.entries(d.municipalities).filter(([, t]) => t.district === id).length, e: {} }
+    row.e[d.election.id] = { valid: r.Egkyra, reg: r.Gramenoi, blank: r.Leyka, invalid: r.Akyra, v: votes(r.party, r.Egkyra), pvalid: m.PEgkyra, pv: votes(asList(m.prev), m.PEgkyra) }
+  }
+}
+const towns = {}
+for (const d of raws) {
+  for (const [id, t] of Object.entries(d.municipalities)) {
+    const row = towns[id] ??= { name: t.name, district: t.district, e: {} }
+    row.e[d.election.id] = { valid: t.result.Egkyra, reg: t.result.Gramenoi, v: votes(t.result.party, t.result.Egkyra) }
   }
 }
 
@@ -85,6 +110,8 @@ const parties = Object.entries(count).filter(([k, n]) => n >= MIN_VALUES && k !=
 
 const pollsters = [...new Set(polls.map((p) => p.pollster))].map((name) => ({ name, n: polls.filter((p) => p.pollster === name).length })).sort((a, b) => b.n - a.n)
 
-const body = { elections, districts, parties, pollsters, polls }
+const body = { elections, parties, pollsters, polls }
 writeFileSync(out, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsWorld"]=${JSON.stringify(body)};\n`)
+const outMap = here('../../../docs/redesign/prototypes/data/electionsMap.js')
+writeFileSync(outMap, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsMap"]=${JSON.stringify({ districts, towns })};\n`)
 console.log(`${elections.length} elections, ${polls.length} polls (${polls.filter((p) => p.e).length} with an estimate), ${parties.length} parties, ${pollsters.length} pollsters -> ${out}`)

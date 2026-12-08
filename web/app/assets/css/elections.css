@@ -65,3 +65,23 @@
 .elw-map-rows li:hover, .elw-map-rows li.is-on { background: var(--card-tint); }
 .elw-map-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; }
 .elw-map-track u { display: block; height: 100%; border-radius: 2px; text-decoration: none; }
+.elw-map-chart { display: flex; flex-direction: column; gap: 4px; --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); }
+.elw-map-chart .plegma-view-title { margin: 0; }
+.elw-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; margin: 0; }
+.elw-facts div { display: flex; flex-direction: column; gap: 1px; }
+.elw-facts dt { font-size: var(--text-caption); color: var(--text-secondary); }
+.elw-facts dd { margin: 0; font-size: var(--text-small); font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.elw-table { width: 100%; border-collapse: collapse; font-size: var(--text-caption); font-variant-numeric: tabular-nums; }
+.elw-table th { font-weight: 600; color: var(--text-secondary); text-align: right; padding: 3px 4px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.elw-table th:first-child, .elw-table td:first-child { text-align: left; }
+.elw-table td { text-align: right; padding: 3px 4px; color: var(--ink); border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); white-space: nowrap; }
+.elw-table tbody tr { cursor: pointer; }
+.elw-table tbody tr:hover, .elw-table tbody tr.is-on { background: var(--card-tint); }
+.elw-table.is-regions td:first-child { white-space: normal; }
+.elw-table .is-up { color: var(--emph-more); font-weight: 600; }
+.elw-table .is-down { color: var(--emph-less); font-weight: 600; }
+.elw-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+b.elw-dot { margin-left: 2px; }
+.elw-link { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-decoration-style: dotted; cursor: pointer; text-transform: inherit; letter-spacing: inherit; }
+.elw-map-rows.is-scroll { max-height: 260px; overflow-y: auto; padding-right: 4px; }
+.elw-map-rows li i { display: inline-flex; align-items: center; }

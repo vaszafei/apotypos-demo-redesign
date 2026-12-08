@@ -1,10 +1,7 @@
 // Εκλογές as a plegma (public/data/electionsWorld.json, made by scripts/elections/build-fixture.mjs): the official results and the poll records.
-export interface ElwElection { id: string, date: string, type: 'parliament' | 'european', registered: number, valid: number, blank: number, invalid: number, official: boolean, results: Record<string, number>, seats: Record<string, number> }
-// A district (the ids of the Ministry): its seats and, for each election, the valid votes, the registered, the blank and the invalid, and the share of each party.
-export interface ElwDistrict { name: string, seats: number | null, e: Record<string, { valid: number, reg: number, blank: number, invalid: number, r: Record<string, number> }> }
-// `e` is the vote estimate as printed; `i` the intention as a share of the valid vote, only when the release has no estimate; `u` the share of the sample that named no party.
+export interface ElwElection { id: string, date: string, type: 'parliament' | 'european', registered: number, valid: number, blank: number, invalid: number, official: boolean, results: Record<string, number>, seats: Record<string, number>, prev: string, pvalid: number, pv: Record<string, number>, v: Record<string, number> }
 export interface ElwPoll { id: string, pollster: string, client: string | null, from: string, to: string, n: number | null, scope: 'parliament' | 'european', e: Record<string, number> | null, i: Record<string, number> | null, u: number | null, url: string | null }
-export interface ElwData { elections: ElwElection[], districts: Record<string, ElwDistrict>, parties: { key: string, n: number, vote: boolean }[], pollsters: { name: string, n: number }[], polls: ElwPoll[] }
+export interface ElwData { elections: ElwElection[], parties: { key: string, n: number, vote: boolean }[], pollsters: { name: string, n: number }[], polls: ElwPoll[] }
 export type ElwView = 'time' | 'lanes'
 
 const DAY = 86400000
@@ -37,3 +34,26 @@ export const elwTrend = (series: { day: number, v: number }[], from: number, to:
 export const elwTicks = (max: number) => { const step = max > 30 ? 10 : 5; return Array.from({ length: Math.floor(max / step) + 1 }, (_, i) => i * step) }
 
 export const ELW_DEFAULT = ['nd', 'pasok', 'elas']
+
+// The votes of a place in an election (a district, a municipality or a sum of them): the valid, the registered, the blank and the invalid, the votes of each party and the rest as `other`,
+// and the same of the election the Ministry compares with (`pv`, `pvalid`: the national election of 2019, May 2023 or the European election of 2019).
+export interface ElwVotes { valid: number, reg: number, blank: number, invalid: number, v: Record<string, number>, pvalid: number, pv: Record<string, number> }
+export interface ElwDistrict { name: string, area: string | null, region: number | null, nomos: number | null, population: number | null, seats: number | null, towns: number, e: Record<string, ElwVotes> }
+export interface ElwTown { name: string, district: string, e: Record<string, { valid: number, reg: number, v: Record<string, number> }> }
+export interface ElwMapData { districts: Record<string, ElwDistrict>, towns: Record<string, ElwTown> }
+
+export const elwPct = (v: Record<string, number>, valid: number, key: string) => (valid > 0 ? (v[key] ?? 0) / valid * 100 : 0)
+// The parties of a place from the first to the last: [key, share of the valid vote, votes].
+export const elwRank = (v: Record<string, number>, valid: number): [string, number, number][] => Object.entries(v).filter(([k]) => k !== 'other').sort((a, b) => b[1] - a[1]).map(([k, n]) => [k, valid > 0 ? n / valid * 100 : 0, n])
+export const elwTurnout = (x: { valid: number, blank: number, invalid: number, reg: number }) => (x.reg > 0 ? (x.valid + x.blank + x.invalid) / x.reg * 100 : 0)
+// The change of a party's share from the election before: null when there is none to compare, `isNew` when the party had no vote then (it did not stand).
+export const elwSwing = (x: { valid: number, v: Record<string, number>, pvalid: number, pv: Record<string, number> }, key: string) => (x.pvalid > 0 ? { pp: elwPct(x.v, x.valid, key) - elwPct(x.pv, x.pvalid, key), isNew: (x.pv[key] ?? 0) === 0 } : null)
+export const elwSum = (list: ElwVotes[]): ElwVotes => {
+  const out: ElwVotes = { valid: 0, reg: 0, blank: 0, invalid: 0, v: {}, pvalid: 0, pv: {} }
+  for (const x of list) {
+    out.valid += x.valid; out.reg += x.reg; out.blank += x.blank; out.invalid += x.invalid; out.pvalid += x.pvalid
+    for (const [k, n] of Object.entries(x.v)) out.v[k] = (out.v[k] ?? 0) + n
+    for (const [k, n] of Object.entries(x.pv)) out.pv[k] = (out.pv[k] ?? 0) + n
+  }
+  return out
+}
