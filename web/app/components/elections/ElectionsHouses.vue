@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ELW_MAX_SPAN } from '~/composables/useElectionsWindow'
 // Εκλογές › Δημοσκοπήσεις: a line chart for every party picked, one above the other on the same window in time. In each, a line for every polling company through its own polls, a dot for each poll,
 // and the name of the company at the end of its line. A line for every election goes through all the charts, and the vote of the party in it is a large dot on the line. Pointing at a poll lights that company in all the charts.
 const props = defineProps<{ data: ElwData, picked: string[] }>()
@@ -10,10 +11,9 @@ const IN = { t: 22, b: 8 }
 interface Spot { id: string, px: number, py: number, key: string, poll?: ElwPoll, election?: ElwElection }
 const hover = ref<Spot | null>(null)
 const focus = ref<string | null>(null)
-// The window opens on the time since the last election, to a little after the last poll (a company polls about once a month; all of them together every three days).
-const lastVote = props.data.elections.reduce((m, e) => Math.max(m, elwDay(e.date)), 0)
+// The window shows three months at most, and opens on the last three (a company polls about once a month; all of them together every three days); the strip below goes to the earlier ones.
 const lastPoll = props.data.polls.reduce((m, p) => Math.max(m, elwDay(p.to)), 0)
-const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null }, { from: lastVote - 20, to: lastPoll + 50 })
+const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null }, { from: lastPoll + 10 - ELW_MAX_SPAN, to: lastPoll + 10 })
 const { box, svgEl, W, H, PW, x, inside, dragging, ticks, electionLabel } = win
 
 const houses = computed(() => props.data.pollsters)
@@ -21,11 +21,14 @@ const polls = computed(() => props.data.polls)
 const panelH = computed(() => (H.value - M.t - M.b) / Math.max(1, props.picked.length))
 const bottom = computed(() => H.value - M.b)
 
-// Each chart has its own scale: from a round number under the lowest poll or vote of its party to one over the highest.
+// Each chart has its own scale, from a round number under the lowest poll or vote of its party in the window to one over the highest, in steps of 1, 2 or 5 points by how far they are apart.
 const scale = (key: string) => {
-  const all = [...polls.value.map(p => elwValue(p, key)), ...props.data.elections.map(e => e.results[key])].filter((v): v is number => v !== undefined)
-  if (!all.length) return { lo: 0, hi: 10 }
-  return { lo: Math.max(0, Math.floor((Math.min(...all) - 1) / 5) * 5), hi: Math.ceil((Math.max(...all) + 1) / 5) * 5 }
+  const { from, to } = win.view.value
+  const seen = [...polls.value.filter((p) => { const d = elwDay(p.to); return d >= from && d <= to }).map(p => elwValue(p, key)), ...props.data.elections.filter((e) => { const d = elwDay(e.date); return d >= from && d <= to }).map(e => e.results[key])].filter((v): v is number => v !== undefined)
+  if (!seen.length) return { lo: 0, hi: 10, step: 5 }
+  const range = Math.max(...seen) - Math.min(...seen)
+  const step = range <= 6 ? 1 : range <= 14 ? 2 : 5
+  return { lo: Math.max(0, Math.floor((Math.min(...seen) - 0.4) / step) * step), hi: Math.max(Math.ceil((Math.max(...seen) + 0.4) / step) * step, Math.floor((Math.min(...seen) - 0.4) / step) * step + 3 * step), step }
 }
 const sideOf = (e: ElwElection) => {
   const next = props.data.elections[props.data.elections.indexOf(e) + 1]
@@ -34,7 +37,7 @@ const sideOf = (e: ElwElection) => {
 const GAP = 12.5
 const charts = computed(() => props.picked.map((key, i) => {
   const top = M.t + i * panelH.value
-  const { lo, hi } = scale(key)
+  const { lo, hi, step } = scale(key)
   const y = (v: number) => top + IN.t + (1 - (v - lo) / (hi - lo)) * (panelH.value - IN.t - IN.b)
   const lines = houses.value.map((h) => {
     const series = elwSeries(polls.value.filter(p => p.pollster === h.name), key)
@@ -53,10 +56,10 @@ const charts = computed(() => props.picked.map((key, i) => {
     }
     return { name: h.name, path: series.map((s, k) => `${k ? 'L' : 'M'}${x(s.day).toFixed(1)} ${y(s.v).toFixed(1)}`).join(''), dots, last }
   })
-  // The names at the ends of the lines: in a column after the last of them (a leader to each), spread a line apart around where their lines end; a line that stopped long before the others (Marc) is named at its own end.
+  // The names at the ends of the lines: in a column after the last of them (a leader to each), spread a line apart around where their lines end; a line that stopped long before the others (Marc: more than half the window before them) is named at its own end.
   const all = lines.flatMap(l => (l.last ? [{ name: l.name, px: l.last.px, py: l.last.py, ty: l.last.py }] : []))
   const edge = Math.max(0, ...all.map(e => e.px))
-  const ends = all.filter(e => edge - e.px < 90).sort((a, b) => a.py - b.py)
+  const ends = all.filter(e => edge - e.px < PW.value * 0.5).sort((a, b) => a.py - b.py)
   const from = top + IN.t
   const to = top + panelH.value - 4
   for (let it = 0; it < 60; it++) {
@@ -68,9 +71,9 @@ const charts = computed(() => props.picked.map((key, i) => {
   }
   const nameW = Math.max(0, ...ends.map(e => e.name.length)) * 6.4
   const nx = Math.min(edge + 16, W.value - 6 - nameW)
-  const names = [...ends.map(e => ({ ...e, nx, lead: nx - 3 > e.px + 4 })), ...all.filter(e => edge - e.px >= 90).map(e => ({ ...e, nx: e.px + 9, lead: false }))]
+  const names = [...ends.map(e => ({ ...e, nx, lead: nx - 3 > e.px + 4 })), ...all.filter(e => edge - e.px >= PW.value * 0.5).map(e => ({ ...e, nx: e.px + 9, lead: false }))]
   const results = props.data.elections.flatMap(e => (e.results[key] !== undefined && inside(x(elwDay(e.date)), 2) ? [{ id: `${e.id}:${key}`, px: x(elwDay(e.date)), py: y(e.results[key]!), key, election: e } as Spot] : []))
-  const yTicks = Array.from({ length: Math.floor((hi - lo) / 5) + 1 }, (_, k) => lo + k * 5)
+  const yTicks = Array.from({ length: Math.floor((hi - lo) / step) + 1 }, (_, k) => lo + k * step)
   return { key, top, lo, hi, y, lines, names, results, yTicks }
 }))
 const spots = computed(() => charts.value.flatMap(c => [...c.results, ...c.lines.flatMap(l => l.dots)]))

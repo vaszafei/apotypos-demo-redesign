@@ -1,9 +1,10 @@
 import { useElementSize } from '@vueuse/core'
 
-// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
+// The window in time of Εκλογές › Δημοσκοπήσεις: a span of days (at most three months) on the years since 2019, dragged with the pointer and zoomed with the wheel, and shared by the views that have a date axis
 // (it stays where it is when the view changes). `M` are the margins of the chart; the strip of all the years stands in the bottom margin.
 export const ELW_FULL = { from: elwDay('2019-03-01'), to: elwDay('2027-06-01') }
 export const ELW_STRIP = { top: 46, h: 22 }
+export const ELW_MAX_SPAN = 92
 const MIN_SPAN = 30
 
 export const useElectionsWindow = (M: { l: number, r: number, t: number, b: number }, onGrab: () => void, initial: { from: number, to: number }) => {
@@ -21,7 +22,7 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
   const mx = (day: number) => M.l + (day - ELW_FULL.from) / (ELW_FULL.to - ELW_FULL.from) * PW.value
   const inside = (px: number, pad = 0) => px >= M.l - pad && px <= W.value - M.r + pad
   const clamp = (from: number, to: number) => {
-    const s = Math.min(ELW_FULL.to - ELW_FULL.from, Math.max(MIN_SPAN, to - from))
+    const s = Math.min(ELW_MAX_SPAN, Math.max(MIN_SPAN, to - from))
     const f = Math.min(ELW_FULL.to - s, Math.max(ELW_FULL.from, from))
     view.value = { from: f, to: f + s }
   }
@@ -51,7 +52,7 @@ export const useElectionsWindow = (M: { l: number, r: number, t: number, b: numb
     const r = svgEl.value!.getBoundingClientRect()
     const at = view.value.from + (e.clientX - r.left - M.l) / PW.value * span.value
     const k = Math.exp(e.deltaY * (e.ctrlKey ? 0.012 : 0.0016))
-    const s = Math.min(ELW_FULL.to - ELW_FULL.from, Math.max(MIN_SPAN, span.value * k))
+    const s = Math.min(ELW_MAX_SPAN, Math.max(MIN_SPAN, span.value * k))
     const f = at - (at - view.value.from) / span.value * s
     clamp(f, f + s)
   }
