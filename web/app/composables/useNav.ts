@@ -21,7 +21,7 @@ export const NAV: NavSection[] = [
     { key: 'coverage', to: '/coverage', icon: 'find_in_page' },
     { key: 'france', to: '/france-riots', icon: 'language' },
     { key: 'rouvikonas', to: '/cases', icon: 'search' },
-    { key: 'elections', to: '/elections', icon: 'how_to_vote' }
+    { key: 'elections', to: '/elections-overview', icon: 'how_to_vote', children: [{ key: 'elections.overview', to: '/elections-overview', icon: 'how_to_vote' }, { key: 'elections.world', to: '/elections-world', icon: 'tune' }] }
   ] }
 ]
 export const FOOTER_LINKS = [

@@ -10,7 +10,6 @@ const props = defineProps<{
   seats: Map<string, UnSeat>
   tab: UnTab
   // The page of Παλαιστίνη–Ισραήλ: the dots grow with their minutes on the topic, and the arrangement is the attackers of Israel.
-  israel?: boolean
   region: string | null
   active?: boolean
   // The speeches (the tooltip of a dot tells about its speech) and the country in focus (hovered or picked in the hall or in the list): its dot gets a ring.
@@ -41,12 +40,11 @@ const nameOf = (country: string) => (locale.value === 'el' ? UN_COUNTRY_EL[count
 const topicName = (key: string) => (key === '*' ? t('un.other') : locale.value === 'el' && te(`un.topic.${key}`) ? t(`un.topic.${key}`) : key)
 const dayName = (d: string) => new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8)))
 const groupName = (key: string) => (te(`un.group.${key}`) ? t(`un.group.${key}`) : t(`un.region.${key}`).replace(/ (&|και) .*$/, ''))
-const input = computed<UnLayoutInput>(() => ({ countries: props.countries, seats: props.seats, nameOf, clusterName: topicName, firstSeat: t('un.hall.first'), attackBy: props.israel ? undefined : props.attackBy, groupName, dayName, stage: props.stage }))
-const maxMinutes = computed(() => Math.max(...props.countries.map(c => c.israelMinutes), 1))
-const layout = computed(() => (props.israel && props.tab === 'attacks' ? unIsraelLayout(input.value) : unLayout(props.tab, input.value)))
+const input = computed<UnLayoutInput>(() => ({ countries: props.countries, seats: props.seats, nameOf, clusterName: topicName, firstSeat: t('un.hall.first'), attackBy: props.attackBy, groupName, dayName, stage: props.stage }))
+const layout = computed(() => unLayout(props.tab, input.value))
 const base = computed(() => unHallLayout(input.value))
 // The plan each arrangement is drawn on: the hall alone starts under its wall, the speakers on their branches have a wider one.
-const view = computed(() => (props.israel ? UN_VIEW : props.stage && (props.tab === 'hall' || props.tab === 'attacks') ? UN_VIEW_STAGE : props.tab === 'branches' ? (layout.value.view ?? UN_VIEW_WIDE) : props.tab === 'speakers' ? UN_VIEW_WIDE : props.tab === 'hall' ? UN_VIEW_HALL : UN_VIEW))
+const view = computed(() => (props.stage && (props.tab === 'hall' || props.tab === 'attacks') ? UN_VIEW_STAGE : props.tab === 'branches' ? (layout.value.view ?? UN_VIEW_WIDE) : props.tab === 'speakers' ? UN_VIEW_WIDE : props.tab === 'hall' ? UN_VIEW_HALL : UN_VIEW))
 const lines = computed(() => unHallLines(props.seats))
 const arranged = (to: UnLayout): UnLayout => (props.names === false && to.hall ? { ...to, labels: [] } : to)
 const hallOpacity = computed(() => (layout.value.hall ? 1 : 0))
@@ -59,11 +57,11 @@ const dust = (() => {
 
 // Each dot lives at (x, y, r, o) and moves to the place of the layout of the tab: left to right, one second each, a little later for the ones on the right.
 interface Dot { c: UnCountry, x: number, y: number, r: number, o: number, from: UnPlace & { r: number, o: number }, to: UnPlace & { r: number, o: number }, delay: number }
-const radiusOf = (c: UnCountry) => unRadius(c, !!props.israel, maxMinutes.value)
-const opacityOf = (c: UnCountry) => unOpacity(c, !!props.israel)
+const radiusOf = (c: UnCountry) => unRadius(c)
+const opacityOf = () => unOpacity()
 const dots: Dot[] = props.countries.map((c) => {
   const s = props.seats.get(c.name)!
-  const st = { x: s.x, y: s.y, r: radiusOf(c), o: opacityOf(c) }
+  const st = { x: s.x, y: s.y, r: radiusOf(c), o: opacityOf() }
   return { c, ...st, from: st, to: st, delay: 0 }
 })
 const circles = ref<SVGCircleElement[]>([])
@@ -99,7 +97,7 @@ const go = (to: UnLayout, first = false) => {
   dots.forEach((d) => {
     const p = to.pos.get(d.c.name)!
     d.from = { x: d.x, y: d.y, r: d.r, o: d.o }
-    d.to = { x: p.x, y: p.y, r: p.r ?? radiusOf(d.c), o: p.o ?? opacityOf(d.c) }
+    d.to = { x: p.x, y: p.y, r: p.r ?? radiusOf(d.c), o: p.o ?? opacityOf() }
     d.delay = reduced.value ? 0 : order.indexOf(d.c.name) / dots.length * 380
   })
   clearTimeout(timer)
@@ -217,11 +215,10 @@ const dimNode = (name: string) => {
   if (props.visible && !lit.value && !props.visible.has(name) && !shown.value.edges.some(e => e.to === name && e.country && props.visible!.has(e.country))) return 0.15
   return 1
 }
-const hint = computed(() => t(props.tab === 'hall' ? (props.israel ? 'un.hint.hall.il' : 'un.hint.hall') : props.israel ? 'un.hint.attacks.il' : `un.hint.${props.tab}`))
+const hint = computed(() => t(`un.hint.${props.tab}`))
 const speechOf = computed(() => new Map((props.speeches ?? []).map(r => [r.country, r])))
 const tipOf = (c: UnCountry): Tip => {
   const extra = [
-    ...(props.israel ? [{ label: t('un.tip.israel'), value: fmtDec(c.israelMinutes) }] : []),
     ...(props.tab === 'attacks' && c.attacksOnIsrael ? [{ label: t('un.tip.attacksIl'), value: fmtInt(c.attacksOnIsrael) }] : [])
   ]
   const r = speechOf.value.get(c.name)
@@ -267,7 +264,7 @@ onMounted(ring)
         />
       </g>
       <g class="un-labels" :class="{ 'is-in': drawn }">
-        <text v-for="(l, i) in labelsShown" :key="`${tab}${i}`" class="un-label" :class="{ 'is-small': l.small }" :style="(l.region && region && l.region !== region) || (l.topic && topics && !topics.has(l.topic)) ? { opacity: 0.2 } : undefined" :x="l.x" :y="l.y" :text-anchor="l.anchor ?? (!israel && tab === 'themes' ? 'middle' : 'start')">{{ l.text }}</text>
+        <text v-for="(l, i) in labelsShown" :key="`${tab}${i}`" class="un-label" :class="{ 'is-small': l.small }" :style="(l.region && region && l.region !== region) || (l.topic && topics && !topics.has(l.topic)) ? { opacity: 0.2 } : undefined" :x="l.x" :y="l.y" :text-anchor="l.anchor ?? (tab === 'themes' ? 'middle' : 'start')">{{ l.text }}</text>
       </g>
       <text v-for="(c, i) in hallNames" :key="`hn${i}`" class="un-label is-small un-focus-label" :x="c.x" :y="c.y" :text-anchor="c.anchor">{{ c.text }}</text>
       <text v-for="(c, i) in branchNames" :key="`bt${i}`" class="un-label is-small un-focus-label" :x="c.x" :y="c.y" :text-anchor="c.end ? 'end' : 'start'">{{ c.text }}</text>

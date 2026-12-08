@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { unCountries, unSeats, unSeatOrder, unLayout, unIsraelLayout, unHallLines, UN_REGIONS, UN_BOX } from '../app/utils/un-hall.ts'
+import { unCountries, unSeats, unSeatOrder, unLayout, unHallLines, UN_REGIONS, UN_BOX } from '../app/utils/un-hall.ts'
 import { UN_COUNTRY_EL } from '../app/utils/un-countries.ts'
 
 const rows = JSON.parse(readFileSync(new URL('../public/data/speeches.json', import.meta.url), 'utf8')).rows
@@ -48,7 +48,6 @@ test('every tab places every country, with finite places, and its curves end at 
   }
   assert.ok(unLayout('attacks', input).edges.length > 0)
   assert.ok(unLayout('greece', input).edges.length > 0)
-  assert.ok(unIsraelLayout(input).edges.length > 0)
 })
 
 test('the themes tab has a cluster for every country and the cluster names', () => {

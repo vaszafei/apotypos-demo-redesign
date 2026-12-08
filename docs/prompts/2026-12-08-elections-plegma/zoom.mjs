@@ -1,0 +1,21 @@
+// node zoom.mjs <out-prefix> <path> : hover a district, then wheel-zoom on Attica, then click a district
+import { createRequire } from 'node:module'
+const require = createRequire('/home/zafnitlab/Documents/apotypos-demo-redesign/web/package.json')
+const { chromium } = require('playwright-core')
+const [out, path] = process.argv.slice(2)
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' })
+const p = await b.newPage({ viewport: { width: 1916, height: 1000 } })
+await p.addInitScript(() => localStorage.setItem('proto-user', 'lolovios'))
+const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()))
+await p.goto('http://localhost:3123' + path, { waitUntil: 'networkidle' })
+await p.waitForTimeout(3000)
+await p.mouse.move(490, 540); await p.mouse.move(496, 548, { steps: 3 }); await p.waitForTimeout(500)
+await p.screenshot({ path: `${out}-hover.png` })
+const at = async (ux, uy) => { const r = await p.evaluate(() => { const b = document.querySelector('.elw-map-land svg').getBoundingClientRect(); const v = document.querySelector('.elw-map-land svg').getAttribute('viewBox').split(' ').map(Number); return { b: { left: b.left, top: b.top, width: b.width, height: b.height }, v } }); return [r.b.left + (ux - r.v[0]) / r.v[2] * r.b.width, r.b.top + (uy - r.v[1]) / r.v[3] * r.b.height] }
+const [cx, cy] = await at(424, 470)
+await p.mouse.move(cx, cy, { steps: 3 }); await p.mouse.click(cx, cy)
+await p.waitForTimeout(3500)
+console.log('viewBox', await p.getAttribute('.elw-map-land svg', 'viewBox'))
+await p.screenshot({ path: `${out}-click.png` })
+console.log('errors', errs.slice(0, 5))
+await b.close()
