@@ -264,7 +264,21 @@
         "undecided": 14.6,
         "no_answer": 2.5
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 27,
+        "syriza": 6,
+        "pasok": 13.7,
+        "kke": 8.5,
+        "el": 8,
+        "plefsi": 16.6,
+        "niki": 3.1,
+        "fl": 3.7,
+        "nea_aristera": 0.9,
+        "kidi": 3.1,
+        "mera25": 3.3,
+        "spartiates": 1.9,
+        "other": 4.1
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -277,9 +291,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork 8-10 Mar 2025 printed on the April 2025 page; sample 1,710 only from Wikipedia. Label printed as 'ΚΙΝΗΜΑΔΗΜΟΚΡΑΤΙΑΣ' (overlapping text)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork 8-10 Mar 2025 printed on the April 2025 page; sample 1,710 only from Wikipedia. Label printed as 'ΚΙΝΗΜΑΔΗΜΟΚΡΑΤΙΑΣ' (overlapping text). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/03/PAGE5.jpg ."
     },
     {
       "id": "real-polls-2025-04-07",
@@ -315,7 +334,21 @@
         "undecided": 11.2,
         "no_answer": 2.2
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 29.7,
+        "syriza": 6.6,
+        "pasok": 10.5,
+        "kke": 7.6,
+        "el": 8.8,
+        "plefsi": 17.9,
+        "niki": 2.3,
+        "nea_aristera": 0.8,
+        "spartiates": 1.5,
+        "kidi": 3.4,
+        "fl": 3.5,
+        "mera25": 4.2,
+        "other": 3.2
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -328,9 +361,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork 4-7 Apr printed on the May 2025 page; sample 1,740 only from Wikipedia."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork 4-7 Apr printed on the May 2025 page; sample 1,740 only from Wikipedia. Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/04/07_04_2025_report_politiki_themata_Page_05b.jpg ."
     },
     {
       "id": "real-polls-2025-05-12",
@@ -366,7 +404,21 @@
         "undecided": 14.8,
         "no_answer": 2.4
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 31.9,
+        "syriza": 5,
+        "pasok": 12.9,
+        "kke": 7.3,
+        "el": 7.1,
+        "plefsi": 18.9,
+        "niki": 2.4,
+        "nea_aristera": 1.9,
+        "spartiates": 0.7,
+        "kidi": 2.3,
+        "fl": 2.6,
+        "mera25": 2.6,
+        "other": 4.4
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -379,9 +431,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork dates and sample (9-12 May, 1,723) only from Wikipedia. June page text quotes the estimate ND 31.9 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork dates and sample (9-12 May, 1,723) only from Wikipedia. June page text quotes the estimate ND 31.9 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/05/14-05_2025_report_politiki_5.jpg ."
     },
     {
       "id": "real-polls-2025-06-16",
@@ -417,7 +474,21 @@
         "undecided": 14.7,
         "no_answer": 1.7
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 31.5,
+        "syriza": 6.9,
+        "pasok": 13,
+        "kke": 7,
+        "el": 8.4,
+        "plefsi": 12.3,
+        "niki": 1.6,
+        "nea_aristera": 1.9,
+        "spartiates": 2,
+        "kidi": 3.2,
+        "fl": 3.6,
+        "mera25": 3.7,
+        "other": 4.9
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -430,9 +501,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork dates and sample (13-16 Jun, 1,702) only from Wikipedia. Page text quotes the estimate ND 31.5 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Fieldwork dates and sample (13-16 Jun, 1,702) only from Wikipedia. Page text quotes the estimate ND 31.5 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/06/18-06_2025_report_politiki-05.jpg ."
     },
     {
       "id": "real-polls-2025-07-14",
@@ -468,7 +544,21 @@
         "undecided": 18.3,
         "no_answer": 2.1
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 29.4,
+        "syriza": 6.6,
+        "pasok": 12.5,
+        "kke": 7.8,
+        "el": 10.1,
+        "plefsi": 11,
+        "niki": 1,
+        "nea_aristera": 1.2,
+        "spartiates": 1.4,
+        "kidi": 3.4,
+        "fl": 5.6,
+        "mera25": 4.9,
+        "other": 5.2
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -481,9 +571,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 29.4 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 29.4 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/07/15-07_2025_report_politiki-05.jpg ."
     },
     {
       "id": "real-polls-2025-09-11",
@@ -519,7 +614,21 @@
         "undecided": 20.4,
         "no_answer": 2.7
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 27.9,
+        "syriza": 7.9,
+        "pasok": 13.8,
+        "kke": 7.6,
+        "el": 10.8,
+        "plefsi": 9.5,
+        "niki": 1.1,
+        "nea_aristera": 2.5,
+        "spartiates": 1.3,
+        "kidi": 1.8,
+        "fl": 5.3,
+        "mera25": 6.3,
+        "other": 4.2
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -532,9 +641,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 27.9, ΠΑΣΟΚ-ΚΙΝΑΛ 13.8 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 27.9, ΠΑΣΟΚ-ΚΙΝΑΛ 13.8 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/09/11_09_2025_report_politiki-5.jpg ."
     },
     {
       "id": "real-polls-2025-10-20",
@@ -570,7 +684,21 @@
         "undecided": 16.3,
         "no_answer": 1.5
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 27.7,
+        "syriza": 6.9,
+        "pasok": 10.4,
+        "kke": 7.9,
+        "el": 8.7,
+        "plefsi": 10.4,
+        "niki": 2.8,
+        "nea_aristera": 2.2,
+        "spartiates": 1.8,
+        "kidi": 2.3,
+        "fl": 5.3,
+        "mera25": 6.9,
+        "other": 6.7
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -583,9 +711,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 27.7 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 27.7 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/10/20-10-2025_report_politiki-5.jpg ."
     },
     {
       "id": "real-polls-2025-11-10",
@@ -621,7 +754,21 @@
         "undecided": 18.0,
         "no_answer": 1.0
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 30.6,
+        "syriza": 5.6,
+        "pasok": 13.9,
+        "kke": 7.2,
+        "el": 9.8,
+        "plefsi": 7.6,
+        "niki": 1.9,
+        "nea_aristera": 1.7,
+        "spartiates": 1.5,
+        "kidi": 2.2,
+        "fl": 5.9,
+        "mera25": 4.3,
+        "other": 8
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -634,9 +781,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. December page text quotes this poll's estimate ND 30.6 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. December page text quotes this poll's estimate ND 30.6 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/11/11-11-2025_report_politiki-6.jpg ."
     },
     {
       "id": "real-polls-2025-12-08",
@@ -672,7 +824,21 @@
         "undecided": 16.1,
         "no_answer": 1.2
       },
-      "estimate": null,
+      "estimate": {
+        "nd": 28.5,
+        "syriza": 8.5,
+        "pasok": 12.5,
+        "kke": 7.8,
+        "el": 8.7,
+        "plefsi": 11.8,
+        "niki": 1.3,
+        "nea_aristera": 1.6,
+        "spartiates": 1.3,
+        "kidi": 1.8,
+        "fl": 4.8,
+        "mera25": 4.4,
+        "other": 7
+      },
       "labels": {
         "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -685,9 +851,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 28.5; January page quotes ΠΑΣΟΚ-ΚΙΝΑΛ 12.5 (partial, not stored)."
+      "notes": "Estimate (Πρόβλεψη αποτελέσματος, LightGBM) chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Λευκό alone stored as blank_invalid; 'Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω' as abstain; 'Δεν έχω αποφασίσει' as undecided; 'Δεν γνωρίζω/ Δεν απαντώ' as no_answer. Page text quotes the estimate ND 28.5; January page quotes ΠΑΣΟΚ-ΚΙΝΑΛ 12.5 (partial, not stored). Estimate read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2025/12/12-11-2025_report_politiki-05.jpg ."
     },
     {
       "id": "real-polls-2026-01-12",
@@ -704,7 +875,25 @@
       "documentUrl": "https://realpolls.gr/images/2026/14-01-2026_report_politiki-05_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 24.4,
+        "syriza": 4.1,
+        "pasok": 7.8,
+        "kke": 6.3,
+        "el": 6.9,
+        "plefsi": 9.2,
+        "niki": 0.8,
+        "nea_aristera": 1.5,
+        "spartiates": 0.8,
+        "kidi": 1.1,
+        "fl": 3.6,
+        "mera25": 2.8,
+        "other": 12.1,
+        "blank_invalid": 1.1,
+        "abstain": 1.2,
+        "undecided": 14.8,
+        "no_answer": 1.3
+      },
       "estimate": {
         "nd": 28.7,
         "syriza": 5.3,
@@ -732,9 +921,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 24.4, Πλεύση 9.2, ΠΑΣΟΚ-ΚΙΝΑΛ 7.8, ΣΥΡΙΖΑ 4.1 (partial, not stored)."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 24.4, Πλεύση 9.2, ΠΑΣΟΚ-ΚΙΝΑΛ 7.8, ΣΥΡΙΖΑ 4.1 (partial, not stored). Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/01/14-01-2026_report_politiki-04.jpg ."
     },
     {
       "id": "real-polls-2026-02-09",
@@ -751,7 +945,25 @@
       "documentUrl": "https://realpolls.gr/images/2026/09-02-2026_report_politiki-05-1024x653_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 24.5,
+        "syriza": 3.9,
+        "pasok": 8.7,
+        "kke": 6.8,
+        "el": 6.6,
+        "plefsi": 8.4,
+        "niki": 0.9,
+        "nea_aristera": 1.3,
+        "spartiates": 0.4,
+        "kidi": 1.5,
+        "fl": 3.4,
+        "mera25": 3.5,
+        "other": 9.3,
+        "blank_invalid": 0.7,
+        "abstain": 2.4,
+        "undecided": 16.3,
+        "no_answer": 1.4
+      },
       "estimate": {
         "nd": 28.9,
         "syriza": 5.3,
@@ -779,9 +991,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΚΙΝΗΜΑ ΔΗΜΟΚΡΑΤΙΑΣ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 24.5, ΠΑΣΟΚ-ΚΙΝΑΛ 8.7, Πλεύση 8.4 (partial, not stored)."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 24.5, ΠΑΣΟΚ-ΚΙΝΑΛ 8.7, Πλεύση 8.4 (partial, not stored). Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/02/09-02-2026_report_politiki-04.jpg ."
     },
     {
       "id": "real-polls-2026-03-10",
@@ -798,7 +1015,25 @@
       "documentUrl": "https://realpolls.gr/images/2026/11-03-2026_report_politiki-05_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 26.1,
+        "syriza": 3.3,
+        "pasok": 9.8,
+        "kke": 6.3,
+        "el": 6.9,
+        "plefsi": 8.1,
+        "niki": 1,
+        "nea_aristera": 1,
+        "spartiates": 0.8,
+        "kidi": 1.5,
+        "fl": 2.7,
+        "mera25": 2.9,
+        "other": 9.8,
+        "blank_invalid": 0.3,
+        "abstain": 1.8,
+        "undecided": 13.8,
+        "no_answer": 3.7
+      },
       "estimate": {
         "nd": 30.8,
         "syriza": 3.9,
@@ -826,9 +1061,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΔΗΜΟΚΡΑΤΕΣ- ΠΡΟΟΔΕΥΤΙΚΟ ΚΕΝΤΡΟ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 26.1, ΠΑΣΟΚ-ΚΙΝΑΛ 9.8, Πλεύση 8.1 (partial, not stored). ΔΗΜΟΚΡΑΤΕΣ- ΠΡΟΟΔΕΥΤΙΚΟ ΚΕΝΤΡΟ stored as kidi (Κίνημα Δημοκρατίας renamed)."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 26.1, ΠΑΣΟΚ-ΚΙΝΑΛ 9.8, Πλεύση 8.1 (partial, not stored). ΔΗΜΟΚΡΑΤΕΣ- ΠΡΟΟΔΕΥΤΙΚΟ ΚΕΝΤΡΟ stored as kidi (Κίνημα Δημοκρατίας renamed). Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/03/11-03-2026_report_politiki-04.jpg ."
     },
     {
       "id": "real-polls-2026-04-20",
@@ -845,7 +1085,25 @@
       "documentUrl": "https://realpolls.gr/images/2026/20-04-2026_report_politiki-05_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 24.6,
+        "syriza": 3.8,
+        "pasok": 10.4,
+        "kke": 5.4,
+        "el": 5.8,
+        "plefsi": 6.1,
+        "niki": 0.8,
+        "nea_aristera": 0.6,
+        "spartiates": 0.1,
+        "kidi": 1.5,
+        "fl": 2.7,
+        "mera25": 3.4,
+        "other": 12.4,
+        "blank_invalid": 0.7,
+        "abstain": 1,
+        "undecided": 18,
+        "no_answer": 2.7
+      },
       "estimate": {
         "nd": 30.6,
         "syriza": 5.1,
@@ -873,9 +1131,14 @@
         "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
         "kidi": "ΔΗΜΟΚΡΑΤΕΣ- ΠΡΟΟΔΕΥΤΙΚΟ ΚΕΝΤΡΟ",
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
-        "mera25": "ΜΕΡΑ25"
+        "mera25": "ΜΕΡΑ25",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ΠΑΣΟΚ-ΚΙΝΑΛ 10.4; later pages quote intention ND 24.6 (partial, not stored). Page metadata says published 2026-04-21 local; title says 22/04/2026."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ΠΑΣΟΚ-ΚΙΝΑΛ 10.4; later pages quote intention ND 24.6 (partial, not stored). Page metadata says published 2026-04-21 local; title says 22/04/2026. Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/04/20-04-2026_report_politiki-04.jpg ."
     },
     {
       "id": "real-polls-2026-05-25",
@@ -892,7 +1155,27 @@
       "documentUrl": "https://realpolls.gr/images/2026/26-05-2026_report_politiki-05-1024x653_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 27.5,
+        "syriza": 1.2,
+        "pasok": 8.6,
+        "kke": 5.1,
+        "el": 4.3,
+        "plefsi": 3.7,
+        "niki": 1.7,
+        "nea_aristera": 0.5,
+        "spartiates": 0.3,
+        "kidi": 1.7,
+        "fl": 3.9,
+        "mera25": 1.5,
+        "elpida": 11.4,
+        "elas": 14.1,
+        "other": 2.6,
+        "blank_invalid": 0.4,
+        "abstain": 0.2,
+        "undecided": 9,
+        "no_answer": 2.3
+      },
       "estimate": {
         "nd": 29.1,
         "syriza": 1.2,
@@ -924,9 +1207,14 @@
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
         "mera25": "ΜΕΡΑ25",
         "elpida": "Κόμμα Μαρίας Καρυστιανού",
-        "elas": "Κόμμα Αλέξη Τσίπρα"
+        "elas": "Κόμμα Αλέξη Τσίπρα",
+        "blank_invalid": "Λευκό",
+        "other": "Άλλο κόμμα",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "undecided": "Δεν έχω αποφασίσει",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 27.5, Τσίπρας 14.1, Καρυστιανού 11.4 (partial, not stored). 'Κόμμα Μαρίας Καρυστιανού' stored as elpida and 'Κόμμα Αλέξη Τσίπρα' as elas. The June chart's 'Μάιος 2026' row matches these values."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 27.5, Τσίπρας 14.1, Καρυστιανού 11.4 (partial, not stored). 'Κόμμα Μαρίας Καρυστιανού' stored as elpida and 'Κόμμα Αλέξη Τσίπρα' as elas. The June chart's 'Μάιος 2026' row matches these values. Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/05/26-05-2026_report_politiki-04.jpg ."
     },
     {
       "id": "real-polls-2026-06-22",
@@ -943,7 +1231,26 @@
       "documentUrl": "https://realpolls.gr/images/2026/RealPolls_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 25.8,
+        "syriza": 1,
+        "pasok": 8.9,
+        "kke": 5.4,
+        "el": 4.5,
+        "plefsi": 2.8,
+        "niki": 0.9,
+        "nea_aristera": 0.2,
+        "spartiates": 0.5,
+        "kidi": 0.7,
+        "fl": 3.3,
+        "mera25": 2,
+        "elpida": 9.4,
+        "elas": 18.2,
+        "other": 4.3,
+        "blank_invalid": 0.3,
+        "undecided": 10.8,
+        "no_answer": 1
+      },
       "estimate": {
         "nd": 28.3,
         "syriza": 1.2,
@@ -975,9 +1282,13 @@
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
         "mera25": "ΜΕΡΑ25",
         "elpida": "ΕΛΠΙΔΑ ΓΙΑ ΤΗ ΔΗΜΟΚΡΑΤΙΑ",
-        "elas": "ΕΛ.Α.Σ"
+        "elas": "ΕΛΑ.Σ.",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "other": "Άλλο κόμμα",
+        "undecided": "Δεν έχω αποφασίσει",
+        "blank_invalid": "Λευκό"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 25.8 (partial, not stored). The September chart's 'Ιούνιος 2026' row matches these values."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 25.8 (partial, not stored). The September chart's 'Ιούνιος 2026' row matches these values. Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/06/23-06-2026_report_politiki-04.jpg ."
     },
     {
       "id": "real-polls-2026-09-21",
@@ -994,7 +1305,27 @@
       "documentUrl": "https://realpolls.gr/images/2026/21-09-2026_report_politiki-4-1024x653_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 24,
+        "syriza": 0.8,
+        "pasok": 9.4,
+        "kke": 4.8,
+        "el": 4.8,
+        "plefsi": 4.2,
+        "niki": 0.8,
+        "nea_aristera": 0.8,
+        "spartiates": 1.2,
+        "kidi": 0.7,
+        "fl": 3.7,
+        "mera25": 2.4,
+        "elpida": 6,
+        "elas": 15.1,
+        "other": 5.4,
+        "blank_invalid": 0.3,
+        "abstain": 1,
+        "undecided": 13.1,
+        "no_answer": 1.4
+      },
       "estimate": {
         "nd": 29.7,
         "syriza": 0.8,
@@ -1026,9 +1357,14 @@
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
         "mera25": "ΜΕΡΑ25",
         "elpida": "ΕΛΠΙΔΑ ΓΙΑ ΤΗ ΔΗΜΟΚΡΑΤΙΑ",
-        "elas": "ΕΛ.Α.Σ"
+        "elas": "ΕΛ.Α.Σ.",
+        "blank_invalid": "Λευκό",
+        "other": "Άλλο κόμμα",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "undecided": "Δεν έχω αποφασίσει",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 24 (partial, not stored)."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention ND 24 (partial, not stored). Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/09/21-09-2026_report_politiki-5.jpg ."
     },
     {
       "id": "real-polls-2026-11-09",
@@ -1045,7 +1381,28 @@
       "documentUrl": "https://realpolls.gr/images/2026/10-11-2026_report_politiki-04_result.jpg",
       "archiveUrl": null,
       "question": "parliament",
-      "intention": null,
+      "intention": {
+        "nd": 24.7,
+        "syriza": 0.6,
+        "pasok": 9.3,
+        "kke": 5,
+        "el": 4.3,
+        "plefsi": 4.4,
+        "niki": 0.8,
+        "nea_aristera": 0.1,
+        "spartiates": 0.4,
+        "kidi": 0.7,
+        "fl": 2.9,
+        "mera25": 3.5,
+        "elpida": 2.9,
+        "elas": 14.5,
+        "symmachia_ellinon": 4.8,
+        "other": 2.7,
+        "blank_invalid": 0.6,
+        "abstain": 0.6,
+        "undecided": 15.9,
+        "no_answer": 1.3
+      },
       "estimate": {
         "nd": 30.1,
         "syriza": 0.6,
@@ -1078,10 +1435,15 @@
         "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
         "mera25": "ΜΕΡΑ25",
         "elpida": "ΕΛΠΙΔΑ ΓΙΑ ΤΗ ΔΗΜΟΚΡΑΤΙΑ",
-        "elas": "ΕΛ.Α.Σ",
-        "symmachia_ellinon": "ΣΥΜΜΑΧΙΑ ΕΛΛΗΝΩΝ"
+        "elas": "ΕΛ.Α.Σ.",
+        "symmachia_ellinon": "ΣΥΜΜΑΧΙΑ ΕΛΛΗΝΩΝ",
+        "blank_invalid": "Λευκό",
+        "other": "Άλλο κόμμα",
+        "no_answer": "Δεν γνωρίζω/Δεν απαντώ",
+        "undecided": "Δεν έχω αποφασίσει",
+        "abstain": "Έχω δικαίωμα ψήφου αλλά δεν θα ψηφίσω"
       },
-      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention (Πίνακας ΙΙ) ND 24.7, ΕΛΑΣ 14.5, ΠΑΣΟΚ 9.3, undecided 15.9 (partial, not stored). Chart title: 'πρόβλεψη αποτελέσματος βάση δυντικής ψήφου -LigthGBM' (typos as printed)."
+      "notes": "Intention chart is not on realpolls.gr; it is in the Protagon article, which I could not fetch (Cloudflare challenge). Chart is the estimate: 'Πρόβλεψη αποτελέσματος (LightGBM)'. Page text quotes intention (Πίνακας ΙΙ) ND 24.7, ΕΛΑΣ 14.5, ΠΑΣΟΚ 9.3, undecided 15.9 (partial, not stored). Chart title: 'πρόβλεψη αποτελέσματος βάση δυντικής ψήφου -LigthGBM' (typos as printed). Intention read from the paired Real Polls chart of the same report in the Protagon article: https://www.protagon.gr/wp-content/uploads/2026/11/10-11-2026_report_politiki-05.jpg ."
     }
   ]
 }
