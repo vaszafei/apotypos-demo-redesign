@@ -13,7 +13,7 @@ export default defineNuxtConfig({
   components: [{ path: '~/components', pathPrefix: false }],
   // utils/plegma/ holds the files of the Plegma; its functions are auto-imported like the others.
   imports: { dirs: ['utils/plegma'] },
-  css: ['~/assets/css/tailwind.css', '~/assets/css/ssr.css', '~/assets/css/plegma.css'],
+  css: ['~/assets/css/tailwind.css', '~/assets/css/ssr.css', '~/assets/css/plegma.css', '~/assets/css/elections.css'],
   // Tailwind 4 with no reset (preflight) and the tw: prefix, so no class of the prototype CSS changes (KTD6).
   vite: { plugins: [tailwindcss()] },
   // The text is the message files of the prototype, converted by scripts/build-messages.mjs to i18n/locales (KTD4). One URL for both languages; the locale

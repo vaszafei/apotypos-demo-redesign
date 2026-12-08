@@ -1,0 +1,131 @@
+/* Εκλογές as a plegma (components/elections): the world behind, the chart on it, glass cards at the side. */
+.plegma-orbit.elw { position: relative; inset: auto; z-index: 1; height: calc(100svh - 120px); min-height: 620px; padding: 0 0 var(--space-3); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "bar" "main"; gap: var(--space-3) var(--space-4); }
+.plegma-orbit.elw.is-polls { grid-template-columns: minmax(0, 1fr) 232px; grid-template-areas: "bar bar" "main side"; }
+.elw .elw-side { grid-area: side; min-height: 0; overflow-y: auto; scrollbar-width: thin; display: flex; flex-direction: column; gap: 4px; pointer-events: auto; }
+.elw .elw-side .plegma-view-title { margin: 0; }
+.elw-map-legend.is-column { flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
+.elw-map-legend.is-column li { justify-content: flex-start; }
+.elw-map-legend.is-column b { margin-left: auto; }
+.elw-party-lines path { fill: none; stroke-width: 1.8; opacity: 0.55; stroke-linejoin: round; pointer-events: none; }
+.elw-map-legend.is-column small { margin-left: 6px; color: var(--ink-soft, var(--ink)); opacity: 0.6; font-size: 10.5px; }
+.elw .elw-side .elw-map-ringbox { height: 118px; }
+.elw .elw-side .elw-map-legend li { padding: 0 4px; }
+.elw .elw-side { gap: 2px; }
+.elw .elw-side > * { flex: none; }
+.elw .elw-side .plegma-view-title:not(:first-child) { margin-top: var(--space-3); }
+.elw-result-pct { font-size: 10.5px; font-weight: 700; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
+.elw .elw-pick .dr-trigger { min-height: 24px; padding: 0 8px; gap: 6px; border-radius: 6px; font-size: var(--text-caption); }
+.elw .elw-pick .dr-trigger .dr-icon { width: 14px; height: 14px; }
+.elw-poll-names line { stroke: var(--ink); stroke-width: 1; opacity: 0.35; }
+.elw-poll-names text { font-size: 10.5px; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
+.elw .elw-bar { grid-area: bar; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); pointer-events: auto; }
+.elw .elw-pick .story-pick-pop { left: auto; right: 0; grid-template-columns: 540px; }
+.elw .elw-pick .story-pick-outlets { grid-template-columns: repeat(3, minmax(0, 1fr)); max-height: none; overflow: visible; }
+.elw .elw-pick .story-pick-head + .story-pick-outlets + .story-pick-head { margin-top: var(--space-3); }
+.elw .elw-time { display: contents; }
+.elw .elw-canvas { grid-area: main; min-width: 0; min-height: 0; pointer-events: auto; position: relative; }
+.elw .elw-canvas svg { position: absolute; inset: 0; display: block; overflow: visible; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+.elw .elw-canvas.is-dragging svg { cursor: grabbing; }
+.elw .elw-side { grid-area: side; display: flex; flex-direction: column; gap: var(--space-3); min-height: 0; pointer-events: auto; overflow-y: auto; }
+.elw-card { background: var(--card-glass); backdrop-filter: blur(10px); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-2) var(--space-3) var(--space-3); display: flex; flex-direction: column; gap: 6px; }
+.elw-note { margin: 0; font-size: var(--text-caption); color: var(--text-secondary); }
+.elw svg text { font-family: inherit; }
+.elw-axis { font-size: 12px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
+.elw-grid line { stroke: var(--border); stroke-width: 1; opacity: 0.6; }
+.elw-grid .elw-tick { stroke-dasharray: 1 5; opacity: 0.8; }
+.elw-grid .elw-tick.is-year { stroke-dasharray: none; opacity: 0.7; }
+.elw-election line { stroke: var(--ink); stroke-width: 1; opacity: 0.45; }
+.elw-election-label { font-size: 12px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
+.elw-ref { stroke-width: 1.2; stroke-dasharray: 5 4; opacity: 0.6; }
+.elw-ref.is-vote { stroke-dasharray: none; stroke-width: 1.6; opacity: 0.8; }
+.elw-trend { fill: none; stroke-width: 3.4; opacity: 0.5; stroke-linejoin: round; stroke-linecap: round; }
+.elw-thread { fill: none; stroke-width: 1.2; opacity: 0.7; }
+.elw-thread.is-lane { stroke-width: 1; }
+.elw-polls circle, .elw-polls rect { stroke-width: 1.4; transition: opacity 120ms; }
+.elw-results circle, .elw-results rect { stroke: var(--surface-page); stroke-width: 2px; }
+.elw-results .is-hover circle, .elw-results .is-hover rect { stroke: var(--ink); }
+.elw-value { font-size: 12px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; }
+.elw-lane-bg { fill: transparent; }
+.elw-lane.is-hover .elw-lane-bg { fill: var(--card-tint); }
+.elw-lane-rule { stroke: var(--border); opacity: 0.6; }
+.elw-lane-name { font-size: 12px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
+.elw-lane.is-empty .elw-lane-name { fill: var(--text-secondary); font-weight: 400; }
+
+/* Εκλογές › Επισκόπηση (components/elections/ElectionsMap.vue): the map in the wider column, a column of rings and lists beside it, as the map of the speeches. */
+.elw-map { --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-3) 0 var(--space-4); }
+.elw-map-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.elw-map-top .plegma-view-title { margin: 0; }
+.elw-map-controls { display: flex; align-items: center; gap: 8px; }
+.elw-map-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+.elw-map-land { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.elw-map-land > svg { width: 100%; height: auto; display: block; margin: 0 auto; user-select: none; -webkit-user-select: none; touch-action: none; }
+.elw-map-land > svg.is-zoomed { cursor: grab; }
+.elw-map-land > svg.is-zoomed:active { cursor: grabbing; }
+.elw-map-dots { transition: opacity 0.45s; }
+.elw-map-hit { fill: transparent; cursor: pointer; }
+.elw-map-tab.segmented { gap: 6px; padding: 0; border: 0; border-radius: 0; background: none; }
+.elw-map-tab.segmented button { min-height: 24px; padding: 0 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-raised); color: var(--text-primary); font-size: var(--text-caption); }
+.elw-map-tab.segmented button[aria-pressed="true"] { border-color: var(--text-primary); background: var(--text-primary); color: var(--on-ink); font-weight: 600; }
+.elw-chip { min-height: 24px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-raised); font-family: inherit; font-size: var(--text-caption); font-weight: 500; color: var(--ink); cursor: pointer; }
+.elw-map-side { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.elw-map-rings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.elw-map-ring { display: flex; flex-direction: column; gap: 4px; }
+.elw-map-ring .plegma-view-title { margin: 0; }
+.elw-map-ringbox { height: 214px; display: flex; }
+.elw-map-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 8px; font-size: var(--text-caption); color: var(--ink); }
+.elw-map-legend li { display: inline-flex; align-items: center; padding: 1px 4px; border-radius: 4px; cursor: pointer; white-space: nowrap; }
+.elw-map-legend li:hover, .elw-map-legend li.is-on { background: var(--card-tint); }
+.elw-map-legend b { font-weight: 600; margin-left: 5px; font-variant-numeric: tabular-nums; }
+.elw-map-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.elw-map-rows li { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: var(--text-caption); color: var(--ink); cursor: pointer; padding: 1px 4px; margin: 0 -4px; border-radius: 4px; }
+.elw-map-rows li i { font-style: normal; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.elw-map-rows li:hover, .elw-map-rows li.is-on { background: var(--card-tint); }
+.elw-map-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; }
+.elw-map-track u { display: block; height: 100%; border-radius: 2px; text-decoration: none; }
+.elw-map-elections { display: flex; justify-content: flex-start; }
+.elw-map-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); align-items: start; }
+.elw-map-pair .elw-card { padding: var(--space-2); gap: 4px; min-width: 0; }
+.elw-map-pair .elw-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
+.elw-map-pair .elw-table th, .elw-map-pair .elw-table td { padding: 2px 3px; }
+.elw-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; margin: 0; }
+.elw-facts div { display: flex; flex-direction: column; gap: 1px; }
+.elw-facts dt { font-size: var(--text-caption); color: var(--text-secondary); }
+.elw-facts dd { margin: 0; font-size: var(--text-small); font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.elw-table { width: 100%; border-collapse: collapse; font-size: var(--text-caption); font-variant-numeric: tabular-nums; }
+.elw-table th { font-weight: 600; color: var(--text-secondary); text-align: right; padding: 3px 4px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.elw-table th:first-child, .elw-table td:first-child { text-align: left; }
+.elw-table td { text-align: right; padding: 3px 4px; color: var(--ink); border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); white-space: nowrap; }
+.elw-table tbody tr { cursor: pointer; }
+.elw-table tbody tr:hover, .elw-table tbody tr.is-on { background: var(--card-tint); }
+.elw-table.is-regions td:first-child { white-space: normal; }
+.elw-table .is-up { color: var(--emph-more); font-weight: 600; }
+.elw-table .is-down { color: var(--emph-less); font-weight: 600; }
+.elw-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+b.elw-dot { margin-left: 2px; }
+.elw-link { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-decoration-style: dotted; cursor: pointer; text-transform: inherit; letter-spacing: inherit; }
+.elw-map-rows.is-scroll { max-height: 260px; overflow-y: auto; padding-right: 4px; }
+.elw-map-rows li i { display: inline-flex; align-items: center; }
+.elw-map-pair .elw-table th:not(:first-child), .elw-map-pair .elw-table td:not(:first-child) { padding-left: 10px; }
+
+.elw-ends text { font-size: 12px; font-weight: 600; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; pointer-events: none; }
+.elw-mini { cursor: pointer; }
+.elw-mini-hit { fill: transparent; }
+.elw-mini-base { stroke: var(--border); }
+.elw-mini-poll { stroke: var(--text-secondary); opacity: 0.35; stroke-width: 1; }
+.elw-mini-year { stroke: var(--border); }
+.elw-mini-election { stroke: var(--ink); stroke-width: 1.4; opacity: 0.7; }
+.elw-mini-window { fill: var(--card-tint); fill-opacity: 0.55; stroke: var(--ink); stroke-opacity: 0.55; cursor: grab; }
+.elw-chart-title { font-size: 13px; font-weight: 700; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
+.elw-chart-rule { stroke: var(--border); }
+.elw-house { transition: opacity 120ms; }
+.elw-house circle, .elw-house rect { stroke-width: 1.4; }
+.elw-house-names text { font-size: 11.5px; font-weight: 500; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
+.elw-house-names g { transition: opacity 120ms; }
+.elw-lead { fill: none; stroke-width: 0.8; opacity: 0.45; }
+.elw .elw-canvas.is-stack { display: flex; flex-direction: column; }
+.elw .elw-canvas.is-stack svg { position: static; inset: auto; flex: none; cursor: default; display: block; }
+.elw .elw-canvas.is-stack .elw-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; }
+.elw .elw-canvas.is-stack .elw-scroll svg { cursor: grab; }
+.elw .elw-canvas.is-stack.is-dragging .elw-scroll svg { cursor: grabbing; }
+.elw .elw-canvas.is-stack .elw-foot .elw-mini { cursor: pointer; }
+.elw-vote { font-size: 11px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; }

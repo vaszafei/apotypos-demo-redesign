@@ -1,0 +1,261 @@
+{
+  "outlet": "protothema",
+  "displayName": "Proto Thema",
+  "source": "https://www.protothema.gr/tag/dimoskopisi/ (endless scroll)",
+  "generated": "2026-12-08",
+  "count": 31,
+  "articles": [
+    {
+      "date": "2026-09-21",
+      "title": "Δημοσκόπηση Alco: Προβάδισμα 9,9 μονάδων για τη Νέα Δημοκρατία, κάμψη για ΕΛ.Α.Σ, μικρή άνοδος για το ΠΑΣΟΚ, στο όριο του 3% η Καρυστιανού",
+      "url": "https://www.protothema.gr/politics/article/1882307/dimoskopisi-alco-provadisma-99-monadon-gia-ti-nea-dimokratia-kampsi-gia-elas-mikri-anodos-gia-to-pasok/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Δημοσκόπηση RealPolls: Στις 8,9 μονάδες η διαφορά ΝΔ-ΕΛΑΣ, στην τρίτη θέση το ΠΑΣΟΚ και στο 0,8% ο ΣΥΡΙΖΑ",
+      "url": "https://www.protothema.gr/politics/article/1882775/dimoskopisi-realpolls-stis-89-monades-i-diafora-nd-elas-stin-triti-thesi-to-pasok-kai-sto-08-o-suriza/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Δημοσκόπηση ALCO:  Δένδιας και Πιερρακάκης οι πιο επιτυχημένοι υπουργοί - Θερμό επεισόδιο με Τουρκία φοβάται ένας στους δύο",
+      "url": "https://www.protothema.gr/politics/article/1882948/dimoskopisi-alco-dendias-kai-pierrakakis-oi-pio-epituhimenoi-upourgoi-thermo-epeisodio-me-tourkia-fovatai-enas-stous-duo/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Παραίτηση του καγκελάριου Μερτς ζητά το 55% των πολιτών στην Γερμανία σύμφωνα με δημοσκόπηση",
+      "url": "https://www.protothema.gr/world/article/1883440/paraitisi-tou-kagelariou-merts-zita-to-55-ton-politon-stin-germania-sumfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Δημοσκόπηση Interview: Πρώτη με κέρδη η ΝΔ με 29,6%, δεύτερη με μικρές απώλειες η ΕΛΑΣ με 15,4%, τρίτο με άνοδο στο 14% το ΠΑΣΟΚ",
+      "url": "https://www.protothema.gr/politics/article/1886395/dimoskopisi-interview-proti-me-kerdi-i-nd-me-296-deuteri-me-mikres-apoleies-i-elas-me-154-trito-me-anodo-sto-14-to-pasok/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Το 78% των Αμερικανών κατηγορεί την πολιτική του Τραμπ για την αύξηση του κόστους διαβίωσης, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.protothema.gr/world/article/1892271/to-78-ton-amerikanon-katigorei-tin-politiki-tou-trab-gia-tin-auxisi-tou-kostous-diaviosis-sumfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "Λεπέν και Μελανσόν στον δρόμο για τον δεύτερο γύρο των γαλλικών προεδρικών εκλογών, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.protothema.gr/world/article/1893410/oi-lepen-kai-melanson-odeuoun-pros-ton-deutero-guro-ton-proedrikon-eklogon/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Δημοσκόπηση Interview: Στο 29,6% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,6% το ΠΑΣΟΚ",
+      "url": "https://www.protothema.gr/politics/article/1894023/dimoskopisi-interview-sto-296-i-nd-sto-157-i-elas-sto-146-to-pasok/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Το κυβερνών Σοσιαλιστικό Κόμμα προηγείται με 34% σε δημοσκόπηση ενόψει των πρόωρων εκλογών στην Ισπανία",
+      "url": "https://www.protothema.gr/world/article/1894825/to-kuvernon-sosialistiko-komma-proigeitai-me-34-se-dimoskopisi-enopsei-ton-prooron-eklogon-stin-ispania/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "ALCO: Στις 10 μονάδες η διαφορά ΝΔ από την ΕΛΑΣ στην πρόθεση ψήφου, στην 6η θέση με 4% το «κόμμα Κασιδιάρη»",
+      "url": "https://www.protothema.gr/politics/article/1895345/alco-stis-10-monades-i-diafora-nd-apo-tin-ela-stin-prothesi-psifou-stin-6i-thesi-me-4-to-komma-kasidiari/",
+      "pollsters": [
+        "alco"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "Έγινε δημοσκόπηση για την κόντρα Βίσση - Καρβέλα: Πού δίνουν δίκιο οι συμμετέχοντες",
+      "url": "https://www.protothema.gr/greece/article/1895946/dihasmeni-i-koini-gnomi-gia-to-poios-ehei-dikio-stin-kodra-vissi-karvela-ti-edeixe-dimoskopisi-tis-marc/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Δημοσκόπηση GPO: Στο 29,4% η ΝΔ, 15,7% η ΕΛΑΣ, 13,1% το ΠΑΣΟΚ, εκτός Βουλής Καρυστιανού και Συμμαχία Ελλήνων - Αυτοδύναμη κυβέρνηση θέλει το 52,7%",
+      "url": "https://www.protothema.gr/politics/article/1898106/dimoskopisi-gpo-sto-294-i-nd-157-i-elas-131-to-pasok-kato-apo-3-karustianou-kai-summahia-ellinon/",
+      "pollsters": [
+        "gpo"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Κόμμα Καρυστιανού: Οι εταιρείες δημοσκοπήσεων θα λογοδοτήσουν την επόμενη των εκλογών, κάρφος στον οφθαλμό σας η Μαρία",
+      "url": "https://www.protothema.gr/politics/article/1898161/komma-karustianou-oi-etairies-dimoskopiseon-tha-logodotisoun-tin-epomeni-ton-eklogon-karfos-ston-ofthalmo-sas-i-maria/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Καραχάλιος για την «Ελπίδα» της Καρυστιανού: Έφτασε το δημοσκοπικό τέλος, αναμένεται το πολιτικό",
+      "url": "https://www.protothema.gr/politics/article/1898709/nikos-karahalios-gia-tin-elpida-tis-karustianou-eftase-to-dimoskopiko-telos-anamenetai-to-politiko/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Τι δείχνουν οι δημοσκοπήσεις Pulse και Metron Analysis: Tρία ατού και ένας γρίφος για ΝΔ, το «φρένο» Τσίπρα και το παράδοξο Ανδρουλάκη",
+      "url": "https://www.protothema.gr/politics/article/1899223/dimoskopiseis-pulse-kai-metron-analysis-tria-atou-kai-enas-grifos-gia-ti-nd-to-freno-tsipra-kai-to-paradoxo-androula/",
+      "pollsters": [
+        "metron",
+        "pulse-rc"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-26",
+      "title": "Επιχείρηση συσπείρωσης στο ΠΑΣΟΚ με στόχο τη δεύτερη θέση στις δημοσκοπήσεις έως τα Χριστούγεννα",
+      "url": "https://www.protothema.gr/politics/article/1900920/epiheirisi-suspeirosis-sto-pasok-me-stoho-ti-deuteri-thesi-stis-dimoskopiseis-eos-ta-hristougenna/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Δημοσκόπηση Interview: Στο 30,1% με μικρή άνοδο η ΝΔ, στο 15,4% η ΕΛΑΣ, στο 14,3% το ΠΑΣΟΚ - Αυτοδύναμη κυβέρνηση ζητά το 46%, μια εκλογή το 54%",
+      "url": "https://www.protothema.gr/politics/article/1902295/dimoskopisi-interview-sto-301-me-mikri-anodo-i-nd-sto-154-i-elas-sto-143-to-pasok-autodunami-kuvernisi-to-46/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Μπροστά οι Δημοκρατικοί και στις 7 πολιτείες-κλειδιά δείχνει δημοσκόπηση των New York Times μια ημέρα πριν τις ενδιάμεσες εκλογές στις ΗΠΑ",
+      "url": "https://www.protothema.gr/world/article/1904006/endiameses-ekloges-ipa-brosta-oi-dimokratikoi-kai-stis-7-politeies-kleidia-deihnei-dimoskopisi-ton-new-york-times/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Δημοσκόπηση Ipsos - Reuters: Καθηλωμένη στο 32% η δημοτικότητα του Τραμπ",
+      "url": "https://www.protothema.gr/world/article/1904569/dimoskopisi-ipsos-reuters-kathilomeni-sto-32-i-dimotikotita-tou-trab/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Δημοσκόπηση Interview: Στο 29,4% η ΝΔ, στο 15,7% η ΕΛΑΣ, στο 14,5% το ΠΑΣΟΚ, με 10 κόμματα η Βουλή",
+      "url": "https://www.protothema.gr/politics/article/1908380/dimoskopisi-interview-sto-294-i-nd-sto-157-i-elas-sto-145-to-pasok-me-10-kommata-i-vouli/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Δημοσκόπηση για την Α' Θεσσαλονίκης: Πρώτη η ΝΔ με 19,9% στην πρόθεση ψήφου, στο 9,9% ο Τσίπρας και στο 9,7% το ΠΑΣΟΚ",
+      "url": "https://www.protothema.gr/politics/article/1909110/dimoskopisi-gia-tin-a-thessalonikis-proti-i-nd-me-199-stin-prothesi-psifou-sto-99-o-tsipras-kai-sto-97-to-pasok/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Δημοσκόπηση Real Polls: Στο 30,1% η ΝΔ με διαφορά σχεδόν 13 μονάδων από την ΕΛΑΣ",
+      "url": "https://www.protothema.gr/politics/article/1909146/dimoskopisi-rea-lpolls-sto-301-nd-me-diafora-shedon-13-monadon-apo-ti-deuteri-thesi/",
+      "pollsters": [
+        "real-polls"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Μαρίν Λεπέν και Ζαν Λυκ Μελανσόν προηγούνται στον πρώτο γύρο των γαλλικών προεδρικών εκλογών, σύμφωνα με δημοσκόπηση",
+      "url": "https://www.protothema.gr/world/article/1909774/marin-lepen-kai-zan-luk-melanson-proigoudai-ston-proto-guro-ton-gallikon-proedrikon-eklogon-sumfona-me-dimoskopisi/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Πολιτικό παράδοξο στη Γαλλία: Πρώτοι στις δημοσκοπήσεις Λεπέν και Μελανσόν, αλλά θεωρούνται επικίνδυνοι για τη Δημοκρατία",
+      "url": "https://www.protothema.gr/world/article/1911763/politiko-paradoxo-sti-gallia-protoi-stis-dimoskopiseis-lepen-kai-melanson-alla-theoroudai-apeili-gia-ti-dimokratia/",
+      "pollsters": [],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "PP και Vox εξασφαλίζουν κοινοβουλευτική πλειοψηφία σε τρεις δημοσκοπήσεις στην Ισπανία, κερδίζει έδαφος ο Σάντσεθ",
+      "url": "https://www.protothema.gr/world/article/1911793/pp-kai-vox-exasfalizoun-koinovouleutiki-pleiopsifia-se-treis-dimoskopiseis-stin-ispania-kerdizei-edafos-o-sadseth/",
+      "pollsters": [],
+      "scope": "other"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Δημοσκόπηση Palmos Analysis: Στο 30,2% η Νέα Δημοκρατία, μάχη ΕΛΑΣ - ΠΑΣΟΚ για τη δεύτερη θέση",
+      "url": "https://www.protothema.gr/politics/article/1914959/dimoskopisi-palmos-analysis-shedon-diplasio-pososto-gia-ti-nd-apo-ti-deuteri-elas-akriveia-to-megalutero-provlima/",
+      "pollsters": [
+        "palmos"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Δημοσκόπηση Interview: Στο 29,3% η ΝΔ, στο 1,4% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ, δέκα κόμματα στη Βουλή",
+      "url": "https://www.protothema.gr/politics/article/1916021/dimoskopisi-interview-sto-293-i-nd-sto-14-i-diafora-elas-pasok-deka-kommata-sti-vouli/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Δημοσκόπηση Interview: Καθαρή πρωτιά της ΝΔ στη Θεσσαλονίκη με διαφορά έως 19,1 μονάδων, στο νήμα η δεύτερη θέση μεταξύ ΕΛΑΣ και ΠΑΣΟΚ",
+      "url": "https://www.protothema.gr/politics/article/1917893/dimoskopisi-interview-kathari-protia-tis-nd-sti-thessaloniki-me-diafora-eos-191-monadon/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Δημοσκόπηση Veritable Polls: Στο 30,5% η ΝΔ, στο 1,1% η διαφορά του ΠΑΣΟΚ από την ΕΛΑΣ",
+      "url": "https://www.protothema.gr/politics/article/1919025/dimoskopisi-veritable-polls-sto-305-i-nd-sto-11-i-diafora-tou-pasok-apo-tin-elas/",
+      "pollsters": [
+        "veritable"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Δημοσκόπηση Opinion Poll για τους νέους ως 30 ετών: Πρώτη η ΝΔ με 19,3%, δεύτερη η Πλεύση Ελευθερίας με 13,2% και τρίτο το ΠΑΣΟΚ",
+      "url": "https://www.protothema.gr/politics/article/1919201/dimoskopisi-opinion-poll-gia-neous-os-30-eton-proti-i-nd-me-193-deuteri-i-pleusi-eleutherias-me-132-kai-trito-to-pasok/",
+      "pollsters": [
+        "opinion-poll"
+      ],
+      "scope": "greece"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Δημοσκόπηση Interview: Στο 28,1% η ΝΔ, στο 0,9% η διαφορά ΕΛΑΣ-ΠΑΣΟΚ - Πόσες έδρες θα έπαιρναν τα κόμματα στη Βουλή",
+      "url": "https://www.protothema.gr/politics/article/1923384/dimoskopisi-interview-sto-281-i-nd-sto-09-i-diafora-elas-pasok-poses-edres-tha-epairnan-ta-kommata-sti-vouli/",
+      "pollsters": [
+        "interview"
+      ],
+      "scope": "greece"
+    }
+  ]
+}
