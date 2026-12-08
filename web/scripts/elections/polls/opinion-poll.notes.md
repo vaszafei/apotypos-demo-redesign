@@ -95,3 +95,8 @@ Source: only opinionpoll.gr (release pages and the PDFs they link to). No news s
 - Scripted: slug discovery, page metadata (dates, sample, client, `datePublished`), PDF text and bbox extraction, numbers in x order with sums, method from the identity pages, and building the JSON with the sum checks.
 - Manual (by eye): party label order for every poll, from about 25 rendered images. That means 1–2 images per poll, or stacked crops for polls with the same layout. 5 polls were read fully by eye (split labels or the image-only PDF).
 - Wall time: about 45 minutes. The manual label reading is the bulk of it, roughly 1 minute per poll once the layout is known. Pollsters that publish clean PDF tables would be much faster. Image-only TV graphics, like May 2024, are the slow case.
+
+## Lead check (2026-12-08, third pass)
+
+- Both remaining leads are the September 2023 Thessaloniki mayoral race (Angeloudis vs Zervas), a local survey. Not a national vote-intention record.
+- Count remains 30 records (2023-09-26 → 2026-11-13).

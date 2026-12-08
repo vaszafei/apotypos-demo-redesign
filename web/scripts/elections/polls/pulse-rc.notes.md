@@ -47,3 +47,8 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, second pass.
 
 - 28 polls, about 25 values each; PDFs/slides read by eye, 3 deck PDFs parsed with `pdftotext`.
 - About 45 SKAI/Pulse/Ta Nea pages and 130 slide images checked in this pass.
+
+## Lead check (2026-12-08, third pass)
+
+- No leads remain. The Nov/Dec 2025 and May 2026 gaps were re-checked on the Pulse posts, SKAI and Ta Nea; no deck with a printed ταυτότητα was found for those months.
+- Count remains 28 records (2023-09-27 → 2026-11-14).

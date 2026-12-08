@@ -50,3 +50,9 @@ Nine records from Parapolitika/Iefimerida chart images plus a printed ταυτό
 ## Effort
 
 - 23 releases: 6 PDFs parsed with `pdftotext -layout` and 17 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika/Iefimerida article pages. Party order and a few truncated labels checked by eye.
+
+## Lead check (2026-12-08, third pass)
+
+- **2026-09-07/08, Star Channel, n=1,200.** The GPO/Star vote charts are on Star.gr (`727489`): intention 25.8 / 13.5 / 10.8 / 7.6 / 7.4 and estimate 30.6 / 16.0 / 12.8 / 9.0 / 8.8. The gallery has no printed ταυτότητα (dates, sample, method); the article text and the aggregator give 7-8 Sept and n=1,200, but that is not a pollster-printed identity. Left as a lead.
+- The 2023-10/11/12, 2024-09/10/11, 2025-06/07/08/11 and 2026-01/05/08/11/12 leads were re-checked. No new GPO `tautotita` image or full deck was found; the readable charts without a sample stay gaps.
+- Count remains 23 records (2024-01-11 → 2026-10-19). The September 2026 record is the 14-16 Sept Parapolitika release, not the 7-8 Sept Star release.

@@ -39,3 +39,9 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 - 21 releases, about 15-20 values per poll; the charts were read by eye. The November 2024 deck was read from the Iefimerida gallery (intention, estimate, ταυτότητα).
 - Wall-clock effort was not logged by the failed agent; the count and checks above are from the output file.
+
+## Lead check (2026-12-08, third pass)
+
+- **2023-10-13:** local-government election round-up, not a national vote-intention release.
+- **2024-09-13:** PASOK leadership primary, a party-primary survey.
+- Count remains 21 records (2023-11-29 → 2026-11-09).

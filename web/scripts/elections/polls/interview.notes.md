@@ -46,3 +46,9 @@ The 2026 decks from May onward print intention only; `estimate` is null for thos
 ## Effort
 
 - 55 PDFs parsed with `pdftotext -layout`; the vote chart pages were rendered with `pdftoppm` and read by eye for party order and logo labels. The presentation PDFs are the pollster's own decks, hosted on `interview.com.gr`.
+
+## Lead check (2026-12-08, third pass)
+
+- The three 2023 leads are a SYRIZA leadership survey, the Larissa mayoral race and the Thessaly regional race; all are party-primary or local, not national vote-intention records.
+- The 2026-12-08 national release is still not on `interview.com.gr/ereynes-2026`; the newest presentation PDF is November 2026. It remains a gap.
+- Count remains 55 records (2023-12-08 → 2026-11-22).

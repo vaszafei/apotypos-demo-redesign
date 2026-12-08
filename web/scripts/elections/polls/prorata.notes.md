@@ -37,3 +37,11 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 - 16 posts, PDFs and slide images; about 25 values per poll. PDFs parsed with `pdftotext -layout`, slide images read by eye.
 - Wall-clock effort was not logged by the failed agent; the count and checks above are from the output file.
+
+## Lead check (2026-12-08, third pass)
+
+- **2023-10-03, Attica regional/mayoral:** local survey, not a national vote-intention record.
+- **2023-10-04, national Prorata/Attica TV wave (27 Sep-2 Oct 2023, n=800):** reported by Naftemporiki with national intention figures, but no Prorata presentation/PDF or printed ταυτότητα was found; `prorata.gr` has no October 2023 wave. Left as a gap.
+- **2024-12-02, 50 years of Metapolitefsi:** thematic survey.
+- **2025-12-09, Tsipras-party scenarios:** thematic survey.
+- Count remains 16 records (2023-11-20 → 2026-12-02).

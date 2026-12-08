@@ -66,3 +66,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 - `mrb.gr/robots.txt` is `User-agent: * / Disallow: *`. Requests were kept few and polite.
 - OPEN TV, Iefimerida, Naftemporiki, Flash.gr and Real.gr were read normally; no bulk crawl.
+
+## Lead check (2026-12-08, third pass)
+
+- **2024-12-18:** the estimate is complete and the identity slide is in the OPEN TV gallery, but only the second half of the intention chart is published. No full intention set was found in the Enikos, Iefimerida, In.gr or Ta Nea galleries. It stays out rather than storing a one-sided record.
+- **2026-05-07:** the intention chart is complete, but the estimate is published only for the first half. No second estimate image was found. It stays out.
+- The 2025-04-10, 2025-05-29 and 2025-06-26 leads have complete-looking charts on Enikos/OPEN TV but no printed ταυτότητα in the galleries checked. The 2024-07-11 ΤΑΣΕΙΣ deck still has no fieldwork dates or sample.
+- Count remains 15 records (2024-01-22 → 2026-11-27).
