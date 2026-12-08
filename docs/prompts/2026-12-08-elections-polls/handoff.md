@@ -145,6 +145,8 @@ web/scripts/elections/polls/
 - `108ab84` — coverage/leads after Palmos.
 - `bb59b8a` — GPO July 2025.
 - `7fe9e5e` — coverage/leads after GPO July.
+- `43d04bd` — report, handoff and ownership notes.
+- `1c3f0c3` — corrected both/one-sided total.
 
 Nothing has been pushed, and no PR is open. The unrelated working-tree changes under `web/app/**`, `docs/redesign/**`, `docs/prompts/2026-12-08-outlet-group-restyle/`, `web/scripts/elections/fetch.mjs` and `web/scripts/elections/raw/` were not touched.
 

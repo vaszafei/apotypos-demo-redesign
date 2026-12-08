@@ -362,5 +362,7 @@ Next session: `docs/prompts/2026-12-08-elections-polls/handoff.md`.
 - `108ab84` — coverage/leads after the Palmos adds.
 - `bb59b8a` — July 2025 GPO poll from Parapolitika.
 - `7fe9e5e` — coverage/leads after the GPO July add.
+- `43d04bd` — report, handoff and ownership notes for this pass.
+- `1c3f0c3` — corrected both/one-sided total.
 
 Nothing has been pushed, and no PR is open for this branch yet. The working tree also has unrelated work in `web/app/**`, `docs/redesign/**` and `docs/prompts/2026-12-08-outlet-group-restyle/`; it was not touched.
