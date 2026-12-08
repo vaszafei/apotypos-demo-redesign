@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url'
 const OUT = join(dirname(fileURLToPath(import.meta.url)), 'raw')
 
 export const ELECTIONS = [
+  { id: 'gr-european-2019-05', date: '2019-05-26', type: 'european', origin: 'http://ekloges-prev.singularlogic.eu', root: '/2019', kind: 'e' },
+  { id: 'gr-national-2019-07', date: '2019-07-07', type: 'national', origin: 'http://ekloges-prev.singularlogic.eu', root: '/2019', kind: 'v' },
   { id: 'gr-national-2023-05', date: '2023-05-21', type: 'national', origin: 'http://ekloges-prev.singularlogic.eu', root: '/2023/may', kind: 'v' },
   { id: 'gr-national-2023-06', date: '2023-06-25', type: 'national', origin: 'http://ekloges-prev.singularlogic.eu', root: '/2023/june', kind: 'v' },
   { id: 'gr-european-2024-06', date: '2024-06-09', type: 'european', origin: 'https://ekloges.ypes.gr', root: '/current', kind: 'e' }
