@@ -1408,7 +1408,7 @@ Object.assign(window.MESSAGES.el, {
   'elw.tip.official': 'Υπουργείο Εσωτερικών',
   'elw.tip.unofficial': 'Υπουργείο Εσωτερικών, πριν την επικύρωση',
   'elw.note': 'Αποτελέσματα: Υπουργείο Εσωτερικών. Δημοσκοπήσεις: τα δελτία των ίδιων των εταιρειών, με την ημερομηνία που τελείωσε η έρευνα. Η εκτίμηση ψήφου είναι η προβολή της εταιρείας στους έγκυρους· η πρόθεση περιλαμβάνει αναποφάσιστους και αποχή.',
-  'tab.world.elections.world': 'Ψήφος και δημοσκοπήσεις',
+  'tab.world.elections.world': 'Δημοσκοπήσεις',
 })
 
 Object.assign(window.MESSAGES.en, {
@@ -1470,5 +1470,5 @@ Object.assign(window.MESSAGES.en, {
   'elw.tip.official': 'Ministry of the Interior',
   'elw.tip.unofficial': 'Ministry of the Interior, before certification',
   'elw.note': 'Results: Ministry of the Interior. Polls: the releases of the pollsters themselves, dated by the end of fieldwork. The vote estimate is the pollster’s projection onto the valid vote; the intention includes the undecided and abstention.',
-  'tab.world.elections.world': 'Vote and polls',
+  'tab.world.elections.world': 'Polls',
 })
