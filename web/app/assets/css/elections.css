@@ -1,5 +1,18 @@
 /* Εκλογές as a plegma (components/elections): the world behind, the chart on it, glass cards at the side. */
 .plegma-orbit.elw { position: relative; inset: auto; z-index: 1; height: calc(100svh - 120px); min-height: 620px; padding: 0 0 var(--space-3); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "bar" "main"; gap: var(--space-3) var(--space-4); }
+.plegma-orbit.elw.is-polls { grid-template-columns: minmax(0, 1fr) 232px; grid-template-areas: "bar bar" "main side"; }
+.elw .elw-side { grid-area: side; min-height: 0; overflow-y: auto; scrollbar-width: thin; display: flex; flex-direction: column; gap: 4px; pointer-events: auto; }
+.elw .elw-side .plegma-view-title { margin: 0; }
+.elw-map-legend.is-column { flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
+.elw-map-legend.is-column li { justify-content: flex-start; }
+.elw-map-legend.is-column b { margin-left: auto; }
+.elw .elw-side .elw-map-ringbox { height: 118px; }
+.elw .elw-side .elw-map-legend li { padding: 0 4px; }
+.elw .elw-side { gap: 2px; }
+.elw .elw-side > * { flex: none; }
+.elw .elw-side .plegma-view-title:not(:first-child) { margin-top: var(--space-3); }
+.elw-poll-names line { stroke: var(--ink); stroke-width: 1; opacity: 0.35; }
+.elw-poll-names text { font-size: 10.5px; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
 .elw .elw-bar { grid-area: bar; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); pointer-events: auto; }
 .elw .elw-pick .story-pick-pop { left: auto; right: 0; grid-template-columns: 540px; }
 .elw .elw-pick .story-pick-outlets { grid-template-columns: repeat(3, minmax(0, 1fr)); max-height: none; overflow: visible; }

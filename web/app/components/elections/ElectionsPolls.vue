@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { ELW_MAX_SPAN } from '~/composables/useElectionsWindow'
+import PlegmaRing from '~/components/plegma/PlegmaRing.vue'
+import type { RingMiddle, RingPart } from '~/components/plegma/PlegmaRing.vue'
 import type { Tip } from '~/stores/tooltip'
 // Εκλογές › Δημοσκοπήσεις: one chart, the date on the axis (a window of four months at most, dragged and zoomed, with the strip of all the years under it) and the share on the other. Every poll of the kind of the tab is a dot for each party, in the color
 // of the party; there are no lines between them. The scale is stretched for the small parties (the square root of the share), so they stand apart. The name of each party stands at the right, at the median of its polls in the window. A line for every election in the window (the votes of the parties are in its tooltip).
@@ -32,6 +34,31 @@ const yTicks = computed(() => {
   const out: number[] = []
   for (const v of [0, 1, 2, 3, 5, 8, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]) if (v <= top.value && (!out.length || y(out[out.length - 1]!) - y(v) >= 22)) out.push(v)
   return out
+})
+
+// The polls of the window that name a picked party, by company: the ring at the right, which follows the window (drag, wheel, strip).
+const shownPolls = computed(() => seen.value.filter(p => props.picked.some(k => elwValue(p, k) !== undefined)))
+const ringParts = computed<RingPart[]>(() => {
+  const by = new Map<string, number>()
+  for (const p of shownPolls.value) by.set(p.pollster, (by.get(p.pollster) ?? 0) + 1)
+  const list = [...by].sort((a, b) => b[1] - a[1])
+  return list.map(([name, n], i) => ({ key: name, name, group: null, n, color: `color-mix(in srgb, var(--ink) ${Math.round(70 - 45 * i / Math.max(1, list.length - 1))}%, var(--surface-page))` }))
+})
+const ringMiddle = computed<RingMiddle>(() => ({ big: String(shownPolls.value.length), bigCap: t('elw.ring.polls'), line: '', cap: '' }))
+const ringPointed = (p: RingPart): RingMiddle => ({ big: String(p.n), bigCap: t('elw.ring.polls'), line: p.name, cap: `${Math.round(p.n / Math.max(1, shownPolls.value.length) * 100)}%` })
+const onRing = (p: RingPart | null) => { focus.value = p?.key ?? null }
+const anyFocus = computed(() => !!focus.value)
+const isLit = (p: ElwPoll) => p.pollster === focus.value
+
+// MOCK: the name of the company along a vertical line at each poll (not closer than 12 px to the one before).
+const labels = computed(() => {
+  let last = -99
+  return [...shownPolls.value].sort((a, b) => elwDay(a.to) - elwDay(b.to)).flatMap((p) => {
+    const px = x(elwDay(p.to))
+    if (!inside(px, -2) || px - last < 12) return []
+    last = px
+    return [{ id: p.id, px, name: p.pollster, poll: p }]
+  })
 })
 
 const dots = computed(() => seen.value.flatMap(p => props.picked.flatMap((key) => {
@@ -92,7 +119,7 @@ const move = (e: PointerEvent) => {
   else tooltip.hide()
 }
 const leave = () => { if (dragging.value) return; hover.value = null; focus.value = null; tooltip.hide() }
-const fade = (name: string) => (focus.value && focus.value !== name ? 0.1 : 0.9)
+const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
 </script>
 
 <template>
@@ -116,8 +143,14 @@ const fade = (name: string) => (focus.value && focus.value !== name ? 0.1 : 0.9)
           <g v-for="e in inWin" :key="e.id" class="elw-election">
             <line :x1="x(elwDay(e.date))" :x2="x(elwDay(e.date))" :y1="0" :y2="H" />
           </g>
+          <g class="elw-poll-names">
+            <g v-for="l in labels" :key="l.id" :opacity="anyFocus && !isLit(l.poll) ? 0.15 : 1">
+              <line :x1="l.px" :x2="l.px" :y1="H - IN.b" :y2="H - IN.b - 8" />
+              <text :transform="`translate(${l.px + 3.5} ${H - IN.b - 10}) rotate(-90)`" :font-weight="isLit(l.poll) ? 700 : 400">{{ l.name }}</text>
+            </g>
+          </g>
           <g clip-path="url(#elw-plot)" class="elw-dots">
-            <circle v-for="s in dots" :key="s.id" :cx="s.px" :cy="s.py" :r="hover?.id === s.id ? 6 : focus === s.poll.pollster ? 4.6 : 3.6" :fill="elwColor(s.key)" :opacity="fade(s.poll.pollster)" :stroke="focus === s.poll.pollster ? 'var(--ink)' : 'var(--surface-page)'" />
+            <circle v-for="s in dots" :key="s.id" :cx="s.px" :cy="s.py" :r="hover?.id === s.id ? 6 : isLit(s.poll) ? 4.6 : 3.6" :fill="elwColor(s.key)" :opacity="fade(s.poll)" :stroke="isLit(s.poll) ? 'var(--ink)' : 'var(--surface-page)'" />
           </g>
           <g class="elw-house-names">
             <text v-for="n in names" :key="n.key" :x="M.l + CW + 12" :y="n.ty + 4" :fill="elwColor(n.key)">{{ t(`elw.party.${n.key}`) }} {{ fmtDec(n.v) }}</text>
@@ -131,5 +164,12 @@ const fade = (name: string) => (focus.value && focus.value !== name ? 0.1 : 0.9)
         <ElectionsStrip :win="win" :polls="data.polls" :elections="data.elections" :height="M.b" />
       </svg>
     </div>
+    <aside class="elw-side">
+      <h3 class="plegma-view-title">{{ t('elw.ring.title') }}</h3>
+      <div class="elw-map-ringbox"><PlegmaRing :min-r="36" :max-r="54" :parts="ringParts" :middle="ringMiddle" :pointed="ringPointed" @hover="onRing" /></div>
+      <ul class="elw-map-legend is-column">
+        <li v-for="p in ringParts" :key="p.key" :class="{ 'is-on': focus === p.key }" @pointerenter="focus = p.key" @pointerleave="focus = null"><i class="elw-dot" :style="{ background: p.color }" />{{ p.name }} <b>{{ p.n }}</b></li>
+      </ul>
+    </aside>
   </div>
 </template>

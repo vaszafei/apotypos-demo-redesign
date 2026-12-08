@@ -20,7 +20,7 @@ watch([kind, picked, houses], () => router.replace({ query: { ...route.query, ki
 </script>
 
 <template>
-  <div class="plegma-orbit elw">
+  <div class="plegma-orbit elw is-polls">
     <div class="elw-bar">
       <SegmentedControl v-model="kind" class="elw-map-tab" :label="t('elw.tab.label')" :options="[{ value: 'estimate', label: t('elw.tab.estimate') }, { value: 'intention', label: t('elw.tab.intention') }]" />
       <ElectionsPick v-model="picked" v-model:houses="houses" :parties="data.parties" :companies="names" />
