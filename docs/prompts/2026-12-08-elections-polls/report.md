@@ -28,13 +28,13 @@ Nine Marc records added from full Marc presentations, each with a printed ταυ
 
 - 2025-01-13, n=1,198 — 7-10 Jan 2025, CATI, ±2.8%. Intention and estimate.
 - 2025-10-20, n=1,107 — 13-17 Oct 2025, CATI, ±2.9%. Intention and estimate.
+- 2025-11-30, n=1,252 — 18-26 Nov 2025, CATI+CAWI, ±2.9%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/18/22.
+- 2026-02-22, n=1,314 — 9-18 Feb 2026, CATI+CAWI, ±2.7%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/16/20.
+- 2026-05-03, n=1,141 — 23-28 April 2026, CATI+CAWI, ±2.9%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/24/26.
 - 2026-06-30, n=1,239 — 23-28 June 2026, CATI, ±2.8%. Intention and estimate.
 - 2026-09-17, n=1,272 — 14-16 Sept 2026, CATI, ±2.8%. Intention and estimate.
 - 2026-10-15, n=1,209 — 12-14 Oct 2026, CATI+CAWI, ±2.8%. The estimate is printed as a range; the middle value is stored.
 - 2026-11-12, n=1,218 — 9-11 Nov 2026, CATI+CAWI, ±2.8%. Intention and estimate.
-- 2025-11-30, n=1,252 — 18-26 Nov 2025, CATI+CAWI, ±2.9%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/18/22.
-- 2026-02-22, n=1,314 — 9-18 Feb 2026, CATI+CAWI, ±2.7%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/16/20.
-- 2026-05-03, n=1,141 — 23-28 April 2026, CATI+CAWI, ±2.9%. Πρώτο Θέμα PDF on Proto Thema, pp. 2/24/26.
 
 The earlier pass checked the client chart galleries (Iefimerida, Flash.gr, Naftemporiki) but not Enikos, which carries the complete Marc/ANT1 slide set, including the identity page (`dimoskopisi-marc.jpg`, `00-tautotita-1.png`, `dimoskopisi-marc-tautotita.png`, `1_tautotita.png`, `02-tautotita-dhmoskophsh.png`, `00-tautotita-v2-0-00-02-00.png`). Proto Thema also hosts Marc's own Πρώτο Θέμα PDFs with the identity printed on p.2. Marc is now at 18 records. The 2024-12-02, 2025-04-02/03, 2025-05-17, 2026-06-06 and 2026-07-25 releases remain gaps: no printed ταυτότητα was found.
 
