@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "note": "Articles that name a pollster but do not match an existing poll record within the 60-day window. They are leads to missing polls, not verified records.",
-  "count": 240,
+  "count": 155,
   "leads": [
     {
       "pollster": "gpo",
@@ -26,17 +26,17 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2023-10-25",
-      "title": "Δημοσκόπηση GPO:  Με 36,6% μπροστά η ΝΔ- «Ντέρμπι» ΣΥΡΙΖΑ-ΠΑΣΟΚ -Τι λένε για Κασσελάκη",
-      "url": "https://www.naftemporiki.gr/politics/1529393/dimoskopisi-gpo-me-366-mprosta-i-nd-ntermpi-syriza-pasok-ti-lene-gia-kasselaki/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "Iefimerida",
       "date": "2023-10-25",
       "title": "Δημοσκόπηση GPO: Η ΝΔ... μόνη πρώτη με 36,6% -Μεγάλη πτώση ΣΥΡΙΖΑ στο 12,9%, παραμένει στο 11,9% το ΠΑΣΟΚ",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-syriza-pasok"
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2023-10-25",
+      "title": "Δημοσκόπηση GPO:  Με 36,6% μπροστά η ΝΔ- «Ντέρμπι» ΣΥΡΙΖΑ-ΠΑΣΟΚ -Τι λένε για Κασσελάκη",
+      "url": "https://www.naftemporiki.gr/politics/1529393/dimoskopisi-gpo-me-366-mprosta-i-nd-ntermpi-syriza-pasok-ti-lene-gia-kasselaki/"
     },
     {
       "pollster": "gpo",
@@ -68,17 +68,17 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Ta Nea",
-      "date": "2023-11-18",
-      "title": "Δημοσκόπηση GPO: Δεύτερο ξανά το ΠΑΣΟΚ σε νέα δημοσκόπηση – Τρίτος ο ΣΥΡΙΖΑ, απειλείται από το ΚΚΕ",
-      "url": "https://www.tanea.gr/2023/11/18/politics/dimoskopisi-gpo-deytero-ksana-to-pasok-se-nea-dimoskopisi-tritos-o-syriza-apeileitai-apo-to-kke/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "In.gr",
       "date": "2023-11-18",
       "title": "Δημοσκόπηση GPO: Ξανά τρίτο κόμμα ο ΣΥΡΙΖΑ – Κυρίαρχη η ΝΔ με 36%",
       "url": "https://www.in.gr/2023/11/18/politics/epikairotita/dimoskopisi-gpo-ksana-trito-komma-o-syriza-kyriarxi-nd-36/"
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Ta Nea",
+      "date": "2023-11-18",
+      "title": "Δημοσκόπηση GPO: Δεύτερο ξανά το ΠΑΣΟΚ σε νέα δημοσκόπηση – Τρίτος ο ΣΥΡΙΖΑ, απειλείται από το ΚΚΕ",
+      "url": "https://www.tanea.gr/2023/11/18/politics/dimoskopisi-gpo-deytero-ksana-to-pasok-se-nea-dimoskopisi-tritos-o-syriza-apeileitai-apo-to-kke/"
     },
     {
       "pollster": "gpo",
@@ -110,13 +110,6 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2023-12-09",
-      "title": "Δημοσκόπηση GPO: Οι πρώτες εκτιμήσεις για τις ευρωεκλογές",
-      "url": "https://www.naftemporiki.gr/politics/1545483/dimoskopisi-gpo-oi-protes-ektimiseis-gia-tis-eyroekloges/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "Flash.gr",
       "date": "2023-12-09",
       "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ - Μονοψήφιος ο ΣΥΡΙΖΑ, το ποσοστό των «11»",
@@ -138,6 +131,13 @@
     },
     {
       "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2023-12-09",
+      "title": "Δημοσκόπηση GPO: Οι πρώτες εκτιμήσεις για τις ευρωεκλογές",
+      "url": "https://www.naftemporiki.gr/politics/1545483/dimoskopisi-gpo-oi-protes-ektimiseis-gia-tis-eyroekloges/"
+    },
+    {
+      "pollster": "gpo",
       "outlet": "To Vima",
       "date": "2023-12-09",
       "title": "Δημοσκόπηση GPO: Σε μονοψήφια ποσοστά ο ΣΥΡΙΖΑ – Στο 2,5% η Νέα Αριστερά",
@@ -152,13 +152,6 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2024-09-11",
-      "title": "Δημοσκόπηση GPO: Σε ποσοστά ευρωεκλογών η ΝΔ, ρευστό τοπίο στο ΠΑΣΟΚ, «σκιά» Τσίπρα στον ΣΥΡΙΖΑ",
-      "url": "https://www.naftemporiki.gr/politics/1764328/dimoskopisi-gpo-se-pososta-eyroeklogon-i-nd-reysto-topio-sto-pasok-skia-tsipra-ston-syriza/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "Flash.gr",
       "date": "2024-09-11",
       "title": "Δημοσκόπηση GPO: Προβάδισμα 15,4% για ΝΔ - «Ψήφος» στον Τσίπρα - Πιο δημοφιλής ο Κουτσούμπας",
@@ -170,6 +163,13 @@
       "date": "2024-09-11",
       "title": "Δημοσκόπηση GPO: Στο 27,2% η ΝΔ, στο 11,8% το ΠΑΣΟΚ -Καταλληλότερος ο Τσίπρας για αρχηγός ΣΥΡΙΖΑ",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-tsipras-syriza"
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-09-11",
+      "title": "Δημοσκόπηση GPO: Σε ποσοστά ευρωεκλογών η ΝΔ, ρευστό τοπίο στο ΠΑΣΟΚ, «σκιά» Τσίπρα στον ΣΥΡΙΖΑ",
+      "url": "https://www.naftemporiki.gr/politics/1764328/dimoskopisi-gpo-se-pososta-eyroeklogon-i-nd-reysto-topio-sto-pasok-skia-tsipra-ston-syriza/"
     },
     {
       "pollster": "gpo",
@@ -201,13 +201,6 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2024-10-17",
-      "title": "Δημοσκόπηση GPO: Ενισχύθηκε το ΠΑΣΟΚ μετά τις εσωκομματικές εκλογές",
-      "url": "https://www.naftemporiki.gr/politics/1799829/dimoskopisi-gpo-enischymeno-to-pasok-meta-tis-esokommatikes-ekloges/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "Flash.gr",
       "date": "2024-10-17",
       "title": "Δημοσκόπηση GPO: Πήρε... πόντους το ΠΑΣΟΚ μετά την εσωκομματική κάλπη",
@@ -219,6 +212,13 @@
       "date": "2024-10-17",
       "title": "Δημοσκόπηση GPO: Στο 26,5% η ΝΔ, ανεβασμένο στο 14,3% το ΠΑΣΟΚ μετά την εκλογή Ανδρουλάκη, πέμπτος ο ΣΥΡΙΖΑ",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-gpo-nd-pasok-syriza"
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2024-10-17",
+      "title": "Δημοσκόπηση GPO: Ενισχύθηκε το ΠΑΣΟΚ μετά τις εσωκομματικές εκλογές",
+      "url": "https://www.naftemporiki.gr/politics/1799829/dimoskopisi-gpo-enischymeno-to-pasok-meta-tis-esokommatikes-ekloges/"
     },
     {
       "pollster": "gpo",
@@ -271,13 +271,6 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2026-06-27",
-      "title": "Δημοσκόπηση GPO: Ανεβαίνει στο 29,4% η ΝΔ, κέρδη και για τον Τσίπρα, πέφτει το ΠΑΣΟΚ, ξεφούσκωσε η Καρυστιανού",
-      "url": "https://www.naftemporiki.gr/politics/2129988/dimoskopisi-gpo-anevainei-sto-294-i-nd-kerdi-kai-gia-ton-tsipra-peftei-to-pasok-xefoyskose-i-karystianoy/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "Flash.gr",
       "date": "2026-06-27",
       "title": "Δημοσκόπηση GPO: Άνοδος για ΝΔ στο 29,4% και 2η η ΕΛΑΣ του Τσίπρα – Υποχωρούν ΠΑΣΟΚ και Καρυστιανού",
@@ -292,17 +285,17 @@
     },
     {
       "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-06-27",
+      "title": "Δημοσκόπηση GPO: Ανεβαίνει στο 29,4% η ΝΔ, κέρδη και για τον Τσίπρα, πέφτει το ΠΑΣΟΚ, ξεφούσκωσε η Καρυστιανού",
+      "url": "https://www.naftemporiki.gr/politics/2129988/dimoskopisi-gpo-anevainei-sto-294-i-nd-kerdi-kai-gia-ton-tsipra-peftei-to-pasok-xefoyskose-i-karystianoy/"
+    },
+    {
+      "pollster": "gpo",
       "outlet": "Ta Nea",
       "date": "2026-06-27",
       "title": "Δημοσκόπηση GPO: Μπροστά η ΝΔ με 29,4%, δεύτερος ο Τσίπρας – Πτώση για ΠΑΣΟΚ και Καρυστιανού",
       "url": "https://www.tanea.gr/2026/06/27/politics/dimoskopisi-gpo-mprosta-i-nd-me-294-deyteros-o-tsipras-ptosi-gia-pasok-kai-karystianou/"
-    },
-    {
-      "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2026-09-09",
-      "title": "Δημοσκόπηση GPO: Έξι στους 10 αξιολογούν αρνητικά τις εξαγγελίες του Κ. Μητσοτάκη στη ΔΕΘ",
-      "url": "https://www.naftemporiki.gr/politics/2159639/dimoskopisi-gpo-exi-stoys-10-axiologoyn-arnitika-tis-exaggelies-toy-k-mitsotaki-sti-deth/"
     },
     {
       "pollster": "gpo",
@@ -320,6 +313,13 @@
     },
     {
       "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-09-09",
+      "title": "Δημοσκόπηση GPO: Έξι στους 10 αξιολογούν αρνητικά τις εξαγγελίες του Κ. Μητσοτάκη στη ΔΕΘ",
+      "url": "https://www.naftemporiki.gr/politics/2159639/dimoskopisi-gpo-exi-stoys-10-axiologoyn-arnitika-tis-exaggelies-toy-k-mitsotaki-sti-deth/"
+    },
+    {
+      "pollster": "gpo",
       "outlet": "Ta Nea",
       "date": "2026-09-09",
       "title": "Δημοσκόπηση GPO: Πώς διαμορφώνεται το πολιτικό σκηνικό μετά τις εξαγγελίες Μητσοτάκη στη ΔΕΘ",
@@ -334,13 +334,6 @@
     },
     {
       "pollster": "gpo",
-      "outlet": "Naftemporiki",
-      "date": "2026-09-10",
-      "title": "ΠΑΣΟΚ: Ακόμη και την άνοδο του στις δημοσκοπήσεις, θα την αποκρύψουν από την κοινή γνώμη",
-      "url": "https://www.naftemporiki.gr/politics/2159739/pasok-akomi-kai-tin-anodo-toy-stis-dimoskopiseis-tha-tin-apokrypsoyn-apo-tin-koini-gnomi/"
-    },
-    {
-      "pollster": "gpo",
       "outlet": "Iefimerida",
       "date": "2026-09-10",
       "title": "Δημοσκόπηση GPO: Παραμένει πρώτο πρόβλημα η ακρίβεια, δεν πείθει η αντιπολίτευση",
@@ -352,6 +345,13 @@
       "date": "2026-09-10",
       "title": "Δρυμιώτης για δημοσκόπηση GPO: Βλέπουμε τη Χιονάτη και τους επτά νάνους - 14 μονάδες διαφορά, αυτό λέγεται double score",
       "url": "https://www.iefimerida.gr/politiki/drymiotis-gia-dimoskopisi-gpo"
+    },
+    {
+      "pollster": "gpo",
+      "outlet": "Naftemporiki",
+      "date": "2026-09-10",
+      "title": "ΠΑΣΟΚ: Ακόμη και την άνοδο του στις δημοσκοπήσεις, θα την αποκρύψουν από την κοινή γνώμη",
+      "url": "https://www.naftemporiki.gr/politics/2159739/pasok-akomi-kai-tin-anodo-toy-stis-dimoskopiseis-tha-tin-apokrypsoyn-apo-tin-koini-gnomi/"
     },
     {
       "pollster": "interview",
@@ -376,69 +376,6 @@
     },
     {
       "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2024-10-29",
-      "title": "Δημοσκόπηση MARC: Ένας στους δύο θέλει το ΠΑΣΟΚ ως αξιωματική αντιπολίτευση – Ισχυρό προβάδισμα Κασσελάκη για την ηγεσία του ΣΥΡΙΖΑ",
-      "url": "https://www.naftemporiki.gr/politics/1810746/dimoskopisi-marc-enas-stoys-dyo-thelei-to-pasok-os-axiomatiki-antipoliteysi-ischyro-provadisma-kasselaki-gia-tin-igesia-toy-syriza/"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Flash.gr",
-      "date": "2024-10-29",
-      "title": "Δημοσκόπηση Marc: Το ΠΑΣΟΚ «καθαρίζει» τη δεύτερη θέση αλλά δεν μπορεί να νικήσει τη ΝΔ στο δίπολο",
-      "url": "https://www.flash.gr/dimoskopisi-marc-to-pasok-katharizei-ti-deyteri-thesi-alla-den-mporei-na-nikisei-ti-nd-sto-dipolo-965463"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Iefimerida",
-      "date": "2024-10-29",
-      "title": "Δημοσκόπηση Marc: Στο 31% η ΝΔ με προβάδισμα 11,8 μονάδων -Στο 19,2% το ΠΑΣΟΚ, αλλά χωρίς κυβερνητική δυναμική",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-nd-pasok"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "To Vima",
-      "date": "2024-10-29",
-      "title": "Δημοσκόπηση MARC: Σταθερά δεύτερο το ΠαΣοΚ – Πρωτιά Κασσελάκη στον ΣΥΡΙΖΑ",
-      "url": "https://www.tovima.gr/2024/10/29/politics/dimoskopisi-marc-stathera-deytero-to-pasok-protia-kasselaki-ston-syriza/"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2024-10-30",
-      "title": "Δημοσκόπηση MARC: Στο σχολείο λαμβάνουν χώρα εφτά στα δέκα περιστατικά βίας ανηλίκων",
-      "url": "https://www.naftemporiki.gr/politics/1812114/dimoskopisi-marc-sto-scholeio-lamvanoyn-chora-efta-sta-deka-peristatika-vias-anilikon/"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Flash.gr",
-      "date": "2024-10-30",
-      "title": "Δημοσκόπηση Marc: «Μείνε μακριά από ΣΥΡΙΖΑ», το μήνυμα σε Ανδρουλάκη για πόλο στην Κεντροαριστερά",
-      "url": "https://www.flash.gr/dimoskopisi-marc-meine-makria-apo-syriza-to-minyma-se-androylaki-gia-polo-stin-kentroaristera-965674"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Iefimerida",
-      "date": "2024-10-30",
-      "title": "Δημοσκόπηση MARC β' μέρος: Ναι σε εκλογική συνεργασία λένε οι ψηφοφόροι ΣΥΡΙΖΑ -Την απορρίπτουν στο ΠΑΣΟΚ",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-syriza-pasok-synergasia"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Flash.gr",
-      "date": "2024-12-02",
-      "title": "Δημοσκόπηση MARC: Η διαφορά ΝΔ με ΠΑΣΟΚ - Βουλή 9 κομμάτων - Τι λένε για ελληνοτουρκικό διάλογο",
-      "url": "https://www.flash.gr/dimoskopisi-marc-i-diafora-nd-me-pasok-voyli-9-kommaton-ti-lene-gia-ellinotoyrkiko-dialogo-971639"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2025-01-13",
-      "title": "Δημοσκόπηση Μarc: ΝΔ 31,4%, ΠΑΣΟΚ 18%, ΣΥΡΙΖΑ 8,5%",
-      "url": "https://www.naftemporiki.gr/politics/1880771/dimoskopisi-marc-nd-314-pasok-18-syriza-85/"
-    },
-    {
-      "pollster": "marc",
       "outlet": "Flash.gr",
       "date": "2025-01-13",
       "title": "Δημοσκόπηση MARC: Στο 31,2% η ΝΔ, σταθερά δεύτερο το ΠΑΣΟΚ, οριακά κέρδη για ΣΥΡΙΖΑ",
@@ -453,17 +390,17 @@
     },
     {
       "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2025-01-13",
+      "title": "Δημοσκόπηση Μarc: ΝΔ 31,4%, ΠΑΣΟΚ 18%, ΣΥΡΙΖΑ 8,5%",
+      "url": "https://www.naftemporiki.gr/politics/1880771/dimoskopisi-marc-nd-314-pasok-18-syriza-85/"
+    },
+    {
+      "pollster": "marc",
       "outlet": "Iefimerida",
       "date": "2025-01-14",
       "title": "Δημοσκόπηση Marc: Τι Πρόεδρο της Δημοκρατίας θέλουν οι πολίτες -Αντέχει η κυβέρνηση, απαντήσεις-έκπληξη για ΣΥΡΙΖΑ",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-ti-ptd-theloyn-polites"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2025-04-02",
-      "title": "Δημοσκόπηση MARC: Δεύτερο κόμμα η Πλεύση Ελευθερίας – Της πιστώνεται η «πιο ουσιαστική αντιπολίτευση»",
-      "url": "https://www.naftemporiki.gr/politics/1940367/dimoskopisi-marc-deytero-komma-i-pleysi-eleytherias-tis-pistonetai-i-pio-oysiastiki-antipoliteysi/"
     },
     {
       "pollster": "marc",
@@ -481,17 +418,17 @@
     },
     {
       "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2025-04-02",
+      "title": "Δημοσκόπηση MARC: Δεύτερο κόμμα η Πλεύση Ελευθερίας – Της πιστώνεται η «πιο ουσιαστική αντιπολίτευση»",
+      "url": "https://www.naftemporiki.gr/politics/1940367/dimoskopisi-marc-deytero-komma-i-pleysi-eleytherias-tis-pistonetai-i-pio-oysiastiki-antipoliteysi/"
+    },
+    {
+      "pollster": "marc",
       "outlet": "To Vima",
       "date": "2025-04-02",
       "title": "Δημοσκόπηση Marc: Εδραιώνεται στη δεύτερη θέση η Κωνσταντοπούλου – Άκαρπος ο ανασχηματισμός",
       "url": "https://www.tovima.gr/2025/04/02/politics/dimoskopisi-marc-edraionetai-sti-deyteri-thesi-i-konstantopoulou-akarpos-o-anasximatismos/"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2025-04-03",
-      "title": "Δημοσκόπηση MARC: Σχεδόν ένας στους τρεις πολίτες θέλουν τη συνεργασία των προοδευτικών δυνάμεων",
-      "url": "https://www.naftemporiki.gr/politics/1940933/dimoskopisi-marc-schedon-enas-stoys-treis-polites-theloyn-ti-synergasia-ton-proodeytikon-dynameon/"
     },
     {
       "pollster": "marc",
@@ -509,6 +446,13 @@
     },
     {
       "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2025-04-03",
+      "title": "Δημοσκόπηση MARC: Σχεδόν ένας στους τρεις πολίτες θέλουν τη συνεργασία των προοδευτικών δυνάμεων",
+      "url": "https://www.naftemporiki.gr/politics/1940933/dimoskopisi-marc-schedon-enas-stoys-treis-polites-theloyn-ti-synergasia-ton-proodeytikon-dynameon/"
+    },
+    {
+      "pollster": "marc",
       "outlet": "Newsbomb",
       "date": "2025-05-05",
       "title": "Η ακτινογραφία των δημοσκοπήσεων: Πολιτική κυριαρχία ΝΔ σε νέο σκηνικό με τέσσερις αναγνώσεις",
@@ -523,17 +467,17 @@
     },
     {
       "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2025-10-20",
-      "title": "Δημοσκόπηση Marc: Ποια πολιτικά πρόσωπα εκφράζουν καλύτερα την Κεντροδεξιά και την Κεντροαριστερά",
-      "url": "https://www.naftemporiki.gr/politics/2022513/dimoskopisi-marc-poia-politika-prosoap-ekfrazoyn-kalytera-tin-kentrodexia-kai-tin-kentroaristera/"
-    },
-    {
-      "pollster": "marc",
       "outlet": "Iefimerida",
       "date": "2025-10-20",
       "title": "Δημοσκόπηση Marc: Στο 30,5% η ΝΔ στην εκτίμηση ψήφου -Η «ζημιά» που κάνει ο Τσίπρας σε ΠΑΣΟΚ και Ανδρουλάκη",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-nd-305-tsipras-pasok"
+    },
+    {
+      "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2025-10-20",
+      "title": "Δημοσκόπηση Marc: Ποια πολιτικά πρόσωπα εκφράζουν καλύτερα την Κεντροδεξιά και την Κεντροαριστερά",
+      "url": "https://www.naftemporiki.gr/politics/2022513/dimoskopisi-marc-poia-politika-prosoap-ekfrazoyn-kalytera-tin-kentrodexia-kai-tin-kentroaristera/"
     },
     {
       "pollster": "marc",
@@ -551,17 +495,17 @@
     },
     {
       "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2025-10-21",
-      "title": "Δημοσκόπηση Marc: Πώς «βλέπουν» οι πολίτες πιθανά νέα κόμματα από Τσίπρα, Σαμαρά και Καρυστιανού",
-      "url": "https://www.naftemporiki.gr/politics/2023085/dimoskopisi-marc-pos-vlepoyn-oi-polites-pithana-nea-kommata-apo-tsipra-samara-kai-karystianoy/"
-    },
-    {
-      "pollster": "marc",
       "outlet": "Iefimerida",
       "date": "2025-10-21",
       "title": "Δημοσκόπηση Marc β' μέρος: Η δυναμική των πιθανών κομμάτων Τσίπρα, Σαμαρά, Καρυστιανού",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-dynamiki-kommaton-tsipra-samara-karystianoy"
+    },
+    {
+      "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2025-10-21",
+      "title": "Δημοσκόπηση Marc: Πώς «βλέπουν» οι πολίτες πιθανά νέα κόμματα από Τσίπρα, Σαμαρά και Καρυστιανού",
+      "url": "https://www.naftemporiki.gr/politics/2023085/dimoskopisi-marc-pos-vlepoyn-oi-polites-pithana-nea-kommata-apo-tsipra-samara-kai-karystianoy/"
     },
     {
       "pollster": "marc",
@@ -628,13 +572,6 @@
     },
     {
       "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2026-06-30",
-      "title": "Δημοσκόπηση Marc: Προβάδισμα 14 μονάδων της ΝΔ έναντι της ΕΛΑΣ – Οι πρώτες εντυπώσεις για τα νέα κόμματα",
-      "url": "https://www.naftemporiki.gr/politics/2131464/dimoskopisi-marc-provadisma-14-monadon-tis-nd-enanti-tis-elas-oi-protes-entyposeis-gia-ta-nea-kommata/"
-    },
-    {
-      "pollster": "marc",
       "outlet": "Flash.gr",
       "date": "2026-06-30",
       "title": "Δημοσκόπηση Marc: Στο 30,5% η ΝΔ - Η ΕΛΑΣ στο 16,5%, «ισοπαλία» Ανδρουλάκη με Καρυστιανού",
@@ -649,17 +586,17 @@
     },
     {
       "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2026-06-30",
+      "title": "Δημοσκόπηση Marc: Προβάδισμα 14 μονάδων της ΝΔ έναντι της ΕΛΑΣ – Οι πρώτες εντυπώσεις για τα νέα κόμματα",
+      "url": "https://www.naftemporiki.gr/politics/2131464/dimoskopisi-marc-provadisma-14-monadon-tis-nd-enanti-tis-elas-oi-protes-entyposeis-gia-ta-nea-kommata/"
+    },
+    {
+      "pollster": "marc",
       "outlet": "Ta Nea",
       "date": "2026-06-30",
       "title": "Δημοσκόπηση Marc: Στο 12,5% η διαφορά ΝΔ έναντι της ΕΛΑΣ – Το 64% των πολιτών αξιολογούν αρνητικά την κυβέρνηση",
       "url": "https://www.tanea.gr/2026/06/30/politics/dimoskopisi-marc-sto-125-i-diafora-nd-enanti-tis-elas-to-64-ton-politon-aksiologoun-arnitika-tin-kyvernisi/"
-    },
-    {
-      "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2026-07-01",
-      "title": "Δημοσκόπηση Marc: Νέες εκλογές θέλει το 56,7% σε περίπτωση μη αυτοδυναμίας – «Ναι» σε κόμμα Σαμαρά λέει το 29%",
-      "url": "https://www.naftemporiki.gr/politics/2132041/dimoskopisi-marc-nees-ekloges-thelei-to-567-se-periptosi-mi-aytodynamias-nai-se-komma-samara-leei-to-29/"
     },
     {
       "pollster": "marc",
@@ -677,6 +614,13 @@
     },
     {
       "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2026-07-01",
+      "title": "Δημοσκόπηση Marc: Νέες εκλογές θέλει το 56,7% σε περίπτωση μη αυτοδυναμίας – «Ναι» σε κόμμα Σαμαρά λέει το 29%",
+      "url": "https://www.naftemporiki.gr/politics/2132041/dimoskopisi-marc-nees-ekloges-thelei-to-567-se-periptosi-mi-aytodynamias-nai-se-komma-samara-leei-to-29/"
+    },
+    {
+      "pollster": "marc",
       "outlet": "Ta Nea",
       "date": "2026-07-01",
       "title": "Δημοσκόπηση Marc: Υπέρ δεύτερων εκλογών το 56,7% των πολιτών -Ποιον ψηφίζουν όσοι απείχαν από τις εκλογές το 2023",
@@ -691,13 +635,6 @@
     },
     {
       "pollster": "marc",
-      "outlet": "Naftemporiki",
-      "date": "2026-09-17",
-      "title": "Δημοσκόπηση Marc: Αυτοδυναμία ΝΔ «δείχνει» 1 στους 3 – Ραγδαία πτώση για Καρυστιανού, ποια η δυναμική ενός κόμματος Σαμαρά",
-      "url": "https://www.naftemporiki.gr/politics/2163039/dimoskopisi-marc-aytodynamia-nd-deichnei-1-stoys-3-ragdaia-ptosi-gia-karystianoy-poia-i-dynamiki-enos-kommatos-samara/"
-    },
-    {
-      "pollster": "marc",
       "outlet": "Flash.gr",
       "date": "2026-09-17",
       "title": "Δημοσκόπηση Marc: Προβάδισμα 15 μονάδων της ΝΔ από την ΕΛΑΣ - Πτώση για το κόμμα Καρυστιανού",
@@ -709,6 +646,13 @@
       "date": "2026-09-17",
       "title": "Δημοσκόπηση Marc: Πρώτη με 31% η ΝΔ -Στις 15 μονάδες η διαφορά από τον Τσίπρα, τρίτος ο Ανδρουλάκης",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-proti-me-31-i-nd"
+    },
+    {
+      "pollster": "marc",
+      "outlet": "Naftemporiki",
+      "date": "2026-09-17",
+      "title": "Δημοσκόπηση Marc: Αυτοδυναμία ΝΔ «δείχνει» 1 στους 3 – Ραγδαία πτώση για Καρυστιανού, ποια η δυναμική ενός κόμματος Σαμαρά",
+      "url": "https://www.naftemporiki.gr/politics/2163039/dimoskopisi-marc-aytodynamia-nd-deichnei-1-stoys-3-ragdaia-ptosi-gia-karystianoy-poia-i-dynamiki-enos-kommatos-samara/"
     },
     {
       "pollster": "marc",
@@ -831,17 +775,17 @@
     },
     {
       "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2023-11-03",
-      "title": "Δημοσκόπηση MRB: Διάσπαση ΣΥΡΙΖΑ βλέπει το 65,5% των ψηφοφόρων του",
-      "url": "https://www.naftemporiki.gr/politics/1532822/dimoskopisi-mrb-diaspasi-syriza-vlepei-to-655-ton-psifoforon-toy/"
-    },
-    {
-      "pollster": "mrb",
       "outlet": "Iefimerida",
       "date": "2023-11-03",
       "title": "Δημοσκόπηση MRB: Διάσπαση βλέπουν οι ψηφοφόροι του ΣΥΡΙΖΑ -Νικητής ο Μητσοτάκης στο crash test των αρχηγών",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-diaspasi-syriza-mitsotakis"
+    },
+    {
+      "pollster": "mrb",
+      "outlet": "Naftemporiki",
+      "date": "2023-11-03",
+      "title": "Δημοσκόπηση MRB: Διάσπαση ΣΥΡΙΖΑ βλέπει το 65,5% των ψηφοφόρων του",
+      "url": "https://www.naftemporiki.gr/politics/1532822/dimoskopisi-mrb-diaspasi-syriza-vlepei-to-655-ton-psifoforon-toy/"
     },
     {
       "pollster": "mrb",
@@ -922,13 +866,6 @@
     },
     {
       "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2024-12-18",
-      "title": "Δημοσκόπηση MRB: Ποιους ξένους ηγέτες θαυμάζουν οι Έλληνες;",
-      "url": "https://www.tanea.gr/2024/12/18/world/dimoskopisi-mrb-poious-ksenous-igetes-thaymazoun-oi-ellines/"
-    },
-    {
-      "pollster": "mrb",
       "outlet": "In.gr",
       "date": "2024-12-18",
       "title": "Δημοσκόπηση MRB: Ποιος είναι ο αγαπημένος ξένος ηγέτης των Ελλήνων;",
@@ -936,10 +873,10 @@
     },
     {
       "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-04-10",
-      "title": "Δημοσκόπηση MRB: Εδραιώνεται στη δεύτερη θέση η Πλεύση Ελευθερίας – Στο 17,8% «εκτοξεύεται» το ποσοστό της",
-      "url": "https://www.naftemporiki.gr/politics/1943571/dimoskopisi-mrb-edraionetai-sti-deyteri-thesi-i-pleysi-eleytherias-sto-178-ektoxeyetai-to-pososto-tis/"
+      "outlet": "Ta Nea",
+      "date": "2024-12-18",
+      "title": "Δημοσκόπηση MRB: Ποιους ξένους ηγέτες θαυμάζουν οι Έλληνες;",
+      "url": "https://www.tanea.gr/2024/12/18/world/dimoskopisi-mrb-poious-ksenous-igetes-thaymazoun-oi-ellines/"
     },
     {
       "pollster": "mrb",
@@ -957,6 +894,13 @@
     },
     {
       "pollster": "mrb",
+      "outlet": "Naftemporiki",
+      "date": "2025-04-10",
+      "title": "Δημοσκόπηση MRB: Εδραιώνεται στη δεύτερη θέση η Πλεύση Ελευθερίας – Στο 17,8% «εκτοξεύεται» το ποσοστό της",
+      "url": "https://www.naftemporiki.gr/politics/1943571/dimoskopisi-mrb-edraionetai-sti-deyteri-thesi-i-pleysi-eleytherias-sto-178-ektoxeyetai-to-pososto-tis/"
+    },
+    {
+      "pollster": "mrb",
       "outlet": "Iefimerida",
       "date": "2025-04-11",
       "title": "Δημοσκόπηση MRB β' μέρος: Η ΝΔ αυξάνει τη συσπείρωσή της, ΠΑΣΟΚ και ΣΥΡΙΖΑ οι αιμοδότες της Πλεύσης Ελευθερίας",
@@ -971,17 +915,17 @@
     },
     {
       "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-05-29",
-      "title": "Δημοσκόπηση MRB: Πρώτη η Πλεύση Ελευθερίας στους κάτω των 34 ετών – Αποδοκιμασία της κυβέρνησης για τη Γάζα",
-      "url": "https://www.naftemporiki.gr/politics/1962443/dimoskopisi-mrb-proti-i-pleysi-eleytherias-stoys-kato-ton-34-eton-apodokimasia-tis-kyvernisis-gia-ti-gaza/"
-    },
-    {
-      "pollster": "mrb",
       "outlet": "Iefimerida",
       "date": "2025-05-29",
       "title": "Δημοσκόπηση MRB: Μια ανάσα από το 30% η ΝΔ, με άνοδο 2,8 μονάδων -Χάνει 2,2% η Πλεύση, παραμένει δεύτερο κόμμα",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-nd-anodos-30-pleysi"
+    },
+    {
+      "pollster": "mrb",
+      "outlet": "Naftemporiki",
+      "date": "2025-05-29",
+      "title": "Δημοσκόπηση MRB: Πρώτη η Πλεύση Ελευθερίας στους κάτω των 34 ετών – Αποδοκιμασία της κυβέρνησης για τη Γάζα",
+      "url": "https://www.naftemporiki.gr/politics/1962443/dimoskopisi-mrb-proti-i-pleysi-eleytherias-stoys-kato-ton-34-eton-apodokimasia-tis-kyvernisis-gia-ti-gaza/"
     },
     {
       "pollster": "mrb",
@@ -1040,300 +984,6 @@
       "url": "https://www.tovima.gr/2025/06/26/politics/dimoskopisi-mrb-stathera-dipsifia-diafora-i-nd-deytero-to-pasok/"
     },
     {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-09-18",
-      "title": "Δημοσκόπηση MRB: Πώς βλέπουν οι πολίτες τις εξαγγελίες Μητσοτάκη – Ανδρουλάκη, η στάση τους απέναντι στη δημιουργία νέων κομμάτων",
-      "url": "https://www.naftemporiki.gr/politics/2007832/dimoskopisi-mrb-pos-vlepoyn-oi-polites-tis-exaggelies-mitsotaki-androylaki-i-stasi-toys-apenanti-sti-dimioyrgia-neon-kommaton/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2025-09-18",
-      "title": "Δημοσκόπηση MRB: Στο 28,1% η ΝΔ, διαφορά 14,4 μονάδων από το ΠΑΣΟΚ -«Όχι» σε κόμμα Τσίπρα λέει το 67,2%",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-nd-pasok-tsipras-ohi"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-09-19",
-      "title": "Δημοσκόπηση MRB: Δύο στους δέκα αναποφάσιστους θα ψήφιζαν ένα νέο κόμμα του Αλ. Τσίπρα",
-      "url": "https://www.naftemporiki.gr/politics/2008349/dimoskopisi-mrb-dyo-stoys-deka-anapofasistoys-tha-psifizan-ena-neo-komma-toy-al-tsipra/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2025-09-19",
-      "title": "Δημοσκόπηση MRB (β' μέρος): Πώς αξιολογούν οι πολίτες την κυβέρνηση, οι συσπειρώσεις ΝΔ και ΠΑΣΟΚ",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-b-meros-polites-axiologoyn-kybernisi-pasok"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-10-16",
-      "title": "Δημοσκόπηση MRB: Στο 28% η ΝΔ και στο 13,8% το ΠΑΣΟΚ στην αναγωγή – Πώς βλέπουν οι πολίτες ένα «κόμμα Καρυστιανού»",
-      "url": "https://www.naftemporiki.gr/politics/2021065/dimoskopisi-mrb-sto-28-i-nd-kai-sto-138-to-pasok-stin-anagogi-pos-vlepoyn-ena-komma-karystianoy/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2025-10-16",
-      "title": "Δημοσκόπηση MRB: Tι απαντούν οι πολίτες για ενδεχόμενα κόμματα από Τσίπρα, Σαμαρά και Καρυστιανού",
-      "url": "https://www.tanea.gr/2025/10/16/politics/dimoskopisi-mrb-ti-apantoun-oi-polites-gia-endexomena-kommata-apo-tsipra-samara-kai-karystianou/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2025-10-16",
-      "title": "Δημοσκόπηση MRB: Διατηρεί το προβάδισμα η ΝΔ – Τι πιστεύουν για Τσίπρα, Σαμαρά και Καρυστιανού",
-      "url": "https://www.tovima.gr/2025/10/16/politics/dimoskopisi-mrb-diatirei-to-provadisma-i-nd-ti-pisteyoun-gia-tsipra-samara-kai-karystianou/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-10-17",
-      "title": "Δημοσκόπηση MRB: Επτά στους 10 λένε ότι η χώρα είναι σε πορεία κρίσης και αβεβαιότητας",
-      "url": "https://www.naftemporiki.gr/politics/2021550/dimoskopisi-mrb-epta-stoys-10-lene-oti-i-chora-einai-se-poreia-krisis-kai-avevaiotitas/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2025-10-17",
-      "title": "Δημοσκόπηση MRB: 7 στους 10 δεν θέλουν τρίτη θητεία Μητσοτάκη – Τι περιμένουν από Τσίπρα",
-      "url": "https://www.tovima.gr/2025/10/17/politics/dimoskopisi-mrb-7-stous-10-den-theloun-triti-thiteia-mitsotaki-ti-perimenoun-apo-tsipra/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2025-10-18",
-      "title": "Δημοσκόπηση MRB: Πώς βλέπουν οι πολίτες μια τρίτη θητεία ΝΔ -Αρνητική αξιολόγηση για Τσίπρα",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-pos-blepoyn-oi-polites-mia-triti-thiteia-nd"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-11-20",
-      "title": "Δημοσκόπηση MRB: Σχεδόν 7 στους 10 θεωρούν αναγκαία τη δημιουργία νέων κομμάτων",
-      "url": "https://www.naftemporiki.gr/politics/2036528/dimoskopisi-mrb-schedon-7-stoys-10-theoroyn-anagkaia-ti-dimioyrgia-neon-kommaton/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Flash.gr",
-      "date": "2025-11-20",
-      "title": "Δημοσκόπηση MRB: Η ΝΔ διατηρεί τη μεγάλη διαφορά από ΠΑΣΟΚ - Τι απαντούν οι πολίτες για νέα κόμματα",
-      "url": "https://www.flash.gr/dimoskopisi-mrb-i-nd-diatirei-ti-megali-diafora-apo-pasok-ti-apantoyn-oi-polites-gia-nea-kommata-1034444"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2025-11-20",
-      "title": "Δημοσκόπηση MRB: Τσίμπησε μία μονάδα η ΝΔ λόγω ενεργειακών deals, στο 29% -Προβάδισμα 15,6% από το ΠΑΣΟΚ",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-probadisma-156-gia-nd-stin-ektimisi-psifoy"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2025-11-20",
-      "title": "Δημοσκόπηση MRB: Πόσες μονάδες χωρίζουν τη ΝΔ από το δεύτερο κόμμα",
-      "url": "https://www.tanea.gr/2025/11/20/politics/dimoskopisi-mrb-poses-monades-xorizoun-ti-nd-apo-to-deytero-komma/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2025-11-20",
-      "title": "Δημοσκόπηση MRB: Δυσαρέσκεια για ΕΛΤΑ και ΟΠΕΚΕΠΕ – «Αγκάθι» η ακρίβεια",
-      "url": "https://www.tovima.gr/2025/11/20/politics/dimoskopisi-mrb-dysareskeia-gia-elta-kai-opekepe-agkathi-i-akriveia/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2025-11-21",
-      "title": "Δημοσκόπηση MRB: Το 75,9% των αναποφάσιστων θέλει νέο κόμμα – Πόσοι θα ψήφιζαν Τσίπρα, Σαμαρά, Καρυστιανού",
-      "url": "https://www.naftemporiki.gr/politics/2037044/dimoskopisi-mrb-to-759-ton-anapofasiston-thelei-neo-komma-posoi-tha-psifizan-tsipra-samara-karystianoy/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2025-11-21",
-      "title": "Δημοσκόπηση MRB (β' μέρος): Αυτοδυναμία αντί για συνεργασία προτιμούν οι πολίτες -Αρνητικά σχόλια για την «Ιθάκη» του Τσίπρα",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-aytodynamia-protimoyn-oi-polites"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2025-11-21",
-      "title": "Δημοσκόπηση MRB: «Ναι» σε νέα κόμματα λένε 2 στους 3 – Προβάδισμα Καρυστιανού έναντι Τσίπρα και Σαμαρά",
-      "url": "https://www.tovima.gr/2025/11/21/politics/dimoskopisi-mrb-nai-se-nea-kommata-lene-2-stous-3-provadisma-karystianou-enanti-tsipra-kai-samara/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2026-03-19",
-      "title": "Δημοσκόπηση MRB: «Ναι» στο πλαφόν στα κέρδη εταιρειών – Πώς είδαν τη διαγραφή Κωνσταντινόπουλου από το ΠΑΣΟΚ",
-      "url": "https://www.naftemporiki.gr/politics/2087907/dimoskopisi-mrb-nai-se-ena-endechomeno-plafon-pos-eidan-ti-diagrafi-konstantinopoyloy-apo-to-pasok/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Flash.gr",
-      "date": "2026-03-19",
-      "title": "Δημοσκόπηση MRB: Στο 31,1% η ΝΔ - Τι πιστεύουν οι Έλληνες για πλαφόν, πόλεμο και Κωνσταντινόπουλο",
-      "url": "https://www.flash.gr/dimoskopisi-mrb-sto-31-1-i-nd-ti-pisteyoyn-oi-ellines-gia-plafon-polemo-kai-konstantinopoylo-1053717"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2026-03-19",
-      "title": "Δημοσκόπηση MRB: Σταθερά πάνω από 30% η ΝΔ στην εκτίμηση -«Ναι» των πολιτών στο πλαφόν, πώς είδαν τη διαγραφή Κωνσταντινόπουλου",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-stathera-pano-apo-30-i-nd-ektimisi"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2026-03-19",
-      "title": "Δημοσκόπηση MRB: Διατηρεί το προβάδισμα η ΝΔ – 7 στους 10 ζητούν ουδέτερη στάση στον πόλεμο με το Ιράν",
-      "url": "https://www.tanea.gr/2026/03/19/politics/dimoskopisi-mrb-sto-311-i-nd-pou-fainetai-na-kerdizei-apo-ton-polemo-7-stous-10-zitoun-oudeteri-stasi/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2026-03-20",
-      "title": "Δημοσκόπηση MRB: Τι είδους κυβέρνηση θέλουν οι πολίτες – Ποια η δυναμική των νέων κομμάτων",
-      "url": "https://www.naftemporiki.gr/politics/2088429/dimoskopisi-mrb-ti-eidoys-kyvernisi-theloyn-oi-polites-poia-i-dynamiki-ton-neon-kommaton/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2026-03-20",
-      "title": "Δημοσκόπηση MRB (β' μέρος): Από ποια κόμματα αντλεί ψήφους η Καρυστιανού, προηγείται του Τσίπρα -Τι κυβέρνηση θέλουν οι πολίτες",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-apo-poia-kommata-antlei-psifoys-i-karystianoy"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση Mrb: «Όχι» σε τρίτη θητεία Μητσοτάκη – Ποια η δυναμική των κομμάτων Τσίπρα, Καρυστιανού, Σαμαρά",
-      "url": "https://www.naftemporiki.gr/politics/2107709/dimoskopisi-mrb-ochi-se-triti-thiteia-mitsotaki-poia-i-dynamiki-ton-kommaton-tsipra-karystianoy-samara/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Flash.gr",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση MRB: Στις 14,3 μονάδες η διαφορά ΝΔ–ΠΑΣΟΚ, υψηλή η αδιευκρίνιστη ψήφος",
-      "url": "https://www.flash.gr/dimoskopisi-mrb-sto-14-3-i-psalida-nd-pasok-ypsili-i-adieykrinisti-dexameni-1061166"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση MRB: Στις 14,3 μονάδες το προβάδισμα της ΝΔ από το ΠΑΣΟΚ -Ποσοστό 9,5% παίρνει το «άλλο κόμμα»",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-nd-pasok-allo-komma"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση MRB: «Χαστούκι» στην κυβέρνηση για ΟΠΕΚΕΠΕ – 7 στους 10 εμπιστεύονται την Ευρωπαϊκή Εισαγγελία",
-      "url": "https://www.tanea.gr/2026/05/07/politics/dimoskopisi-mrb-xastouki-stin-kyvernisi-gia-opekepe-7-stous-10-empisteyontai-tin-eyropaiki-eisaggelia/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση MRB: Στήριξη των πολιτών στην Κοβέσι, η πλειοψηφία θέλει πολιτική αλλαγή",
-      "url": "https://www.tovima.gr/2026/05/07/politics/dimoskopisi-mrb-stiriksi-ton-politon-stin-kovesi-i-pleiopsifia-thelei-politiki-allagi/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση MRB: ΝΔ και ΕΛΑΣ διαμορφώνουν νέο δίπολο – Τρίτο το ΠΑΣΟΚ, τέταρτη Καρυστιανού, ποια η απήχηση Σαμαρά",
-      "url": "https://www.naftemporiki.gr/politics/2135267/dimoskopisi-mrb-nd-kai-elas-diamorfonoyn-neo-dipolo-trito-to-pasok-tetarti-karystianoy-poia-i-apichisi-samara/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2026-07-09",
-      "title": "MRB: Πρώτη η ΝΔ με 23,8% στην πρόθεση ψήφου, στο 14,4% η ΕΛΑΣ",
-      "url": "https://www.iefimerida.gr/politiki/mrb-proti-i-nd-me-238-sto-144-i-elas"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση MRB: Μικραίνει η «ψαλίδα» μεταξύ ΝΔ και ΕΛΑΣ – 7 στους 10 θέλουν κυβερνητική αλλαγή",
-      "url": "https://www.tanea.gr/2026/07/09/politics/dimoskopisi-mrb-mikrainei-i-psalida-metaksy-nd-kai-elas-7-stous-10-theloun-kyvernitiki-allagi/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση MRB: Μονοψήφια η διαφορά ΝΔ – ΕΛ.Α.Σ, 3ο το ΠαΣοΚ",
-      "url": "https://www.tovima.gr/2026/07/09/politics/dimoskopisi-mrb-monopsifia-i-diafora-nd-elas-3o-to-pasok/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2026-09-17",
-      "title": "Δημοσκόπηση ΜRΒ: Το «ταμείο» των κομμάτων μετά τη ΔΕΘ",
-      "url": "https://www.naftemporiki.gr/politics/2163169/dimoskopisi-mrv-to-tameio-ton-kommaton-meta-ti-deth/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Flash.gr",
-      "date": "2026-09-17",
-      "title": "Δημοσκόπηση MRB: Στο 29% η ΝΔ - Τι δείχνει η έρευνα για ΠΑΣΟΚ, ΕΛΑΣ και κόμμα Σαμαρά",
-      "url": "https://www.flash.gr/dimoskopisi-mrb-sto-29-i-nd-ti-deichnei-i-ereyna-gia-pasok-elas-kai-komma-samara-1081773"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2026-09-17",
-      "title": "Δημοσκόπηση MRB: Σταθερά πρώτη με 29% η ΝΔ -Δεύτερη η ΕΛΑΣ με απώλειες, τρίτο με κέρδη το ΠΑΣΟΚ",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-statheri-nd-deyteri-elas-trito-pasok"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "To Vima",
-      "date": "2026-09-17",
-      "title": "Δημοσκόπηση MRB: ΝΔ 23,8%, ΕΛΑΣ 14,3%, ΠαΣοΚ 10,2% μετά τη ΔΕΘ",
-      "url": "https://www.tovima.gr/2026/09/17/politics/dimoskopisi-mrb-nd-238-elas-143-pasok-102-meta-ti-deth/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Naftemporiki",
-      "date": "2026-09-18",
-      "title": "Δημοσκόπηση MRB: Η συμμαχία με το Ισραήλ, η «δεξαμενή» της ΕΛΑΣ και το ρευστό τοπίο των αναποφάσιστων",
-      "url": "https://www.naftemporiki.gr/politics/2163686/dimoskopisi-mrb-i-symmachia-me-to-israil-i-dexameni-tis-elas-kai-to-reysto-topio-ton-anapofasiston/"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Newsbomb",
-      "date": "2026-09-18",
-      "title": "Δημοσκόπηση MRB: Τι λένε οι πολίτες για Ισραήλ, Τουρκία, καλώδιο, θαλάσσια πάρκα και Σαμαρά",
-      "url": "https://www.newsbomb.gr/politikh/story/1764366/dimoskopisi-mrb-ti-lene-oi-polites-gia-israil-tourkia-kalodio-thalassia-parka-kai-samara"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Iefimerida",
-      "date": "2026-09-18",
-      "title": "Δημοσκόπηση MRB (β' μέρος): Υπέρ της στρατηγικής συμφωνίας με το Ισραήλ οι πολίτες, θέλουν να συνεχιστεί ο σχεδιασμός για την ηλεκτρική σύνδεση με Κύπρο",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-mrb-yper-stratigikis-symfonias-me-israil"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Flash.gr",
-      "date": "2026-12-03",
-      "title": "Δημοσκόπηση MRB: Η ΝΔ προηγείται με 10,5 μονάδες – Δεκακομματική Βουλή",
-      "url": "https://www.flash.gr/dimoskopisi-mrb-i-nd-proigeitai-me-105-monades-akriveia-kai-eisodima-ta-vasika-provlimata-ton-politon-1651970"
-    },
-    {
-      "pollster": "mrb",
-      "outlet": "Ta Nea",
-      "date": "2026-12-03",
-      "title": "Δημοσκόπηση MRB: Προβάδισμα 10,5 μονάδων για τη ΝΔ – Ακρίβεια και χαμηλά εισοδήματα τα μεγαλύτερα προβλήματα για τους πολίτες",
-      "url": "https://www.tanea.gr/2026/12/03/politics/dimoskopisi-mrb-provadisma-10-5-monadon-gia-ti-nd-akriveia-kai-xamila-eisodimata-ta-megalytera-provlimata-gia-tous-polites/"
-    },
-    {
       "pollster": "opinion-poll",
       "outlet": "Iefimerida",
       "date": "2023-09-11",
@@ -1377,17 +1027,17 @@
     },
     {
       "pollster": "prorata",
-      "outlet": "Naftemporiki",
-      "date": "2025-12-09",
-      "title": "Η πρώτη δημοσκόπηση της Prorata για την επιστροφή Τσίπρα στη Ναυτεμπορική TV: Τι πιστεύουν οι πολίτες για το νέο κόμμα, πόσοι θα το ψήφιζαν",
-      "url": "https://www.naftemporiki.gr/politics/2044262/i-proti-dimoskopisi-tis-prorata-gia-tin-epistrofi-tsipra-sti-naytemporiki-tv-ti-pisteyoyn-oi-polites-gia-to-neo-komma-posoi-tha-to-psifizan/"
-    },
-    {
-      "pollster": "prorata",
       "outlet": "Iefimerida",
       "date": "2025-12-09",
       "title": "Δημοσκόπηση Prorata: Πόσοι θα ψήφιζαν κόμμα Τσίπρα -Προκαλεί θυμό ή αδιαφορία, δεν έχει κανένα πλεονέκτημα, λέει το 56%",
       "url": "https://www.iefimerida.gr/politiki/dimoskopisi-prorata-komma-tsipra"
+    },
+    {
+      "pollster": "prorata",
+      "outlet": "Naftemporiki",
+      "date": "2025-12-09",
+      "title": "Η πρώτη δημοσκόπηση της Prorata για την επιστροφή Τσίπρα στη Ναυτεμπορική TV: Τι πιστεύουν οι πολίτες για το νέο κόμμα, πόσοι θα το ψήφιζαν",
+      "url": "https://www.naftemporiki.gr/politics/2044262/i-proti-dimoskopisi-tis-prorata-gia-tin-epistrofi-tsipra-sti-naytemporiki-tv-ti-pisteyoyn-oi-polites-gia-to-neo-komma-posoi-tha-to-psifizan/"
     },
     {
       "pollster": "pulse-rc",
@@ -1416,251 +1066,6 @@
       "date": "2026-01-21",
       "title": "Δημοσκόπηση Pulse: Ενισχύεται η ΝΔ, απώλειες για την αντιπολίτευση",
       "url": "https://www.tovima.gr/2026/01/21/politics/dimoskopisi-pulse-enisxyetai-i-nd-apoleies-gia-tin-antipoliteysi/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-03-11",
-      "title": "Δημοσκόπηση Pulse: Στο 31,5% η ΝΔ, «θετική» ψήφος για τις κινήσεις προστασίας της Κύπρου",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-sto-9-5-i-nd-apo-pasok-thetiki-psifos-gia-tis-kiniseis-prostasias-tis-kyproy-1052392"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-03-11",
-      "title": "Δημοσκόπηση Pulse: Ανεβάζει τα ποσοστά της η ΝΔ -Πτώση 5 μονάδων για την Καρυστιανού, τι ανησυχεί τους πολίτες για τη Μέση Ανατολή",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-anebazei-ta-pososta-tis-i-nd"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-03-11",
-      "title": "Δημοσκόπηση Pulse: Ποια είναι η διαφορά της ΝΔ από το ΠΑΣΟΚ – Ανατροπή ξανά στην 3η θέση",
-      "url": "https://www.tanea.gr/2026/03/11/politics/pulse-stis-145-monades-mprosta-i-nd-apo-to-pasok-i-pleysi-eleytherias-trito-komma-ksana/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Naftemporiki",
-      "date": "2026-04-02",
-      "title": "Δημοσκόπηση Pulse: Ανησυχία των πολιτών για τις εξελίξεις στη Μέση Ανατολή και τις επιπτώσεις του πολέμου",
-      "url": "https://www.naftemporiki.gr/politics/2093665/dimoskopisi-pulse-anisychia-ton-politon-gia-tis-exelixeis-sti-mesi-anatoli-kai-tis-epiptoseis-toy-polemoy/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-04-02",
-      "title": "Δημοσκόπηση Pulse: Προβάδισμα 16,5 μονάδων για ΝΔ - Μεγαλώνει η ανησυχία για τον πόλεμο",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-provadisma-16-5-monadon-gia-nd-megalonei-i-anisychia-gia-ton-polemo-1055905"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-04-02",
-      "title": "Δημοσκόπηση Pulse: Προβάδισμα 16,5 μονάδων η ΝΔ -Σταθεροί Καρυστιανού και Τσίπρας, δεν έπεισε το ΠΑΣΟΚ",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-3"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-04-02",
-      "title": "Δημοσκόπηση Pulse: Στο 31% η ΝΔ, 16,5 μονάδες μπροστά από το ΠΑΣΟΚ – Πόσοι θα ψήφιζαν Καρυστιανού πριν ανακοινώσει το κόμμα",
-      "url": "https://www.tanea.gr/2026/04/02/politics/dimoskopisi-pulse-sto-31-i-nd-165-monades-mprosta-apo-to-pasok-posoi-tha-psifizan-karystianou-prin-anakoinosei-to-komma/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-04-02",
-      "title": "Δημοσκόπηση Pulse: Σταθερό προβάδισμα ΝΔ – Η αντίδραση των πολιτών για τα μέτρα κατά της ακρίβειας",
-      "url": "https://www.tovima.gr/2026/04/02/politics/dimoskopisi-pulse-stathero-provadisma-nd-i-antidrasi-ton-politon-gia-ta-metra-kata-tis-akriveias/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Naftemporiki",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση Pulse: Πτώση για τη ΝΔ – Ανησυχία των πολιτών για τις οικονομικές επιπτώσεις του πολέμου",
-      "url": "https://www.naftemporiki.gr/politics/2107771/dimoskopisi-pulse-ptosi-gia-ti-nd-anisychia-ton-politon-gia-tis-oikonomikes-epiptoseis-toy-polemoy/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Newsbomb",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση Pulse: Σαφές προβάδισμα ΝΔ - Δυναμική ισορροπία - Ντέρμπι στη 2η θέση με φρένο Τσίπρα",
-      "url": "https://www.newsbomb.gr/politikh/story/1776955/dimoskopisi-pulse-safes-provadisma-nd-dynamiki-isorropia-dermpi-sti-2i-thesi-me-freno-tsipra"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση Pulse: Στο 29,5% η ΝΔ με μικρή πτώση, διψήφια δυναμική για Τσίπρα και Καρυστιανού",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-sto-29-5-i-nd-me-mikri-ptosi-dipsifia-dynamiki-gia-tsipra-kai-karystianoy-1061171"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-05-07",
-      "title": "Δημοσκόπηση Pulse: Πόσοι ψηφίζουν τα κόμματα Τσίπρα, Σαμαρά και Καρυστιανού – Πώς διαμορφώνεται το πολιτικό σκηνικό",
-      "url": "https://www.tanea.gr/2026/05/07/politics/dimoskopisi-pulse-posoi-psifizoyn-ta-kommata-tsipra-samara-kai-karystianoy-pos-diamorfonet/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Naftemporiki",
-      "date": "2026-06-02",
-      "title": "Δημοσκόπηση Pulse: Παγιώνεται στη 2η θέση η ΕΛΑΣ – Πώς κρίνουν οι ψηφοφόροι των κομμάτων τις μετεκλογικές συνεργασίες",
-      "url": "https://www.naftemporiki.gr/politics/2118603/dimoskopisi-pulse-pagionetai-sti-2i-thesi-i-elas-pos-krinoyn-oi-psifoforoi-ton-kommaton-tis-meteklogikes-synergasies/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-06-02",
-      "title": "Δημοσκόπηση Pulse: Δεύτερο κόμμα ο Τσίπρας – Στο 29,5% η ΝΔ",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-deytero-komma-o-tsipras-sto-29-5-i-nd-1065257"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-06-02",
-      "title": "Δημοσκόπηση Pulse: Στο 29,5% η ΝΔ, δεύτερος ο Τσίπρας με 15,5%, τρίτο έπεσε το ΠΑΣΟΚ με 11,5%",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-proti-me-anodo-i-nd-trito-pasok"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-06-02",
-      "title": "Δημοσκόπηση Pulse: Στο 29,5% η ΝΔ, ΕΛΑΣ στο 15,5% – Σκληρή μάχη ΠΑΣΟΚ, Καρυστιανού για την τρίτη θέση",
-      "url": "https://www.tanea.gr/2026/06/02/politics/dimoskopisi-pulse-sto-295-i-nd-elas-sto-155-skliri-maxi-pasok-karystianou-gia-tin-triti-thesi/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-06-02",
-      "title": "Δημοσκόπηση Pulse: Ανακατατάξεις στο πολιτικό σκηνικό με ΝΔ στο 29,5% και Τσίπρα στη δεύτερη θέση",
-      "url": "https://www.tovima.gr/2026/06/02/politics/dimoskopisi-pulse-anakatatakseis-sto-politiko-skiniko-me-nd-sto-295-kai-tsipra-sti-deyteri-thesi/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Naftemporiki",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση Pulse: Προβάδισμα 13 μονάδων της ΝΔ έναντι της ΕΛΑΣ – Τι λένε για τις μετεκλογικές συνεργασίες",
-      "url": "https://www.naftemporiki.gr/politics/2135651/dimoskopisi-pulse-provadisma-13-monadon-tis-nd-enanti-tis-elas-ti-lene-gia-tis-meteklogikes-synergasies/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-07-09",
-      "title": "Pulse: Η ΝΔ στο 30%, στο 17% η ΕΛΑΣ του Τσίπρα - Εννιακομματική Βουλή δείχνει η δημοσκόπηση",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-6giqc-1071254"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση Pulse: Πρώτη με 30% στην εκτίμηση η ΝΔ -Υπέρ της αυτοδυναμίας το 45%, εκλογές το 2026 λέει το 46%",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-4"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση Pulse: Στο 11% η διαφορά ΝΔ-ΕΛΑΣ – Ποιες δεξαμενές τροφοδοτούν τα κόμματα Τσίπρα και Καρυστιανού",
-      "url": "https://www.tanea.gr/2026/07/09/politics/dimoskopisi-pulse-sto-11-i-diafora-nd-elas-poies-deksamenes-trofodotoun-ta-kommata-tsipra-kai-karystianou/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-07-09",
-      "title": "Δημοσκόπηση Pulse: Διψήφιο προβάδισμα της ΝΔ – Στη 2η θέση η ΕΛ.Α.Σ. του Αλέξη Τσίπρα",
-      "url": "https://www.tovima.gr/2026/07/09/politics/dimoskopisi-pulse-dipsifio-provadisma-tis-nd-sti-2i-thesi-i-el-a-s-tou-aleksi-tsipra/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Naftemporiki",
-      "date": "2026-09-16",
-      "title": "Δημοσκόπηση Pulse: Αρνητικά αξιολογούν οι πολίτες τις προτάσεις Μητσοτάκη, Τσίπρα και Ανδρουλάκη στη ΔΕΘ",
-      "url": "https://www.naftemporiki.gr/politics/2162555/dimoskopisi-pulse-arnitika-axiologoyn-oi-polites-tis-protaseis-mitsotaki-tsipra-kai-androylaki-sti-deth/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-09-16",
-      "title": "Δημοσκόπηση Pulse: Εννιακομματική Βουλή με τη ΝΔ στο 30,5% και εκτός τον ΣΥΡΙΖΑ - Τρίτο το ΠΑΣΟΚ",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-enniakommatiki-voyli-me-ti-nd-sto-30-5-kai-ektos-ton-syriza-trito-to-pasok-1081594"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-09-16",
-      "title": "Δημοσκόπηση Pulse: Στο 30,5% η ΝΔ, σταθερή η ΕΛΑΣ, μικρή άνοδος για ΠΑΣΟΚ -Έπεσε 7η η Καρυστιανού, πώς αξιολογήθηκαν οι αρχηγοί στη ΔΕΘ",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-sto-305-i-nd-stin-ektimisi"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-09-16",
-      "title": "Δημοσκόπηση Pulse: Ο απολογισμός της ΔΕΘ – Η αποτίμηση των εξαγγελιών Μητσοτάκη, Τσίπρα και Ανδρουλάκη",
-      "url": "https://www.tovima.gr/2026/09/16/politics/dimoskopisi-pulse-o-apologismos-tis-deth-i-apotimisi-ton-eksaggelion-mitsotaki-tsipra-kai-androulaki/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Newsbomb",
-      "date": "2026-10-13",
-      "title": "Δημοσκόπηση Pulse: Προβάδισμα ΝΔ, φρενάρισμα ΕΛΑΣ και ενίσχυση ΠΑΣΟΚ",
-      "url": "https://www.newsbomb.gr/politikh/story/1771668/dimoskopisi-pulse-provadisma-nd-frenarisma-elas-kai-enisxysi-pasok"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-10-22",
-      "title": "Δημοσκόπηση Pulse: Στις 13,5 μονάδες η διαφορά ΝΔ με ΕΛΑΣ - Πόσοι θέλουν αυτοδύναμη κυβέρνηση",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-stis-13-5-monades-i-diafora-nd-me-elas-posoi-theloyn-theloyn-aytodynami-kyvernisi-1087571"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Iefimerida",
-      "date": "2026-10-22",
-      "title": "Δημοσκόπηση Pulse: Στις 13,5 μονάδες η διαφορά της ΝΔ από την ΕΛΑΣ -Αυτοδυναμία θέλει το 43%",
-      "url": "https://www.iefimerida.gr/politiki/dimoskopisi-pulse-nd-elas-aytodynamia"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Proto Thema",
-      "date": "2026-10-23",
-      "title": "Τι δείχνουν οι δημοσκοπήσεις Pulse και Metron Analysis: Tρία ατού και ένας γρίφος για ΝΔ, το «φρένο» Τσίπρα και το παράδοξο Ανδρουλάκη",
-      "url": "https://www.protothema.gr/politics/article/1899223/dimoskopiseis-pulse-kai-metron-analysis-tria-atou-kai-enas-grifos-gia-ti-nd-to-freno-tsipra-kai-to-paradoxo-androula/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-10-23",
-      "title": "Δημοσκόπηση Pulse: Διψήφιο προβάδισμα για ΝΔ, η ενεργειακή κρίση «καίει» τους Έλληνες",
-      "url": "https://www.tovima.gr/2026/10/23/politics/dimoskopisi-pulse-dipsifio-provadisma-gia-nd-i-energeiaki-krisi-kaiei-tous-ellines/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Naftemporiki",
-      "date": "2026-11-16",
-      "title": "Δημοσκόπηση Pulse: Ποιο κόμμα θεωρούν οι πολίτες ότι μπορεί να διαχειριστεί καλύτερα ελληνοτουρκικά, διαφθορά, ακρίβεια",
-      "url": "https://www.naftemporiki.gr/politics/2189966/dimoskopisi-pulse-poio-komma-theoroyn-oi-polites-oti-mporei-na-diacheiristei-kalytera-ellinotoyrkika-diafthora-akriveia/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Flash.gr",
-      "date": "2026-11-16",
-      "title": "Δημοσκόπηση Pulse: Προβάδισμα 14 μονάδων για τη ΝΔ - Ψαλιδίζεται η διαφορά ΕΛΑΣ με ΠΑΣΟΚ",
-      "url": "https://www.flash.gr/dimoskopisi-pulse-provadisma-14-monadon-gia-ti-nd-psalidizetai-i-diafora-elas-me-pasok-1091645"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "Ta Nea",
-      "date": "2026-11-16",
-      "title": "Δημοσκόπηση Pulse: Στο 30% η ΝΔ – «Κονταροχτυπιούνται» για τη 2η θέση ΕΛΑΣ και ΠΑΣΟΚ",
-      "url": "https://www.tanea.gr/2026/11/16/politics/dimoskopisi-pulse-sto-30-i-nd-kontaroxtypiountai-gia-ti-2i-thesi-elas-kai-pasok/"
-    },
-    {
-      "pollster": "pulse-rc",
-      "outlet": "To Vima",
-      "date": "2026-11-16",
-      "title": "Δημοσκόπηση Pulse: Με 14 μονάδες διαφορά ΝΔ-ΕΛ.Α.Σ – Πόσοι θα ψήφιζαν Σαμαρά",
-      "url": "https://www.tovima.gr/2026/11/16/politics/dimoskopisi-pulse-me-14-monades-diafora-nd-el-a-s-posoi-tha-psifizan-samara/"
     },
     {
       "pollster": "real-polls",
