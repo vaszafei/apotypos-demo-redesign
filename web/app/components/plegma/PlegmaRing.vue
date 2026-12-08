@@ -9,7 +9,7 @@ import { RING_START } from '~/utils/plegma/plegma-ring'
 // With `labels`, each part's name beside the ring, on the side of its arc, with a thin line to it; the ring leaves them room on both sides.
 export interface RingPart { key: string, name: string, label?: string, group: string | null, n: number, color: string, w?: number, silent?: boolean }
 export interface RingMiddle { big: string, bigCap: string, line: string, cap: string }
-// minR: the smallest radius (px) at which the names and the middle are drawn; a smaller ring keeps them when a page asks for it. maxR: the largest radius.
+// maxR: the largest radius (px) of the ring. minR: the smallest radius (px) at which the names and the middle are drawn; a smaller ring keeps them when a page asks for it.
 const props = withDefaults(defineProps<{ parts: RingPart[], middle: RingMiddle, pointed: (p: RingPart) => RingMiddle, sorted?: boolean, labels?: boolean, minR?: number, maxR?: number }>(), { sorted: true, labels: false, minR: 60, maxR: 90 })
 const emit = defineEmits<{ hover: [part: RingPart | null], pick: [part: RingPart] }>()
 const box = ref<HTMLElement>()

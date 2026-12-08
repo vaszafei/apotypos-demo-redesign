@@ -216,8 +216,11 @@ export const articleRadius = (n: number, max: number) => max * Math.min(1, Math.
 // Or a stretch of time picked on the chart of the story (#219): the articles published from `from` to `to` (minutes since 1970 UTC).
 // `picks`: the articles of the story about a related story (their places in its list), lit while its row of «Σχετικές ιστορίες» is pointed at.
 // `copy`: only the copies of the outlet (the ring Αντίγραφα of a theme).
-export type PlegmaHighlight = { group: string | null, outlet?: string, copy?: boolean } | { from: number, to: number } | { story: number, picks: Set<number> }
-export const matchesHighlight = (a: { group: string | null, outlet: string, time?: number }, h: PlegmaHighlight, k = -1) => ('picks' in h
+// `lanes`: whole stories of the lanes (their ids), as the rings of an outlet's page light them (stories it broke, copies of an outlet, a topic).
+export type PlegmaHighlight = { group: string | null, outlet?: string, copy?: boolean } | { from: number, to: number } | { story: number, picks: Set<number> } | { lanes: Set<number> }
+export const matchesHighlight = (a: { group: string | null, outlet: string, time?: number }, h: PlegmaHighlight, k = -1) => ('lanes' in h
+  ? false
+  : 'picks' in h
   ? h.picks.has(k)
   : 'from' in h
     ? a.time !== undefined && a.time >= h.from && a.time <= h.to

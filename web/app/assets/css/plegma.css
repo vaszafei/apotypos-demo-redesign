@@ -128,11 +128,19 @@
 /* A group with no cards on the right (the analysed Aug–Sep set hidden): the web takes their cells. */
 .plegma-orbit.is-group.no-right { grid-template-areas: "title title title" "left map map" "under under under"; }
 @media (min-width: 1280px) { .plegma-orbit.is-group.no-right { grid-template-areas: "title title title title" "left map map map" "under under under under"; } }
+/* The group with rings (PlegmaGroupViews.vue): no left column; the web (the network of its outlets) on the left, the four rings on the right, the days under them. */
+.plegma-orbit.is-group.has-rings { grid-template-columns: minmax(0, 8.4fr) minmax(0, 3.6fr); grid-template-areas: "title title" "map right" "under under"; }
+@media (min-width: 1280px) { .plegma-orbit.is-group.has-rings { grid-template-columns: minmax(0, 8.4fr) minmax(0, 3.6fr); grid-template-areas: "title title" "map one" "under under"; } }
+.plegma-orbit.is-group.has-rings .orbit-sub { overflow: visible; }
+.plegma-orbit.is-group.has-rings .plegma-view.is-outlets { grid-column: auto; }
+.plegma-orbit.is-group.has-rings .plegma-views { flex: 1 1 0; min-height: 0; grid-template-rows: repeat(2, minmax(0, 1fr)); }
 /* The outlet view (components/outlet/OutletDetail.vue): the web first under the title, then the cards of the tab in up to two columns, and the latest list of the tab in the last column (not on Πρόσωπα).
    The outlet over time (bars, lines of the topics or of the stories, the mentions: it turns with the tab) is a row under the web and the cards. The modifiers cols-0/1/2 (cards of the tab) and has-latest set the cells; the items are placed by line. */
 .plegma-orbit.is-outlet { grid-template-areas: none; grid-template-columns: minmax(0, 5.2fr) minmax(0, 4.8fr); grid-template-rows: auto minmax(0, 1fr) auto; }
 .plegma-orbit.is-outlet .plegma-title { grid-area: auto; grid-row: 1; grid-column: 1 / -1; }
 .plegma-orbit.is-outlet .orbit-map { position: relative; pointer-events: auto; }
+.plegma-orbit.is-group .orbit-map { position: relative; }
+.group-net { position: absolute; inset: 0 0 8px 0; pointer-events: auto; z-index: 1; }
 .outlet-links { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; pointer-events: none; opacity: 0; }
 /* the lines to the rows of the similarity come in with that card: as its first part shows and settles (plegma-cut-a, 14% to 84%), after the same delay */
 .plegma-orbit.is-in .outlet-links { animation: plegma-links-in 1100ms both calc(var(--i) * 110ms); }
@@ -145,6 +153,30 @@
 /* The period picker is at the right end of the title row. */
 .plegma-orbit.is-outlet .outlet-period { grid-row: 1; grid-column: 1 / -1; justify-self: end; align-self: start; pointer-events: auto; position: relative; z-index: 3; }
 .plegma-orbit.is-outlet .orbit-map { grid-area: auto; grid-row: 2; grid-column: 1; }
+/* The outlet with the two lanes tabs (Θέματα, Ιστορίες): the lanes take the whole row under the title. */
+.plegma-orbit.is-outlet.lanes-tabs, .plegma-orbit.is-outlet.lanes-tabs.no-latest { grid-template-columns: minmax(0, 9.2fr) minmax(0, 2.8fr); grid-template-rows: auto minmax(0, 1fr); }
+.plegma-orbit.is-outlet.lanes-tabs .orbit-map { grid-column: 1; grid-row: 2; }
+.plegma-orbit.is-outlet.lanes-tabs .orbit-right, .plegma-orbit.is-outlet.lanes-tabs .orbit-subs, .plegma-orbit.is-outlet.lanes-tabs .orbit-sub { display: flex; flex-direction: column; grid-column: 2; grid-row: 2; min-height: 0; }
+.plegma-orbit.is-outlet.lanes-tabs .orbit-subs, .plegma-orbit.is-outlet.lanes-tabs .orbit-sub { grid-column: auto; grid-row: auto; flex: 1 1 0; }
+.plegma-orbit.is-outlet.lanes-tabs .orbit-sub { overflow: visible; }
+.plegma-orbit.is-outlet.lanes-tabs .plegma-views { flex: 1 1 0; min-height: 0; grid-template-rows: repeat(2, minmax(0, 1fr)); }
+.outlet-lanes-box { position: absolute; inset: 0; pointer-events: auto; }
+.plegma-orbit.is-outlet.lanes-tabs > .orbit-ring-tabs { justify-self: start; }
+.plegma-orbit.is-outlet.lanes-tabs .plegma-view:is(.is-topics, .is-first) { grid-column: 1 / -1; }
+/* Moving in time on Θέματα of an outlet (OutletTimeNav.vue): the line of the articles, the days in view framed in the accent color. */
+.outlet-nav { flex: none; height: 98px; cursor: grab; touch-action: none; user-select: none; }
+.outlet-nav:active { cursor: grabbing; }
+.outlet-nav svg { display: block; }
+.on-rule { stroke: var(--rule, var(--border)); stroke-width: 1; }
+.on-rule.is-dash { stroke-dasharray: 2 3; stroke-opacity: 0.6; }
+.on-line { fill: none; stroke: var(--rule, var(--border)); stroke-width: 1.5; stroke-linejoin: round; }
+.on-line.is-in { stroke: var(--accent); }
+.on-scale { font-size: 11px; fill: var(--text-secondary); text-anchor: end; dominant-baseline: middle; }
+.on-tick { font-size: 11px; fill: var(--text-secondary); text-anchor: middle; }
+.on-tick.is-on { fill: var(--text-primary); }
+.on-head { font-size: 11px; font-weight: 600; fill: var(--accent); text-anchor: middle; }
+/* The rings are 30% smaller than the column: two rows of them at the top of it. */
+.plegma-orbit:is(.is-group.has-rings, .is-outlet.lanes-tabs) .plegma-views { flex: none; grid-template-rows: repeat(2, minmax(150px, 22vh)); align-content: start; }
 .plegma-orbit.is-outlet .orbit-right { grid-area: auto; grid-row: 2; grid-column: 2; }
 .plegma-orbit.is-outlet .orbit-under { grid-area: auto; grid-row: 3; grid-column: 1 / -1; }
 .plegma-orbit.is-outlet .orbit-sub { overflow-y: auto; pointer-events: auto; scrollbar-width: thin; }
@@ -395,13 +427,15 @@
 .topics-map > .topics-date { flex: none; justify-content: flex-end; }
 .topics-map > .topic-lanes { flex: 1 1 0; min-height: 0; }
 .topic-lanes { position: relative; height: 100%; display: flex; flex-direction: column; }
-.topic-lanes-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+.topic-lanes-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; }
 .topic-lanes-body { position: relative; }
 .topic-lanes-svg { display: block; overflow: visible; }
 .tl-day { stroke: var(--text-secondary); stroke-opacity: 0.08; }
 .tl-hit { fill: transparent; cursor: pointer; }
 .tl-lane { transition: opacity var(--motion-base, 200ms) var(--ease-out); }
 .topic-lanes.is-on .tl-lane:not(.is-on) { opacity: 0.16; }
+.topic-lanes.is-lit .tl-lane:not(.is-hit) { opacity: 0.16; }
+.topic-lanes.is-lit .tl-lane.is-hit .tl-node:not(.is-hit) { opacity: 0.3; }
 .tl-ribbon { fill: var(--text-primary); fill-opacity: 0.07; pointer-events: none; }
 .tl-lane.is-on .tl-ribbon { fill-opacity: 0.12; }
 .tl-axis { stroke: var(--text-primary); stroke-opacity: 0.22; stroke-width: 0.8; pointer-events: none; }

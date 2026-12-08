@@ -100,7 +100,7 @@ type Base = {
 export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const { plegma, reduced } = deps
   // The pages whose lanes the zoom and the rings follow: a theme, a page of Μέσα, Home's «Η επικαιρότητα» while it is in view.
-  const lanesHere = () => plegma.focus?.kind === 'theme' || plegma.backdrop || plegma.homeDay !== null
+  const lanesHere = () => plegma.focus?.kind === 'theme' || plegma.focus?.kind === 'outlet' || plegma.backdrop || plegma.homeDay !== null
   // The day in view (ThemeLaneData.oneDay), as last framed: the minute of its Athens midnight.
   let shownDay = Number.NaN
   let base: Base | null = null
@@ -549,6 +549,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const h = st.hlLast && !('from' in st.hlLast) && !('picks' in st.hlLast) ? st.hlLast : null
     const hl = h ? st.hlMix : 0
     const match = (s: LaneStory, j: number) => {
+      if ('lanes' in h!) return h.lanes.has(s.id)
       const o = data!.outlets[s.o[j]!]!
       return o.group === h!.group && (h!.outlet === undefined || o.name === h!.outlet) && (!h!.copy || s.copy[j] === 1)
     }

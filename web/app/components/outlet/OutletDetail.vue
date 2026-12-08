@@ -3,10 +3,11 @@ import { useWindowSize } from '@vueuse/core'
 import type { MmeData } from '~/types/mme'
 import type { StoriesData } from '~/types/stories'
 import type { StoryDetailData } from '~/types/story-detail'
-import type { Series } from '~/types/topics'
+import type { Series, TopicRow } from '~/types/topics'
 import type { GroupsData, MediaDaily } from '~/utils/groups'
 import { PERSON_KEYS, personHref } from '~/utils/people'
 import { themeSlots } from '~/utils/plegma/plegma-world'
+import { athensMidnight } from '~/utils/plegma/plegma-branches'
 import { arriveOutletTravel, offerOutletTravel, withdrawOutletTravel } from '~/utils/plegma/outlet-travel'
 import type { PeerTravel, TravelPoint } from '~/utils/plegma/outlet-travel'
 import type { PlegmaDayTheme } from '~/utils/plegma/plegma-day'
@@ -91,9 +92,10 @@ const SPECS: Record<TabId, { live: TabSpec, plain: TabSpec }> = {
   stories: { live: { columns: [['skip'], ['push']], latest: 'stories', under: 'stories' }, plain: { columns: [], latest: 'stories', under: 'stories' } },
   people: { live: { columns: [['voices'], ['portrayal']], latest: null, under: 'mentions' }, plain: { columns: [], latest: null, under: 'bars' } }
 }
-const tab = ref<TabId>('overview')
+// Two tabs, as the two screens of Μέσα for this outlet alone: Θέματα (the lanes of its topics, components/topic/TopicLanes.vue) and Ιστορίες (the lanes of its stories, drawn by the stage).
+const tab = ref<TabId>('topics')
 const spec = computed(() => SPECS[tab.value][live.value ? 'live' : 'plain'])
-const tabs = computed(() => (['overview', ...(topicsShown ? ['topics'] : []), 'stories'] as TabId[]).map(value => ({ value, label: t(`mme.o.tab.${value}`) })))
+const tabs = computed(() => (['topics', 'stories'] as TabId[]).map(value => ({ value, label: t(`mme.o.tab.${value}`) })))
 
 // A slug that is not an outlet has the name of the section, as the static page.
 const named = computed(() => (model.value ? model.value.outlet.name : !loading.value && !problem.value ? t('nav.media') : null))
@@ -109,6 +111,25 @@ const spanDays = computed(() => {
 const allDates = computed(() => (model.value ? model.value.m.dates.slice(spanDays.value.a, spanDays.value.b + 1) : []))
 const picked = ref<{ from: string, to: string } | null>(null)
 watch(() => props.slug, () => { picked.value = null })
+// As Μέσα › Ιστορίες opens on its last week, Θέματα opens on the last 7 days of the outlet; the line under the lanes moves the window (OutletTimeNav.vue), there is no date picker.
+const WEEK = 7
+watch(allDates, (d) => { if (!picked.value && d.length) picked.value = { from: d[Math.max(0, d.length - WEEK)]!, to: d[d.length - 1]! } }, { immediate: true })
+// The line under the lanes is the overview of Ιστορίες: the articles of the outlet in its stories, in 3-hour bins lightly smoothed, over the days of the page.
+const NAV_STEP = 180
+const navBins = computed(() => {
+  const l = storyLanes.value
+  const d = allDates.value
+  if (!l || !d.length) return []
+  const day = (s: string) => Date.parse(`${s}T12:00:00Z`) / 60000
+  const t0 = athensMidnight(day(d[0]!))
+  const t1 = athensMidnight(athensMidnight(day(d.at(-1)!)) + 1440 + 720)
+  const raw = new Float32Array(Math.ceil((t1 - t0) / NAV_STEP))
+  for (const s of l.stories) for (let j = 0; j < s.t.length; j++) { const b = Math.floor((s.t[j]! - t0) / NAV_STEP); if (b >= 0 && b < raw.length) raw[b]! += s.w?.[j] ?? 1 }
+  return Array.from(raw, (v, b) => ((raw[b - 1] ?? v) + 2 * v + (raw[b + 1] ?? v)) / 4)
+})
+const navFrom = computed(() => Math.max(0, allDates.value.indexOf(view.value.from)))
+const navTo = computed(() => Math.max(navFrom.value, allDates.value.indexOf(view.value.to)))
+const navTo_ = (a: number, b: number) => { picked.value = { from: allDates.value[a]!, to: allDates.value[b]! } }
 const view = computed(() => {
   const d = allDates.value
   const p = picked.value
@@ -124,6 +145,37 @@ const hoverPeer = ref<string | null>(null)
 // the line when the move came here.
 const peerLinks = ref<{ lineOf: (i: number) => { c: TravelPoint, q: TravelPoint, e: TravelPoint } | null }>()
 const mapWeb = ref<HTMLElement>()
+const mapCell = ref<HTMLElement>()
+// Θέματα: a lane for each topic of the outlet, as thick as its articles each day (the stories of the topic are the nodes, of this outlet's articles only).
+const topicRows = computed<TopicRow[]>(() => {
+  const m = model.value
+  if (!m) return []
+  return [...m.topicDays].filter(([k]) => !m.l.issues[k]?.catchAll)
+    .map(([k, days]) => ({ k, issue: m.l.issues[k]! as TopicRow['issue'], daily: days, count: sum(days.slice(i0.value, i1.value + 1)), change: null }))
+    .filter(r => r.count > 0)
+})
+// Ιστορίες: the lanes of Μέσα › Ιστορίες with the stories this outlet wrote and its articles only, opening on the last week.
+const laneStories = computed(() => list.data.value?.stories)
+const mine = computed(() => (only.value === undefined ? null : storyStats.value?.[only.value] ?? null))
+// The stories the outlet wrote (its articles in the stories of the database are at least one).
+const covered = computed(() => storyLanes.value?.stories.length ?? 0)
+const ringTopics = computed(() => topicRows.value.map(r => ({ k: r.k, name: topicName(r.issue), n: r.count })))
+const ringAll = computed(() => { const g = model.value?.g; return g ? [...g.groups.flatMap(x => x.outlets), ...(g.ungrouped ?? [])].map(o => ({ name: o.name, collected: o.collected })) : [] })
+const ringSources = computed(() => {
+  const d = detail.data.value
+  return d && mine.value?.from ? [...mine.value.from].map(([o, n]) => ({ o, name: d.outlets[o]!.name, group: d.outlets[o]!.group ?? null, n, color: groupColor(d.outlets[o]!.group ?? null) })) : []
+})
+const only = computed(() => (model.value && model.value.kd >= 0 ? model.value.kd : undefined))
+const storyLanes = useStoryLanes(laneStories, detail.data, groupsData.data, { open: 7 }, only)
+const { by: storyStats, stories: storyTotal, mine: focusStories } = useGroupStories(() => detail.data.value?.outlets.length ?? 0, only)
+onMounted(() => watch([storyLanes, tab], ([l, tb]) => plegma.setThemeLanes(tb === 'stories' ? l : null), { immediate: true }))
+onBeforeUnmount(() => { if (plegma.themeLanes === storyLanes.value) plegma.setThemeLanes(null) })
+// What a ring is pointed at (its stories): the lanes of Ιστορίες light them on the stage, those of Θέματα as TopicLanes does.
+const litStories = ref<Set<number> | null>(null)
+watch([litStories, tab], ([ids, tb]) => plegma.setHighlight(tb === 'stories' && ids ? { lanes: ids } : null))
+watch(tab, () => { litStories.value = null })
+onBeforeUnmount(() => plegma.setHighlight(null))
+const issueOfStory = computed(() => new Map((list.data.value?.stories ?? []).map(s => [s.id, s.issue])))
 const offerLine = (slug: string): PeerTravel | null => {
   const i = groupSimilar.value.findIndex(r => r.slug === slug)
   const line = i >= 0 && tab.value === 'overview' ? peerLinks.value?.lineOf(i) : null
@@ -136,6 +188,7 @@ const stopArrive = watch(mapWeb, (el) => { if (!el) return; arriveOutletTravel(p
 // When the card of the similarity arrives (its order in its column, as the template gives it): the lines to its rows come in with it.
 const similarOrder = computed(() => { for (const ids of spec.value.columns) { const r = ids.indexOf('similar'); if (r >= 0) return r + 1 } return 0 })
 const orbit = ref<HTMLElement>()
+usePlegmaRegion(orbit, mapCell, { fill: () => true })
 const groupSimilar = computed(() => (model.value ? relatedOutlets(model.value.dd, model.value.kd, props.slug, model.value.group, model.value.record).related.filter(r => r.same) : []))
 const startedHere = computed(() => (model.value ? model.value.mine.filter(r => r.story && r.first >= i0.value && r.first <= i1.value) : []))
 const latestStories = computed(() => (model.value ? latestStoriesOf(model.value.mine, i0.value, i1.value) : []))
@@ -225,98 +278,32 @@ const headlinesShown = computed(() => liveHeadlines.value.filter(x => String(x[0
     <section class="dcard c-12"><div class="empty-state" data-state="empty"><AppIcon name="inbox" /><p style="margin: 0">{{ t('topics2.empty') }}</p></div></section>
   </div>
   <ErrorPage v-else-if="!model" :status="404" />
-  <div v-else ref="orbit" class="plegma-orbit is-outlet" :class="[`tab-${tab}`, `cols-${spec.columns.length}`, spec.latest ? 'has-latest' : 'no-latest', { 'is-in': plegma.landed, 'is-leaving': plegma.leaving }]">
-    <OutletPeerLinks
-      v-if="tab === 'overview'" ref="peerLinks" :root="orbit" :count="groupSimilar.length" :hover="groupSimilar.findIndex(r => r.slug === hoverPeer)" :color="groupColor(model.group)" :order="similarOrder"
-      @hover="i => (hoverPeer = i === null ? null : groupSimilar[i]?.slug ?? null)" @open="i => navigateTo(outletHref(groupSimilar[i]!.slug))"
-    />
+  <div v-else ref="orbit" class="plegma-orbit is-outlet lanes-tabs" :class="[`tab-${tab}`, { 'is-in': plegma.landed, 'is-leaving': plegma.leaving }]">
     <div class="plegma-title entity-grid">
       <EntityTitle :kind="t('hero.kind.outlet')" :title="model.outlet.name">
         <template #meta>{{ t('entity.fact.group') }}: <EntityLink v-if="model.group && model.record?.slug" type="group" :to="groupPageHref(model.record.slug)">{{ model.group }}</EntityLink><template v-else>{{ model.group ?? t('story.nogroup') }}</template></template>
       </EntityTitle>
     </div>
     <SegmentedControl v-model="tab" class="orbit-ring-tabs" :label="t('mme.o.tab.label')" :options="tabs" />
-    <div v-if="allDates.length" class="outlet-period"><DateRange plain :dates="allDates" :from="view.from" :to="view.to" @change="r => (picked = r)" /></div>
 
-    <div class="orbit-map">
-      <ClientOnly><div ref="mapWeb" class="outlet-map-web">
-        <OutletArticleWeb v-if="tab === 'overview'" key="overview" :days="bars?.series[0]?.values.map(v => v ?? 0) ?? []" :color-slot="groupSlot" :stance="analysedShown ? model.writes.stanceMine : []" :label="t('outlet.web.label')" :name="model.outlet.name" :leaving="plegma.leaving" />
-        <PlegmaDayWeb
-          :ring-start="0.5"
-          v-else-if="tab === 'topics'" key="topics" :themes="webThemes" :ring="themeRing" :outlets="[]" mode="themes" :date="fmtInt(periodArticles)" :sub="model.outlet.name" :lit="null" :picked="null" active
-          :labels="8" grow shares :zoom="1.12" :leaving="plegma.leaving" :label="t('outlet.web.label')" @pick="id => navigateTo(storyHref(id))" @pick-theme="k => navigateTo(topicHref(k))"
-        />
-        <PlegmaDayWeb
-          :ring-start="0.5"
-          v-else-if="tab === 'stories'" key="stories" :themes="webStoryThemes" :ring="[]" :outlets="storyRing" mode="stories" :date="fmtInt(periodArticles)" :sub="model.outlet.name" :lit="null" :picked="null" active
-          :hover-story="plegma.hoverStory" ellipse :grouped="topicsShown" spread fill titles grow :zoom="0.82" :leaving="plegma.leaving" :label="t('outlet.web.label')" @pick="id => navigateTo(storyHref(id))" @pick-theme="k => navigateTo(topicHref(k))"
-        />
-        <PlegmaDayWeb
-          :ring-start="0.5"
-          v-else key="people" :themes="personThemes" :ring="personRing" :outlets="[]" mode="themes" :date="model.outlet.name" :sub="t('outlet.web.quotesN', { n: fmtInt(personRows.reduce((a, r) => a + r.n, 0)) })" :lit="null" :picked="null" active
-          :labels="8" grow spread shares :zoom="1.12" :leaving="plegma.leaving" :label="t('outlet.web.label')" @pick-theme="openPerson"
-        />
-      </div></ClientOnly>
-      <p class="plegma-nodes-note">{{ mapNote }}</p>
+    <div ref="mapCell" class="orbit-map">
+      <div v-if="tab === 'topics'" class="outlet-lanes-box">
+        <ClientOnly><TopicLanes :rows="topicRows" :dates="model.m.dates" :range="[i0, i1]" :only="only" :lit="litStories">
+          <OutletTimeNav :dates="allDates" :bins="navBins" :step="NAV_STEP" :from="navFrom" :to="navTo" :label="t('outlet.nav.label')" @change="navTo_" />
+        </TopicLanes></ClientOnly>
+      </div>
+      <p v-else class="plegma-nodes-note">{{ t('topic.map.note') }}</p>
     </div>
 
     <div class="orbit-col orbit-right">
       <div class="orbit-subs">
-        <div v-for="(ids, c) in spec.columns" :key="`${tab}-${c}`" class="orbit-sub">
-          <PlegmaCard v-for="(id, r) in ids" :key="`${tab}-${id}`" :at="0" :order="r + 1" :class="`card-${id}`">
-            <StanceCard
-              v-if="id === 'stance'" class="c-12"
-              :rows="[{ label: t('entity.stance.outlet'), color: groupColor(model.group), counts: model.writes.stanceMine }, { label: t('entity.stance.all'), color: NO_GROUP, counts: model.writes.stanceAll }]"
-              :foot="model.writes.stanceN >= 30 ? t('outlet2.how.stance.n', { n: fmtInt(model.writes.stanceN) }) : null"
-            />
-            <OutletGroupSimilarity v-else-if="id === 'similar'" :rows="groupSimilar" :color="groupColor(model.group)" :group="model.group" @hover="hoverPeer = $event" />
-            <OutletStanceByTopic v-else-if="id === 'stanceTopic'" :P="live!.P" :k="live!.k" :limit="OUTLET_STANCE_LIMIT" />
-            <OutletPortrayal v-else-if="id === 'portrayal'" :P="live!.P" :k="live!.k" />
-            <OutletCoverage v-else-if="id === 'skip' || id === 'push'" :P="live!.P" :k="live!.k" :part="id" />
-            <OutletVoices v-else-if="id === 'voices'" :P="live!.P" :k="live!.k" :title="t('mme.o.people.title')" />
-          </PlegmaCard>
+        <div class="orbit-sub">
+          <PlegmaOutletViews
+            :name="model.outlet.name" :color="groupColor(model.group)" :collected="model.writes.file?.collected ?? 0" :total="model.g.totalCollected" :all="ringAll" :topics="ringTopics"
+            :stats="mine" :covered="covered" :story-total="storyTotal" :sources="ringSources" :stories="focusStories" :issue-of="issueOfStory" :tab="tab === 'stories' ? 'stories' : 'topics'" @light="litStories = $event"
+          />
         </div>
       </div>
-
-      <PlegmaCard v-if="spec.latest" :key="`${tab}-latest`" :at="3" :order="2" class="card-latest">
-        <OutletTopicsLatest v-if="spec.latest === 'topics'" :rows="latestTopicRows" :issues="model.l.issues" :dates="model.m.dates" />
-        <DashCard v-else-if="spec.latest === 'stories'" :title="t('outlet2.stories.title')" :info="`${t('outlet2.stories.first', { n: fmtInt(startedHere.filter(r => r.first === r.storyStart).length), total: fmtInt(startedHere.length) })}. ${t('outlet2.stories.info')}`">
-          <div v-if="latestStories.length" class="latest-scroll">
-            <StoryRows :rows="latestRows" @hover="plegma.setHoverStory($event)" />
-          </div>
-          <p v-else class="dcard-empty">{{ t('outlet2.stories.empty') }}</p>
-        </DashCard>
-        <DashCard v-else class="outlet-latest" :title="t('outlet2.latest.title')" :info="liveHeadlines.length ? t('mme.o.headlines.info') : t('outlet2.headlines.info')">
-          <div v-if="liveHeadlines.length" class="latest-scroll">
-            <ul class="plain-list">
-              <li v-for="(x, i) in headlinesShown" :key="i" class="mme-headline">
-                <a v-if="safeUrl(x[2])" :href="safeUrl(x[2])!" rel="noopener" target="_blank">{{ x[1] }}</a><span v-else>{{ x[1] }}</span>
-                <span class="muted-text">{{ [fmtDay(x[0]), x[4] >= 0 ? t(`frame.${live!.set.frames[x[4]]}`) : null, x[5] || null].filter(Boolean).join(' · ') }}</span>
-                <span v-if="x[3]" class="mme-angle">{{ x[3] }}</span>
-              </li>
-            </ul>
-          </div>
-          <div v-else-if="sampleHeadlines.length" class="latest-scroll">
-            <ul class="plain-list">
-              <li v-for="(x, i) in sampleHeadlines" :key="i"><a v-if="safeUrl(x.url)" :href="safeUrl(x.url)!" rel="noopener" target="_blank">{{ x.title }}</a><template v-else>{{ x.title }}</template></li>
-            </ul>
-          </div>
-          <p v-else class="dcard-empty">{{ t('outlet2.headlines.empty') }}</p>
-        </DashCard>
-      </PlegmaCard>
-    </div>
-
-    <div class="orbit-col orbit-under">
-      <PlegmaCard :key="`${tab}-under`" :at="4" :order="2" class="card-days">
-        <DashCard v-if="spec.under === 'bars'" :title="t('outlet2.time.title')" :info="t('outlet2.time.info')">
-          <DayBars v-if="bars" :dates="bars.dates" :series="bars.series" :height="tall" :caption="t('outlet2.time.title')" :tip-of="barTip" :selectable="false" />
-        </DashCard>
-        <OutletTimeLines v-else-if="spec.under === 'topics' || spec.under === 'stories'" :dates="model.m.dates" :i0="i0" :i1="i1" :topic-days="model.topicDays" :mine="model.mine" :issues="model.l.issues" :mode="spec.under" />
-        <DashCard v-else :title="t('outlet2.mentions.title')" :info="t('outlet2.mentions.info')">
-          <LinesChart v-if="mentions.series.length" :key="`${i0}-${i1}`" :dates="mentions.dates" :series="mentions.series" :tall="tall" :caption="t('outlet2.mentions.title')" :href-of="s => personHref(s.key)" />
-          <p v-else class="dcard-empty">{{ t('media2.empty.list') }}</p>
-        </DashCard>
-      </PlegmaCard>
     </div>
   </div>
   <p v-if="problem && problem !== 'loading'" class="proto-note">{{ t('proto.states') }}</p>

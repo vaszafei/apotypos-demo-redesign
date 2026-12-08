@@ -16,6 +16,8 @@ const list = useFixtureLazy<StoriesData>('stories', { required: ['issues', 'stor
 const detail = useFixtureLazy<StoryDetailData>('storyDetail', { required: ['outlets', 'stories'], isEmpty: b => b.stories.length === 0 })
 const groupsData = useFixtureLazy<GroupsData>('groups', { required: ['groups', 'issues', 'topicsAll'], isEmpty: b => b.groups.length === 0 })
 const plegma = usePlegmaStore()
+const { by: storyStats, stories: storyTotal } = useGroupStories(() => detail.data.value?.outlets.length ?? 0)
+const indexOf = computed(() => new Map((detail.data.value?.outlets ?? []).map((o, i) => [o.slug, i])))
 const fixtures = [media, list, detail, groupsData]
 const loading = computed(() => fixtures.some(f => f.status.value === 'loading'))
 const problem = computed(() => fixtures.map(f => f.status.value).find(s => s !== 'ready'))
@@ -80,7 +82,14 @@ const webStories = computed(() => {
   if (!m) return null
   return m.grp.outlets.filter(o => o.collected > 0).slice(0, PLEGMA_THEME_STORIES).map((o, i) => ({ id: i + 1, name: o.name, n: o.collected, href: outletHref(o.slug) }))
 })
-watch(webStories, list => plegma.setThemeStories(list?.length ? list : null), { immediate: true })
+// The web is the network of Μέσα › Ιδιοκτησία (GroupsNetwork.vue) with this group alone, so the stage's own web of the group is not set.
+const net = computed(() => {
+  const m = model.value
+  if (!m) return null
+  const outlets = m.grp.outlets.filter(o => o.collected > 0).map(o => ({ name: o.name, slug: o.slug, value: o.collected, analysed: o.analysed, news: o.news, stance: o.stance })).sort((a, b) => b.value - a.value)
+  return { key: m.grp.name, label: m.grp.name, owner: m.grp.owner, color: m.color, slug: m.grp.slug, lean: m.grp.lean, outlets, value: outlets.reduce((a, o) => a + o.value, 0) }
+})
+watch(webStories, () => plegma.setThemeStories(null), { immediate: true })
 watch(() => (model.value ? slotOfColor(model.value.color) : 0), slot => plegma.setOutletSlot(slot), { immediate: true })
 
 // The ring: an arc for each outlet of the group, as wide as its articles (the share of the outlets), or the arcs of the stance of the group. The stance card gives no row under 30 rated articles,
@@ -95,7 +104,7 @@ const ringArcs = computed(() => {
   return arcs.length ? arcs : null
 })
 const stanceOfGroup = computed(() => (analysedShown && model.value && model.value.writes.stanceN >= STANCE_MIN ? model.value.writes.stanceMine : null))
-watch(ringArcs, list => plegma.setThemeGroups(list), { immediate: true })
+watch(ringArcs, () => plegma.setThemeGroups(null), { immediate: true })
 watch(stanceOfGroup, counts => { plegma.setStance(counts); if (!counts && plegma.ring === 'stance') plegma.setRing('groups') }, { immediate: true })
 onBeforeUnmount(() => { plegma.setThemeStories(null); plegma.setThemeGroups(null); plegma.setStance(null); plegma.setOutletSlot(0) })
 
@@ -118,7 +127,7 @@ const tall = computed(() => Math.round(Math.min(300, Math.max(110, windowHeight.
     <section class="dcard c-12"><div class="empty-state" data-state="empty"><AppIcon name="inbox" /><p style="margin: 0">{{ t('topics2.empty') }}</p></div></section>
   </div>
   <ErrorPage v-else-if="!model" :status="404" />
-  <div v-else ref="orbit" class="plegma-orbit is-group" :class="{ 'is-in': plegma.landed, 'is-leaving': plegma.leaving, 'no-right': !(analysedShown || topicsShown) }">
+  <div v-else ref="orbit" class="plegma-orbit is-group" :class="{ 'is-in': plegma.landed, 'is-leaving': plegma.leaving, 'no-left': true, 'has-rings': true }">
     <div class="plegma-title entity-grid">
       <EntityTitle :kind="t('hero.kind.group')">
         <template #title><span class="group-cell"><span class="dot" :style="`--dot:${model.color}`" aria-hidden="true" />{{ model.grp.name }}</span></template>
@@ -129,23 +138,19 @@ const tall = computed(() => Math.round(Math.min(300, Math.max(110, windowHeight.
 
     <SegmentedControl v-if="stanceOfGroup" v-model="ring" class="orbit-ring-tabs" :label="t('group.ring.label')" :options="[{ value: 'groups', label: t('group.ring.outlets') }, { value: 'stance', label: t('story.ring.stance') }]" />
 
-    <div class="orbit-col orbit-left">
-      <PlegmaCard :at="0" :order="1" class="card-members">
-        <DashCard :title="t('group2.outlets.title')" :info="t('group2.outlets.info')">
-          <DataTable :rows="model.grp.outlets" :columns="columns" :page-size="100" :empty-text="t('group.empty')">
-            <template #cell-outlet="{ row }"><EntityLink type="outlet" :to="outletHref(row.slug)">{{ row.name }}</EntityLink></template>
-            <template #cell-collected="{ row }">{{ fmtInt(row.collected) }}</template>
-          </DataTable>
-        </DashCard>
-      </PlegmaCard>
-    </div>
-
     <div ref="map" class="orbit-map">
-      <p class="plegma-nodes-note">{{ t('group.map.note') }}</p>
+      <div v-if="net" class="group-net"><GroupsNetwork fill :class="{ 'is-in': plegma.landed }" :groups="[net]" :total="model.g.totalCollected" /></div>
     </div>
 
-    <div v-if="analysedShown || topicsShown" class="orbit-col orbit-right">
+    <div class="orbit-col orbit-right">
       <div class="orbit-subs">
+        <div class="orbit-sub">
+          <PlegmaGroupViews
+            :name="model.grp.name" :color="model.color" :collected="model.grp.collected" :outlets="model.grp.outlets"
+            :groups="model.g.groups.map(g => ({ name: g.name, collected: g.collected }))" :independent="model.g.ungrouped.reduce((a, o) => a + o.collected, 0)" :total="model.g.totalCollected"
+            :stats="storyStats" :story-total="storyTotal" :index-of="indexOf"
+          />
+        </div>
         <div v-if="analysedShown" class="orbit-sub">
           <PlegmaCard :at="0" :order="1" class="card-stance">
             <StanceCard

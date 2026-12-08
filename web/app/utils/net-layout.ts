@@ -23,6 +23,8 @@ export const netLayout = (groups: NetGroup[], width: number, height: number, wid
   const sumV = groups.reduce((a, g) => a + g.value, 0)
   const maxG = Math.max(...groups.map(g => g.value))
   let k = Math.sqrt(((wide ? 0.11 : 0.2) * width * height) / (Math.PI * sumV))
+  // A group alone (its own page): its largest outlet is at most a quarter of the height across.
+  if (groups.length === 1) k = Math.min(k, (height * 0.25) / Math.sqrt(Math.max(1, ...groups[0]!.outlets.map(o => o.value))))
   let clusters: Cluster[] = []
   let scale = { lo: 0, hi: 0 }
   for (let attempt = 0; attempt < 12; attempt++) {
@@ -87,6 +89,8 @@ export const netLayout = (groups: NetGroup[], width: number, height: number, wid
       c.x = cx + Math.cos(a) * width * (wide ? 0.42 : 0.3)
       c.y = cy + Math.sin(a) * height * (wide ? 0.4 : 0.3)
       if (byAxis) c.x = aim(c)
+      // A single group (its own page) stands at the center.
+      if (clusters.length === 1) { c.x = cx; c.y = cy }
     })
     // The groups are circles that cannot overlap each other, drawn a little to the center and kept in the chart.
     for (let it = 0; it < 700; it++) {
@@ -129,7 +133,7 @@ export const netLayout = (groups: NetGroup[], width: number, height: number, wid
         }
         for (const c of clusters) c.y = Math.max(c.R + 22, Math.min(height - c.R - 22, c.y))
       }
-    } else if (wide) {
+    } else if (wide && clusters.length > 1) {
       // The groups only move apart: the centers are stretched sideways as far as the outermost circles reach the left and the right edge of the box.
       const reach = (c: Cluster) => ({ l: Math.max(c.hub.r, ...c.outs.map(n => n.r - n.x)), r: Math.max(c.hub.r, ...c.outs.map(n => n.x + n.r)) })
       const edge = Math.min(...clusters.map(c => c.x - reach(c).l))
