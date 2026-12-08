@@ -35,7 +35,7 @@ head: "7fe9e5e"
 | Pulse RC | 31 | 28 / 3 / 0 | 2023-09-27 | 2026-11-14 | Nov/Dec 2025 and May 2026 added |
 | Real Polls | 21 | 19 / 1 / 1 | 2023-11-29 | 2026-11-09 | 17 one-sided records completed |
 | Palmos Analysis | 6 | 5 / 1 / 0 | 2023-12-28 | 2026-03-31 | first records; Apr 2024 has no parliamentary estimate |
-| **Total** | **283** | **250 / 30 / 3** | 2023-09-26 | 2026-12-02 | 11 pollsters |
+| **Total** | **283** | **195 / 87 / 1** | 2023-09-26 | 2026-12-02 | 11 pollsters |
 
 Counts are records, not distinct polls: MRB, Prorata, Metron, Opinion Poll, GPO, Pulse and Palmos have separate European/parliamentary records from the same fieldwork in some cases.
 

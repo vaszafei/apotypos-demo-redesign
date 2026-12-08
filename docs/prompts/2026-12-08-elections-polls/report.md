@@ -19,7 +19,7 @@ The nine background agents from the previous attempt failed, but their JSON file
 | Pulse RC | 31 | 28 / 3 / 0 | 2023-09-27 → 2026-11-14 | ΣΚΑΪ | Nov/Dec 2025 and May 2026 added |
 | Real Polls | 21 | 19 / 1 / 1 | 2023-11-29 → 2026-11-09 | Documento, Star, Protagon, Alpha | 17 one-sided records completed from the full Protagon report |
 | Palmos Analysis | 6 | 5 / 1 / 0 | 2023-12-28 → 2026-03-31 | Ελεύθερος Τύπος, THE OPINION, no client (1) | first records; Apr 2024 has no parliamentary estimate |
-| **Total** | **283** | **250 / 30 / 3** | 2023-09-26 → 2026-12-02 | | 11 pollsters |
+| **Total** | **283** | **195 / 87 / 1** | 2023-09-26 → 2026-12-02 | | 11 pollsters |
 
 Counts are records, not distinct polls: Metron, Opinion Poll, MRB, Prorata and Pulse have separate records for European and parliamentary questions from the same fieldwork.
 
