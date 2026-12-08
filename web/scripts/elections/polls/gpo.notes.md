@@ -4,7 +4,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 ## Result
 
-- 23 national polls, 2024-01-11 → 2026-10-19. Nineteen are parliamentary, four are European Parliament questions (January, February, April and May 2024).
+- 24 national polls, 2024-01-11 → 2026-10-19. Twenty are parliamentary, four are European Parliament questions (January, February, April and May 2024).
 - Clients: Parapolitika / Παραπολιτικά 90,1 FM, Flash.gr and iefimerida. Source tier: `pollster-document` — GPO's own PDF or GPO-branded chart image, hosted by the client and linked from its article.
 - Every record carries GPO's printed ταυτότητα, either in the PDF, in a `tautotita` image published with the article, or in the identity block printed in the article text. The 2026 PDFs leave the εντολέας field blank on some pages; the article and the second part name iefimerida. The 2025-03 PDF names Flash.gr as client.
 - The June 2025 PDF's p.23 intention chart was read in this pass, so `gpo-2025-06-13` now has both intention and estimate. The earlier pass had stored the estimate only.
@@ -27,11 +27,15 @@ Nine records from Parapolitika/Iefimerida chart images plus a printed ταυτό
 
 The eight intention-only records (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-29, 2025-02-14, 2025-03-10, 2025-04-04 and 2025-04-30) were re-checked in their own images/PDFs. Each release prints the πρόθεση chart without an εκτίμηση table; no paired estimate page was found in the Parapolitika gallery or the client article. No record was completed. The March 2025 PDF and the 2025-04-30 chart print intention only.
 
+## Added in the fourth pass (2026-12-08)
+
+- **2025-07-23, n=1,000, Παραπολιτικά.** 21-23 July 2025. GPO intention chart `dimoskopisi.jpg` and estimate chart `ektimisi-psifou.jpg` in the Parapolitika article of 2025-07-28; the article prints the full ταυτότητα (n=1,000, 17+, CATI+CAWI, ±2.95%). Intention and estimate both 100.0. The July gap is closed.
+
 ## Gaps
 
 - **2023:** the October 2023 PDF is image-only and has no ταυτότητα page. The November and December 2023 chart images are readable, but no pollster-printed sample was found. They are not records yet.
 - **2024:** January, February, April, May and November are in the file. September, October and December 2024 chart images and article leads exist, but no printed ταυτότητα was found in the Parapolitika article galleries or text.
-- **2025:** January, February, March, April (two releases), June, September, October and December are in the file. A 2025-06-04 article reports a GPO poll but prints no identity; July, August and November 2025 also lack a printed ταυτότητα in the available articles.
+- **2025:** January, February, March, April (two releases), June, September, October and December are in the file. A 2025-06-04 article reports a GPO poll but prints no identity; August and November 2025 also lack a printed ταυτότητα in the available articles. July 2025 is now in the file from the 2025-07-28 Parapolitika article.
 - **2026:** January, February, March, April, June, July, September and October are in the file. The 2026-01-28, May, August, November and December 2026 releases are missing or lack a printed ταυτότητα. The 2026-09-09 and 2026-09-19 articles report the 8 September and 14-16 September fieldwork respectively; only the latter carries a ταυτότητα image.
 - `gpo.gr` has no posts or media after 2020. The outlet corpus and the Parapolitika article pages are the route to the missing releases.
 
@@ -53,7 +57,7 @@ The eight intention-only records (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-
 
 ## Effort
 
-- 23 releases: 6 PDFs parsed with `pdftotext -layout` and 17 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika/Iefimerida article pages. Party order and a few truncated labels checked by eye.
+- 24 releases: 6 PDFs parsed with `pdftotext -layout` and 18 releases read from GPO chart/table images plus GPO's `tautotita` (or the article's printed identity) on the Parapolitika/Iefimerida article pages. Party order and a few truncated labels checked by eye.
 
 ## Lead check (2026-12-08, third pass)
 
