@@ -32,7 +32,7 @@ head: "f8766d5"
 | MRB | 15 | 2024-01-24 | 2026-11-27 | seven later releases added; 2023 and parts of 2024–2026 still missing |
 | Alco | 32 | 2023-09-28 | 2026-11-17 | complete as published |
 | GPO | 23 | 2024-01-11 | 2026-10-19 | June 2026 added; 2023 and parts of 2024–2026 still missing |
-| Marc | 18 | 2023-11-16 | 2026-11-12 | nine later releases added; five releases still lack a printed ταυτότητα |
+| Marc | 18 | 2023-11-16 | 2026-11-12 | nine later releases added; several releases still lack a printed ταυτότητα |
 | Interview | 55 | 2023-12-08 | 2026-11-22 | Dec 2026 lead pending |
 | Prorata | 16 | 2023-11-20 | 2026-12-02 | as published |
 | Pulse RC | 28 | 2023-09-27 | 2026-11-14 | January and seven later 2026 releases added; Nov/Dec 2025 and May 2026 still missing |
@@ -193,7 +193,7 @@ The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second 
 
 ## Next session starts here
 
-1. **Marc (9 leads; 18 records through 2026-11-12).** Enikos and Proto Thema cleared Jan 2025, Oct 2025–Feb 2026, April–June 2026 and Sept–Nov 2026. The remaining leads are 2025-04-02/03 and 2025-05-17, plus one Newsbomb round-up. The 2025-04-02 Enikos gallery has only TV graphics; the 2026-06-06 and 2026-07-25 releases are gaps but fall inside neighbouring coverage windows, so they are not in `leads.json`.
+1. **Marc (9 leads; 18 records through 2026-11-12).** Enikos and Proto Thema cleared Jan 2025, Oct 2025–Feb 2026, April–June 2026 and Sept–Nov 2026. The remaining leads are 2025-04-02/03 and 2025-05-17, plus one Newsbomb round-up. The 2025-04-02 Enikos gallery has only TV graphics; the 2025-09-13 double poll, 2026-06-06 and 2026-07-25 are gaps too, but some fall inside neighbouring coverage windows, so they are not in `leads.json`.
 2. **GPO (46 leads).** Still missing: 2023; September, October and December 2024; the late-May/early-June release behind the 2025-06-04 article, July, August and November 2025; 2026-01-28, May, August, November and December 2026. The 2026-09-07/08 Star release has charts but no printed identity. The Parapolitika galleries were re-checked; no new `tautotita` was found.
 3. **MRB (34 leads).** Mostly 2023, early 2024 and the 2025-2026 thematic releases. The nearest full records are the 2024-12-18 intention first half and the 2026-05-07 estimate second half.
 4. **Pulse (no leads).** The remaining gaps are Nov/Dec 2025 and May 2026; their posts do not print dates/sample and the SKAI links do not resolve to the decks.

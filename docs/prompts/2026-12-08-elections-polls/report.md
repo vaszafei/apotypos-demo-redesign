@@ -13,7 +13,7 @@ The nine background agents from the previous attempt failed, but their JSON file
 | MRB | 15 | 2024-01-24 → 2026-11-27 | OPEN TV; own ΤΑΣΕΙΣ | seven later releases; 2023 and parts of 2024–2026 still missing |
 | Alco | 32 | 2023-09-28 → 2026-11-17 | Alpha, Flash.gr, ΕφΣυν | complete as published |
 | GPO | 23 | 2024-01-11 → 2026-10-19 | Παραπολιτικά, Flash.gr, iefimerida | June 2026 added; 2023 and parts of 2024–2026 still missing |
-| Marc | 18 | 2023-11-16 → 2026-11-12 | Πρώτο Θέμα, ANT1 | nine later releases added; five releases still lack a printed ταυτότητα |
+| Marc | 18 | 2023-11-16 → 2026-11-12 | Πρώτο Θέμα, ANT1 | nine later releases added; several releases still lack a printed ταυτότητα |
 | Interview | 55 | 2023-12-08 → 2026-11-22 | Politic.gr, POLITICAL | Dec 2026 lead pending |
 | Prorata | 16 | 2023-11-20 → 2026-12-02 | self-funded, Attica TV, ΕφΣυν | as published; 9 intention-only |
 | Pulse RC | 28 | 2023-09-27 → 2026-11-14 | ΣΚΑΪ | January and seven later 2026 releases added; Nov/Dec 2025 and May 2026 still missing |
@@ -36,7 +36,7 @@ Nine Marc records added from full Marc presentations, each with a printed ταυ
 - 2026-10-15, n=1,209 — 12-14 Oct 2026, CATI+CAWI, ±2.8%. The estimate is printed as a range; the middle value is stored.
 - 2026-11-12, n=1,218 — 9-11 Nov 2026, CATI+CAWI, ±2.8%. Intention and estimate.
 
-The earlier pass checked the client chart galleries (Iefimerida, Flash.gr, Naftemporiki) but not Enikos, which carries the complete Marc/ANT1 slide set, including the identity page (`dimoskopisi-marc.jpg`, `00-tautotita-1.png`, `dimoskopisi-marc-tautotita.png`, `1_tautotita.png`, `02-tautotita-dhmoskophsh.png`, `00-tautotita-v2-0-00-02-00.png`). Proto Thema also hosts Marc's own Πρώτο Θέμα PDFs with the identity printed on p.2. Marc is now at 18 records. The 2024-12-02, 2025-04-02/03, 2025-05-17, 2026-06-06 and 2026-07-25 releases remain gaps: no printed ταυτότητα was found.
+The earlier pass checked the client chart galleries (Iefimerida, Flash.gr, Naftemporiki) but not Enikos, which carries the complete Marc/ANT1 slide set, including the identity page (`dimoskopisi-marc.jpg`, `00-tautotita-1.png`, `dimoskopisi-marc-tautotita.png`, `1_tautotita.png`, `02-tautotita-dhmoskophsh.png`, `00-tautotita-v2-0-00-02-00.png`). Proto Thema also hosts Marc's own Πρώτο Θέμα PDFs with the identity printed on p.2. Marc is now at 18 records. The 2024-12-02, 2025-04-02/03, 2025-05-17, 2025-09-13, 2026-06-06 and 2026-07-25 releases remain gaps: no printed ταυτότητα was found.
 
 Other leads checked in this pass:
 
