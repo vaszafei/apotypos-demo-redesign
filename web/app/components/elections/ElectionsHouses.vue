@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Εκλογές › Ανά εταιρεία: the same window in time, one lane for every polling company. In a lane the polls of that company only: a dot for each poll at what it says for each party picked, and a thread through its own polls, so the way
+// Εκλογές › Δημοσκοπήσεις: the polls in time, one lane for every polling company. In a lane the polls of that company only: a dot for each poll at what it says for each party picked, and a thread through its own polls, so the way
 // a company moves (and where it stands against the others) is read in its own lane. All the lanes have the same scale (the one written in the card); a line for every election goes through them all.
 const props = defineProps<{ data: ElwData, picked: string[] }>()
 const { t } = useI18n()

@@ -2,7 +2,6 @@
 export interface ElwElection { id: string, date: string, type: 'parliament' | 'european', registered: number, valid: number, blank: number, invalid: number, official: boolean, results: Record<string, number>, seats: Record<string, number>, prev: string, pvalid: number, pv: Record<string, number>, v: Record<string, number> }
 export interface ElwPoll { id: string, pollster: string, client: string | null, from: string, to: string, n: number | null, scope: 'parliament' | 'european', e: Record<string, number> | null, i: Record<string, number> | null, u: number | null, url: string | null }
 export interface ElwData { elections: ElwElection[], parties: { key: string, n: number, vote: boolean }[], pollsters: { name: string, n: number }[], polls: ElwPoll[] }
-export type ElwView = 'time' | 'houses' | 'lanes'
 
 const DAY = 86400000
 export const elwDay = (iso: string) => Date.parse(`${iso}T00:00:00Z`) / DAY
