@@ -4,7 +4,8 @@
 .elw .elw-pick .story-pick-pop { left: auto; right: 0; }
 .elw .elw-time { display: contents; }
 .elw .elw-canvas { grid-area: main; min-width: 0; min-height: 0; pointer-events: auto; position: relative; }
-.elw .elw-canvas svg { position: absolute; inset: 0; display: block; overflow: visible; }
+.elw .elw-canvas svg { position: absolute; inset: 0; display: block; overflow: visible; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+.elw .elw-canvas.is-dragging svg { cursor: grabbing; }
 .elw .elw-side { grid-area: side; display: flex; flex-direction: column; gap: var(--space-3); min-height: 0; pointer-events: auto; overflow-y: auto; }
 .elw-card { background: var(--card-glass); backdrop-filter: blur(10px); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-2) var(--space-3) var(--space-3); display: flex; flex-direction: column; gap: 6px; }
 .elw-legend, .elw-pollsters, .elw-choice { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: var(--text-small); color: var(--text-primary); }
@@ -25,7 +26,7 @@
 .elw-election-label { font-size: 12px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; }
 .elw-ref { stroke-width: 1.2; stroke-dasharray: 5 4; opacity: 0.6; }
 .elw-ref.is-vote { stroke-dasharray: none; stroke-width: 1.6; opacity: 0.8; }
-.elw-trend { fill: none; stroke-width: 3; opacity: 0.35; stroke-linejoin: round; stroke-linecap: round; }
+.elw-trend { fill: none; stroke-width: 3.4; opacity: 0.5; stroke-linejoin: round; stroke-linecap: round; }
 .elw-thread { fill: none; stroke-width: 1.2; opacity: 0.7; }
 .elw-thread.is-lane { stroke-width: 1; }
 .elw-polls circle, .elw-polls rect { stroke-width: 1.4; transition: opacity 120ms; }
@@ -93,3 +94,12 @@ b.elw-dot { margin-left: 2px; }
 .elw-map-rows.is-scroll { max-height: 260px; overflow-y: auto; padding-right: 4px; }
 .elw-map-rows li i { display: inline-flex; align-items: center; }
 .elw-map-pair .elw-table th:not(:first-child), .elw-map-pair .elw-table td:not(:first-child) { padding-left: 10px; }
+
+.elw-ends text { font-size: 12px; font-weight: 600; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; pointer-events: none; }
+.elw-mini { cursor: pointer; }
+.elw-mini-hit { fill: transparent; }
+.elw-mini-base { stroke: var(--border); }
+.elw-mini-poll { stroke: var(--text-secondary); opacity: 0.35; stroke-width: 1; }
+.elw-mini-year { stroke: var(--border); }
+.elw-mini-election { stroke: var(--ink); stroke-width: 1.4; opacity: 0.7; }
+.elw-mini-window { fill: var(--card-tint); fill-opacity: 0.55; stroke: var(--ink); stroke-opacity: 0.55; cursor: grab; }

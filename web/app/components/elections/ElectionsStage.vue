@@ -1,10 +1,12 @@
 <script setup lang="ts">
 // Εκλογές as a plegma: the official results and the polls of the pollsters, two ways in (the bar at the top). Both show only the parties picked, each in its color.
+// The lanes compare the polls with the vote, so they take the elections since the polls begin (2023); the time view takes all five.
 // The view and the parties are in the address (?view=lanes&parties=nd,elas), so a view can be sent as it is.
 const props = defineProps<{ data: ElwData }>()
 const { t } = useI18n()
 const route = useRoute()
 const router = useRouter()
+const polled = computed(() => ({ ...props.data, elections: props.data.elections.filter(e => e.date >= '2023-01-01') }))
 const known = computed(() => new Set(props.data.parties.map(p => p.key)))
 const view = ref<ElwView>(route.query.view === 'lanes' ? 'lanes' : 'time')
 const asked = typeof route.query.parties === 'string' ? route.query.parties.split(',').filter(k => known.value.has(k)) : []
@@ -21,6 +23,6 @@ watch([view, picked], () => router.replace({ query: { ...route.query, view: view
       <ElectionsPick v-model="picked" :parties="data.parties" />
     </div>
     <ElectionsTime v-if="view === 'time'" :data="data" :picked="ordered" />
-    <ElectionsLanes v-else :data="data" :picked="ordered" />
+    <ElectionsLanes v-else :data="polled" :picked="ordered" />
   </div>
 </template>
