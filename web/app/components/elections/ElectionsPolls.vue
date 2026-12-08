@@ -20,7 +20,7 @@ const focusPair = ref<{ c: string, o: string } | null>(null)
 // The window opens on the last four months (a company polls about once a month; all of them together every three days); the strip below goes to the earlier ones.
 const lastPoll = props.data.polls.reduce((m, p) => Math.max(m, elwDay(p.to)), 0)
 const win = useElectionsWindow(M, () => { hover.value = null; focus.value = null; focusPair.value = null }, { from: lastPoll + 10 - ELW_MAX_SPAN, to: lastPoll + 10 })
-const { box, svgEl, W, H, CW, x, inside, dragging, ticks, electionLabel } = win
+const { box, svgEl, W, H, CW, x, inside, dragging, ticks, electionLabel, span } = win
 
 const inWindow = (day: number) => day >= win.view.value.from && day <= win.view.value.to
 const polls = computed(() => props.data.polls)
@@ -71,6 +71,27 @@ const onOutlet = (p: RingPart | null) => { focus.value = null; focusPair.value =
 const anyFocus = computed(() => !!focus.value || !!focusPair.value)
 const isLit = (p: ElwPoll) => (focus.value ? p.pollster === focus.value : !!focusPair.value && p.pollster === focusPair.value.c && elwOutlet(p) === focusPair.value.o)
 
+// The line of each picked party: a smooth curve through its dots (the polls of one day are one point, their mean), drawn on past the window so it does not stop at its edge. Its value at the right edge is where the name stands.
+const trends = computed(() => {
+  const to = win.view.value.to
+  return props.picked.map((key) => {
+    const byDay = new Map<number, number[]>()
+    for (const p of polls.value) {
+      const v = elwValue(p, key)
+      if (v !== undefined) byDay.set(elwDay(p.to), [...(byDay.get(elwDay(p.to)) ?? []), v])
+    }
+    const pts = [...byDay].sort((a, b) => a[0] - b[0]).map(([day, vs]) => ({ day, v: vs.reduce((m, v) => m + v, 0) / vs.length }))
+    // A line breaks where the party has no poll for two months.
+    const parts: { day: number, v: number }[][] = []
+    for (const q of pts) { const cur = parts[parts.length - 1]; if (cur && q.day - cur[cur.length - 1]!.day <= 60) cur.push(q); else parts.push([q]) }
+    const before = pts.filter(q => q.day <= to).pop()
+    const after = pts.find(q => q.day > to)
+    const end = !before || before.day < win.view.value.from ? null : after && after.day - before.day <= 60 ? before.v + (after.v - before.v) * (to - before.day) / (after.day - before.day) : before.v
+    return { key, d: parts.map(g => elwSmooth(g.map(q => ({ x: x(q.day), y: y(q.v) })))).join(''), end }
+  })
+})
+const lines = trends
+
 // MOCK: the name of the company along a vertical line at each poll (not closer than 12 px to the one before).
 const labels = computed(() => {
   let last = -99
@@ -88,24 +109,22 @@ const dots = computed(() => seen.value.flatMap(p => props.picked.flatMap((key) =
 })))
 // The names of the parties at the right of the chart, at the median of their polls in the window, a line apart at least.
 const GAP = 12.5
-const names = computed(() => {
-  const list = props.picked.flatMap((key) => {
-    const vs = seen.value.map(p => elwValue(p, key)).filter((v): v is number => v !== undefined).sort((a, b) => a - b)
-    if (!vs.length) return []
-    const mid = vs.length >> 1
-    const v = vs.length % 2 ? vs[mid]! : (vs[mid - 1]! + vs[mid]!) / 2
-    return [{ key, v, py: y(v), ty: y(v) }]
-  }).sort((a, b) => a.py - b.py)
+// Labels (sorted from the top) moved apart until each stands `gap` px under the one before, and inside the plot.
+function spread<T extends { ty: number }>(list: T[], gap: number) {
   const from = IN.t + 6
   const to = H.value - IN.b
   for (let it = 0; it < 80; it++) {
     for (let k = 1; k < list.length; k++) {
-      const gap = list[k]!.ty - list[k - 1]!.ty
-      if (gap < GAP) { const d = (GAP - gap) / 2; list[k - 1]!.ty -= d; list[k]!.ty += d }
+      const g = list[k]!.ty - list[k - 1]!.ty
+      if (g < gap) { const d = (gap - g) / 2; list[k - 1]!.ty -= d; list[k]!.ty += d }
     }
     if (list.length) { list[0]!.ty = Math.max(from, list[0]!.ty); list[list.length - 1]!.ty = Math.min(to, list[list.length - 1]!.ty) }
   }
   return list
+}
+const names = computed(() => {
+  const list = trends.value.flatMap(l => (l.end === null ? [] : [{ key: l.key, v: l.end, py: y(l.end), ty: y(l.end) }])).sort((a, b) => a.py - b.py)
+  return spread(list, GAP)
 })
 
 const inWin = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
@@ -170,6 +189,9 @@ const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
               <line :x1="l.px" :x2="l.px" :y1="H - IN.b" :y2="H - IN.b - 8" />
               <text :transform="`translate(${l.px + 3.5} ${H - IN.b - 10}) rotate(-90)`" :font-weight="isLit(l.poll) ? 700 : 400">{{ l.name }}</text>
             </g>
+          </g>
+          <g clip-path="url(#elw-plot)" class="elw-party-lines">
+            <path v-for="l in lines" :key="l.key" :d="l.d" :stroke="elwColor(l.key)" />
           </g>
           <g clip-path="url(#elw-plot)" class="elw-dots">
             <circle v-for="s in dots" :key="s.id" :cx="s.px" :cy="s.py" :r="hover?.id === s.id ? 6 : isLit(s.poll) ? 4.6 : 3.6" :fill="elwColor(s.key)" :opacity="fade(s.poll)" :stroke="isLit(s.poll) ? 'var(--ink)' : 'var(--surface-page)'" />

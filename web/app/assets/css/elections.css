@@ -6,6 +6,7 @@
 .elw-map-legend.is-column { flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
 .elw-map-legend.is-column li { justify-content: flex-start; }
 .elw-map-legend.is-column b { margin-left: auto; }
+.elw-party-lines path { fill: none; stroke-width: 1.8; opacity: 0.55; stroke-linejoin: round; pointer-events: none; }
 .elw-map-legend.is-column small { margin-left: 6px; color: var(--ink-soft, var(--ink)); opacity: 0.6; font-size: 10.5px; }
 .elw .elw-side .elw-map-ringbox { height: 118px; }
 .elw .elw-side .elw-map-legend li { padding: 0 4px; }
