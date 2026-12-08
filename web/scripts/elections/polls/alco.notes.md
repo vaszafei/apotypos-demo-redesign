@@ -4,32 +4,41 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08.
 
 ## Result
 
-- 16 national polls, 2023-09-28 → 2025-09-27.
-- All from Alpha's monthly series, published on `alcopolls.gr` (Issuu decks). One release page is gone and is cited from its Wayback copy.
-- No estimate is stored: Alco prints a single "Πρόθεση Ψήφου επι των Εγκύρων" chart. The bar-top figures are the same answers re-based on valid votes; the total-sample figures at the base of each bar are stored as `intention`.
-- All 13 are `pollster-site`.
+- 32 national polls, 2023-09-28 → 2026-11-17.
+- 27 are Alpha's monthly series, 4 are the 2026 Flash.gr series and 1 is the July 2026 Εφημερίδα των Συντακτών release. All are published on `alcopolls.gr` (Issuu decks). Two release pages are gone and are cited from their Wayback copies (September 2023 and EfSyn July 2026).
+- No estimate is stored: Alco prints a single "Πρόθεση Ψήφου επι των Εγκύρων" chart.
+- All 32 are `pollster-site`.
+
+## Basis of the stored figures
+
+- **Alpha 2023-2026 (through May 2026):** the chart prints two numbers at each bar. The total-sample figure at the base of the bar is stored as `intention`; the bar top is the same answer re-based on valid votes. Λευκό and Αποχή are printed in the header and stored as `blank_invalid` and `abstain`.
+- **Alpha September and October 2026, all 2026 Flash.gr polls, and EfSyn July 2026:** the chart prints only valid-vote percentages, with no total-sample base. `intention` is the valid-vote distribution and has no `blank_invalid`/`abstain` keys. The notes of each record state this.
+- **June 2026 Alpha:** the two-number format returns; the chart drops the ΝΕΑ ΑΡΙΣΤΕΡΑ bar and adds ΕΛΠΙΔΑ and ΕΛ.Α.Σ.
 
 ## Gaps
 
-- Oct and Dec 2023, Jul-Aug 2024, Nov 2024, Feb-Apr 2025, Oct-Dec 2025 and all of 2026 are not extracted. May, June and September 2025 were added from the Alco decks.
-- The live portfolio lists 30 releases in the window. After adding May, June and September 2025, 14 remain: Feb, Mar, Oct, Nov and Dec 2025; Jan, Mar, Apr, May, Jun, Sep, Oct and Nov 2026; plus the Flash polls.
+- Every release on the live portfolio and the archived EfSyn page is now extracted.
+- The missing months are months with no release: Oct and Dec 2023, Jul-Aug 2024, Nov 2024, Oct 2025, Feb 2026, Aug 2026 and Dec 2026.
+- The 2026 series ends on 17 November 2026 (Flash.gr).
 
 ## Format quirks
 
-- The main chart prints Λευκό and Αποχή in the header and ΔΑ as a bar. `blank_invalid` holds Λευκό only; no separate Άκυρο is printed.
+- The final bar is ΑΝ/ΤΟΙ in the 2024-2026 waves and ΔΑ in 2023; the February 2025 wave also shows Σπαρτιάτες.
 - Bars are logos, with the party name often rotated or absent. Party order was mapped by eye against the September 2023 chart and the trend rows.
+- The red row above the bars repeats the previous Alco wave, which is not always the same client: the September and October 2026 Alpha decks compare against the June and October 2026 Flash polls.
 - Values are stored as printed, including the one-decimal base figures.
 
 ## Sum checks
 
-- Every `intention` sums to 99.7-100.0. The valid-vote re-based series (kept in `notes`) sums to 100.0.
+- Every `intention` sums to 99.7-100.0. That includes the valid-vote-only records, whose basis excludes Λευκό/Αποχή.
 - No estimate, so no estimate sum check.
 
 ## New keys
 
-- None beyond the standard keys (`no_answer` for ΔΑ).
+- `elpida` (ΕΛΠΙΔΑ), `elas` (ΕΛ.Α.Σ.) and `symmachia_ellinon` (ΣΥΜΜΑΧΙΑ ΕΛΛΗΝΩΝ), from June 2026.
+- `nea_aristera` is absent from June 2026 onward.
 
 ## Effort
 
-- 16 PDFs/Issuu page images, about 1,000 values. The release listing and identity pages were scripted; the bars were read by eye.
+- 32 PDFs/Issuu page images, about 2,100 values. The release listing and identity pages were scripted; the bars were read by eye.
 - Wall-clock effort was not logged by the failed agent; the count and checks above are from the output file.

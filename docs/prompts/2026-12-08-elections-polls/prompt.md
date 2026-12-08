@@ -26,5 +26,10 @@ Done: `pollster-ownership.md`, `pollsters.meta.json`, `outlets.meta.json`, and t
 
 Applied the Iefimerida ownership correction to `web/public/data/elections.json` (the file is not tracked by git). Added 5 polls from the outlet leads: GPO March 2025 and June 2025; Alco May, June and September 2025. Total is now 187 records. Coverage and leads were regenerated.
 
+## Continuation: Alco 2025 gaps
+
+> continue
+
+Added Alco February, March, November and December 2025, then all 12 releases of 2026 (Alpha, Flash.gr and EfSyn). Alco is now 32 records and complete as published. Then added eight GPO records from GPO chart/table images and printed `tautotita`: January 2024 (parliament + European), February 2024 (European), May 2024 (European, n=2,900), November 2024 (parliament), April 2025, September 2025 and April 2026 (parliament). Total is 211. `coverage.json` is 210 of 211 records (2,024 links); `leads.json` is 359. The first pass is committed in `5eab031`; this continuation is uncommitted.
 
 Handoff for the next session: `handoff.md` in this folder.
