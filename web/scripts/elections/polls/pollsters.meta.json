@@ -726,24 +726,30 @@
       "mediaClients": [
         {
           "outlet": "Ελεύθερος Τύπος",
-          "group": "independent",
-          "owner": null,
+          "clientSlug": "eleftheros-typos",
+          "group": "ΕΤ Εκδοτική",
+          "appGroup": null,
+          "owner": "ΕΤ Εκδοτική Ι.Κ.Ε. (νόμιμος εκπρόσωπος Θωμάς Αντωνίου)",
           "relation": "client",
           "inOurOutlets": false
         },
         {
-          "outlet": "TheOpinion",
-          "group": "independent",
+          "outlet": "THE OPINION",
+          "clientSlug": "the-opinion",
+          "group": null,
+          "appGroup": null,
           "owner": null,
           "relation": "client",
           "inOurOutlets": false
         }
       ],
       "connections": [],
-      "notes": "Family/shareholder structure from the ESR export; Palmos is not one of the pollsters in the JSON files yet. It is listed here because it is a major Thessaloniki pollster.",
+      "notes": "Six national Palmos polls were found in the window and extracted: Dec 2023, Apr 2024, Sep 2024, Dec 2024, Nov 2025 and Mar 2026. The April 2024 release prints no parliamentary estimate; the September 2024 release prints no client. The Palmos site lists only these political releases in the window; the other studies are thematic or regional.",
       "sources": [
         "https://datajournalists.co.uk/wp-content/uploads/2023/02/%CE%9C%CE%95%CE%A4%CE%9F%CE%A7%CE%9F%CE%9B%CE%9F%CE%93%CE%99%CE%9F-OK.pdf",
-        "https://palmosanalysis.com/gnwriste-mas/"
+        "https://palmosanalysis.com/gnwriste-mas/",
+        "https://palmosanalysis.com/erevnes-2025/",
+        "https://palmosanalysis.com/ereunes-2026/"
       ]
     },
     {
@@ -768,7 +774,7 @@
       "keyPeople": [],
       "mediaClients": [],
       "connections": [],
-      "notes": "Not in the poll JSON files yet. Listed for completeness because RASS appears in the November 2026 poll round-ups.",
+      "notes": "No national vote-intention poll with a printed ταυτότητα was found in the window. Checked the RASS site (the Έρευνες/Αρχείο blog last carries June-October 2023 posts, mostly client studies), the political & social research page, and the eight scraped outlets; no RASS pollster document or chart with client, fieldwork dates, sample and method was found.",
       "sources": [
         "https://datajournalists.co.uk/wp-content/uploads/2023/02/%CE%9C%CE%95%CE%A4%CE%9F%CE%A7%CE%9F%CE%9B%CE%9F%CE%93%CE%99%CE%9F-OK.pdf"
       ]

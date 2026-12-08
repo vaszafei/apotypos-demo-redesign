@@ -406,6 +406,29 @@
       "changedInWindow": false,
       "reason": "Self-funded Prorata releases; the printed client strings are kept in the poll records' notes. No outlet owner.",
       "sources": []
+    },
+    {
+      "slug": "eleftheros-typos",
+      "name": "Ελεύθερος Τύπος",
+      "group": "ΕΤ Εκδοτική",
+      "owner": "ΕΤ Εκδοτική Ι.Κ.Ε. (νόμιμος εκπρόσωπος Θωμάς Αντωνίου)",
+      "status": "active",
+      "changedInWindow": false,
+      "sources": [
+        "https://www.eleftherostypos.gr/tautotita"
+      ]
+    },
+    {
+      "slug": "the-opinion",
+      "name": "TheOpinion",
+      "group": null,
+      "owner": null,
+      "status": "active",
+      "changedInWindow": false,
+      "reason": "Independent Thessaloniki news platform; the site identifies the publication but not an owner or controlling company in the pages checked.",
+      "sources": [
+        "https://www.theopinion.gr/poioi-eimaste/"
+      ]
     }
   ],
   "groups": [
