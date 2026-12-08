@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-08",
  "note": "Articles from the 8 scraped outlets matched to poll records by pollster mention and publication date within 3 days before / 60 days after fieldwork end.",
- "pollsWithCoverage": 274,
+ "pollsWithCoverage": 280,
  "coverage": [
   {
    "pollId": "metron-analysis-2023-09-26",
@@ -904,6 +904,19 @@
      "date": "2024-02-02",
      "title": "ΣΥΡΙΖΑ: Κριτική Τεμπονέρα για αμφίσημες θέσεις και δημοσκοπική υποχώρηση",
      "url": "https://www.naftemporiki.gr/politics/1581366/syriza-kritiki-temponera-gia-amfisimes-theseis-kai-dimoskopiki-ypochorisi/"
+    }
+   ]
+  },
+  {
+   "pollId": "palmos-2023-12-28",
+   "pollster": "Palmos Analysis",
+   "fieldworkEnd": "2023-12-28",
+   "articles": [
+    {
+     "outlet": "Iefimerida",
+     "date": "2023-12-31",
+     "title": "Δημοσκόπηση Palmos: Απόλυτη κυριαρχία ΝΔ-Μητσοτάκη,  σταθερά δεύτερο το ΠΑΣΟΚ, τρίτος ο ΣΥΡΙΖΑ",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-palmos-apolyti-kyriarhia-nd-mitsotaki-stathera-deytero-pasok-tritos-o-syriza"
     }
    ]
   },
@@ -2575,6 +2588,19 @@
      "date": "2024-05-31",
      "title": "Νέες δημοσκοπήσεις: Σαφές προβάδισμα Ν.Δ. – Οι εκτιμήσεις για τα υπόλοιπα κόμματα και τα σενάρια κατανομής των εδρών",
      "url": "https://www.naftemporiki.gr/politics/1676308/dimoskopisi-marc-safes-provadisma-n-d-oi-ektimiseis-gia-ta-ypoloipa-kommata/"
+    }
+   ]
+  },
+  {
+   "pollId": "palmos-2024-04-04",
+   "pollster": "Palmos Analysis",
+   "fieldworkEnd": "2024-04-04",
+   "articles": [
+    {
+     "outlet": "Iefimerida",
+     "date": "2024-04-07",
+     "title": "Δημοσκόπηση Palmos Analysis: Προβάδισμα 17,7 μονάδων για τη ΝΔ -Στη δεύτερη θέση ο ΣΥΡΙΖΑ με 14,1%",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-palmos-analysis-probadisma-177-gia-ti-nd"
     }
    ]
   },
@@ -4980,6 +5006,25 @@
    ]
   },
   {
+   "pollId": "palmos-2024-09-28",
+   "pollster": "Palmos Analysis",
+   "fieldworkEnd": "2024-09-28",
+   "articles": [
+    {
+     "outlet": "Flash.gr",
+     "date": "2024-09-30",
+     "title": "Δημοσκόπηση Palmos Analysis: Η μάχη για δύο στον ΣΥΡΙΖΑ, ανατροπή στο ΠΑΣΟΚ",
+     "url": "https://www.flash.gr/dimoskopisi-palmos-analysis-i-machi-gia-dyo-ston-syriza-anatropi-sto-pasok-960188"
+    },
+    {
+     "outlet": "In.gr",
+     "date": "2024-09-30",
+     "title": "Δημοσκόπηση Palmos Analysis: Ποιοι προηγούνται σε ΣΥΡΙΖΑ και ΠΑΣΟΚ",
+     "url": "https://www.in.gr/2024/09/30/politics/politiki-grammateia/dimoskopisi-palmos-analysis-poioi-proigountai-se-syriza-kai-pasok/"
+    }
+   ]
+  },
+  {
    "pollId": "pulse-rc-2024-10-01",
    "pollster": "Pulse RC",
    "fieldworkEnd": "2024-10-01",
@@ -6020,6 +6065,25 @@
      "date": "2025-01-23",
      "title": "Δημοσκόπηση Pulse: Ανησυχία για τον Τραμπ, δεν ικανοποιεί η επιλογή Τασούλα",
      "url": "https://www.tovima.gr/2025/01/23/politics/dimoskopisi-pulse-anisyxia-gia-ton-tramp-den-ikanopoiei-i-epilogi-tasoula/"
+    }
+   ]
+  },
+  {
+   "pollId": "palmos-2024-12-23",
+   "pollster": "Palmos Analysis",
+   "fieldworkEnd": "2024-12-23",
+   "articles": [
+    {
+     "outlet": "Flash.gr",
+     "date": "2025-01-04",
+     "title": "Δημοσκόπηση Palmos Analysis: Κυριαρχία ΝΔ, «κλειδώνει» δεύτερη θέση το ΠΑΣΟΚ – 10 κόμματα στη Βουλή",
+     "url": "https://www.flash.gr/dimoskopisi-palmos-analysis-kyriarchia-nd-kleidonei-deyteri-thesi-to-pasok-10-kommata-sti-voyli-977290"
+    },
+    {
+     "outlet": "Iefimerida",
+     "date": "2025-01-04",
+     "title": "Δημοσκόπηση Palmos Analysis: Κυριαρχία ΝΔ με προβάδισμα 15 μονάδων από το ΠΑΣΟΚ -10 κόμματα στη Βουλή",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-palmos-analysis-31-nd"
     }
    ]
   },
@@ -11146,6 +11210,31 @@
    ]
   },
   {
+   "pollId": "palmos-2025-11-19",
+   "pollster": "Palmos Analysis",
+   "fieldworkEnd": "2025-11-19",
+   "articles": [
+    {
+     "outlet": "To Vima",
+     "date": "2025-12-10",
+     "title": "Δημοσκόπηση Palmos Analysis: Το 83% πιστεύει ότι υπάρχει διαφθορά στην Ελλάδα",
+     "url": "https://www.tovima.gr/2025/12/10/society/dimoskopisi-palmos-analysis-to-83-pisteyei-oti-yparxei-diafthora-stin-ellada/"
+    },
+    {
+     "outlet": "Ta Nea",
+     "date": "2026-01-03",
+     "title": "Δημοσκόπηση Palmos: Πού διαμορφώνονται τα ποσοστά της ΝΔ – Η Πλεύση Ελευθερίας «πιάνει» ΠΑΣΟΚ",
+     "url": "https://www.tanea.gr/2026/01/03/economy/dimoskopisi-palmos-pou-diamorfonontai-ta-pososta-tis-nd-i-pleysi-eleytherias-pianei-pasok/"
+    },
+    {
+     "outlet": "To Vima",
+     "date": "2026-01-05",
+     "title": "Δημοσκόπηση Palmos: Στο 23,9% η ΝΔ, στο 10% το ΠαΣοΚ στην πρόθεση ψήφου",
+     "url": "https://www.tovima.gr/2026/01/05/politics/dimoskopisi-palmos-to-62-ton-politon-theorei-oti-i-xora-kineitai-pros-ti-lathos-kateythynsi/"
+    }
+   ]
+  },
+  {
    "pollId": "mrb-2025-11-20",
    "pollster": "MRB",
    "fieldworkEnd": "2025-11-20",
@@ -13780,6 +13869,19 @@
      "date": "2026-05-12",
      "title": "Δημοσκόπηση Interview: Δεύτερο το ΠαΣοΚ, ακολουθεί ο Τσίπρας – Το μήνυμα των πολιτών",
      "url": "https://www.tovima.gr/2026/05/12/politics/dimoskopisi-interview-deytero-to-pasok-akolouthei-o-tsipras-to-minyma-ton-politon/"
+    }
+   ]
+  },
+  {
+   "pollId": "palmos-2026-03-31",
+   "pollster": "Palmos Analysis",
+   "fieldworkEnd": "2026-03-31",
+   "articles": [
+    {
+     "outlet": "Iefimerida",
+     "date": "2026-05-19",
+     "title": "Δημοσκόπηση Palmos Analysis για τον Δήμο Θεσσαλονίκης: Στήριξη ψηφοφόρων στον Στέλιο Αγγελούδη",
+     "url": "https://www.iefimerida.gr/politiki/dimoskopisi-palmos-analysis-gia-dimo-thessaloniki-stirixi-psifoforon-se-aggeloydi"
     }
    ]
   },
