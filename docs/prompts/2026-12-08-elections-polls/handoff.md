@@ -9,7 +9,7 @@ resume_focus: "Work the 146 leads: Marc's Dec 2024 → Nov 2026 releases need a 
 repository: "github.com/vaszafei/apotypos-demo-redesign"
 repo_root_sha: "7e07496eb580d9bb6dcf0c9d72f5c103f293bd53"
 branch: "claude/analyses-restyle"
-head: "673e156"
+head: "db89553"
 ---
 
 # Εκλογές: polls, ownership, outlet coverage
@@ -137,7 +137,7 @@ web/scripts/elections/polls/
     README.md
 ```
 
-The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; this pass is `0d89155` (MRB), `f88fa7b` (Marc), `abe77ca` (Pulse), `ea631e6` (coverage/leads), `7a2b369` (docs), `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024) and `673e156` (coverage/leads) on `claude/analyses-restyle`.
+The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second GPO pass is `38f97e7`; the Interview pass is `3f9fdb0`; this pass is `0d89155` (MRB), `f88fa7b` (Marc), `abe77ca` (Pulse), `ea631e6` (coverage/leads), `7a2b369` (docs), `0fbef40` (GPO June 2026), `758a29a` (Pulse January 2026), `c0be8c8` (Real Polls November 2024), `673e156` (coverage/leads) and `db89553` (docs) on `claude/analyses-restyle`.
 
 ## Important data caveats
 
@@ -175,7 +175,7 @@ The first pass is `5eab031`; the Alco/GPO continuation is `a043952`; the second 
 7. **Complete the outlet scrape:** Kathimerini (403; `webfetch` can reach the tag page, scripted requests cannot) and ANT1/antenna.gr (no usable poll tag).
 8. **Then build the page layer:** compact fixture from results + polls; two-layer ownership/commission graph; coverage overlay; 2–3 Εκλογές mocks.
 
-Commit/PR status: the MRB pass is `0d89155`, the Marc pass is `f88fa7b`, the Pulse pass is `abe77ca`, the coverage/leads refresh is `ea631e6`, the docs are `7a2b369`, the GPO June add is `0fbef40`, the Pulse January add is `758a29a`, the Real Polls November add is `c0be8c8`, and the latest coverage/leads refresh is `673e156`. Nothing has been pushed, and no PR is open for this branch yet.
+Commit/PR status: the MRB pass is `0d89155`, the Marc pass is `f88fa7b`, the Pulse pass is `abe77ca`, the coverage/leads refresh is `ea631e6`, the docs are `7a2b369`, the GPO June add is `0fbef40`, the Pulse January add is `758a29a`, the Real Polls November add is `c0be8c8`, the latest coverage/leads refresh is `673e156`, and the docs are `db89553`. Nothing has been pushed, and no PR is open for this branch yet.
 
 ## How to resume
 
