@@ -4,9 +4,9 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Result
 
-- 15 records: 11 parliamentary and 4 European polls, 2023-11-16 → 2026-11-12.
-- Clients: Πρώτο Θέμα, ANT1. Source tiers: 8 `pollster-site` (marc.gr PDFs) and 7 `pollster-document` (the October 2024 deck hosted by Iefimerida; the January 2025, October 2025, June 2026, September 2026, October 2026 and November 2026 decks hosted by Enikos).
-- The six new records all come from the full Marc/ANT1 presentation on Enikos, which carries the printed ταυτότητα as a separate slide.
+- 17 records: 13 parliamentary and 4 European polls, 2023-11-16 → 2026-11-12.
+- Clients: Πρώτο Θέμα, ANT1. Source tiers: 8 `pollster-site` (marc.gr PDFs) and 9 `pollster-document` (the October 2024 deck hosted by Iefimerida; the January 2025, October 2025, June 2026, September 2026, October 2026 and November 2026 decks hosted by Enikos; the November 2025 and April 2026 PDFs hosted by Proto Thema).
+- The eight new records come from full Marc presentations: six ANT1 decks on Enikos and two Πρώτο Θέμα PDFs on Proto Thema. All carry the printed ταυτότητα.
 
 ## How the later Marc releases were found
 
@@ -18,6 +18,9 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
   - 2026-09-17 — `1_tautotita.png`: n=1,272, 14-16 Sept 2026, CATI, ±2.8%.
   - 2026-10-15 — `02-tautotita-dhmoskophsh.png`: n=1,209, 12-14 Oct 2026, CATI+CAWI, ±2.8%.
   - 2026-11-12 — `00-tautotita-v2-0-00-02-00.png`: n=1,218, 9-11 Nov 2026, CATI+CAWI, ±2.8%.
+- Proto Thema also hosts Marc's own PDFs for the Πρώτο Θέμα series:
+  - 2025-11-30 — `proto-thema-dimoskopisi.pdf`, p.2: n=1,252, 18-26 Nov 2025, CATI+CAWI, ±2.9%.
+  - 2026-05-03 — `πανελλαδικη_πρωτο_θεμα_28_april_2026.pdf`, p.2: n=1,141, 23-28 April 2026, CATI+CAWI, ±2.9%.
 - The vote charts sit in the same galleries: intention in 2-4 images and estimate in 2-3 images or one range table. The October 2026 estimate prints a range (ΑΠΟ / ΜΕΣΗ ΤΙΜΗ / ΕΩΣ); the middle value is stored.
 
 ## The October 2024 release
@@ -31,8 +34,8 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 - **Jun 2023:** the two June 2023 ANT1 files are before the window (fieldwork 13 and 22 June).
 - **Sep-Oct 2023, Feb 2024 (national):** not on marc.gr.
 - **2024-12-02:** only TV graphics on Enikos/Flash.gr; no printed ταυτότητα found.
-- **2025-04-02/03, 2025-05-17, 2025-11-30:** charts and article text, but no printed ταυτότητα in the Enikos galleries or the eight scraped outlets. The 2025-11-30 deck on Enikos is a complete Marc/Πρώτο Θέμα table but has no identity slide.
-- **2026-05-02/03, 2026-06-06, 2026-07-25:** charts on Ta Nea/Naftemporiki/Flash.gr/Iefimerida; no printed ταυτότητα found. The 2026-07-25 Enikos article gives dates and N in its text, but not on a pollster slide, so it stays a lead.
+- **2025-04-02/03, 2025-05-17:** charts and article text, but no printed ταυτότητα in the Enikos galleries or the eight scraped outlets. The 2025-04-02 Enikos gallery has only ANT1 TV graphics.
+- **2026-06-06, 2026-07-25:** charts on Flash.gr/Iefimerida/Naftemporiki; no printed ταυτότητα found. The 2026-07-25 Enikos article gives dates and N in its text, but not on a pollster slide, so it stays a lead.
 - **2026-11-12:** recorded. The B' μέρος article (2026-11-13) is a separate thematic release, not a second vote record.
 
 ## Format quirks
@@ -47,7 +50,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Sum checks
 
-- All 15 records pass: every stored intention and estimate sums to 100.0.
+- All 17 records pass: every stored intention and estimate sums to 100.0.
 - The October 2026 estimate stores the printed middle value of each range and sums to 100.0.
 
 ## New keys
@@ -59,5 +62,5 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 ## Effort
 
 - 9 PDFs parsed with `pdftotext -layout`; the October 2024 deck read from 6 chart images and the ταυτότητα image.
-- The six new decks read from 36 vote-chart images and 6 ταυτότητα images in the Enikos galleries.
+- The eight new decks: six read from 36 vote-chart images and 6 ταυτότητα images in the Enikos galleries; two parsed with `pdftotext -layout` from the Proto Thema PDFs.
 - About 25 client articles checked for a printed ταυτότητα in the remaining releases; only the Enikos ANT1 galleries carried one.
