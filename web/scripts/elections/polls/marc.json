@@ -512,6 +512,71 @@
         "undecided": "Δεν έχω αποφασίσει"
       },
       "notes": "ΕΝΤΟΛΕΑΣ printed as 'Antenna TV'. Method 'CATI & online panel'. European Parliament question only. PDF p.9 intention; p.27 'Εκτίμηση αποτελέσματος Ευρωεκλογών 5/6/2024' table with 'από / κεντρική τιμή / έως'; the central value is stored. Its '30 Μαΐου 2024' comparison column (ΝΔ 33.4, ΣΥΡΙΖΑ 16.5, ΠΑΣΟΚ 11.8) points to an ANT1 poll not on marc.gr. No ΔΑ category printed. ΣΠΑΡΤΙΑΤΕΣ not on the list."
+    },
+    {
+      "id": "marc-2024-10-26",
+      "pollster": "Marc",
+      "client": "ANT1",
+      "fieldworkStart": "2024-10-22",
+      "fieldworkEnd": "2024-10-26",
+      "published": "2024-10-29",
+      "sample": 1112,
+      "method": "CATI+CAWI",
+      "scope": "national",
+      "sourceTier": "pollster-document",
+      "sourceUrl": "https://www.iefimerida.gr/politiki/dimoskopisi-marc-nd-pasok",
+      "documentUrl": "https://www.iefimerida.gr/sites/default/files/styles/in_article/public/article-images/2024-10/marc-prothesi.jpg",
+      "archiveUrl": null,
+      "question": "parliament",
+      "intention": {
+        "nd": 27.6,
+        "pasok": 16.5,
+        "syriza": 8.8,
+        "el": 7.5,
+        "kke": 7.4,
+        "plefsi": 4.2,
+        "niki": 4.0,
+        "fl": 2.7,
+        "mera25": 2.4,
+        "spartiates": 1.4,
+        "nea_aristera": 1.3,
+        "other": 2.2,
+        "blank_invalid": 1.4,
+        "abstain": 1.9,
+        "undecided": 10.7
+      },
+      "estimate": {
+        "nd": 31.0,
+        "pasok": 19.2,
+        "syriza": 10.3,
+        "el": 8.8,
+        "kke": 8.6,
+        "plefsi": 5.0,
+        "fl": 4.6,
+        "niki": 3.1,
+        "mera25": 2.8,
+        "spartiates": 1.7,
+        "nea_aristera": 1.7,
+        "other": 3.2
+      },
+      "labels": {
+        "nd": "ΝΔ",
+        "pasok": "ΠΑΣΟΚ – ΚΙΝΗΜΑ ΑΛΛΑΓΗΣ",
+        "syriza": "ΣΥΡΙΖΑ",
+        "kke": "ΚΚΕ",
+        "el": "ΕΛΛΗΝΙΚΗ ΛΥΣΗ",
+        "spartiates": "ΣΠΑΡΤΙΑΤΕΣ",
+        "plefsi": "ΠΛΕΥΣΗ ΕΛΕΥΘΕΡΙΑΣ",
+        "mera25": "ΜΕΡΑ 25",
+        "niki": "ΝΙΚΗ",
+        "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ",
+        "nea_aristera": "ΝΕΑ ΑΡΙΣΤΕΡΑ",
+        "other": "Άλλο κόμμα",
+        "blank_invalid": "Άκυρο-Λευκό",
+        "abstain": "Δεν θα ψηφίσω",
+        "undecided": "Δεν έχω αποφασίσει"
+      },
+      "notes": "Marc deck hosted by Iefimerida. Intention split across marc-prothesi.jpg and marc-prothesi1.jpg; estimate across marc-ektimisi.jpg and marc-ektimisi1.jpg. The Iefimerida gallery includes the printed ταυτότητα (marc-tautotita.jpg): client ANT1, n=1,112, fieldwork 22-26 Oct 2024, CATI and online panel."
     }
   ]
 }
