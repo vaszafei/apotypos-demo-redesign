@@ -1,0 +1,2374 @@
+{
+ "events": [
+  {
+   "date": "2023-06-27",
+   "kind": "swearing-in",
+   "title": "Mitsotakis government sworn in after the 25 Jun 2023 election (announced 26 Jun; decree PD 79/2023 dated 27 Jun)",
+   "changes": [
+    {
+     "person": "Γιάννης Οικονόμου (Giannis Oikonomou)",
+     "post": "Alternate Minister of Education, Religious Affairs and Sports (sports)",
+     "rank": "alternate-minister",
+     "from": "2023-06-27",
+     "to": "2023-07-28",
+     "action": "appointed"
+    },
+    {
+     "person": "Θοδωρής Λιβάνιος (Thodoris Livanios)",
+     "post": "Alternate Minister of Interior",
+     "rank": "alternate-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Παπαθανάσης (Nikos Papathanasis)",
+     "post": "Alternate Minister of National Economy and Finance",
+     "rank": "alternate-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Κατσαφάδος (Kostas Katsafados)",
+     "post": "Deputy Minister of Citizen Protection",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "appointed"
+    },
+    {
+     "person": "Ευάγγελος Τουρνάς (Evangelos Tournas)",
+     "post": "Deputy Minister of Climate Crisis and Civil Protection",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-11-07",
+     "action": "appointed"
+    },
+    {
+     "person": "Χρήστος Τριαντόπουλος (Christos Triantopoulos)",
+     "post": "Deputy Minister of Climate Crisis and Civil Protection",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-04",
+     "action": "appointed"
+    },
+    {
+     "person": "Χρίστος Δήμας (Christos Dimas)",
+     "post": "Deputy Minister of Culture",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Άννα Μάνη-Παπαδημητρίου (Anna Mani-Papadimitriou)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Μάξιμος Σενετάκης (Maximos Senetakis)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Κωνσταντίνος Κυρανάκης (Konstantinos Kyranakis)",
+     "post": "Deputy Minister of Digital Governance",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Δόμνα Μιχαηλίδου (Domna Michailidou)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "appointed"
+    },
+    {
+     "person": "Ζέττα Μακρή (Zetta Makri)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Αλεξάνδρα Σδούκου (Alexandra Sdoukou)",
+     "post": "Deputy Minister of Environment and Energy",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Ταγαράς (Nikos Tagaras)",
+     "post": "Deputy Minister of Environment and Energy",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2026-05-29",
+     "action": "appointed",
+     "note": "Died in office 29 May 2026."
+    },
+    {
+     "person": "Αλεξάνδρα Παπαδοπούλου (Alexandra Papadopoulou)",
+     "post": "Deputy Minister of Foreign Affairs",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2026-06-12",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιώργος Κώτσηρας (Giorgos Kotsiras)",
+     "post": "Deputy Minister of Foreign Affairs",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Φραγκογιάννης (Kostas Frangogiannis)",
+     "post": "Deputy Minister of Foreign Affairs (economic diplomacy and outward orientation)",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-01-17",
+     "action": "appointed"
+    },
+    {
+     "person": "Δημήτρης Βαρτζόπουλος (Dimitris Vartzopoulos)",
+     "post": "Deputy Minister of Health",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2026-04-03",
+     "action": "appointed"
+    },
+    {
+     "person": "Μάριος Θεμιστοκλέους (Marios Themistokleous)",
+     "post": "Deputy Minister of Health",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Ταχιάος (Nikos Tachiaos)",
+     "post": "Deputy Minister of Infrastructure and Transport",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Χριστίνα Αλεξοπούλου (Christina Alexopoulou)",
+     "post": "Deputy Minister of Infrastructure and Transport",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Βιβή Χαραλαμπογιάννη (Vivi Charalampogianni)",
+     "post": "Deputy Minister of Interior",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Στάθης Κωνσταντινίδης (Stathis Konstantinidis)",
+     "post": "Deputy Minister of Interior (Macedonia-Thrace)",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιάννης Μπούγας (Giannis Bougas)",
+     "post": "Deputy Minister of Justice",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Βασίλης Σπανάκης (Vasilis Spanakis)",
+     "post": "Deputy Minister of Labour and Social Security",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Πάνος Τσακλόγλου (Panos Tsakloglou)",
+     "post": "Deputy Minister of Labour and Social Security",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Σοφία Βούλτεψη (Sofia Voultepsi)",
+     "post": "Deputy Minister of Migration and Asylum",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιάννης Κεφαλογιάννης (Giannis Kefalogiannis)",
+     "post": "Deputy Minister of National Defence",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Χαρδαλιάς (Nikos Chardalias)",
+     "post": "Deputy Minister of National Defence",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2023-08-28",
+     "action": "appointed",
+     "note": "Left to run for Attica Region governor; farewell ceremony 28 Aug 2023, last working day 27 Aug; PD 85/2023 dated 28 Aug."
+    },
+    {
+     "person": "Θάνος Πετραλιάς (Thanos Petralias)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Χάρης Θεοχάρης (Charis Theocharis)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Διονύσης Σταμενίτης (Dionysis Stamenitis)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-06-27",
+     "action": "appointed"
+    },
+    {
+     "person": "Σταύρος Κελέτσης (Stavros Keletsis)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιάννης Παππάς (Giannis Pappas)",
+     "post": "Deputy Minister of Shipping and Island Policy",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Μαρία Κεφάλα (Maria Kefala)",
+     "post": "Deputy Minister of Social Cohesion and Family",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Έλενα Ράπτη (Elena Rapti)",
+     "post": "Deputy Minister of Tourism",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Θανάσης Κοντογεώργης (Thanasis Kontogeorgis)",
+     "post": "Deputy Minister to the Prime Minister",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Γιάννης Μπρατάκος (Giannis Bratakos)",
+     "post": "Deputy Minister to the Prime Minister (and Director of the PM's Office)",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-03-28",
+     "action": "appointed"
+    },
+    {
+     "person": "Νότης Μηταράκης (Notis Mitarakis)",
+     "post": "Minister of Citizen Protection",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2023-07-28",
+     "action": "appointed"
+    },
+    {
+     "person": "Βασίλης Κικίλιας (Vasilis Kikilias)",
+     "post": "Minister of Climate Crisis and Civil Protection",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Λίνα Μενδώνη (Lina Mendoni)",
+     "post": "Minister of Culture",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Σκρέκας (Kostas Skrekas)",
+     "post": "Minister of Development",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Δημήτρης Παπαστεργίου (Dimitris Papastergiou)",
+     "post": "Minister of Digital Governance",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κυριάκος Πιερρακάκης (Kyriakos Pierrakakis)",
+     "post": "Minister of Education, Religious Affairs and Sports",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Θόδωρος Σκυλακάκης (Thodoros Skylakakis)",
+     "post": "Minister of Environment and Energy",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιώργος Γεραπετρίτης (Giorgos Gerapetritis)",
+     "post": "Minister of Foreign Affairs",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Μιχάλης Χρυσοχοΐδης (Michalis Chrysochoidis)",
+     "post": "Minister of Health",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "appointed"
+    },
+    {
+     "person": "Χρήστος Σταϊκούρας (Christos Staikouras)",
+     "post": "Minister of Infrastructure and Transport",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκη Κεραμέως (Niki Kerameus)",
+     "post": "Minister of Interior",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιώργος Φλωρίδης (Giorgos Floridis)",
+     "post": "Minister of Justice",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Άδωνις Γεωργιάδης (Adonis Georgiadis)",
+     "post": "Minister of Labour and Social Security",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "appointed"
+    },
+    {
+     "person": "Δημήτρης Καιρίδης (Dimitris Kairidis)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Δένδιας (Nikos Dendias)",
+     "post": "Minister of National Defence",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κωστής Χατζηδάκης (Kostis Hatzidakis)",
+     "post": "Minister of National Economy and Finance (titled Minister of Finance at the time)",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Λευτέρης Αυγενάκης (Lefteris Avgenakis)",
+     "post": "Minister of Rural Development and Food",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "appointed"
+    },
+    {
+     "person": "Μιλτιάδης Βαρβιτσιώτης (Miltiadis Varvitsiotis)",
+     "post": "Minister of Shipping and Island Policy",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2023-09-11",
+     "action": "appointed"
+    },
+    {
+     "person": "Σοφία Ζαχαράκη (Sofia Zacharaki)",
+     "post": "Minister of Social Cohesion and Family",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Όλγα Κεφαλογιάννη (Olga Kefalogianni)",
+     "post": "Minister of Tourism",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Άκης Σκέρτσος (Akis Skertsos)",
+     "post": "Minister of State",
+     "rank": "minister-of-state",
+     "from": "2023-06-27",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Μάκης Βορίδης (Makis Voridis)",
+     "post": "Minister of State",
+     "rank": "minister-of-state",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Σταύρος Παπασταύρου (Stavros Papastavrou)",
+     "post": "Minister of State",
+     "rank": "minister-of-state",
+     "from": "2023-06-27",
+     "to": "2024-03-28",
+     "action": "appointed"
+    },
+    {
+     "person": "Παύλος Μαρινάκης (Pavlos Marinakis)",
+     "post": "Government Spokesperson",
+     "rank": "spokesperson",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-kyvernisis-2/",
+     "published": "2023-06-27"
+    },
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1386466/kuvernisi-orkizetai-sto-proedriko-megaro-skliri-douleia-kai-apotelesmatikotita-to-prosimo-tis/",
+     "published": "2023-06-27"
+    },
+    {
+     "publisher": "naftemporiki.gr (full roster)",
+     "url": "https://www.naftemporiki.gr/politics/1487494/i-synthesi-tis-neas-kyvernisis-poioi-mpainoyn-sto-ypoyrgiko-symvoylio/",
+     "published": "2023-06-26"
+    },
+    {
+     "publisher": "tanea.gr",
+     "url": "https://www.tanea.gr/2023/06/27/politics/i-orkomosia-tis-neas-kyvernisis-sto-proedriko-23-ypourgoi-kai-39-anaplirotes-ypourgoi-kai-yfypourgoi/",
+     "published": "2023-06-27"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 131/Α/27-6-2023 (Presidential Decree 79/2023), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-79-2023.html",
+     "published": "2023-06-27"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "appointment",
+   "title": "Eirini Agapidaki sworn in as Alternate Minister of Health (missed the 27 Jun ceremony, COVID-19)",
+   "changes": [
+    {
+     "person": "Ειρήνη Αγαπηδάκη (Eirini Agapidaki)",
+     "post": "Alternate Minister of Health",
+     "rank": "alternate-minister",
+     "from": "2023-07-04",
+     "to": null,
+     "action": "appointed",
+     "note": "Appointed by decree 27 Jun 2023 (PD 79/2023) but absent from the 27 Jun ceremony (COVID); took the oath on 4 Jul 2023."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-tis-anaplirotrias-ypoyrgoy-ygeias/",
+     "published": "2023-07-04"
+    },
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1389063/orkistike-i-eirini-agapidaki-os-anaplirotria-upourgos-ugeias/",
+     "published": "2023-07-04"
+    },
+    {
+     "publisher": "tanea.gr (COVID absence on 27 Jun)",
+     "url": "https://www.tanea.gr/2023/06/27/politics/thetiki-ston-koronaio-i-nea-anaplirotria-yp-ygeias-eirini-agapidaki/",
+     "published": "2023-06-27"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-28",
+   "kind": "resignation",
+   "title": "Notis Mitarakis resigns as Minister of Citizen Protection; Oikonomou moves up, Vroutsis takes sports (same-day oath)",
+   "changes": [
+    {
+     "person": "Νότης Μηταράκης (Notis Mitarakis)",
+     "post": "Minister of Citizen Protection",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2023-07-28",
+     "action": "left"
+    },
+    {
+     "person": "Γιάννης Οικονόμου (Giannis Oikonomou)",
+     "post": "Alternate Minister of Education, Religious Affairs and Sports (sports)",
+     "rank": "alternate-minister",
+     "from": "2023-06-27",
+     "to": "2023-07-28",
+     "action": "moved"
+    },
+    {
+     "person": "Γιάννης Οικονόμου (Giannis Oikonomou)",
+     "post": "Minister of Citizen Protection",
+     "rank": "minister",
+     "from": "2023-07-28",
+     "to": "2024-01-04",
+     "action": "moved"
+    },
+    {
+     "person": "Γιάννης Βρούτσης (Giannis Vroutsis)",
+     "post": "Alternate Minister of Education, Religious Affairs and Sports (sports)",
+     "rank": "alternate-minister",
+     "from": "2023-07-28",
+     "to": null,
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-ypoyrgon/",
+     "published": "2023-07-28"
+    },
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/375411/paraitithike-o-notis-mitarakis",
+     "published": "2023-07-28"
+    },
+    {
+     "publisher": "tovima.gr",
+     "url": "https://www.tovima.gr/2023/07/28/politics/paraitithike-o-apo-ypourgos-o-notis-mitarakis/",
+     "published": "2023-07-28"
+    },
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/orkistikan-oikonomoy-broytsis",
+     "published": "2023-07-28"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 133/Α/28-7-2023 (Presidential Decree 80/2023), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-80-2023.html",
+     "published": "2023-07-28"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 134/Α/28-7-2023 (Presidential Decree 81/2023), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-81-2023.html",
+     "published": "2023-07-28"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-28",
+   "kind": "resignation",
+   "title": "Nikos Chardalias leaves as Deputy Minister of Defence to run for Attica Region governor",
+   "changes": [
+    {
+     "person": "Νίκος Χαρδαλιάς (Nikos Chardalias)",
+     "post": "Deputy Minister of National Defence",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2023-08-28",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Government Gazette ΦΕΚ 143/Α/28-8-2023 (Presidential Decree 85/2023), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-85-2023.html",
+     "published": "2023-08-28"
+    },
+    {
+     "publisher": "parapolitika.gr (farewell ceremony 28 Aug)",
+     "url": "https://www.parapolitika.gr/politiki/article/1299163/nikos-hardalias-se-egardio-klima-i-teleti-gia-tin-apohorisi-tou-apo-to-upourgeio-ethnikis-amunas-eikones/",
+     "published": "2023-08-28"
+    },
+    {
+     "publisher": "skai.gr (last day, 27 Aug)",
+     "url": "https://www.skai.gr/news/politics/xardalias-kleinei-simera-enas-kyklos-kathikontos",
+     "published": "2023-08-27"
+    },
+    {
+     "publisher": "tanea.gr",
+     "url": "https://www.tanea.gr/2023/08/27/politics/government/xardalias-stoixima-na-ypireto-tous-polites-me-prosilosi/",
+     "published": "2023-08-27"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-11",
+   "kind": "resignation",
+   "title": "Miltiadis Varvitsiotis resigns as Minister of Shipping (Blue Horizon remarks)",
+   "changes": [
+    {
+     "person": "Μιλτιάδης Βαρβιτσιώτης (Miltiadis Varvitsiotis)",
+     "post": "Minister of Shipping and Island Policy",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2023-09-11",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/381473/neos-ypourgos-naftilias-o-xristos-stylianidis",
+     "published": "2023-09-11"
+    },
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/507873/o-christos-stylianidis-neos-ypourgos-naftilias/",
+     "published": "2023-09-11"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 151/Α/11-9-2023 (Presidential Decree 86/2023), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-86-2023.html",
+     "published": "2023-09-11"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "appointment",
+   "title": "Christos Stylianidis sworn in as Minister of Shipping and Island Policy",
+   "changes": [
+    {
+     "person": "Χρήστος Στυλιανίδης (Christos Stylianidis)",
+     "post": "Minister of Shipping and Island Policy",
+     "rank": "minister",
+     "from": "2023-09-12",
+     "to": "2025-03-15",
+     "action": "appointed",
+     "note": "Decree (PD 87/2023) dated 11 Sep 2023; oath 12 Sep 2023."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "iefimerida.gr (English edition)",
+     "url": "https://www.iefimerida.gr/english/christos-stylianides-takes-over-shipping",
+     "published": "2023-09-12"
+    },
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/i-epistrofi-stylianidi-sto-ypoyrgiko",
+     "published": "2023-09-11"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 151/Α/11-9-2023 (Presidential Decree 87/2023), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-87-2023.html",
+     "published": "2023-09-11"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-04",
+   "kind": "reshuffle",
+   "title": "Mini reshuffle: Chrysochoidis to Citizen Protection, Georgiadis to Health, Michailidou to Labour; Marinakis upgraded (announced 3 Jan, oath 4 Jan 2024)",
+   "changes": [
+    {
+     "person": "Κώστας Κατσαφάδος (Kostas Katsafados)",
+     "post": "Deputy Minister of Citizen Protection",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "left"
+    },
+    {
+     "person": "Γιάννης Οικονόμου (Giannis Oikonomou)",
+     "post": "Minister of Citizen Protection",
+     "rank": "minister",
+     "from": "2023-07-28",
+     "to": "2024-01-04",
+     "action": "left"
+    },
+    {
+     "person": "Δόμνα Μιχαηλίδου (Domna Michailidou)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "moved"
+    },
+    {
+     "person": "Παύλος Μαρινάκης (Pavlos Marinakis)",
+     "post": "Deputy Minister to the Prime Minister and Government Spokesperson",
+     "rank": "deputy-minister",
+     "from": "2024-01-04",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Μιχάλης Χρυσοχοΐδης (Michalis Chrysochoidis)",
+     "post": "Minister of Citizen Protection",
+     "rank": "minister",
+     "from": "2024-01-04",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Άδωνις Γεωργιάδης (Adonis Georgiadis)",
+     "post": "Minister of Health",
+     "rank": "minister",
+     "from": "2024-01-04",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Μιχάλης Χρυσοχοΐδης (Michalis Chrysochoidis)",
+     "post": "Minister of Health",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "moved"
+    },
+    {
+     "person": "Άδωνις Γεωργιάδης (Adonis Georgiadis)",
+     "post": "Minister of Labour and Social Security",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "moved"
+    },
+    {
+     "person": "Δόμνα Μιχαηλίδου (Domna Michailidou)",
+     "post": "Minister of Labour and Social Security",
+     "rank": "minister",
+     "from": "2024-01-04",
+     "to": "2024-06-14",
+     "action": "moved"
+    },
+    {
+     "person": "Παύλος Μαρινάκης (Pavlos Marinakis)",
+     "post": "Government Spokesperson",
+     "rank": "spokesperson",
+     "from": "2023-06-27",
+     "to": "2024-01-04",
+     "action": "moved"
+    },
+    {
+     "person": "Ανδρέας Νικολακόπουλος (Andreas Nikolakopoulos)",
+     "post": "Deputy Minister of Citizen Protection",
+     "rank": "deputy-minister",
+     "from": "2024-01-04",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Ιωάννα Λυτρίβη (Ioanna Lytrivi)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports (vocational education)",
+     "rank": "deputy-minister",
+     "from": "2024-01-04",
+     "to": "2025-03-15",
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr (announcement 3 Jan)",
+     "url": "https://www.protothema.gr/politics/article/1452065/anashimatismos-hrusohoidis-sto-prostasias-tou-politi-domna-mihailidou-sto-ergasias-deite-tis-allages",
+     "published": "2024-01-03"
+    },
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-ypoyrgon-2/",
+     "published": "2024-01-04"
+    },
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1333170/to-paraskinio-tis-orkomosias-ton-neon-upourgon-oi-kautoi-fakeloi-sta-upourgeia-prostasias-tou-politi-kai-ugeias-eikones/",
+     "published": "2024-01-04"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 1/Α/4-1-2024 (Presidential Decree 1/2024), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-1-2024.html",
+     "published": "2024-01-03"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 2/Α/4-1-2024 (Presidential Decree 2/2024), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-2-2024.html",
+     "published": "2024-01-03"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-28",
+   "kind": "resignation",
+   "title": "Minister of State Stavros Papastavrou and Deputy Minister to the PM Giannis Bratakos resign",
+   "changes": [
+    {
+     "person": "Γιάννης Μπρατάκος (Giannis Bratakos)",
+     "post": "Deputy Minister to the Prime Minister (and Director of the PM's Office)",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-03-28",
+     "action": "left"
+    },
+    {
+     "person": "Σταύρος Παπασταύρου (Stavros Papastavrou)",
+     "post": "Minister of State",
+     "rank": "minister-of-state",
+     "from": "2023-06-27",
+     "to": "2024-03-28",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1481841/paraitithikan-bratakos-kai-papastaurou/",
+     "published": "2024-03-28"
+    },
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/412223/to-paraskinio-tis-paraitisis-papastayrou-bratakou",
+     "published": "2024-03-28"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 46/Α/28-3-2024 (Presidential Decree 16/2024), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-16-2024.html",
+     "published": "2024-03-28"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "reshuffle",
+   "title": "Post-European-election reshuffle (announced and sworn 14 Jun 2024): 5 ministers, 11 deputy ministers; 15 people leave their posts",
+   "changes": [
+    {
+     "person": "Μάξιμος Σενετάκης (Maximos Senetakis)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Χριστίνα Αλεξοπούλου (Christina Alexopoulou)",
+     "post": "Deputy Minister of Infrastructure and Transport",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Στάθης Κωνσταντινίδης (Stathis Konstantinidis)",
+     "post": "Deputy Minister of Interior (Macedonia-Thrace)",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Χάρης Θεοχάρης (Charis Theocharis)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Σταύρος Κελέτσης (Stavros Keletsis)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Γιάννης Παππάς (Giannis Pappas)",
+     "post": "Deputy Minister of Shipping and Island Policy",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Μαρία Κεφάλα (Maria Kefala)",
+     "post": "Deputy Minister of Social Cohesion and Family",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Κώστας Σκρέκας (Kostas Skrekas)",
+     "post": "Minister of Development",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Δόμνα Μιχαηλίδου (Domna Michailidou)",
+     "post": "Minister of Labour and Social Security",
+     "rank": "minister",
+     "from": "2024-01-04",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Δημήτρης Καιρίδης (Dimitris Kairidis)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Λευτέρης Αυγενάκης (Lefteris Avgenakis)",
+     "post": "Minister of Rural Development and Food",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "left"
+    },
+    {
+     "person": "Θοδωρής Λιβάνιος (Thodoris Livanios)",
+     "post": "Alternate Minister of Interior",
+     "rank": "alternate-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "moved"
+    },
+    {
+     "person": "Χρίστος Δήμας (Christos Dimas)",
+     "post": "Deputy Minister of Culture",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "moved"
+    },
+    {
+     "person": "Βασίλης Σπανάκης (Vasilis Spanakis)",
+     "post": "Deputy Minister of Interior (local government)",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2026-11-13",
+     "action": "moved"
+    },
+    {
+     "person": "Βασίλης Σπανάκης (Vasilis Spanakis)",
+     "post": "Deputy Minister of Labour and Social Security",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "moved"
+    },
+    {
+     "person": "Χρίστος Δήμας (Christos Dimas)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Θοδωρής Λιβάνιος (Thodoris Livanios)",
+     "post": "Minister of Interior",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Νίκη Κεραμέως (Niki Kerameus)",
+     "post": "Minister of Interior",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2024-06-14",
+     "action": "moved"
+    },
+    {
+     "person": "Νίκη Κεραμέως (Niki Kerameus)",
+     "post": "Minister of Labour and Social Security",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Ιάσονας Φωτήλας (Iasonas Fotilas)",
+     "post": "Deputy Minister of Culture",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Ζωή Ράπτη (Zoi Rapti)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Βασίλης Οικονόμου (Vasilis Oikonomou)",
+     "post": "Deputy Minister of Infrastructure and Transport",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Γκιουλέκας (Kostas Gkioulekas)",
+     "post": "Deputy Minister of Interior (Macedonia-Thrace)",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Καραγκούνης (Kostas Karagounis)",
+     "post": "Deputy Minister of Labour and Social Security",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Χρήστος Κέλλας (Christos Kellas)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2026-04-03",
+     "action": "appointed"
+    },
+    {
+     "person": "Στέφανος Γκίκας (Stefanos Gkikas)",
+     "post": "Deputy Minister of Shipping and Island Policy",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κατερίνα Παπακώστα (Katerina Papakosta)",
+     "post": "Deputy Minister of Social Cohesion and Family",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Γιώργος Μυλωνάκης (Giorgos Mylonakis)",
+     "post": "Deputy Minister to the Prime Minister",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Τάκης Θεοδωρικάκος (Takis Theodorikakos)",
+     "post": "Minister of Development",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Παναγιωτόπουλος (Nikos Panagiotopoulos)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Τσιάρας (Kostas Tsiaras)",
+     "post": "Minister of Rural Development and Food",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": "2026-04-03",
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "cnn.gr (oath, full list)",
+     "url": "https://www.cnn.gr/politiki/story/424473/live-i-orkomosia-ton-neon-melon-tis-kyvernisis-sto-proedriko-megaro",
+     "published": "2024-06-14"
+    },
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-ypoyrgon-3/",
+     "published": "2024-06-14"
+    },
+    {
+     "publisher": "powergame.gr (full roster)",
+     "url": "https://www.powergame.gr/politiki/673563/anaschimatismos-afto-einai-to-neo-kyvernitiko-schima/",
+     "published": "2024-06-14"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 90/Α/14-6-2024 (resignations) (Presidential Decree 31/2024), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-31-2024.html",
+     "published": "2024-06-14"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 91/Α/14-6-2024 (appointments) (Presidential Decree 32/2024), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-32-2024.html",
+     "published": "2024-06-14"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-17",
+   "kind": "resignation",
+   "title": "Deputy Foreign Minister Kostas Frangogiannis resigns (personal reasons)",
+   "changes": [
+    {
+     "person": "Κώστας Φραγκογιάννης (Kostas Frangogiannis)",
+     "post": "Deputy Minister of Foreign Affairs (economic diplomacy and outward orientation)",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-01-17",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1589006/paraitithike-o-ufupourgos-exoterikon-kostas-fragogiannis-sti-thesi-tou-o-tasos-hatzivasileiou",
+     "published": "2025-01-17"
+    },
+    {
+     "publisher": "mfa.gr",
+     "url": "https://www.mfa.gr/dilosi-ypourgou-exoterikon-giorgou-gerapetriti-schetika-me-tin-paraitisi-tou-yfypourgou-exoterikon-kosta-fragkogianni-17-01-2025/",
+     "published": "2025-01-17"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 5/Α/17-1-2025 (Presidential Decree 2/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-2-2025.html",
+     "published": "2025-01-17"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-20",
+   "kind": "appointment",
+   "title": "Tasos Chatzivasileiou sworn in as Deputy Minister of Foreign Affairs",
+   "changes": [
+    {
+     "person": "Τάσος Χατζηβασιλείου (Tasos Chatzivasileiou)",
+     "post": "Deputy Minister of Foreign Affairs (economic diplomacy and outward orientation)",
+     "rank": "deputy-minister",
+     "from": "2025-01-20",
+     "to": "2025-06-27",
+     "action": "appointed",
+     "note": "Decree (PD 3/2025) dated 17 Jan 2025; oath and handover 20 Jan 2025."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "naftemporiki.gr (oath and handover 20 Jan)",
+     "url": "https://www.naftemporiki.gr/politics/1887742/ypex-teleti-paradosis-paralavis-ton-yfypoyrgon-fragkogianni-kai-chatzivasileioy-paroysia-gerapetriti/",
+     "published": "2025-01-20"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 5/Α/17-1-2025 (Presidential Decree 3/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-3-2025.html",
+     "published": "2025-01-17"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "resignation",
+   "title": "Deputy Minister Christos Triantopoulos resigns over the Tempi inquiry (intent announced 6 Feb 2025)",
+   "changes": [
+    {
+     "person": "Χρήστος Τριαντόπουλος (Christos Triantopoulos)",
+     "post": "Deputy Minister of Climate Crisis and Civil Protection",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-04",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "cnn.gr (resignation announced in Parliament)",
+     "url": "https://www.cnn.gr/politiki/story/465669/paraitithike-o-xristos-triantopoulos",
+     "published": "2025-03-04"
+    },
+    {
+     "publisher": "cnn.gr (intent to resign)",
+     "url": "https://www.cnn.gr/politiki/story/461596/paraiteitai-o-xristos-triantopoulos",
+     "published": "2025-02-06"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 30/Α/4-3-2025 (Presidential Decree 18/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-18-2025.html",
+     "published": "2025-03-04"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-15",
+   "kind": "reshuffle",
+   "title": "Major reshuffle (announced 14 Mar, oath 15 Mar 2025): Hatzidakis becomes Deputy PM, Pierrakakis Finance, Papastavrou returns; 4 ministers and 10 deputy ministers leave",
+   "changes": [
+    {
+     "person": "Ανδρέας Νικολακόπουλος (Andreas Nikolakopoulos)",
+     "post": "Deputy Minister of Citizen Protection",
+     "rank": "deputy-minister",
+     "from": "2024-01-04",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Άννα Μάνη-Παπαδημητρίου (Anna Mani-Papadimitriou)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Ζωή Ράπτη (Zoi Rapti)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Ζέττα Μακρή (Zetta Makri)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Ιωάννα Λυτρίβη (Ioanna Lytrivi)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports (vocational education)",
+     "rank": "deputy-minister",
+     "from": "2024-01-04",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Αλεξάνδρα Σδούκου (Alexandra Sdoukou)",
+     "post": "Deputy Minister of Environment and Energy",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Βασίλης Οικονόμου (Vasilis Oikonomou)",
+     "post": "Deputy Minister of Infrastructure and Transport",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Πάνος Τσακλόγλου (Panos Tsakloglou)",
+     "post": "Deputy Minister of Labour and Social Security",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Σοφία Βούλτεψη (Sofia Voultepsi)",
+     "post": "Deputy Minister of Migration and Asylum",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Κατερίνα Παπακώστα (Katerina Papakosta)",
+     "post": "Deputy Minister of Social Cohesion and Family",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Θόδωρος Σκυλακάκης (Thodoros Skylakakis)",
+     "post": "Minister of Environment and Energy",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Χρήστος Σταϊκούρας (Christos Staikouras)",
+     "post": "Minister of Infrastructure and Transport",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Νίκος Παναγιωτόπουλος (Nikos Panagiotopoulos)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Χρήστος Στυλιανίδης (Christos Stylianidis)",
+     "post": "Minister of Shipping and Island Policy",
+     "rank": "minister",
+     "from": "2023-09-12",
+     "to": "2025-03-15",
+     "action": "left"
+    },
+    {
+     "person": "Κωνσταντίνος Κυρανάκης (Konstantinos Kyranakis)",
+     "post": "Alternate Minister of Infrastructure and Transport (transport)",
+     "rank": "alternate-minister",
+     "from": "2025-03-15",
+     "to": "2026-06-12",
+     "action": "moved"
+    },
+    {
+     "person": "Κωνσταντίνος Κυρανάκης (Konstantinos Kyranakis)",
+     "post": "Deputy Minister of Digital Governance",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Γιώργος Κώτσηρας (Giorgos Kotsiras)",
+     "post": "Deputy Minister of Foreign Affairs",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Γιάννης Κεφαλογιάννης (Giannis Kefalogiannis)",
+     "post": "Deputy Minister of National Defence",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Γιώργος Κώτσηρας (Giorgos Kotsiras)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2026-06-12",
+     "action": "moved"
+    },
+    {
+     "person": "Χρίστος Δήμας (Christos Dimas)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Έλενα Ράπτη (Elena Rapti)",
+     "post": "Deputy Minister of Social Cohesion and Family",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Έλενα Ράπτη (Elena Rapti)",
+     "post": "Deputy Minister of Tourism",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Βασίλης Κικίλιας (Vasilis Kikilias)",
+     "post": "Minister of Climate Crisis and Civil Protection",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Γιάννης Κεφαλογιάννης (Giannis Kefalogiannis)",
+     "post": "Minister of Climate Crisis and Civil Protection",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": "2026-04-03",
+     "action": "moved"
+    },
+    {
+     "person": "Κυριάκος Πιερρακάκης (Kyriakos Pierrakakis)",
+     "post": "Minister of Education, Religious Affairs and Sports",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Σοφία Ζαχαράκη (Sofia Zacharaki)",
+     "post": "Minister of Education, Religious Affairs and Sports",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Χρίστος Δήμας (Christos Dimas)",
+     "post": "Minister of Infrastructure and Transport",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Μάκης Βορίδης (Makis Voridis)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": "2025-06-27",
+     "action": "moved"
+    },
+    {
+     "person": "Κυριάκος Πιερρακάκης (Kyriakos Pierrakakis)",
+     "post": "Minister of National Economy and Finance",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Κωστής Χατζηδάκης (Kostis Hatzidakis)",
+     "post": "Minister of National Economy and Finance (titled Minister of Finance at the time)",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Βασίλης Κικίλιας (Vasilis Kikilias)",
+     "post": "Minister of Shipping and Island Policy",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Σοφία Ζαχαράκη (Sofia Zacharaki)",
+     "post": "Minister of Social Cohesion and Family",
+     "rank": "minister",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Κωστής Χατζηδάκης (Kostis Hatzidakis)",
+     "post": "Deputy Prime Minister (Vice President of the Government); appointed by decree also as Minister of State",
+     "rank": "minister-of-state",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Μάκης Βορίδης (Makis Voridis)",
+     "post": "Minister of State",
+     "rank": "minister-of-state",
+     "from": "2023-06-27",
+     "to": "2025-03-15",
+     "action": "moved"
+    },
+    {
+     "person": "Γιάννης Λαμπρόπουλος (Giannis Lampropoulos)",
+     "post": "Deputy Minister of Citizen Protection",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Κατσαφάδος (Kostas Katsafados)",
+     "post": "Deputy Minister of Climate Crisis and Civil Protection",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government after leaving the Citizen Protection deputy post on 4 Jan 2024."
+    },
+    {
+     "person": "Λάζαρος Τσαβδαρίδης (Lazaros Tsavdaridis)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2026-11-12",
+     "action": "appointed"
+    },
+    {
+     "person": "Αρίστος Δοξιάδης (Aristos Doxiadis)",
+     "post": "Deputy Minister of Development (research and innovation)",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2025-03-16",
+     "action": "appointed"
+    },
+    {
+     "person": "Χρήστος Μπουκώρος (Christos Boukoros)",
+     "post": "Deputy Minister of Digital Governance",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2025-06-27",
+     "action": "appointed"
+    },
+    {
+     "person": "Κώστας Βλάσης (Kostas Vlasis)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Παπαϊωάννου (Nikos Papaioannou)",
+     "post": "Deputy Minister of Education, Religious Affairs and Sports (tertiary education)",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Νίκος Τσάφος (Nikos Tsafos)",
+     "post": "Deputy Minister of Environment and Energy (energy)",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Γιάννης Λοβέρδος (Giannis Loverdos)",
+     "post": "Deputy Minister of Foreign Affairs (diaspora)",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Άννα Ευθυμίου (Anna Efthymiou)",
+     "post": "Deputy Minister of Labour and Social Security",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Σέβη Βολουδάκη (Sevi Voloudaki)",
+     "post": "Deputy Minister of Migration and Asylum",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Θανάσης Δαβάκης (Thanasis Davakis)",
+     "post": "Deputy Minister of National Defence",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Άννα Καραμανλή (Anna Karamanli)",
+     "post": "Deputy Minister of Tourism",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Σταύρος Παπασταύρου (Stavros Papastavrou)",
+     "post": "Minister of Environment and Energy",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government after resigning as Minister of State on 28 Mar 2024."
+    },
+    {
+     "person": "Δόμνα Μιχαηλίδου (Domna Michailidou)",
+     "post": "Minister of Social Cohesion and Family",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government after leaving on 14 Jun 2024."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "tovima.gr (announcement and full roster, 14 Mar)",
+     "url": "https://www.tovima.gr/2025/03/14/politics/ayti-einai-i-synthesi-tis-neas-kyvernisis-ola-ta-onomata/",
+     "published": "2025-03-14"
+    },
+    {
+     "publisher": "tanea.gr (list of those leaving)",
+     "url": "https://www.tanea.gr/2025/03/14/politics/anasximatismos-13-ypourgoi-kai-yfypourgoi-ektos-kyvernisis/",
+     "published": "2025-03-14"
+    },
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-ypoyrgon-kai-yfypoyrgon-tis-kyvernisis/",
+     "published": "2025-03-15"
+    },
+    {
+     "publisher": "newmoney.gr (oath report)",
+     "url": "https://www.newmoney.gr/roh/politiki/anaschimatismos-se-ligi-ora-i-orkomosia-tis-kivernisis-akolouthi-to-ipourgiko-simvoulio/",
+     "published": "2025-03-15"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 44/Α/15-3-2025 (resignations) (Presidential Decree 26/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-26-2025.html",
+     "published": "2025-03-14"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 44/Α/15-3-2025 (appointments) (Presidential Decree 27/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-27-2025.html",
+     "published": "2025-03-14"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-16",
+   "kind": "resignation",
+   "title": "Aristos Doxiadis resigns about 33 hours after being sworn in as Deputy Minister of Development",
+   "changes": [
+    {
+     "person": "Αρίστος Δοξιάδης (Aristos Doxiadis)",
+     "post": "Deputy Minister of Development (research and innovation)",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2025-03-16",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "tovima.gr",
+     "url": "https://www.tovima.gr/2025/03/16/politics/paraitithike-o-aristos-doksiadis/",
+     "published": "2025-03-16"
+    },
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/467535/paraitithike-o-yfypourgos-anaptyksis-aristos-doksiadis-epikaleitai-anithiko-polemo",
+     "published": "2025-03-16"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 45/Α/17-3-2025 (Presidential Decree 28/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-28-2025.html",
+     "published": "2025-03-17"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-21",
+   "kind": "appointment",
+   "title": "Stavros Kalafatis sworn in as Deputy Minister of Development (research and innovation)",
+   "changes": [
+    {
+     "person": "Σταύρος Καλαφάτης (Stavros Kalafatis)",
+     "post": "Deputy Minister of Development (research and innovation)",
+     "rank": "deputy-minister",
+     "from": "2025-03-21",
+     "to": null,
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1532595/o-stauros-kalafatis-neos-ufupourgos-energeias-kai-kainotomias/",
+     "published": "2025-03-21"
+    },
+    {
+     "publisher": "ertnews.gr (oath)",
+     "url": "https://www.ertnews.gr/eidiseis/orkistike-neos-yfypourgos-anaptyksis-o-stayros-kalafatis/",
+     "published": "2025-03-21"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 47/Β/21-3-2025 (Presidential Decree 29/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-29-2025.html",
+     "published": "2025-03-21"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "resignation",
+   "title": "OPEKEPE case: Minister Voridis and Deputy Ministers Chatzivasileiou, Stamenitis, Boukoros resign",
+   "changes": [
+    {
+     "person": "Χρήστος Μπουκώρος (Christos Boukoros)",
+     "post": "Deputy Minister of Digital Governance",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2025-06-27",
+     "action": "left"
+    },
+    {
+     "person": "Τάσος Χατζηβασιλείου (Tasos Chatzivasileiou)",
+     "post": "Deputy Minister of Foreign Affairs (economic diplomacy and outward orientation)",
+     "rank": "deputy-minister",
+     "from": "2025-01-20",
+     "to": "2025-06-27",
+     "action": "left"
+    },
+    {
+     "person": "Διονύσης Σταμενίτης (Dionysis Stamenitis)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-06-27",
+     "action": "left"
+    },
+    {
+     "person": "Μάκης Βορίδης (Makis Voridis)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": "2025-06-27",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1660842/paraitithike-o-makis-voridis-apo-ti-thesi-tou-upourgou-metanasteusis/",
+     "published": "2025-06-27"
+    },
+    {
+     "publisher": "tovima.gr",
+     "url": "https://www.tovima.gr/2025/06/27/politics/opekepe-paraitithikan-voridis-xatzivasileiou-stamenitis-mpoukoros-stratakos/",
+     "published": "2025-06-27"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 110/Α/27-6-2025 (Presidential Decree 57/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-57-2025.html",
+     "published": "2025-06-27"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-30",
+   "kind": "reshuffle",
+   "title": "Mini reshuffle after the OPEKEPE resignations (announced 28 Jun, oath 30 Jun 2025): Plevris Migration + 3 deputy ministers",
+   "changes": [
+    {
+     "person": "Χρήστος Δερμεντζόπουλος (Christos Dermentzopoulos)",
+     "post": "Deputy Minister of Digital Governance",
+     "rank": "deputy-minister",
+     "from": "2025-06-30",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Χάρης Θεοχάρης (Charis Theocharis)",
+     "post": "Deputy Minister of Foreign Affairs",
+     "rank": "deputy-minister",
+     "from": "2025-06-30",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government; decree (PD 58/2025) dated 28 Jun 2025, oath 30 Jun."
+    },
+    {
+     "person": "Γιάννης Ανδριανός (Giannis Andrianos)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2025-06-30",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Θάνος Πλεύρης (Thanos Plevris)",
+     "post": "Minister of Migration and Asylum",
+     "rank": "minister",
+     "from": "2025-06-30",
+     "to": null,
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neoy-ypoyrgoy-kai-neon-yfypoyrgon-tis-kyvernisis/",
+     "published": "2025-06-30"
+    },
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/484206/proedriko-megaro-orkomosia-ton-neon-melon-tis-kyvernisis-oi-protes-diloseis",
+     "published": "2025-06-30"
+    },
+    {
+     "publisher": "ertnews.gr",
+     "url": "https://www.ertnews.gr/eidiseis/orkistikan-ta-nea-meli-tis-kyvernisis-pleyris-theoxaris-andrianos-kai-dermentzopoulos/",
+     "published": "2025-06-30"
+    },
+    {
+     "publisher": "ifarsala.gr (announcement 28 Jun)",
+     "url": "https://www.ifarsala.gr/2025/06/28/mini-anaschimatismos-o-plevris-sti-thesi-tou-voridi-kai-treis-neoi-yfypourgoi/",
+     "published": "2025-06-28"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 111/Α/29-6-2025 (Presidential Decree 58/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-58-2025.html",
+     "published": "2025-06-28"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-07",
+   "kind": "resignation",
+   "title": "Deputy Minister of Civil Protection Evangelos Tournas resigns after the fire season; post left unfilled",
+   "changes": [
+    {
+     "person": "Ευάγγελος Τουρνάς (Evangelos Tournas)",
+     "post": "Deputy Minister of Climate Crisis and Civil Protection",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2025-11-07",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/greece/article/1723313/paraitithike-o-ufupourgos-politikis-prostasias-vaggelis-tournas/",
+     "published": "2025-11-07"
+    },
+    {
+     "publisher": "tovima.gr",
+     "url": "https://www.tovima.gr/2025/11/07/politics/o-eyaggelos-tournas-paraitithike-apo-yfypourgos-klimatikis-krisis-kai-politikis-prostasias/",
+     "published": "2025-11-07"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 193/Α/7-11-2025 (Presidential Decree 93/2025), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/pd-93-2025.html",
+     "published": "2025-11-07"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-03",
+   "kind": "resignation",
+   "title": "OPEKEPE case files: Tsiaras, Kefalogiannis, Vartzopoulos and Kellas leave the government (decree PD 16/2026)",
+   "changes": [
+    {
+     "person": "Δημήτρης Βαρτζόπουλος (Dimitris Vartzopoulos)",
+     "post": "Deputy Minister of Health",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2026-04-03",
+     "action": "left"
+    },
+    {
+     "person": "Χρήστος Κέλλας (Christos Kellas)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2026-04-03",
+     "action": "left"
+    },
+    {
+     "person": "Γιάννης Κεφαλογιάννης (Giannis Kefalogiannis)",
+     "post": "Minister of Climate Crisis and Civil Protection",
+     "rank": "minister",
+     "from": "2025-03-15",
+     "to": "2026-04-03",
+     "action": "left"
+    },
+    {
+     "person": "Κώστας Τσιάρας (Kostas Tsiaras)",
+     "post": "Minister of Rural Development and Food",
+     "rank": "minister",
+     "from": "2024-06-14",
+     "to": "2026-04-03",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/527035/paraitithikan-kefalogiannis-tsiaras-kai-vartzopoulos",
+     "published": "2026-04-03"
+    },
+    {
+     "publisher": "protothema.gr (announcement and full roster)",
+     "url": "https://www.protothema.gr/politics/article/1798230/live-oi-anakoinoseis-gia-ton-anashimatismo/",
+     "published": "2026-04-03"
+    },
+    {
+     "publisher": "ertnews.gr (Kellas)",
+     "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/poios-einai-o-makarios-lazaridis-pou-analamvanei-yfypourgos-agrotikis-anaptyksis-kai-trofimon/",
+     "published": "2026-04-03"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 55/Α/3-4-2026 (Presidential Decree 16/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-16-2026.html",
+     "published": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-04",
+   "kind": "reshuffle",
+   "title": "Mini reshuffle after the April 2026 OPEKEPE resignations (announced 3 Apr, oath 4 Apr): Schinas, Tournas, M. Lazaridis",
+   "changes": [
+    {
+     "person": "Μακάριος Λαζαρίδης (Makarios Lazaridis)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2026-04-04",
+     "to": "2026-04-18",
+     "action": "appointed",
+     "note": "Resignation announced Sat 18 Apr 2026; PD 20/2026 accepting it is dated 20 Apr."
+    },
+    {
+     "person": "Ευάγγελος Τουρνάς (Evangelos Tournas)",
+     "post": "Minister of Climate Crisis and Civil Protection",
+     "rank": "minister",
+     "from": "2026-04-04",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government after resigning as deputy minister on 7 Nov 2025."
+    },
+    {
+     "person": "Μαργαρίτης Σχοινάς (Margaritis Schinas)",
+     "post": "Minister of Rural Development and Food",
+     "rank": "minister",
+     "from": "2026-04-04",
+     "to": null,
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-ypoyrgon-kai-yfypoyrgoy-tis-kyvernisis/",
+     "published": "2026-04-04"
+    },
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/527164/stis-11-00-sto-proedriko-oi-orkomosies-sxoina-tourna-kai-lazaridi-poioi-einai-oi-neoi-ypourgoi",
+     "published": "2026-04-04"
+    },
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/1330982/orkistikan-ta-nea-meli-tis-kyvernisis-schoinas-tournas-kai-lazaridis/",
+     "published": "2026-04-04"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 55/Α/3-4-2026 (Presidential Decree 17/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-17-2026.html",
+     "published": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-18",
+   "kind": "resignation",
+   "title": "Deputy Minister Makarios Lazaridis resigns after the degree/CV controversy (announced 18 Apr; decree dated 20 Apr)",
+   "changes": [
+    {
+     "person": "Μακάριος Λαζαρίδης (Makarios Lazaridis)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2026-04-04",
+     "to": "2026-04-18",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "cnn.gr",
+     "url": "https://www.cnn.gr/politiki/story/529313/paraitithike-o-makarios-lazaridis",
+     "published": "2026-04-18"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 60/Α/21-4-2026 (Presidential Decree 20/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-20-2026.html",
+     "published": "2026-04-20"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-21",
+   "kind": "appointment",
+   "title": "Athanasios Kavvadas sworn in as Deputy Minister of Rural Development and Food",
+   "changes": [
+    {
+     "person": "Αθανάσιος Καββαδάς (Athanasios Kavvadas)",
+     "post": "Deputy Minister of Rural Development and Food",
+     "rank": "deputy-minister",
+     "from": "2026-04-21",
+     "to": null,
+     "action": "appointed",
+     "note": "Decree (PD 21/2026) dated 20 Apr 2026; oath 21 Apr."
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neoy-yfypoyrgoy-tis-kyvernisis/",
+     "published": "2026-04-21"
+    },
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1806314/orkistike-neos-ufupourgos-agrotikis-anaptuxis-kai-trofimon-o-athanasios-kavvadas/",
+     "published": "2026-04-21"
+    },
+    {
+     "publisher": "tanea.gr (announcement 20 Apr)",
+     "url": "https://www.tanea.gr/2026/04/20/politics/neos-yfypourgos-agrotikis-anaptyksis-o-athanasios-kavvadas/",
+     "published": "2026-04-20"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 60/Α/21-4-2026 (Presidential Decree 21/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-21-2026.html",
+     "published": "2026-04-20"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-29",
+   "kind": "other",
+   "title": "Deputy Minister of Environment and Energy Nikos Tagaras dies in office",
+   "changes": [
+    {
+     "person": "Νίκος Ταγαράς (Nikos Tagaras)",
+     "post": "Deputy Minister of Environment and Energy",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2026-05-29",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "capital.gr",
+     "url": "https://www.capital.gr/politiki/3995507/pethane-o-ufupourgos-periballontos-kai-energeias-nikos-tagaras/",
+     "published": "2026-05-29"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "reshuffle",
+   "title": "Mini reshuffle (announced 8 Jun, oath 12 Jun 2026): Kotsiras to Transport after Kyranakis becomes ND secretary; Markopoulos, Chatzivasileiou, Soukouli; Papadopoulou becomes permanent service deputy minister",
+   "changes": [
+    {
+     "person": "Κωνσταντίνος Κυρανάκης (Konstantinos Kyranakis)",
+     "post": "Alternate Minister of Infrastructure and Transport (transport)",
+     "rank": "alternate-minister",
+     "from": "2025-03-15",
+     "to": "2026-06-12",
+     "action": "left"
+    },
+    {
+     "person": "Γιώργος Κώτσηρας (Giorgos Kotsiras)",
+     "post": "Alternate Minister of Infrastructure and Transport (transport)",
+     "rank": "alternate-minister",
+     "from": "2026-06-12",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Αλεξάνδρα Παπαδοπούλου (Alexandra Papadopoulou)",
+     "post": "Deputy Minister of Foreign Affairs",
+     "rank": "deputy-minister",
+     "from": "2023-06-27",
+     "to": "2026-06-12",
+     "action": "moved"
+    },
+    {
+     "person": "Γιώργος Κώτσηρας (Giorgos Kotsiras)",
+     "post": "Deputy Minister of National Economy and Finance",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2026-06-12",
+     "action": "moved"
+    },
+    {
+     "person": "Αλεξάνδρα Παπαδοπούλου (Alexandra Papadopoulou)",
+     "post": "Permanent Service (\"Μόνιμη Υπηρεσιακή\") Deputy Minister of Foreign Affairs",
+     "rank": "deputy-minister",
+     "from": "2026-06-12",
+     "to": null,
+     "action": "moved",
+     "note": "New post created 12 Jun 2026 (PD 35/2026); she resigned as ordinary Deputy Minister the same day (PD 34/2026)."
+    },
+    {
+     "person": "Μαριλένα Σούκουλη (Marilena Soukouli)",
+     "post": "Deputy Minister of Environment and Energy",
+     "rank": "deputy-minister",
+     "from": "2026-06-12",
+     "to": null,
+     "action": "appointed"
+    },
+    {
+     "person": "Τάσος Χατζηβασιλείου (Tasos Chatzivasileiou)",
+     "post": "Deputy Minister of Foreign Affairs (European affairs)",
+     "rank": "deputy-minister",
+     "from": "2026-06-12",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government after leaving on 27 Jun 2025."
+    },
+    {
+     "person": "Δημήτρης Μαρκόπουλος (Dimitris Markopoulos)",
+     "post": "Deputy Minister of National Economy and Finance (tax policy)",
+     "rank": "deputy-minister",
+     "from": "2026-06-12",
+     "to": null,
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-melon-tis-kyvernisis-2/",
+     "published": "2026-06-12"
+    },
+    {
+     "publisher": "athensvoice.gr (oath report)",
+     "url": "https://www.athensvoice.gr/epikairotita/politiki-oikonomia/969136/orkistikan-sto-proedriko-megaro-ta-nea-meli-tis-kuvernisis/",
+     "published": "2026-06-12"
+    },
+    {
+     "publisher": "documentonews.gr (announcement 8 Jun)",
+     "url": "https://www.documentonews.gr/article/anakoinothike-o-anaschimatismos-kotsiras-anti-kyranaki-sto-metaforon-ekprosopos-paramenei-o-marinakis/",
+     "published": "2026-06-08"
+    },
+    {
+     "publisher": "alfavita.gr (announcement text)",
+     "url": "https://www.alfavita.gr/politiki/518947_anashimatismos-oi-neoi-ypoyrgoi-kai-yfypoyrgoi-stin-kybernisi-ola-ta-onomata",
+     "published": "2026-06-08"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 92/Β/12-6-2026 (Presidential Decree 34/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-34-2026.html",
+     "published": "2026-06-12"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ 93/Α/12-6-2026 (Presidential Decree 35/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-35-2026.html",
+     "published": "2026-06-12"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "resignation",
+   "title": "Deputy Minister of Development Lazaros Tsavdaridis resigns (daughter's sports-points case); Spanakis's Interior post also vacated by decree PD 71/2026",
+   "changes": [
+    {
+     "person": "Λάζαρος Τσαβδαρίδης (Lazaros Tsavdaridis)",
+     "post": "Deputy Minister of Development",
+     "rank": "deputy-minister",
+     "from": "2025-03-15",
+     "to": "2026-11-12",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1909507/paraitithike-o-ufupourgos-anaptuxis-lazaros-tsavdaridis/",
+     "published": "2026-11-12"
+    },
+    {
+     "publisher": "in.gr",
+     "url": "https://www.in.gr/2026/11/12/politics/epikairotita/paraitithike-o-yfypourgos-anaptyksis-lazaros-tsavdaridis/",
+     "published": "2026-11-12"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ Β 186/13-11-2026 (Presidential Decree 71/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-71-2026.html",
+     "published": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "reshuffle",
+   "title": "Mini reshuffle after Tsavdaridis: Spanakis to Development, Liakos new at Interior, Vartzopoulos returns to Health",
+   "changes": [
+    {
+     "person": "Βασίλης Σπανάκης (Vasilis Spanakis)",
+     "post": "Deputy Minister of Development (General Secretariat of Commerce)",
+     "rank": "deputy-minister",
+     "from": "2026-11-13",
+     "to": null,
+     "action": "moved"
+    },
+    {
+     "person": "Βασίλης Σπανάκης (Vasilis Spanakis)",
+     "post": "Deputy Minister of Interior (local government)",
+     "rank": "deputy-minister",
+     "from": "2024-06-14",
+     "to": "2026-11-13",
+     "action": "moved"
+    },
+    {
+     "person": "Δημήτρης Βαρτζόπουλος (Dimitris Vartzopoulos)",
+     "post": "Deputy Minister of Health (mental health)",
+     "rank": "deputy-minister",
+     "from": "2026-11-13",
+     "to": null,
+     "action": "appointed",
+     "note": "Returning to government after leaving on 3 Apr 2026 (case archived)."
+    },
+    {
+     "person": "Βαγγέλης Λιάκος (Vangelis Liakos)",
+     "post": "Deputy Minister of Interior",
+     "rank": "deputy-minister",
+     "from": "2026-11-13",
+     "to": "2026-11-28",
+     "action": "appointed"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "presidency.gr",
+     "url": "https://www.presidency.gr/orkomosia-neon-melon-tis-kyvernisis-3/",
+     "published": "2026-11-13"
+    },
+    {
+     "publisher": "alfavita.gr",
+     "url": "https://www.alfavita.gr/politiki/568011_orkistikan-ta-nea-meli-tis-kybernisis-oi-allages-sto-kybernitiko-shima",
+     "published": "2026-11-13"
+    },
+    {
+     "publisher": "reader.gr",
+     "url": "https://www.reader.gr/politiki/orkistikan-ta-nea-meli-tis-kybernisis-sto-proedriko-megaro-oi-allages-sta-ypoyrgeia/669219",
+     "published": "2026-11-13"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ Α 187/13-11-2026 (Presidential Decree 72/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-72-2026.html",
+     "published": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "resignation",
+   "title": "Deputy Minister of Interior Vangelis Liakos resigns after 15 days in office (decree PD 79/2026 dated 30 Nov)",
+   "changes": [
+    {
+     "person": "Βαγγέλης Λιάκος (Vangelis Liakos)",
+     "post": "Deputy Minister of Interior",
+     "rank": "deputy-minister",
+     "from": "2026-11-13",
+     "to": "2026-11-28",
+     "action": "left"
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "protothema.gr",
+     "url": "https://www.protothema.gr/politics/article/1918457/paraitithike-o-vaggelis-liakos-gia-tis-apeutheias-anatheseis-sto-logistiko-grafeio-ton-adelfon-tou/",
+     "published": "2026-11-28"
+    },
+    {
+     "publisher": "Government Gazette ΦΕΚ Α 206/30-11-2026 (Presidential Decree 79/2026), via e-nomothesia.gr mirror",
+     "url": "https://www.e-nomothesia.gr/kubernese/proedriko-diatagma-79-2026.html",
+     "published": "2026-11-30"
+    },
+    {
+     "publisher": "government.gov.gr (current composition page, no replacement for Interior as of 8 Dec 2026)",
+     "url": "https://government.gov.gr/kivernisi/",
+     "published": "2026-12-08"
+    }
+   ]
+  }
+ ],
+ "notes": "METHOD. Every date was read on the page itself (published date and text), not from a search summary. The backbone is the sequence of Presidential Decrees (Government Gazette, ΦΕΚ) accepting resignations and appointing ministers, cross-checked against complete cabinet lists in the press (26 Jun 2023, 14 Jun 2024, 14 Mar 2025, 3 Apr 2026) and against the official composition page government.gov.gr/kivernisi (dated 8 Dec 2026). A diff of those lists found no member who is not covered by an event below. The decree texts were read through the e-nomothesia.gr mirror of the Gazette (not on your list; it only republishes the ΦΕΚ text, and each decree is cited with its ΦΕΚ number). Presidency swearing-in pages on presidency.gr are cited wherever they exist. The decree index on that mirror may be incomplete.\n\nDATE CONVENTION. A 'from' date is the day of the oath (swearing-in); a 'to' date is the day the resignation was submitted/announced, or the oath date of the successor when the person moves post. For people who change post at one event, two change rows are given (action 'moved' on the old post with 'to', and on the new post with 'from'). Decree dates differ slightly from oath dates: 27 Jun 2023 decree/ oath same day, except Agapidaki (decree 27 Jun, oath 4 Jul 2023); Stylianidis decree 11 Sep, oath 12 Sep 2023; Jan 2024 decrees 3 Jan, oath 4 Jan; Chatzivasileiou decree 17 Jan, oath 20 Jan 2025; Mar 2025 decrees 14 Mar, oath 15 Mar; Plevris et al. decree 28 Jun, oath 30 Jun 2025; Schinas et al. decree 3 Apr, oath 4 Apr 2026; Kavvadas decree 20 Apr, oath 21 Apr 2026; Spanakis/Liakos/Vartzopoulos decrees 12 Nov, oath 13 Nov 2026. The June 2026 decrees (PD 34/35) are dated 12 Jun, the oath day (announced 8 Jun). The people who were not new to government are marked 'moved'; people who return after a gap are marked 'appointed' with a note.\n\nEXCLUDED. The Prime Minister (Mitsotakis, appointed PD 76/2023, 26 Jun 2023). The caretaker Sarmas government (sworn 26 May 2023, resignations accepted by PD 78/2023 on 27 Jun 2023). Secretaries-general and party posts (Skrekas, Mitarakis, Kyranakis as ND secretary, etc.).\n\nUNCONFIRMED OR CONFLICTING.\n1) Mar 2025 leavers not named in PD 26/2025: Zoi Rapti, Anna Mani-Papadimitriou, Panos Tsakloglou, Sofia Voultepsi, Katerina Papakosta and Alexandra Sdoukou are dated 15 Mar 2025 from the ta Nea / in.gr lists of those who 'stay out' and from the roster diff; a separate decree for them was not found in the index. PD 26/2025 does list 16 others (Hatzidakis, Pierrakakis, Staikouras, Skylakakis, Panagiotopoulos, Zacharaki, Stylianidis, Kikilias, Voridis, Dimas, Kotsiras, Kefalogiannis, Makri, Lytrivi, Nikolakopoulos, V. Oikonomou).\n2) ta Nea (14 Mar 2025) labels Stylianidis 'Minister of Climate Crisis'; he was Minister of Shipping (PD 26/2025, 14 Jun 2024 list). Treated as a labelling error in that article.\n3) Triantopoulos: intent to resign reported 6 Feb 2025 (CNN), resignation announced in Parliament 4 Mar 2025 and accepted by PD 18/2025 the same day. Event dated 4 Mar. \n4) Doxiadis: sworn 15 Mar, resigned 16 Mar 2025 evening (CNN, To Vima); PD 28/2025 accepting it is dated 17 Mar. Some outlets say '48 hours' (Protothema) or '33 hours' (Naftemporiki).\n5) Chardalias: no page shows the formal submission date. The decree (PD 85/2023) is dated 28 Aug 2023; skai.gr/ta Nea of 27 Aug describe 27 Aug as his last day, parapolitika.gr reports the farewell ceremony on 28 Aug. Event dated 28 Aug 2023.\n6) Lazaridis: resignation announced Sat 18 Apr 2026 (CNN); the decree accepting it (PD 20/2026) is dated 20 Apr. Event dated 18 Apr.\n7) Kellas: ertnews says he resigned; larisanew (3 Apr, midday) said he was expected to resign within hours; the decree PD 16/2026 of 3 Apr names him with Tsiaras, Kefalogiannis and Vartzopoulos.\n8) Tagaras died 29 May 2026 (capital.gr, 22:03). No decree on his post was found. His seat was filled by Soukouli on 12 Jun 2026.\n9) Tournas resigned as deputy minister on 7 Nov 2025 (PD 93/2025) and the post was reportedly not filled; he returned as Minister on 4 Apr 2026.\n10) Liakos resigned 28 Nov 2026 (PD 79/2026 dated 30 Nov). As of the government.gov.gr page dated 8 Dec 2026 no replacement is listed (the Interior ministry shows only Gkioulekas and Charalampogianni). Nothing newer was found up to 9 Dec 2026.\n11) Papadopoulou: on 12 Jun 2026 she resigned as Deputy Foreign Minister and was sworn in as 'Permanent Service Deputy Minister of Foreign Affairs' (Μόνιμη Υπηρεσιακή Υφυπουργός), a newly created post; government.gov.gr still lists her. Whether to draw her as a political member of government is your call.\n12) Hatzidakis: PD 27/2025 appoints him Minister of State and Deputy PM (Αντιπρόεδρος της Κυβέρνησης); the cabinet lists show only the Deputy PM title. Rank recorded as minister-of-state with a note.\n13) Marinakis: Government Spokesperson (rank 'spokesperson') from 27 Jun 2023; from 4 Jan 2024 also Deputy Minister to the Prime Minister (PD 2/2024). Rumours of a move in June 2026 were denied (8 Jun 2026).\n14) Naming: ministries are renamed in press (e.g. CNN writes 'Migration Policy' for Migration and Asylum). First names vary between press and decrees (Notis/Panagiotis Mitarakis, Vasilis/Vasileios-Petros Spanakis, Thanos/Athanasios Plevris, Makis/Mavroudis Voridis, Vangelis/Evangelos Liakos). Post names are English renderings; portfolio details in brackets are as announced.\n15) Earlier searches in this project gave wrong dates; no date above comes from a search snippet. Not checked: ministries' own sites and hellenicparliament.gr (decrees and presidency.gr were sufficient); in.gr, kathimerini.gr and euronews were not needed (kathimerini.gr cannot be fetched by the search tool)."
+}
