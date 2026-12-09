@@ -376,6 +376,25 @@
       "affair": "opekepe"
     },
     {
+      "id": "recycling-houses-ministry-2025",
+      "date": "2025-09-30",
+      "affair": "other",
+      "confirmed": true,
+      "title": {
+        "el": "Σπιτάκια ανακύκλωσης: το ΥΠΕΘΟ ζητά την επιστροφή 40 εκατ. ευρώ από τις περιφέρειες",
+        "en": "Recycling houses: the Finance Ministry asks the regions to return EUR 40 million"
+      },
+      "note": "The earliest page found on the affair.",
+      "sources": [
+        {
+          "publisher": "Skai",
+          "published": "2025-09-30",
+          "url": "https://www.skai.gr/news/greece/spitakia-anakyklosis-to-ypetho-zita-tin-epistrofi-40-ekat-eyro-apo-tis-perifereies"
+        }
+      ],
+      "polls": []
+    },
+    {
       "id": "elta-sklikas-2025",
       "date": "2025-11-04",
       "confirmed": true,
@@ -477,17 +496,22 @@
     {
       "id": "tempi-trial-opens-2026",
       "date": "2026-03-23",
-      "confirmed": false,
+      "confirmed": true,
       "title": {
         "el": "Τέμπη: έναρξη της δίκης στη Λάρισα",
         "en": "Tempi: trial opens in Larissa"
       },
-      "note": "The date is the scheduled start (GreekReporter, 2025-10-14). The opening itself was reported by a page I could not fetch.",
+      "note": "The trial opened in Larissa on 23 March 2026 with 36 defendants (33 facing felony charges); the first day was disrupted by protests over the courtroom.",
       "sources": [
         {
+          "publisher": "ProtoThema English",
+          "published": "2026-03-23",
+          "url": "https://en.protothema.gr/2026/03/23/outrage-over-the-courtroom-at-the-opening-of-the-trial-for-the-tempi-disaster-as-it-cannot-accommodate-the-parties-involved-you-have-lost-our-trust-relatives-shouted-in-court/"
+        },
+        {
           "publisher": "GreekReporter",
-          "published": "2025-10-14",
-          "url": "https://greekreporter.com/2025/10/14/tempi-rail-disaster-trial-set-march-23-2026/"
+          "published": "2026-03-23",
+          "url": "https://greekreporter.com/2026/03/23/tempi-trial-begins-larissa-greece-amid-fierce-protests/"
         }
       ],
       "polls": [
@@ -539,22 +563,22 @@
     {
       "id": "opekepe-immunity-lifted-2026",
       "date": "2026-04-22",
-      "confirmed": false,
+      "confirmed": true,
       "title": {
-        "el": "ΟΠΕΚΕΠΕ: άρση ασυλίας βουλευτών",
-        "en": "OPEKEPE: Parliament lifts the immunity of MPs"
+        "el": "ΟΠΕΚΕΠΕ: υπερψηφίστηκε η άρση ασυλίας των 13 βουλευτών της ΝΔ",
+        "en": "OPEKEPE: Parliament lifts the immunity of 13 ND MPs"
       },
-      "note": "The date and the count (13 in the Euronews title, 11 on ProtoThema) are unconfirmed; ProtoThema confirms the immunity of 11 MPs was lifted \"in April\".",
+      "note": "Roll-call vote with a very wide majority (reported 285-287 yes of 288 taking part); the Ethics Committee had recommended it unanimously. The 13 are the MPs named in the two EPPO case files.",
       "sources": [
         {
-          "publisher": "Euronews",
+          "publisher": "ProtoThema",
           "published": "2026-04-22",
-          "url": "https://www.euronews.com/my-europe/2026/04/22/greek-parliament-lifts-immunity-of-all-13-mps-probed-in-eu-farm-subsidy-scandal"
+          "url": "https://www.protothema.gr/politics/article/1807106/uperpsifistike-i-arsi-tis-asulias-gia-tous-13-vouleutes-tis-nd/"
         },
         {
-          "publisher": "ProtoThema English",
-          "published": "2026-07-16",
-          "url": "https://en.protothema.gr/2026/07/16/european-public-prosecutors-office-brings-charges-against-four-of-11-sitting-mps-over-opekepe-case/"
+          "publisher": "Ta Nea",
+          "published": "2026-04-22",
+          "url": "https://www.tanea.gr/2026/04/22/politics/skandalo-opekepe-yperpsifistike-i-arsi-asylias-gia-tous-13-galazious-vouleytes/"
         }
       ],
       "polls": [],
@@ -606,18 +630,40 @@
     {
       "id": "sport-corruption-2026",
       "date": "2026-10-25",
-      "confirmed": false,
+      "confirmed": true,
       "title": {
-        "el": "Διαφθορά στον αθλητισμό (στημένοι αγώνες μπάσκετ; κύκλωμα φοροδιαφυγής)",
-        "en": "Corruption in sport (basketball match-fixing; tax-evasion ring)"
+        "el": "Διαφθορά στον αθλητισμό: κυκλώματα που χειραγωγούν τη διαιτησία (ποδόσφαιρο, μπάσκετ)",
+        "en": "Corruption in sport: rings that manipulate refereeing (football, basketball)"
       },
-      "note": "Alco asked about \"corruption in sport\" on 2026-11-19 without naming the case. The two candidates are the Avgi report of 2026-10-25 (match-fixing) and the 2026-11-10 tax-evasion ring with four ex-athletes (case file 7 Nov). Which one Alco meant is not confirmed.",
+      "note": "Alco asked on 2026-11-19 whether professional football and basketball are hit by illegal rings that manipulate refereeing (75% said yes). The date is that of the first page found (Avgi, 2026-10-25, about basketball match-fixing); the case started earlier.",
       "sources": [
         {
           "publisher": "Avgi",
           "published": "2026-10-25",
           "url": "https://www.avgi.gr/politiki/529897_diafthora-kai-ston-athlitismo"
-        },
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-11-19",
+          "outlet": "tanea",
+          "title": "Δημοσκόπηση Alco: Προβάδισμα 10,2 μονάδων για τη ΝΔ και ανησυχία για τη διαφθορά στον αθλητισμό",
+          "url": "https://www.tanea.gr/2026/11/19/politics/dimoskopisi-alco-provadisma-10-2-monadon-gia-ti-nd-kai-anisyxia-gia-ti-diafthora-ston-athlitismo/"
+        }
+      ],
+      "affair": "other"
+    },
+    {
+      "id": "tax-evasion-ring-2026",
+      "date": "2026-11-10",
+      "affair": "other",
+      "confirmed": true,
+      "title": {
+        "el": "Κύκλωμα φοροδιαφυγής 206 εκατ. ευρώ: 1.280 εμπλεκόμενοι, ανάμεσά τους παλαίμαχοι αθλητές",
+        "en": "Tax-evasion ring of EUR 206 million: 1,280 people involved, former athletes among them"
+      },
+      "note": "Date of the first page found (Ta Nea, 2026-11-10); a search summary puts the case file at the Thessaloniki prosecutor on 7 November. Alco asked on 2026-11-19 about tax evasion: 85% said the revealed phenomena are widespread.",
+      "sources": [
         {
           "publisher": "Ta Nea",
           "published": "2026-11-10",
@@ -631,8 +677,7 @@
           "title": "Δημοσκόπηση Alco: Προβάδισμα 10,2 μονάδων για τη ΝΔ και ανησυχία για τη διαφθορά στον αθλητισμό",
           "url": "https://www.tanea.gr/2026/11/19/politics/dimoskopisi-alco-provadisma-10-2-monadon-gia-ti-nd-kai-anisyxia-gia-ti-diafthora-ston-athlitismo/"
         }
-      ],
-      "affair": "other"
+      ]
     },
     {
       "id": "tsavdaridis-2026",
@@ -651,6 +696,42 @@
         }
       ],
       "polls": [],
+      "affair": "other"
+    },
+    {
+      "id": "recycling-houses-arrests-2026",
+      "date": "2026-11-26",
+      "confirmed": true,
+      "title": {
+        "el": "Σπιτάκια ανακύκλωσης: συλλήψεις τεσσάρων, ανάμεσά τους ο εκδότης Κουρτάκης (Ευρωπαϊκή Εισαγγελία)",
+        "en": "Recycling houses: four arrested, among them publisher Kourtakis (EPPO case)"
+      },
+      "note": "The EPPO investigation concerns the procurement of recycling kiosks with EU funds (contracts of nearly EUR 80 million; a fiscal audit report put each kiosk at EUR 300,000 against a market price of EUR 66,000). The claim that ministers and mayors are involved is the statement of Velopoulos and is not verified.",
+      "sources": [
+        {
+          "publisher": "Skai",
+          "published": "2026-11-26",
+          "url": "https://www.skai.gr/news/greece/spitakia-anakyklosis-ti-edeikse-i-ereyna-tis-eyropaikis-eisaggelias-synelavan-kourtaki-idi"
+        },
+        {
+          "publisher": "Ta Nea",
+          "published": "2026-11-28",
+          "url": "https://tanea.gr/2026/11/28/politics/diokseis-gia-ta-spitakia-anakyklosis-oi-antidraseis"
+        },
+        {
+          "publisher": "Skai",
+          "published": "2026-11-29",
+          "url": "https://www.skai.gr/news/greece/spitakia-anakyklosis-1"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-12-07",
+          "outlet": "tanea",
+          "title": "Δημοσκόπηση ALCO: Στις 9,5 μονάδες η διαφορά ΝΔ- ΕΛΑΣ – Πώς επηρεάζουν τους ψηφοφόρους τα σκάνδαλα και η ακρίβεια",
+          "url": "https://www.tanea.gr/2026/12/07/politics/dimoskopisi-alco-apoleies-gia-ti-nd-anodos-gia-tin-el-a-s-pos-epierazoun-tous-psifoforous-ta-skandala-kai-i-akriveia/"
+        }
+      ],
       "affair": "other"
     },
     {
@@ -675,32 +756,6 @@
         }
       ],
       "polls": [],
-      "affair": "other"
-    },
-    {
-      "id": "recycling-houses-2026",
-      "date": "2026-11-29",
-      "confirmed": false,
-      "title": {
-        "el": "Σπιτάκια ανακύκλωσης: συλλήψεις και καταγγελίες για εμπλοκή πολιτικών",
-        "en": "Recycling houses: arrests and claims of political involvement"
-      },
-      "note": "The date is the first page I could verify; the affair started earlier. The claim that ministers and mayors are involved comes from Velopoulos's own statements and is not verified.",
-      "sources": [
-        {
-          "publisher": "The President",
-          "published": "2026-11-29",
-          "url": "https://www.thepresident.gr/2026/11/29/k-velopoylos-spitakia-anakyklosis-to-oxymoro-oti-synelavan/"
-        }
-      ],
-      "polls": [
-        {
-          "date": "2026-12-07",
-          "outlet": "tanea",
-          "title": "Δημοσκόπηση ALCO: Στις 9,5 μονάδες η διαφορά ΝΔ- ΕΛΑΣ – Πώς επηρεάζουν τους ψηφοφόρους τα σκάνδαλα και η ακρίβεια",
-          "url": "https://www.tanea.gr/2026/12/07/politics/dimoskopisi-alco-apoleies-gia-ti-nd-anodos-gia-tin-el-a-s-pos-epierazoun-tous-psifoforous-ta-skandala-kai-i-akriveia/"
-        }
-      ],
       "affair": "other"
     }
   ]
