@@ -1679,6 +1679,59 @@
         "undecided": "ΑΝ/ΤΟΙ"
       },
       "notes": "Main chart is 'Πρόθεση Ψήφου επι των Εγκύρων' (page 14). The chart prints only valid-vote percentages, with no total-sample base at the foot of the bars, so intention is the valid-vote distribution: nd 23,7, syriza 1,5, pasok 11,3, kke 7,1, el 5,9, niki 1,7, plefsi 4,0, mera25 2,5, fl 2,6, kidi 0,5, elpida 3,2, elas 13,5, symmachia_ellinon 3,4, other 4,8, undecided 14,3 (sum 100.0). Λευκό and Αποχή are printed in the header but are outside the bars and are not stored. Λευκό 0.8% and Αποχή 5.8% are printed in the header. The red row above the bars is labelled 10/2026 and repeats the October 2026 Alpha poll valid-answer figures."
+    },
+    {
+      "id": "alco-2026-12-05",
+      "pollster": "Alco",
+      "client": "ALPHA",
+      "clientSlug": "alpha",
+      "fieldworkStart": "2026-12-01",
+      "fieldworkEnd": "2026-12-05",
+      "published": "2026-12-08",
+      "sample": 1000,
+      "method": "CATI",
+      "scope": "national",
+      "sourceTier": "pollster-site",
+      "sourceUrl": "https://www.alcopolls.gr/portfolio/%CE%B5%CF%81%CE%B5%CF%85%CE%BD%CE%B1-alpha-%CE%B4%CE%B5%CE%BA%CE%B5%CE%BC%CE%B2%CF%81%CE%B9%CE%BF%CF%83-2026",
+      "documentUrl": "https://issuu.com/alcopolls/docs/alpha_2026_f1a71349b23b50",
+      "archiveUrl": null,
+      "question": "parliament",
+      "intention": {
+        "nd": 23.3,
+        "syriza": 1.9,
+        "pasok": 11.4,
+        "kke": 6.7,
+        "el": 5.7,
+        "niki": 1.8,
+        "plefsi": 4.1,
+        "mera25": 2.3,
+        "fl": 2.7,
+        "dimokrates": 0.5,
+        "elpida": 2.8,
+        "elas": 13.8,
+        "symmachia_ellinon": 4.1,
+        "other": 4.4,
+        "undecided": 14.5
+      },
+      "estimate": null,
+      "labels": {
+        "nd": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ (logo)",
+        "syriza": "ΣΥΡΙΖΑ (logo)",
+        "pasok": "ΠΑΣΟΚ Κίνημα Αλλαγής (logo)",
+        "kke": "ΚΚΕ (logo)",
+        "el": "ΕΛΛΗΝΙΚΗ ΛΥΣΗ (logo)",
+        "niki": "ΝΙΚΗ (logo)",
+        "plefsi": "Πλεύση Ελευθερίας (logo)",
+        "mera25": "ΜέΡΑ25 (logo)",
+        "fl": "ΦΩΝΗ ΛΟΓΙΚΗΣ (logo)",
+        "dimokrates": "ΔΗΜΟΚΡΑΤΕΣ (logo)",
+        "elpida": "ΕΛΠΙΔΑ (logo)",
+        "elas": "ΕΛ.Α.Σ. (logo)",
+        "symmachia_ellinon": "ΣΥΜΜΑΧΙΑ ΕΛΛΗΝΩΝ (logo)",
+        "other": "ΑΛΛΟ",
+        "undecided": "ΑΝ/ΤΟΙ"
+      },
+      "notes": "Main chart is 'Πρόθεση Ψήφου επι των Εγκύρων' (page 15). The chart prints only valid-vote percentages, with no total-sample base at the foot of the bars, so intention is the valid-vote distribution: nd 23,3, syriza 1,9, pasok 11,4, kke 6,7, el 5,7, niki 1,8, plefsi 4,1, mera25 2,3, fl 2,7, dimokrates 0,5, elpida 2,8, elas 13,8, symmachia_ellinon 4,1, other 4,4, undecided 14,5 (sum 100.0). Λευκό 0.6% and Αποχή 5.6% are printed in the header but are outside the bars and are not stored. The red row above the bars is labelled 11/26 and repeats the November 2026 Flash.gr valid-answer figures. Identity page 2: fieldwork 1-5 December 2026, n=1,000, 17+, telephone interviews with electronic questionnaire, client ALPHA."
     }
   ]
 }

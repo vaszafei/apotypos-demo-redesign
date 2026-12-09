@@ -4,10 +4,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 ## Result
 
-- 55 national polls, 2023-12-08 → 2026-11-22.
-- Clients: Politic.gr and POLITICAL. Source tier: `pollster-site` (`interview.com.gr` PDFs).
-- 54 parliamentary records and 1 European record (June 2024).
-- 24 records have a point estimate. The other 31 print either an Από-Έως range (early polls) or no estimate at all (the later 2026 decks); the range or the absence is recorded in `notes`.
+- 56 national polls, 2023-12-08 → 2026-12-05.
+- Clients: Politic.gr and POLITICAL. Source tier: `pollster-site` for the `interview.com.gr` PDFs; the December 2026 record is `pollster-document`, reproduced in the client's Political issue.
+- 55 parliamentary records and 1 European record (June 2024).
+- 25 records have a point estimate. The other 31 print either an Από-Έως range (early polls) or no estimate at all (the later 2026 decks); the range or the absence is recorded in `notes`.
 
 ## Added in the second Interview pass
 
@@ -18,6 +18,10 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 The 2026 decks from May onward print intention only; `estimate` is null for those. The January–April 2026 decks print both.
 
+## Added in the December 2026 pass (2026-12-09)
+
+- **2026-12-05, POLITICAL, n=3,306.** Interview's own slides, reproduced in the client's Political issue of 8 December 2026 (PDF `POLITICAL-T-1604.pdf`, pp.11-13); the same slide images are hosted by Flash.gr in its 2026-12-08 article. The Political PDF prints the Interview identity block: fieldwork 2-5 December 2026, n=3,306, 17+, online CAWI panel, ±1.8%, client Εφημερίδα POLITICAL. Intention and estimate both 100.0. The `ereynes-2026` page still lists November 2026 as its newest PDF; no December PDF was uploaded there.
+
 ## One-sided records check (2026-12-08)
 
 Every one-sided record was re-checked against its own PDF. The 17 polls from December 2023 to February 2025 print the national estimate only as an Από–Έως range, so no point estimate can be stored. The 14 polls from 20 April 2026 onward print no estimate page at all. The January–April 2026 decks already have both sides. No paired figures were found in any of the 54 PDFs; the missing side is not printed in these releases, so no record was completed.
@@ -25,7 +29,7 @@ Every one-sided record was re-checked against its own PDF. The 17 polls from Dec
 ## Gaps
 
 - **Sep–Oct 2023, Jul 2024, Jul 2025:** no PDF found in the yearly presentation pages; the lead articles for those months are regional or thematic, not national vote releases.
-- **2026-12-08:** Flash.gr and Proto Thema report a national Interview poll, but no December 2026 presentation PDF was published on the `ereynes-2026` page at scrape time. The lead is in `leads.json`; check the page again.
+- **2026-12-08:** closed in the December 2026 pass from the client's Political issue; no December presentation PDF was uploaded on `ereynes-2026`.
 - The old `national.txt` that listed 55 national PDFs is gone with the scratchpad; the yearly page now carries the presentation decks used here.
 
 ## Format quirks
@@ -54,5 +58,5 @@ Every one-sided record was re-checked against its own PDF. The 17 polls from Dec
 ## Lead check (2026-12-08, third pass)
 
 - The three 2023 leads are a SYRIZA leadership survey, the Larissa mayoral race and the Thessaly regional race; all are party-primary or local, not national vote-intention records.
-- The 2026-12-08 national release is still not on `interview.com.gr/ereynes-2026`; the newest presentation PDF is November 2026. A direct probe of the December upload paths (`Παρουσίαση_POLITIC_GR_ΔΕΚΕΜΒΡΙΟΣ_2026.pdf` and the POLITICAL variants) returned 404. It remains a gap; the articles print the figures but no pollster PDF is published.
-- Count remains 55 records (2023-12-08 → 2026-11-22).
+- The 2026-12-08 national release is still not on `interview.com.gr/ereynes-2026`; the newest presentation PDF is November 2026. A direct probe of the December upload paths returned 404. The poll was recovered from the client's Political issue of 8 December 2026, which reproduces the Interview slides and prints the identity block.
+- Count is now 56 records (2023-12-08 → 2026-12-05).
