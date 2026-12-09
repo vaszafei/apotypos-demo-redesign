@@ -8,6 +8,7 @@
 // Run: node scripts/elections/derive-parliament.mjs
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
+import { greekPost } from './parliament/greek-posts.mjs'
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
 const read = (p) => JSON.parse(readFileSync(here(p), 'utf8'))
@@ -157,14 +158,26 @@ for (const m of cur) nowOfficial[m.group] = (nowOfficial[m.group] ?? 0) + 1
 console.log('today (reconstructed):', JSON.stringify(today))
 console.log('today (official)     :', JSON.stringify(nowOfficial))
 console.log('ministers who are deputies:', registry.filter((m) => m.min.length).length, ' not deputies:', outside.size)
-console.log(warn.length ? `\n${warn.length} warnings:\n  ${warn.join('\n  ')}` : '\nno warnings')
 
 const rank = (n) => norm(n)
 const mps = registry.sort((a, b) => rank(a.name).localeCompare(rank(b.name))).map((m) => ({ id: m.id, name: m.name, constituency: m.constituency, seq: m.seq, in: m.in, out: m.out, min: m.min }))
-const events = [
-  ...dep.groupEvents.map((g) => ({ date: g.date, kind: g.kind, title: { el: g.title, en: g.title }, sources: g.sources })),
-  ...seatEvents.filter((e) => e.date && ['resigned', 'died', 'other'].includes(e.kind)).map((e) => ({ date: e.date, kind: e.kind, title: { el: `${swap(latinTail(e.person))}: ${e.reason}`, en: `${(e.person.match(/\(([^)]*)\)/) ?? [])[1] ?? swap(latinTail(e.person))}: ${e.reason}` }, sources: e.sources }))
+// The titles of the events are curated (parliament/event-titles.json: Greek and English); the text of the research is the fallback.
+const titles = existsSync(here('parliament/event-titles.json')) ? read('parliament/event-titles.json') : {}
+const latinOf = (person) => { const all = [...person.matchAll(/\(([^)]*[A-Za-z][^)]*)\)/g)]; return slug(all.length ? all[all.length - 1][1] : person) }
+const keyed = [
+  ...dep.groupEvents.map((g) => ({ key: `g:${g.date}:${g.kind}`, date: g.date, kind: g.kind, fallback: g.title, sources: g.sources })),
+  ...seatEvents.filter((e) => e.date && ['resigned', 'died', 'other'].includes(e.kind)).map((e) => ({ key: `s:${e.date}:${e.kind}:${latinOf(e.person)}`, date: e.date, kind: e.kind, fallback: `${swap(latinTail(e.person))}: ${e.reason}`, sources: e.sources }))
 ]
+const events = keyed.map((k) => {
+  const c = titles[k.key]
+  if (!c) { warn.push(`no curated title: ${k.key}`); return { date: k.date, kind: k.kind, title: { el: k.fallback, en: k.fallback }, sources: k.sources } }
+  return { date: k.date, kind: k.kind, title: { el: c.el, en: c.en }, sources: k.sources }
+})
+if (process.argv.includes('--keys')) console.log(keyed.map((k) => k.key).join('\n'))
 writeFileSync(here('parliament/mps.json'), JSON.stringify(mps))
 writeFileSync(here('parliament/events.json'), JSON.stringify(events))
-console.log(`\n${mps.length} deputies, ${events.length} events -> parliament/mps.json, parliament/events.json`)
+const posts = {}
+for (const mp of mps) for (const [, , post] of mp.min) posts[post] = greekPost(post)
+writeFileSync(here('parliament/posts.json'), JSON.stringify(posts, null, 1))
+console.log(warn.length ? `\n${warn.length} warnings:\n  ${warn.join('\n  ')}` : '\nno warnings')
+console.log(`\n${mps.length} deputies, ${events.length} events, ${Object.keys(posts).length} posts -> parliament/`)

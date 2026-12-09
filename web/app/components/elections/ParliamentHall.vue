@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Εκλογές › Κοινοβούλιο: the hall of the Vouli, a dot for each deputy in the 300 seats, the groups in wedges from the left to the right. The dot of a minister has a ring.
 // The dots keep their identity from one day to the next: a deputy who changes group moves to the wedge of the new group, and a seat with no deputy is hollow.
-const props = defineProps<{ sitting: ParSitting[], mps: ParMp[], iso: string, seats: number, focus: string | null }>()
+const props = defineProps<{ sitting: ParSitting[], mps: ParMp[], iso: string, seats: number, focus: string | null, posts?: Record<string, string> }>()
 const emit = defineEmits<{ hover: [group: string | null] }>()
 const { t } = useI18n()
 const tooltip = useTooltipStore()
@@ -27,7 +27,7 @@ const ministers = computed(() => props.sitting.filter(s => s.post).length)
       <g
         v-for="p in people" :key="p.mp.id" class="elp-mp" :class="{ 'is-away': !p.s, 'is-minister': !!p.s?.post, 'is-dim': dim(p.s?.group) }"
         :style="{ transform: `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px) scale(${p.s ? 1 : 0})` }"
-        @pointerenter="p.s && (tooltip.show(mpTip(p.s, iso), $event), emit('hover', p.s.group))" @pointerleave="tooltip.hide()" @click="p.s && tooltip.pin(mpTip(p.s, iso), $event)"
+        @pointerenter="p.s && (tooltip.show(mpTip(p.s, iso, posts), $event), emit('hover', p.s.group))" @pointerleave="tooltip.hide()" @click="p.s && tooltip.pin(mpTip(p.s, iso, posts), $event)"
       >
         <circle class="elp-dot" :r="PAR_DOT" :fill="p.s ? parColor(p.s.group) : 'transparent'" />
         <circle v-if="p.s?.post" class="elp-ring" :r="PAR_DOT + 2.6" />

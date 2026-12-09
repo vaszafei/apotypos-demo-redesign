@@ -5,7 +5,8 @@
 // and the posts in the government (`min`: from, to, post; a null date is the start of the term / still in the post).
 export interface ParMp { id: string, name: string, constituency: string, seq: [string | null, string, number?][], in: string | null, out: string | null, min: [string | null, string | null, string][] }
 export interface ParEvent { date: string, kind: string, title: { el: string, en: string }, sources: { publisher: string, published: string, url: string }[] }
-export interface ParData { start: string, end: string, seats: number, mps: ParMp[], events: ParEvent[] }
+// `posts`: the Greek name of each post in the government, by its English name.
+export interface ParData { start: string, end: string, seats: number, mps: ParMp[], events: ParEvent[], posts?: Record<string, string> }
 
 // From the left of the house to the right. The deputies with no group sit after the others; an empty seat is drawn hollow.
 export const PAR_ORDER = ['kke', 'nea_aristera', 'syriza', 'plefsi', 'pasok', 'nd', 'spartiates', 'niki', 'el', 'independent', 'unknown']

@@ -129,7 +129,7 @@ onBeforeUnmount(() => clearInterval(timer))
       <button type="button" class="elp-play" :aria-pressed="playing" @click="play">{{ playing ? t('elp.pause') : t('elp.play') }}</button>
     </div>
     <div class="elp-main">
-      <ParliamentHall class="elp-hallbox" :sitting="sitting" :mps="data.mps" :iso="iso" :seats="data.seats" :focus="focus" @hover="focus = $event" />
+      <ParliamentHall class="elp-hallbox" :sitting="sitting" :mps="data.mps" :iso="iso" :seats="data.seats" :focus="focus" :posts="data.posts" @hover="focus = $event" />
       <div ref="box" class="elp-chart">
         <svg
           :width="W" :height="H" tabindex="0" role="slider" :aria-label="t('elp.slider')" :aria-valuemin="d0" :aria-valuemax="d1" :aria-valuenow="parDay(iso)" :aria-valuetext="fmtDate(iso)"
