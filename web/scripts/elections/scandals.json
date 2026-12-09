@@ -1,0 +1,707 @@
+{
+  "generated": "2026-12-09",
+  "note": "Affairs for the polls timeline. date = the first date confirmed on a fetched page. confirmed=false means the date was not confirmed on a page. polls = the poll articles that first asked about the affair; they only help date it.",
+  "scandals": [
+    {
+      "id": "tempi-karamanlis-resigns-2023",
+      "date": "2023-03-01",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: παραίτηση του υπουργού Μεταφορών Κ. Καραμανλή",
+        "en": "Tempi: Transport Minister Karamanlis resigns"
+      },
+      "note": "Three days after the crash (28 Feb 2023); before the first poll of the dataset.",
+      "sources": [
+        {
+          "publisher": "CNN Greece",
+          "published": "2023-03-01",
+          "url": "https://www.cnn.gr/politiki/story/352306/paraitithike-o-kostas-karamanlis"
+        }
+      ],
+      "polls": [],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-site-clearing-2023",
+      "date": "2023-03-03",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: σύσκεψη της 3ης Μαρτίου και «μπάζωμα» του τόπου του δυστυχήματος",
+        "en": "Tempi: the 3 March meeting and the clearing of the crash site"
+      },
+      "note": "The event is 3-6 March 2023; it became public later (Ta Nea depositions, 2024-07-19) and led to the charges against Triantopoulos and Agorastos (special court hearing reported for 2027-01-20, not date-checked).",
+      "sources": [
+        {
+          "publisher": "Ta Nea",
+          "published": "2024-07-19",
+          "url": "https://www.tanea.gr/2024/07/19/greece/apokalypsi-oi-katatheseis-gia-tin-agnosti-syskepsi-tis-3is-martiou-pou-odigisan-sto-mpazoma-ton-tempon/amp/"
+        }
+      ],
+      "polls": [],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-inquiry-rejected-2023",
+      "date": "2023-11-25",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: απορρίπτονται οι προτάσεις ΣΥΡΙΖΑ-ΠΑΣΟΚ για προανακριτική",
+        "en": "Tempi: Parliament rejects the SYRIZA and PASOK proposals for a preliminary investigation"
+      },
+      "note": "The PASOK proposal named former transport ministers including Karamanlis (the \"717\" contract).",
+      "sources": [
+        {
+          "publisher": "Athens Voice",
+          "published": "2023-11-25",
+          "url": "https://www.athensvoice.gr/epikairotita/politiki-oikonomia/825556/tebi-proanakritiki-aporrifthikan-oi-protaseis-suriza-pasok/"
+        }
+      ],
+      "polls": [],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-cover-up-debate-2024",
+      "date": "2024-03-20",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: καταγγελίες συγκάλυψης (μοντάζ ηχητικών), συζήτηση στη Βουλή",
+        "en": "Tempi: cover-up allegations (edited audio), debate in Parliament"
+      },
+      "note": "The cover-up story is older than this page: the earliest poll questions are 2024-02-28 (inquiry) and 2024-03-07 (Alco, 77% see a cover-up attempt). The edited-audio claim is disputed: an NTUA expert found no alteration (CNN Greece, 2025-02-01).",
+      "sources": [
+        {
+          "publisher": "GreekReporter",
+          "published": "2024-03-20",
+          "url": "https://greekreporter.com/2024/03/20/greek-parliament-debates-tempe-railway-disaster-cover-up-allegations/"
+        },
+        {
+          "publisher": "Powergame (train drivers' union)",
+          "published": "2024-03-24",
+          "url": "https://www.powergame.gr/ellada/625098/michanodigoi-epivevaionetai-i-prospatheia-sygkalypsis-sta-tebi/"
+        },
+        {
+          "publisher": "CNN Greece (NTUA finding)",
+          "published": "2025-02-01",
+          "url": "https://www.cnn.gr/ellada/story/460818/tempi-den-exei-yparksei-metavoli-stis-katagrafes-to-porisma-tou-emp-gia-ta-ixitika"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2024-02-28",
+          "outlet": "tanea",
+          "title": "Δημοσκόπηση: Συνεχής η φθορά της ΝΔ λόγω ακρίβειας – Δεν πιστεύουν στην Εξεταστική για τα Τέμπη",
+          "url": "https://www.tanea.gr/2024/02/28/politics/dimoskopisi-synexis-i-fthora-tis-nd-logo-akriveias-den-pisteyoun-stin-eksetastiki-gia-ta-tempi/"
+        },
+        {
+          "date": "2024-03-07",
+          "outlet": "naftemporiki",
+          "title": "Δημοσκόπηση Alco: Δεύτερο κόμμα το «δεν απαντώ» – «Προσπάθεια συγκάλυψης για τα Τέμπη» βλέπει το 77%",
+          "url": "https://www.naftemporiki.gr/politics/1609795/dimoskopisi-alco-deytero-komma-to-den-apanto-prospatheia-sygkalypsis-gia-ta-tempi-vlepei-to-77/"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "papastavrou-bratakos-2024",
+      "date": "2024-03-28",
+      "confirmed": true,
+      "title": {
+        "el": "Παραιτήσεις Παπασταύρου και Μπρατάκου",
+        "en": "Resignations of Papastavrou and Bratakos"
+      },
+      "note": "Government sources gave a social event with a businessman as the reason; no court case was linked.",
+      "sources": [
+        {
+          "publisher": "Protothema",
+          "published": "2024-03-28",
+          "url": "https://www.protothema.gr/politics/article/1481841/paraitithikan-bratakos-kai-papastaurou/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2024-04-04",
+          "outlet": "in-gr",
+          "title": "Δημοσκόπηση: Νικητές και ηττημένοι μετά την πρόταση μομφής – Πόσο πληγώνουν τη ΝΔ οι «αποπομπές» Μπρατάκου, Παπασταύρου;",
+          "url": "https://www.in.gr/2024/04/04/politics/epikairotita/dimoskopisi-oi-nikites-kai-oi-ittimenoi-meta-tin-protasi-momfis-posi-einai-politiki-xasoura-mitsotaki/"
+        }
+      ],
+      "affair": "other"
+    },
+    {
+      "id": "tempi-no-confidence-2024",
+      "date": "2024-03-28",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: απορρίπτεται η πρόταση δυσπιστίας (159 όχι)",
+        "en": "Tempi: no-confidence motion rejected (159 against)"
+      },
+      "note": "The Papastavrou and Bratakos resignations came during the same debate. The vote was reported as 159 to 141; one source dates the debate from 26 March.",
+      "sources": [
+        {
+          "publisher": "Protothema",
+          "published": "2024-03-28",
+          "url": "https://www.protothema.gr/politics/article/1481866/katapsifistike-i-protasi-duspistias-gia-ta-tebi-apo-159-vouleutes/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2024-04-04",
+          "outlet": "flash",
+          "title": "Δημοσκόπηση MRB: Κερδισμένοι και ηττημένοι από την πρόταση μομφής για τα Τέμπη",
+          "url": "https://www.flash.gr/dimoskopisi-mrb-ptosi-tis-nd-4-9-anodos-syriza-4-5-trito-paramenei-to-pasok-929505"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-protests-2025",
+      "date": "2025-02-28",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: μαζικά συλλαλητήρια στην επέτειο των δύο ετών",
+        "en": "Tempi: mass protests on the second anniversary"
+      },
+      "note": "Strike by GSEE and ADEDY. The first poll in this wave asked about Tempi on 2025-01-30, a month before.",
+      "sources": [
+        {
+          "publisher": "To Vima",
+          "published": "2025-02-28",
+          "url": "https://www.tovima.gr/2025/02/28/society/kathe-poli-tis-elladas-kai-ena-potami-kosmou-gia-ta-tempi/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2025-01-30",
+          "outlet": "flash",
+          "title": "Δημοσκόπηση MRB: Αρνητική «ψήφος» για Τέμπη - Στο 20,6% τα κόμματα δεξιά της ΝΔ",
+          "url": "https://www.flash.gr/dimoskopisi-mrb-arnitiki-psifos-gia-tempi-sto-20-6-ta-kommata-dexia-tis-nd-981960"
+        },
+        {
+          "date": "2025-02-26",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση Pulse – Τέμπη: Οι 2/3 αμφισβητούν τους χειρισμούς – Διψήφια η διαφορά ΝΔ – ΠαΣοΚ",
+          "url": "https://www.tovima.gr/2025/02/26/politics/dimoskopisi-pulse-tempi-oi-2-3-amfisvitoun-tous-xeirismous-dipsifia-i-diafora-nd-pasok/"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-triantopoulos-inquiry-2025",
+      "date": "2025-03-04",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: προανακριτική για Τριαντόπουλο (277 «ναι»), παραίτησή του",
+        "en": "Tempi: preliminary investigation of Triantopoulos approved (277 votes), he resigns"
+      },
+      "note": "One source dates his resignation 6 Feb 2025; the page I fetched supports the March date of the vote.",
+      "sources": [
+        {
+          "publisher": "Iefimerida",
+          "published": "2025-03-04",
+          "url": "https://www.iefimerida.gr/politiki/tempi-nai-proanakritiki-gia-triantopoylo-boyli"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2025-03-05",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση GPO: Υπέρ των πρόωρων εκλογών η πλειοψηφία – Συγκάλυψη στα Τέμπη βλέπει το 71,9%",
+          "url": "https://www.tovima.gr/2025/03/05/politics/dimoskopisi-gpo-yper-ton-prooron-eklogon-i-pleiopsifia-sygkalypsi-sta-tempi-vlepei-to-719/"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-no-confidence-2025",
+      "date": "2025-03-07",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: νέα πρόταση δυσπιστίας απορρίπτεται (157 όχι)",
+        "en": "Tempi: second no-confidence motion rejected (157 against)"
+      },
+      "note": "Al Jazeera reported on 2025-03-05 that the vote was coming; CNN Greece published the result late on 2025-03-07.",
+      "sources": [
+        {
+          "publisher": "CNN Greece",
+          "published": "2025-03-07",
+          "url": "https://www.cnn.gr/politiki/story/466273/vouli-aporrifthike-me-157-oxi-i-protasi-dyspistias-kata-tin-kyvernisis"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "published": "2025-03-05",
+          "url": "https://www.aljazeera.com/news/2025/3/5/greek-government-to-face-no-confidence-vote-over-2023-deadly-train-crash"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2025-03-14",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση GPO: Επέστρεψε δεύτερο το ΠαΣοΚ – Τα Τέμπη καθορίζουν τις ισορροπίες",
+          "url": "https://www.tovima.gr/2025/03/14/politics/dimoskopisi-gpo-epestrepse-deytero-to-pasok-ta-tempi-kathorizoun-tis-isorropies/"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "tempi-triantopoulos-judicial-2025",
+      "date": "2025-04-11",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: ο Τριαντόπουλος παραπέμπεται στο Δικαστικό Συμβούλιο",
+        "en": "Tempi: Triantopoulos sent to the Judicial Council"
+      },
+      "note": "Reported as 190 to 10 in a secret ballot; the charge is breach of duty over the clearing of the site.",
+      "sources": [
+        {
+          "publisher": "Ta Nea",
+          "published": "2025-04-11",
+          "url": "https://www.tanea.gr/2025/04/11/politics/parliament/o-xristos-triantopoulos-parapempetai-sto-dikastiko-symvoulio/amp/"
+        }
+      ],
+      "polls": [],
+      "affair": "tempi"
+    },
+    {
+      "id": "opekepe-eppo-searches-2025",
+      "date": "2025-05-20",
+      "confirmed": true,
+      "title": {
+        "el": "ΟΠΕΚΕΠΕ: έρευνες της Ευρωπαϊκής Εισαγγελίας στην Αθήνα",
+        "en": "OPEKEPE: EPPO searches in Athens"
+      },
+      "note": null,
+      "sources": [
+        {
+          "publisher": "EPPO",
+          "published": "2025-05-20",
+          "url": "https://www.eppo.europa.eu/en/media/news/greece-eppo-probes-opekepe-officials-over-alleged-organised-agricultural-subsidy-fraud"
+        }
+      ],
+      "polls": [],
+      "affair": "opekepe"
+    },
+    {
+      "id": "tempi-karamanlis-probe-2025",
+      "date": "2025-06-18",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: ψηφοφορία για προανακριτική στον Καραμανλή",
+        "en": "Tempi: Parliament votes a preliminary investigation of Karamanlis"
+      },
+      "note": "The Protothema page of 2025-06-18 is the morning of the vote; Cyprus Mail reported the result on 2025-06-19.",
+      "sources": [
+        {
+          "publisher": "Protothema",
+          "published": "2025-06-18",
+          "url": "https://www.protothema.gr/politics/article/1656246/xekina-i-mahi-sti-vouli-gia-ta-tebi-treis-protaseis-14-kalpes-summahies-ekplixi-kai-mustiki-psifoforia"
+        },
+        {
+          "publisher": "Cyprus Mail",
+          "published": "2025-06-19",
+          "url": "https://cyprus-mail.com/2025/06/19/greek-parliament-approves-probe-of-former-transport-minister-over-deadly-train-crash"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2025-06-17",
+          "outlet": "in-gr",
+          "title": "Δημοσκόπηση: Στο κάδρο των ευθυνών ο Μητσοτάκης για τα Τέμπη σε μια κυβέρνηση που απογοητεύει",
+          "url": "https://www.in.gr/2025/06/17/politics/politiki-grammateia/dimoskopisi-sto-kadro-ton-eythynon-o-mitsotakis-gia-ta-tempi-se-mia-kyvernisi-pou-apogoiteyei/"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "opekepe-resignations-2025",
+      "date": "2025-06-27",
+      "confirmed": true,
+      "title": {
+        "el": "ΟΠΕΚΕΠΕ: παραιτήσεις Βορίδη, Χατζηβασιλείου, Σταμενίτη, Μπουκώρου",
+        "en": "OPEKEPE: Voridis, Chatzivasileiou, Stamenitis and Boukoros resign"
+      },
+      "note": "The case file reached Parliament about 20-25 June 2025; sources differ. Names of the four come from a search summary; the Parapolitika page title names Voridis and \"the deputy ministers\".",
+      "sources": [
+        {
+          "publisher": "Parapolitika",
+          "published": "2025-06-27",
+          "url": "https://www.parapolitika.gr/politiki/article/1576696/opekepe-paraitoudai-oloi-oi-upourgoi-kai-oi-ufupourgoi-pou-eblekodai-sti-dikografia/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2025-07-02",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση Pulse: Βαρύ το αποτύπωμα του ΟΠΕΚΕΠΕ στη γνώμη των πολιτών",
+          "url": "https://www.tovima.gr/2025/07/02/politics/dimoskopisi-pulse-vary-to-apotypoma-tou-opekepe-sti-gnomi-ton-politon/"
+        }
+      ],
+      "affair": "opekepe"
+    },
+    {
+      "id": "tempi-karamanlis-judicial-2025",
+      "date": "2025-07-22",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: παραπομπή Καραμανλή στο Δικαστικό Συμβούλιο (157 ψήφοι)",
+        "en": "Tempi: Karamanlis sent to the Judicial Council (157 votes)"
+      },
+      "note": "The opposition walked out and called the committee rigged.",
+      "sources": [
+        {
+          "publisher": "Parapolitika",
+          "published": "2025-07-22",
+          "url": "https://www.parapolitika.gr/politiki/article/1589604/vouli-perase-me-157-psifous-i-parapobi-karamanli-sto-dikastiko-sumvoulio/"
+        }
+      ],
+      "polls": [],
+      "affair": "tempi"
+    },
+    {
+      "id": "opekepe-new-eppo-probe-2025",
+      "date": "2025-08-07",
+      "confirmed": true,
+      "title": {
+        "el": "ΟΠΕΚΕΠΕ: νέα έρευνα της Ευρωπαϊκής Εισαγγελίας",
+        "en": "OPEKEPE: EPPO opens a new probe"
+      },
+      "note": "Parliament voted an inquiry committee around the same time (August 2025); not date-checked.",
+      "sources": [
+        {
+          "publisher": "GreekReporter",
+          "published": "2025-08-07",
+          "url": "https://greekreporter.com/2025/08/07/greece-farm-subsidies-scandal-eu-launches-new-probe/"
+        }
+      ],
+      "polls": [],
+      "affair": "opekepe"
+    },
+    {
+      "id": "elta-sklikas-2025",
+      "date": "2025-11-04",
+      "confirmed": true,
+      "title": {
+        "el": "ΕΛΤΑ: παραίτηση Σκλήκα μετά το σχέδιο κλεισίματος 204 καταστημάτων",
+        "en": "ELTA: CEO Sklikas resigns over the plan to close 204 branches"
+      },
+      "note": "A political crisis, not a corruption case.",
+      "sources": [
+        {
+          "publisher": "newmoney.gr",
+          "published": "2025-11-04",
+          "url": "https://www.newmoney.gr/roh/palmos-oikonomias/ellada/elta-paretithike-o-ceo-grigoris-sklikas-meta-ti-thiella-gia-to-klisimo-204-katastimaton/"
+        },
+        {
+          "publisher": "Protothema",
+          "published": "2025-11-04",
+          "url": "https://www.protothema.gr/politics/article/1721185/eureia-suskepsi-sto-maximou-upo-ton-mitsotaki-gia-ta-elta-meta-ta-pura-ton-vouleuton-ston-ceo-tou-organismou"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2025-11-20",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση MRB: Δυσαρέσκεια για ΕΛΤΑ και ΟΠΕΚΕΠΕ – «Αγκάθι» η ακρίβεια",
+          "url": "https://www.tovima.gr/2025/11/20/politics/dimoskopisi-mrb-dysareskeia-gia-elta-kai-opekepe-agkathi-i-akriveia/"
+        }
+      ],
+      "affair": "other"
+    },
+    {
+      "id": "gsee-panagopoulos-2026",
+      "date": "2026-02-05",
+      "confirmed": true,
+      "title": {
+        "el": "ΓΣΕΕ: έρευνα για ξέπλυμα χρήματος σε βάρος του προέδρου Παναγόπουλου",
+        "en": "GSEE: money-laundering probe into president Panagopoulos"
+      },
+      "note": "Allegation under investigation; he denies it.",
+      "sources": [
+        {
+          "publisher": "Parapolitika",
+          "published": "2026-02-05",
+          "url": "https://www.parapolitika.gr/ellada/article/1676374/giannis-panagopoulos-eleghetai-apo-tin-arhi-gia-to-xepluma-vromikou-hrimatos-gia-poso-ano-ton-2-ekatommurion-euro-den-eho-na-fovitho-tipota-apada-o-idios/"
+        },
+        {
+          "publisher": "CNN Greece",
+          "published": "2026-02-09",
+          "url": "https://www.cnn.gr/ellada/story/518793/ypothesi-panagopoulou-se-syggeneis-kai-politika-prosopa-dievrynetai-i-erevna-gia-to-kseplyma"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-02-11",
+          "outlet": "in-gr",
+          "title": "Δημοσκόπηση: Τα σκάνδαλα «θυμώνουν» τους πολίτες – ΟΠΕΚΕΠΕ και ΓΣΕΕ στο προσκήνιο",
+          "url": "https://www.in.gr/2026/02/11/politics/politiki-grammateia/dimoskopisi-ta-skandala-thymonoun-tous-polites-opekepe-kai-gsee-sto-proskinio/"
+        }
+      ],
+      "affair": "other"
+    },
+    {
+      "id": "predator-verdict-2026",
+      "date": "2026-02-26",
+      "confirmed": true,
+      "title": {
+        "el": "Υποκλοπές Predator: καταδίκη Ντίλιαν και τριών ακόμη",
+        "en": "Predator wiretapping: Dilian and three others convicted"
+      },
+      "note": "The court sent the trial records to prosecutors for further examination.",
+      "sources": [
+        {
+          "publisher": "GreekReporter",
+          "published": "2026-02-26",
+          "url": "https://greekreporter.com/2026/02/26/predator-scandal-four-intellexa-executives-convicted-greek-wiretapping-case/"
+        },
+        {
+          "publisher": "ICIJ",
+          "published": "2026-02-26",
+          "url": "https://www.icij.org/news/2026/02/greek-court-convicts-intellexa-founder-tal-dilian-three-others-in-wiretapping-scandal/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-03-10",
+          "outlet": "in-gr",
+          "title": "Δημοσκόπηση: Η «καυτή πατάτα» του σκανδάλου των υποκλοπών – Έκθετη πολιτικά η κυβέρνηση μετά την απόφαση του δικαστηρίου",
+          "url": "https://www.in.gr/2026/03/10/politics/politiki-grammateia/dimoskopisi-kayti-patata-tou-skandalou-ton-ypoklopon-ektheti-politika-kyvernisi-meta-tin-apofasi-tou-dikastiriou/"
+        },
+        {
+          "date": "2026-03-19",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση Metron Analysis – Υποκλοπές: Το 81% ζητά να ανοίξει ξανά η έρευνα για τα πολιτικά πρόσωπα",
+          "url": "https://www.tovima.gr/2026/03/19/politics/dimoskopisi-metron-analysis-ypoklopes-to-81-zita-na-anoiksei-ksana-i-ereyna-gia-ta-politika-prosopa/"
+        }
+      ],
+      "affair": "wiretapping"
+    },
+    {
+      "id": "tempi-trial-opens-2026",
+      "date": "2026-03-23",
+      "confirmed": false,
+      "title": {
+        "el": "Τέμπη: έναρξη της δίκης στη Λάρισα",
+        "en": "Tempi: trial opens in Larissa"
+      },
+      "note": "The date is the scheduled start (GreekReporter, 2025-10-14). The opening itself was reported by a page I could not fetch.",
+      "sources": [
+        {
+          "publisher": "GreekReporter",
+          "published": "2025-10-14",
+          "url": "https://greekreporter.com/2025/10/14/tempi-rail-disaster-trial-set-march-23-2026/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-03-10",
+          "outlet": "tanea",
+          "title": "Δημοσκόπηση Alco: Συγκάλυψη στα Τέμπη βλέπουν οι περισσότεροι Ελληνες – Οι 2 δημοφιλέστεροι υπουργοί της κυβέρνησης",
+          "url": "https://www.tanea.gr/2026/03/10/politics/alco-dendias-pierrakakis-pio-dimofileis-ypoyrgoi-oi-polites-miloyn-gia-sygkalypsi-sta-temp/"
+        }
+      ],
+      "affair": "tempi"
+    },
+    {
+      "id": "opekepe-case-files-2026",
+      "date": "2026-04-03",
+      "confirmed": true,
+      "title": {
+        "el": "ΟΠΕΚΕΠΕ: δικογραφίες στη Βουλή, παραιτήσεις υπουργών",
+        "en": "OPEKEPE: case files reach Parliament, ministers resign"
+      },
+      "note": "Parapolitika names Vartzopoulos, Kefalogiannis, Mitarakis, Tsiaras and Skrekas; Balkan Insight and Euronews say three resigned. ProtoThema reported the case file on 2026-04-02.",
+      "sources": [
+        {
+          "publisher": "Parapolitika",
+          "published": "2026-04-03",
+          "url": "https://www.parapolitika.gr/politiki/article/1703729/opekepe-oi-paraitiseis-vartzopoulou-kefalogianni-mitaraki-tsiara-skreka-oi-arseis-asulion-kai-ta-diavivastika-ton-dikografion/"
+        },
+        {
+          "publisher": "Balkan Insight",
+          "published": "2026-04-03",
+          "url": "https://balkaninsight.com/2026/04/03/greek-ministers-resign-over-eu-agriculture-fraud-scandal/bi/"
+        },
+        {
+          "publisher": "ProtoThema English",
+          "published": "2026-04-02",
+          "url": "https://en.protothema.gr/2026/04/02/opekepe-case-escalates-ministers-face-exit-government-weighs-key-decisions/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-04-06",
+          "outlet": "tovima",
+          "title": "Δημοσκόπηση Alco: Φθορά για τη ΝΔ μετά τις εξελίξεις στον ΟΠΕΚΕΠΕ – Στις 11,8 μονάδες η διαφορά με το ΠαΣοΚ",
+          "url": "https://www.tovima.gr/2026/04/06/politics/dimoskopisi-alco-fthora-gia-ti-nd-meta-tis-ekselikseis-ston-opekepe-stis-118-monades-i-diafora-me-to-pasok/"
+        }
+      ],
+      "affair": "opekepe"
+    },
+    {
+      "id": "opekepe-immunity-lifted-2026",
+      "date": "2026-04-22",
+      "confirmed": false,
+      "title": {
+        "el": "ΟΠΕΚΕΠΕ: άρση ασυλίας βουλευτών",
+        "en": "OPEKEPE: Parliament lifts the immunity of MPs"
+      },
+      "note": "The date and the count (13 in the Euronews title, 11 on ProtoThema) are unconfirmed; ProtoThema confirms the immunity of 11 MPs was lifted \"in April\".",
+      "sources": [
+        {
+          "publisher": "Euronews",
+          "published": "2026-04-22",
+          "url": "https://www.euronews.com/my-europe/2026/04/22/greek-parliament-lifts-immunity-of-all-13-mps-probed-in-eu-farm-subsidy-scandal"
+        },
+        {
+          "publisher": "ProtoThema English",
+          "published": "2026-07-16",
+          "url": "https://en.protothema.gr/2026/07/16/european-public-prosecutors-office-brings-charges-against-four-of-11-sitting-mps-over-opekepe-case/"
+        }
+      ],
+      "polls": [],
+      "affair": "opekepe"
+    },
+    {
+      "id": "opekepe-indictments-2026",
+      "date": "2026-07-16",
+      "confirmed": true,
+      "title": {
+        "el": "ΟΠΕΚΕΠΕ: κατηγορίες σε 22 πρόσωπα, ανάμεσά τους τέσσερις βουλευτές",
+        "en": "OPEKEPE: EPPO indicts 22, including four sitting MPs"
+      },
+      "note": null,
+      "sources": [
+        {
+          "publisher": "EPPO",
+          "published": "2026-07-16",
+          "url": "https://www.eppo.europa.eu/media/news/greece-eppo-indicts-22-ongoing-probe-large-scale-agricultural-subsidy-fraud-2026-07-16_cs"
+        },
+        {
+          "publisher": "ProtoThema English",
+          "published": "2026-07-16",
+          "url": "https://en.protothema.gr/2026/07/16/european-public-prosecutors-office-brings-charges-against-four-of-11-sitting-mps-over-opekepe-case/"
+        }
+      ],
+      "polls": [],
+      "affair": "opekepe"
+    },
+    {
+      "id": "tempi-site-alteration-2026",
+      "date": "2026-09-30",
+      "confirmed": true,
+      "title": {
+        "el": "Τέμπη: δικαστική κρίση για αλλοίωση του χώρου και απώλεια στοιχείων",
+        "en": "Tempi: court rules the site was altered and evidence lost"
+      },
+      "note": "Five officials face trial; a separate case from the main trial.",
+      "sources": [
+        {
+          "publisher": "GreekReporter",
+          "published": "2026-09-30",
+          "url": "https://greekreporter.com/2026/09/30/tempi-train-disaster-site-alteration-loss-evidence/"
+        }
+      ],
+      "polls": [],
+      "affair": "tempi"
+    },
+    {
+      "id": "sport-corruption-2026",
+      "date": "2026-10-25",
+      "confirmed": false,
+      "title": {
+        "el": "Διαφθορά στον αθλητισμό (στημένοι αγώνες μπάσκετ; κύκλωμα φοροδιαφυγής)",
+        "en": "Corruption in sport (basketball match-fixing; tax-evasion ring)"
+      },
+      "note": "Alco asked about \"corruption in sport\" on 2026-11-19 without naming the case. The two candidates are the Avgi report of 2026-10-25 (match-fixing) and the 2026-11-10 tax-evasion ring with four ex-athletes (case file 7 Nov). Which one Alco meant is not confirmed.",
+      "sources": [
+        {
+          "publisher": "Avgi",
+          "published": "2026-10-25",
+          "url": "https://www.avgi.gr/politiki/529897_diafthora-kai-ston-athlitismo"
+        },
+        {
+          "publisher": "Ta Nea",
+          "published": "2026-11-10",
+          "url": "https://www.tanea.gr/2026/11/10/greece/kykloma-forodiafygis-ston-anakriti-oi-syllifthentes-tesseris-gnostoi-athlites-sti-lista-ton-1-280-emplekomenon/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-11-19",
+          "outlet": "tanea",
+          "title": "Δημοσκόπηση Alco: Προβάδισμα 10,2 μονάδων για τη ΝΔ και ανησυχία για τη διαφθορά στον αθλητισμό",
+          "url": "https://www.tanea.gr/2026/11/19/politics/dimoskopisi-alco-provadisma-10-2-monadon-gia-ti-nd-kai-anisyxia-gia-ti-diafthora-ston-athlitismo/"
+        }
+      ],
+      "affair": "other"
+    },
+    {
+      "id": "tsavdaridis-2026",
+      "date": "2026-11-12",
+      "confirmed": true,
+      "title": {
+        "el": "Παραίτηση Τσαβδαρίδη (εγγραφή κόρης σε ομάδα χάντμπολ για μόρια)",
+        "en": "Deputy Minister Tsavdaridis resigns over his daughter's handball registration"
+      },
+      "note": "The page was published 2026-11-12 early morning; the resignation may be the evening before.",
+      "sources": [
+        {
+          "publisher": "GreekReporter",
+          "published": "2026-11-12",
+          "url": "https://greekreporter.com/2026/11/12/greek-deputy-minister-resignation-admission/"
+        }
+      ],
+      "polls": [],
+      "affair": "other"
+    },
+    {
+      "id": "liakos-2026",
+      "date": "2026-11-28",
+      "confirmed": true,
+      "title": {
+        "el": "Παραίτηση Λιάκου (αναθέσεις σε εταιρείες των αδελφών του)",
+        "en": "Deputy Minister Liakos resigns over contracts to his sisters' firms"
+      },
+      "note": "He denies involvement.",
+      "sources": [
+        {
+          "publisher": "urgent.news",
+          "published": "2026-11-28",
+          "url": "https://urgent.news/2026/11/28/greek-junior-minister-resigns-amid-public-contracts-controversy"
+        },
+        {
+          "publisher": "The Greek Herald",
+          "published": "2026-11-30",
+          "url": "https://greekherald.com.au/news/politics/greek-deputy-minister-resigns-amid-allegations-over-sisters-public-contracts/"
+        }
+      ],
+      "polls": [],
+      "affair": "other"
+    },
+    {
+      "id": "recycling-houses-2026",
+      "date": "2026-11-29",
+      "confirmed": false,
+      "title": {
+        "el": "Σπιτάκια ανακύκλωσης: συλλήψεις και καταγγελίες για εμπλοκή πολιτικών",
+        "en": "Recycling houses: arrests and claims of political involvement"
+      },
+      "note": "The date is the first page I could verify; the affair started earlier. The claim that ministers and mayors are involved comes from Velopoulos's own statements and is not verified.",
+      "sources": [
+        {
+          "publisher": "The President",
+          "published": "2026-11-29",
+          "url": "https://www.thepresident.gr/2026/11/29/k-velopoylos-spitakia-anakyklosis-to-oxymoro-oti-synelavan/"
+        }
+      ],
+      "polls": [
+        {
+          "date": "2026-12-07",
+          "outlet": "tanea",
+          "title": "Δημοσκόπηση ALCO: Στις 9,5 μονάδες η διαφορά ΝΔ- ΕΛΑΣ – Πώς επηρεάζουν τους ψηφοφόρους τα σκάνδαλα και η ακρίβεια",
+          "url": "https://www.tanea.gr/2026/12/07/politics/dimoskopisi-alco-apoleies-gia-ti-nd-anodos-gia-tin-el-a-s-pos-epierazoun-tous-psifoforous-ta-skandala-kai-i-akriveia/"
+        }
+      ],
+      "affair": "other"
+    }
+  ]
+}
