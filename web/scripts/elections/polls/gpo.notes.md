@@ -4,7 +4,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 ## Result
 
-- 24 national polls, 2024-01-11 → 2026-10-19. Twenty are parliamentary, four are European Parliament questions (January, February, April and May 2024).
+- 27 national polls, 2023-11-15 → 2026-10-19. Twenty-three are parliamentary, four are European Parliament questions (January, February, April and May 2024).
 - Clients: Parapolitika / Παραπολιτικά 90,1 FM, Flash.gr and iefimerida. Source tier: `pollster-document` — GPO's own PDF or GPO-branded chart image, hosted by the client and linked from its article.
 - Every record carries GPO's printed ταυτότητα, either in the PDF, in a `tautotita` image published with the article, or in the identity block printed in the article text. The 2026 PDFs leave the εντολέας field blank on some pages; the article and the second part name iefimerida. The 2025-03 PDF names Flash.gr as client.
 - The June 2025 PDF's p.23 intention chart was read in this pass, so `gpo-2025-06-13` now has both intention and estimate. The earlier pass had stored the estimate only.
@@ -33,8 +33,8 @@ The eight intention-only records (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-
 
 ## Gaps
 
-- **2023:** the October 2023 PDF is image-only and has no ταυτότητα page. The November and December 2023 chart images are readable, but no pollster-printed sample was found. They are not records yet.
-- **2024:** January, February, April, May and November are in the file. September, October and December 2024 chart images and article leads exist, but no printed ταυτότητα was found in the Parapolitika article galleries or text.
+- **2023:** November and December 2023 are now records (sixth pass, below). The October 2023 GPO/Star release (23-24 Oct, n=1,110 per Wikipedia) stays a gap: its PDF (`Δημοσκόπηση GPO - Τετάρτη 25.10.2023`, Iefimerida) is 14 slides of the Star broadcast graphics (GPO|star logo), with no ταυτότητα and no estimate. Whether Star graphics count as GPO's own document is an open source-rule question that covers every GPO/Star release.
+- **2024:** January, February, April, May, November and December are in the file. September and October 2024 are GPO/Star releases (see the Star question); June 2024 (4-7 Jun, Parapolitika, n=1,200 per Wikipedia) has no chart in the leads.
 - **2025:** January, February, March, April (two releases), June, September, October and December are in the file. A 2025-06-04 article reports a GPO poll but prints no identity; August and November 2025 also lack a printed ταυτότητα in the available articles. July 2025 is now in the file from the 2025-07-28 Parapolitika article.
 - **2026:** January, February, March, April, June, July, September and October are in the file. The 2026-01-28, May, August, November and December 2026 releases are missing or lack a printed ταυτότητα. The 2026-09-09 and 2026-09-19 articles report the 8 September and 14-16 September fieldwork respectively; only the latter carries a ταυτότητα image.
 - `gpo.gr` has no posts or media after 2020. The outlet corpus and the Parapolitika article pages are the route to the missing releases.
@@ -74,3 +74,13 @@ Searched for Star, Parapolitika and iefimerida GPO releases of May, June, Septem
 - **May 2026, November 2026, December 2026:** no GPO release found. A search snippet mentions a Parapolitika «November» survey (ND 29.1 estimate) with no year or fieldwork dates; not opened.
 
 - **2025-11 (Parapolitika 90,1 FM, article 1642981, published 2025-11-22):** a GPO release exists between the October and December records (the headline gives Mitsotakis 26.7 as prime minister; a search summary gave ND 29.1 in the estimate). The static HTML and the page rendered in Chrome carry only stock photos (`dimoskopisi-parapolitika901-gpo`, `..._prothesi_psifou_`), no chart or ταυτότητα image, and guessed names in the style of the October and December records returned nothing. Aggregators give no identity. Left as a lead; a search summary that dated it to 2026 is wrong, the article date is 2025-11-22.
+
+## Added in the sixth pass (2026-12-09)
+
+Three Parapolitika releases, each from GPO's own chart hosted by Iefimerida. Method is not printed on any of them, so it stays null.
+
+- **2024-12-13, n=1,000.** Intention and estimate (both 100.0). The chart prints a «Προηγούμενη μέτρηση – Νοέμβριος 2024» row equal to `gpo-2024-11-22`. Fieldwork 9-13 Dec and n from the Wikipedia table (its ND estimate 30.3 equals the chart's); the chart prints no ταυτότητα.
+- **2023-11-15, n=1,200.** Intention only (100.0). The article text prints «13 – 15 Νοεμβρίου 2023 … 1.200 ατόμων».
+- **2023-12-07, n=1,000.** Intention only (100.0). Its «Μέτρηση Νοεμβρίου» row equals the November record. Dates and n from the Wikipedia table.
+
+The Wikipedia table (row GPO/Parapolitika or GPO/Star) lists 47 GPO rows in the window; 27 are now records. Still missing, all but the first two GPO/Star: 2025-03-18/19 and 2025-11-11/18 (Parapolitika), 2023-10, 2024-01-20/25, 2024-03-11/13, 2024-05-27/29, 2024-06-17/19, 2024-09-08/10, 2024-10-14/16, 2025-01-20/22, 2025-03-01/04, 2025-05-30/06-03, 2025-09-22/24, 2025-11-24/26, 2026-01-23/27, 2026-03-28/30, 2026-05-28/06-02 and 2026-09-07/08 (Star), plus 2024-06-04/07 and 2024-11-16 (Parapolitika, no figures yet).
