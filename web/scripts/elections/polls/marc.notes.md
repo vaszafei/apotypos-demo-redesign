@@ -4,8 +4,8 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Result
 
-- 21 records: 16 parliamentary and 5 European polls, 2023-11-16 → 2026-11-12.
-- Clients: Πρώτο Θέμα, ANT1. Source tiers: 8 `pollster-site` (marc.gr PDFs) and 13 `pollster-document` (the October 2024 deck hosted by Iefimerida; the January 2025, October 2025, June 2026, September 2026, October 2026 and November 2026 decks hosted by Enikos; the September 2025 double poll, November 2025, February 2026 and April 2026 PDFs hosted by Proto Thema).
+- 22 records: 17 parliamentary and 5 European polls, 2023-11-16 → 2026-07-23.
+- Clients: Πρώτο Θέμα, ANT1. Source tiers: 8 `pollster-site` (marc.gr PDFs) and 14 `pollster-document` (the October 2024 deck hosted by Iefimerida; the January 2025, October 2025, June 2026, September 2026, October 2026 and November 2026 decks hosted by Enikos; the September 2025 double poll, November 2025, February 2026 and April 2026 PDFs hosted by Proto Thema; the July 2026 PDF hosted by Proto Thema).
 - The nine new records come from full Marc presentations: six ANT1 decks on Enikos and three Πρώτο Θέμα PDFs on Proto Thema. All carry the printed ταυτότητα.
 
 ## How the later Marc releases were found
@@ -41,7 +41,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 - **2024-12-02:** only TV graphics on Enikos/Flash.gr; no printed ταυτότητα found.
 - **2025-04-02/03 (added 2026-12-08 as an estimate-only record, `marc-2025-04-01`; dates and n=1,139 from the Wikipedia table, see the record) and 2025-05-17:** charts and article text, but no printed ταυτότητα in the Enikos galleries or the eight scraped outlets. Re-checked 2026-12-08 on the Iefimerida articles of 2025-04-02 (`dimoskopisi-marc-nd-pasok-zoi`: `ektimisi.jpg`, `prothesi.jpg.png`, `antipoliteysi.png`) and 2025-04-03 (`dimoskopisi-marc-kritiria-psifoy-ellinon-nd`: `marc1`-`marc910`): all are ANT1/Marc TV graphics (source line «ΠΗΓΗ: ΑΝΤ1/MARC», the previous measurement printed as 13/01/25), with no dates, sample or method. The 2025-04-02 Enikos gallery has only ANT1 TV graphics.
 - **2025-05-17:** the Proto Thema page carries only the intention chart and article text; no full Marc PDF or ταυτότητα image was found, so it stays a gap.
-- **2026-06-06, 2026-07-25:** charts on Flash.gr/Iefimerida/Naftemporiki; no printed ταυτότητα in a pollster deck. The 2026-07-25 client article prints dates and N, but the only uploaded chart is the estimate; the intention is article text, so it stays a gap. The 2026-06-06 client article prints neither dates nor sample.
+- **2026-06-06:** the client article prints neither fieldwork dates nor sample; no Marc deck with the ταυτότητα was found. It stays a gap.
 - **2026-11-12:** recorded. The B' μέρος article (2026-11-13) is a separate thematic release, not a second vote record.
 
 ## Format quirks
@@ -74,3 +74,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 ## Correction (2026-12-08)
 
 - `marc-2025-01-13`: the intention values of Ελληνική Λύση and ΚΚΕ were stored swapped (EL 7.0 / KKE 6.0); the slide d7 prints KKE 7.0 and Ελληνική Λύση 6.0. Fixed. Other records were not re-read for the same slip.
+
+## Added in the fourth pass (2026-12-09)
+
+- **2026-07-23, Πρώτο Θέμα, n=1,178.** Marc's own PDF for the July 2026 Πρώτο Θέμα poll (`πανελλαδικη_πρωτο_θεμα_ιουλιος_2026.pdf`, hosted by Proto Thema). Identity p.2: 20-23 July 2026, n=1,178, CATI+CAWI, ±2.9%. Intention p.23, estimate p.27 (the printed mean of the 95% lower/upper table). Intention and estimate both sum to 100.0. This closes the 2026-07-25 gap.
