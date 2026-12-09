@@ -138,3 +138,29 @@ b.elw-dot { margin-left: 2px; }
 .elw .elw-canvas.is-stack.is-dragging .elw-scroll svg { cursor: grabbing; }
 .elw .elw-canvas.is-stack .elw-foot .elw-mini { cursor: pointer; }
 .elw-vote { font-size: 11px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; }
+
+/* Εκλογές › Κοινοβούλιο: the hall and, under it, the seats of each group through the term. */
+.plegma-orbit.elw.is-parliament { grid-template-columns: minmax(0, 1fr) 232px; grid-template-areas: "bar bar" "main side"; }
+.elp-main { grid-area: main; min-width: 0; min-height: 0; display: flex; flex-direction: column; pointer-events: auto; }
+.elp-hallbox { flex: 1 1 0; min-height: 0; width: 100%; display: block; }
+.elp-chart { flex: none; height: 188px; position: relative; }
+.elp-chart svg { position: absolute; inset: 0; display: block; overflow: visible; touch-action: none; user-select: none; -webkit-user-select: none; cursor: ew-resize; outline: none; }
+.elp-chart svg:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
+.elp-seats circle { fill: none; stroke: var(--ink); stroke-width: 0.8; opacity: 0.22; }
+.elp-mp { transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s; cursor: pointer; transform-box: view-box; }
+.elp-mp.is-away { pointer-events: none; opacity: 0; }
+.elp-mp.is-dim { opacity: 0.16; }
+.elp-dot { transition: fill 0.5s; stroke: var(--surface-page); stroke-width: 1; }
+.elp-ring { fill: none; stroke: var(--ink); stroke-width: 1.8; }
+.elp-mp:hover .elp-dot { stroke: var(--ink); stroke-width: 1.6; }
+.elp-date { font-size: 12px; font-weight: 600; fill: var(--ink); }
+.elp-big { font-size: 34px; font-weight: 700; fill: var(--ink); }
+.elp-cap { font-size: 11px; fill: var(--ink); opacity: 0.7; }
+.elp-lines path { fill: none; stroke-width: 1.8; stroke-linejoin: round; pointer-events: none; transition: opacity 0.2s; }
+.elp-names text { font-size: 11px; font-weight: 600; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; pointer-events: none; }
+.elp-now line { stroke: var(--ink); stroke-width: 1.4; }
+.elp-now rect { fill: var(--ink); }
+.elp-event { fill: var(--ink); opacity: 0.55; cursor: pointer; }
+.elp-event:hover { opacity: 1; }
+.elp-play { min-height: 24px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-raised, var(--surface-page)); color: var(--ink); font-size: var(--text-caption); cursor: pointer; pointer-events: auto; }
+.elp-play:hover, .elp-play[aria-pressed="true"] { background: var(--ink); color: var(--surface-page); }

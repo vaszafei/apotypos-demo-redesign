@@ -1,0 +1,855 @@
+{
+ "people": [
+  {
+   "name": "Χαλκιάς Αθανάσιος",
+   "startGroup": "Spartiates",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2025-06-10",
+     "from": "Spartiates",
+     "to": "independent",
+     "reason": "Special Court (Εκλογοδικείο) unseated Stigkas, Dimitriadis, Zerveas; group fell below 5 MPs and ceased to exist, so Chalkias and Kontis became independents by operation of the Rules.",
+     "sources": [
+      {
+       "publisher": "Euronews Greece",
+       "url": "https://gr.euronews.com/2025/06/10/eklogodikeio-ekptoptoun-ton-edron-tous-treis-voyuleftes-ton-spartiaton",
+       "published": "2025-06-10"
+      }
+     ],
+     "note": "Page text (15:29): 'ΚΟ των Σπαρτιατών παύει να υφίσταται'; 'Οι Χαλκιάς και Κόντης θα είναι εφεξής ανεξάρτητοι'. Before that he was one of the 5 remaining after 2024-06-25 (ProtoThema 2024-06-26). Sept 2026: announced joining the Elliniki Lysi PARTY but not its group; stays independent (efsyn/parapolitika/sofokleous10 2026-09-10, found in search, not opened)."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Λινού Αθηνά",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-08-28",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Expelled from the SYRIZA group by Kasselakis after a probe into the Prolepsis foundation funding (complaints by Polakis); refused to give up her seat; group leader N. Pappas notified the Speaker; SYRIZA down to 34.",
+     "sources": [
+      {
+       "publisher": "iefimerida",
+       "url": "https://www.iefimerida.gr/politiki/syriza-diagrafetai-i-athina-linoy",
+       "published": "2024-08-28"
+      }
+     ],
+     "note": "Article 13:00 says she 'is being expelled' (formalities); the date of the letter to the Speaker itself was not seen on a page. Later (undated) she said it was too early to return to SYRIZA (protothema 1566680, not opened)."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Χρηστίδου Ραλλία",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-11-10",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Left after the SYRIZA extraordinary congress of 8-10 Nov 2024 (Kasselakis era split); announced Sat 9 Nov, letter to Speaker Tasoulas Sunday afternoon 10 Nov. SYRIZA 31 = PASOK 31.",
+     "sources": [
+      {
+       "publisher": "Skai",
+       "url": "https://www.skai.gr/news/politics/syriza-epistoles-ayloniti-malama-kai-xristidou-ston-proedro-tis-voulis",
+       "published": "2024-11-10"
+      },
+      {
+       "publisher": "iefimerida",
+       "url": "https://www.iefimerida.gr/politiki/kai-episimi-anexartitoi-rallia-hristidoy-aylonitis-malama",
+       "published": "2024-11-10"
+      }
+     ],
+     "note": "Skai page: letters sent 'το απόγευμα της Κυριακής'; the four MPs had 'already announced' on Saturday. She gave no personal reason on those pages."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Βαλτογιάννης Διονύσιος",
+   "startGroup": "Spartiates",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-04-10",
+     "from": "Spartiates",
+     "to": "independent",
+     "reason": "Left after the Areios Pagos prosecutor charged 11 Spartiates MPs (excl. Stigkas) with deceiving voters; letter attacks Stigkas ('impossible to stay under his leadership').",
+     "sources": [
+      {
+       "publisher": "newsit",
+       "url": "https://www.newsit.gr/politikh/aneksartitopoiithike-apo-tous-spartiates-kai-o-dionysis-valtogiannis-sfodra-pyra-kata-stigka-gia-tin-poiniki-dioksi/4054557/",
+       "published": "2024-04-10"
+      },
+      {
+       "publisher": "ProtoThema",
+       "url": "https://www.protothema.gr/politics/article/1486268/spartiates-anexartitopoieitai-o-dionusis-valtogiannis-einai-o-tritos-vouleutis-meta-tin-poiniki-dioxi/",
+       "published": "2024-04-10"
+      }
+     ],
+     "note": "Third independence after the prosecution (Manousos, Dimitrokallis on 2024-04-05). Newsit 15:09, ProtoThema 15:22 ('will send letter'); newsit does not say who received the letter. Sept 2026: named as ally of Kasidiaris' 'Symmachia Ellinon' (agrinioculture 2026-09-23, not opened)."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Ασπιώτης Γεώργιος",
+   "startGroup": "Spartiates",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-06-25",
+     "from": "Spartiates",
+     "to": "independent",
+     "reason": "Left a few hours after Gavgiotakis; no reason on the page (the party was in dispute over finances); Spartiates group down to 5.",
+     "sources": [
+      {
+       "publisher": "Skai",
+       "url": "https://www.skai.gr/news/politics/spartiates-aneksartitopoiithike-kai-o-giorgos-aspiotis",
+       "published": "2024-06-25"
+      },
+      {
+       "publisher": "ProtoThema",
+       "url": "https://www.protothema.gr/politics/article/1513097/sta-prothura-dialusis-i-ko-ton-spartiaton-meta-tis-duo-nees-apohoriseis/",
+       "published": "2024-06-26"
+      }
+     ],
+     "note": "Skai 18:03 on 2024-06-25; ProtoThema (26 Jun 06:58) names the 5 who remain: Stigkas, Kontis, Chalkias, Zerveas, Dimitriadis. Parliament bio page for him is empty."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Πούλου Παναγιού (Γιώτα)",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-11-21",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Left together with Tzakri; letters gave no reasons; SYRIZA 29, PASOK became official opposition (31).",
+     "sources": [
+      {
+       "publisher": "ProtoThema",
+       "url": "https://www.protothema.gr/politics/article/1564770/suriza-anexartitopoiithikan-theodora-tzakri-kai-giota-poulou/",
+       "published": "2024-11-21"
+      }
+     ],
+     "note": "ProtoThema 10:59. Poulou was with Kasselakis in Livadeia when her letter was sent."
+    },
+    {
+     "date": "2026-12-08",
+     "from": "independent",
+     "to": "PASOK",
+     "reason": "Joined the PASOK group after meeting Androulakis; PASOK to 38.",
+     "sources": [
+      {
+       "publisher": "CNN Greece",
+       "url": "https://www.cnn.gr/politiki/story/565923/metagrafiki-maxi-pasok-el-a-s-simera-i-prosxorisi-tis-giotas-poylou-kai-oi-epomenoi-stoxoi",
+       "published": "2026-12-08"
+      },
+      {
+       "publisher": "Libre",
+       "url": "https://www.libre.gr/2026/12/09/tis-metagrafis-to-anagnosma-se-elas-k/",
+       "published": "2026-12-09"
+      }
+     ],
+     "note": "CNN 08:14 on 8 Dec says it happens 'today' at 12:00; Libre of 9 Dec says 'yesterday'. The Parliament's own group list read on 2026-12-09 still showed her as independent. So she is NOT an independent any more in substance: independents 45 -> 44 and PASOK 37 -> 38."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Γαυγιωτάκης Μιχαήλ",
+   "startGroup": "Spartiates",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-06-25",
+     "from": "Spartiates",
+     "to": "independent",
+     "reason": "Left over the party's finances (he had been director of the group); did not attack Stigkas by name.",
+     "sources": [
+      {
+       "publisher": "iefimerida",
+       "url": "https://www.iefimerida.gr/politiki/spartiates-anexartitopoiithike-o-gaygiotakis",
+       "published": "2024-06-25"
+      },
+      {
+       "publisher": "ProtoThema",
+       "url": "https://www.protothema.gr/politics/article/1513097/sta-prothura-dialusis-i-ko-ton-spartiaton-meta-tis-duo-nees-apohoriseis/",
+       "published": "2024-06-26"
+      }
+     ],
+     "note": "iefimerida 16:23. The Parliament bio says 'Ανεξαρτητοποιήθηκε στις 25 Ιουνίου 2024' (hellenicparliament.gr, read 2026-12-09, bio text only) and that he left Elliniki Lysi in 2023 before running with Spartiates. Counted as Spartiates on election day (in.gr list)."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Φάμελλος Σωκράτης",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "hellenicparliament.gr bio (SYRIZA MP Thessaloniki B since 2015)",
+     "url": "https://www.hellenicparliament.gr/Vouleftes/Viografika-Stoicheia/",
+     "published": "2026-12-09"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2026-07-22",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Left the group 13 days after resigning as SYRIZA leader; 'I cannot support the entrenchment' (περιχαράκωση) after the dispute over aligning with Tsipras' ELAS. Part of the July 2026 SYRIZA collapse, but his exit is a separate letter to Speaker Kaklamanis on Wed 22 Jul.",
+     "sources": [
+      {
+       "publisher": "Skai",
+       "url": "https://www.skai.gr/news/politics/syriza-aneksartitopoieitai-apo-tin-ko-kai-o-sokratis-famellos",
+       "published": "2026-07-22"
+      },
+      {
+       "publisher": "Powergame",
+       "url": "https://www.powergame.gr/politiki/1392063/anexartitos-apo-ton-syriza-kai-o-sokratis-famellos/",
+       "published": "2026-07-22"
+      }
+     ],
+     "note": "Skai 13:50, Powergame 13:55. He was SYRIZA leader (elected after Kasselakis) until his resignation as leader about 2026-07-09 (from a search summary, not read)."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Παπαδόπουλος Νικόλαος",
+   "startGroup": "Niki",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    },
+    {
+     "publisher": "Powergame (Niki statement: first on Niki's list, Thessaloniki B, June 2023)",
+     "url": "https://www.powergame.gr/politiki/899536/ektos-koinovouleftikis-omadas-tis-nikis-o-nikos-papadopoulos/",
+     "published": "2025-05-05"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2025-05-05",
+     "from": "Niki",
+     "to": "independent",
+     "reason": "Niki leader Natsios suspended his membership and removed him from the group (repeated disruption, insults to leadership, not accepting the congress/statute; linked in headline to the National Gallery vandalism). Niki asked him to hand back the seat; he kept it. Niki down to 9.",
+     "sources": [
+      {
+       "publisher": "Skai",
+       "url": "https://www.skai.gr/news/politics/niki-pros-diagrafi-o-nikos-papadopoulos",
+       "published": "2025-05-05"
+      },
+      {
+       "publisher": "Powergame",
+       "url": "https://www.powergame.gr/politiki/899536/ektos-koinovouleftikis-omadas-tis-nikis-o-nikos-papadopoulos/",
+       "published": "2025-05-05"
+      }
+     ],
+     "note": "Skai 12:54 (suspension, group exit 'possible'); Powergame 18:06 (removed from group, 9 MPs)."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Κονομόδη Ελένη",
+   "startGroup": "SYRIZA",
+   "startDate": "2026-11-30",
+   "startSources": [
+    {
+     "publisher": "Protothema (via search listing, page not opened)",
+     "url": "https://www.protothema.gr/politics/article/1919329/orkistike-vouleutis-kai-anexartitopoiithike-i-konomodi-sto-pasok-odeuei-i-edra-tis-korinthias/",
+     "published": "2026-11-30"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2026-11-30",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Sworn in on Mon 30 Nov 2026 as next runner-up on the SYRIZA Corinthia list (after Dedes, who declined), replacing the resigned Psychogios; left the SYRIZA group the same day by letter announced in plenary by Plakiotakis. Already an alternate secretary of a PASOK sector; answered 'we will see' about joining its group.",
+     "sources": [
+      {
+       "publisher": "CNN Greece (mentions she took the seat after Psychogios, is independent, is a PASOK sector alternate secretary, not in the PASOK group)",
+       "url": "https://www.cnn.gr/politiki/story/565923/metagrafiki-maxi-pasok-el-a-s-simera-i-prosxorisi-tis-giotas-poylou-kai-oi-epomenoi-stoxoi",
+       "published": "2026-12-08"
+      },
+      {
+       "publisher": "topontiki (search listing; page not opened)",
+       "url": "https://www.topontiki.gr/2026/11/30/orkistike-vouleftis-korinthias-i-elena-konomodi-ke-sti-sinechia-anexartitopiithike/",
+       "published": "2026-11-30"
+      }
+     ],
+     "note": "The 30 Nov date comes from search summaries of these headlines plus the CNN page; I did not open the oath articles themselves."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Παρασκευαΐδης Παναγιώτης",
+   "startGroup": "PASOK",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "iefimerida (calls him PASOK Lesvos MP)",
+     "url": "https://www.iefimerida.gr/politiki/pasok-diegrapse-ton-paraskeyaidi",
+     "published": "2026-02-16"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2026-02-16",
+     "from": "PASOK",
+     "to": "independent",
+     "reason": "Expelled from the PASOK group by Androulakis' letter to Speaker Kaklamanis after saying on the Parliament channel that PASOK would cooperate 'even with dictatorial regimes' to avoid ungovernability; earlier controversies (surveillance remarks, same-sex marriage).",
+     "sources": [
+      {
+       "publisher": "iefimerida",
+       "url": "https://www.iefimerida.gr/politiki/pasok-diegrapse-ton-paraskeyaidi",
+       "published": "2026-02-16"
+      }
+     ],
+     "note": "Page 20:13. Aftodioikisi (dated 17.02.2026 per a search summary) has his reply, signed 'independent MP'."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Σαμαράς Αντώνιος",
+   "startGroup": "ND",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "hellenicparliament.gr bio (ND MP Messinia 2007-today)",
+     "url": "https://www.hellenicparliament.gr/Vouleftes/Viografika-Stoicheia/",
+     "published": "2026-12-09"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-11-19",
+     "from": "ND",
+     "to": "independent",
+     "reason": "Expelled after a To Vima tis Kyriakis interview (16 Nov 2024) attacking FM Gerapetritis on Greek-Turkish relations and the presidential election remark. ND ethics committee met Tue 19 Nov 18:00 (40 min), unanimous; PM's letter to Speaker Tasoulas; ND down to 156 with Salmas gone earlier.",
+     "sources": [
+      {
+       "publisher": "Skai",
+       "url": "https://www.skai.gr/news/politics/diegrafi-o-antonis-samaras-apo-ti-nea-dimokratia",
+       "published": "2024-11-16"
+      },
+      {
+       "publisher": "CNN Greece",
+       "url": "https://www.cnn.gr/politiki/story/449499/stin-olomeleia-i-diagrafi-samara-moiraio-lathos-lene-oi-samarikoi",
+       "published": "2024-11-20"
+      }
+     ],
+     "note": "Skai 16 Nov: Marinakis announced his removal (process started). CNN 20 Nov 07:10: committee the previous afternoon; Tasoulas 'expected' to announce it in plenary on 20 Nov (not seen confirmed). Effective date is 19 Nov (committee/letter) or 20 Nov (plenary)."
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "name": "Μπαράν Μπουρχάν",
+   "startGroup": "PASOK",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "Search summary of capital.gr/thetoc: 'elected with PASOK-KINAL' (page not opened)",
+     "url": "https://www.capital.gr/politiki/3798139/tin-arsi-asulias-tou-mparan-mpourxan-apofasise-i-epitropi-deontologias-exei-tethei-ektos-pasok/",
+     "published": "2024-04-10"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-04-09",
+     "from": "PASOK",
+     "to": "independent",
+     "reason": "Androulakis put him outside the group on Tue 9 Apr 2024 evening (~21:30) after a criminal file reached the group: alleged illegal prescribing of substances while a psychiatrist; he had not informed the party. Immunity lifted by the Ethics Committee; later reportedly convicted (newsit, not opened).",
+     "sources": [
+      {
+       "publisher": "To Vima",
+       "url": "https://www.tovima.gr/2024/04/10/politics/mparan-mpourxan-to-paraskinio-tis-diagrafis-tou-apo-tin-k-o-tou-pasok/",
+       "published": "2024-04-10"
+      }
+     ],
+     "note": "Page (09:27) does not itself say which party he was elected with. A 2022 article (iefimerida 2022-09-02) shows him as PASOK MP before the 2023 elections."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Τζάκρη Θεοδώρα",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-11-21",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Left with Poulou: 'an act of self-respect'; accused SYRIZA of being run by bureaucrats and of denying members' electoral rights. SYRIZA 29.",
+     "sources": [
+      {
+       "publisher": "ProtoThema",
+       "url": "https://www.protothema.gr/politics/article/1564770/suriza-anexartitopoiithikan-theodora-tzakri-kai-giota-poulou/",
+       "published": "2024-11-21"
+      }
+     ],
+     "note": "ProtoThema 10:59. Not a member of PASOK's group; Libre of 2026-12-09 says PASOK wants her but obstacles remain (rule limiting terms). Some 2026-07-22 search summaries said she 'also left' then: not on the pages opened and not credible (she had left in 2024)."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Σαρακιώτης Ιωάννης",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-11-28",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Left by declaration to Speaker Tasoulas: 'I did not consent to all this'; SYRIZA 28, independents 22.",
+     "sources": [
+      {
+       "publisher": "Naftemporiki",
+       "url": "https://www.naftemporiki.gr/politics/1839921/voyli-anexartitopoiithike-o-g-sarakiotis-me-28-voyleytes-menei-o-syriza/",
+       "published": "2024-11-28"
+      }
+     ],
+     "note": "Naftemporiki dateline Thu 28 Nov 2024 10:40. Another page was not opened."
+    }
+   ],
+   "confidence": "single-source"
+  },
+  {
+   "name": "Μάλαμα Κυριακή",
+   "startGroup": "SYRIZA",
+   "startDate": "2023-06-25",
+   "startSources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2024-11-10",
+     "from": "SYRIZA",
+     "to": "independent",
+     "reason": "Announced on Sat 9 Nov 2024 (CNN 10:09: 'anti-democratic frenzy', 'pseudo-congress', 34 Chalkidiki delegates kept out); letter to Speaker Tasoulas Sunday 10 Nov. SYRIZA 31.",
+     "sources": [
+      {
+       "publisher": "CNN Greece",
+       "url": "https://www.cnn.gr/politiki/story/447947/syriza-aneksartitopoiithike-kai-i-kyriaki-malama-stous-31-vouleftes-to-komma",
+       "published": "2024-11-09"
+      },
+      {
+       "publisher": "Skai",
+       "url": "https://www.skai.gr/news/politics/syriza-epistoles-ayloniti-malama-kai-xristidou-ston-proedro-tis-voulis",
+       "published": "2024-11-10"
+      },
+      {
+       "publisher": "iefimerida",
+       "url": "https://www.iefimerida.gr/politiki/kai-episimi-anexartitoi-rallia-hristidoy-aylonitis-malama",
+       "published": "2024-11-10"
+      }
+     ],
+     "note": "Announcement 9 Nov (CNN), formal letter 10 Nov (Skai 19:33, iefimerida 19:34). PASOK wants her (CNN/Libre Dec 2026); nothing announced."
+    }
+   ],
+   "confidence": "confirmed"
+  }
+ ],
+ "otherMoves": [
+  {
+   "name": "Χουρδάκης Μιχάλης",
+   "date": "2023-10-11",
+   "from": "Plefsi",
+   "to": "independent",
+   "reason": "Expelled from the Plefsi group (prior researcher: in.gr 2023-11-13; not re-read by me). Parliament bio: elected with Plefsi, independent since Oct 2023.",
+   "sources": [
+    {
+     "publisher": "in.gr",
+     "url": "https://www.in.gr/2023/11/13/politics/epikairotita/oi-pente-vouleytes-pou-exoun-aneksartitopoiithei/",
+     "published": "2023-11-13"
+    }
+   ]
+  },
+  {
+   "name": "Χουρδάκης Μιχάλης",
+   "date": "2026-07-28",
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "Joined the PASOK group after meeting Androulakis; had been in Kasselakis' party (Jan 2025) and left it in June 2026; independents' member of the Conference of Presidents from Oct 2024. PASOK to 33 (search summary).",
+   "sources": [
+    {
+     "publisher": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/politics/2143561/stin-ko-toy-pasok-kai-episimos-o-michalis-choyrdakis/",
+     "published": "2026-07-28"
+    },
+    {
+     "publisher": "Ta Nea",
+     "url": "https://www.tanea.gr/2026/07/28/politics/episima-sto-pasok-o-xourdakis-ton-ypodexthike-o-androulakis/",
+     "published": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "name": "Αυγενάκης Λευτέρης",
+   "date": "2024-12-20",
+   "from": "independent",
+   "to": "ND",
+   "reason": "Readmitted by Mitsotakis (letter to Speaker Tasoulas reported 20 Dec 2024, article 17:12); expelled 2024-07-03 after the airport incident. ND 156 after return. Exact effective day is not on the page.",
+   "sources": [
+    {
+     "publisher": "Ta Nea",
+     "url": "https://www.tanea.gr/2024/12/20/politics/government/typiko-telos-mias-dyskolis-periodou-eipe-o-aygenakis-gia-tin-epistrofi-tou-sti-nd/",
+     "published": "2024-12-20"
+    }
+   ]
+  },
+  {
+   "name": "Κυριαζίδης Δημήτρης",
+   "date": "2025-10-08",
+   "from": "independent",
+   "to": "ND",
+   "reason": "Readmitted: presiding officer Plakiotakis read Mitsotakis' letter on 8 Oct 2025; ND 156 incl. him. Expelled 2025-03-07 over a remark to Konstantopoulou.",
+   "sources": [
+    {
+     "publisher": "Parapolitika",
+     "url": "https://www.parapolitika.gr/politiki/article/1622951/epistrefei-o-dimitris-kuriazidis-sti-nd/",
+     "published": "2025-10-08"
+    }
+   ]
+  },
+  {
+   "name": "Θρασκιά Ράνια",
+   "date": "2024-12-10",
+   "from": "SYRIZA",
+   "to": "independent",
+   "reason": "Declared independence after the Nov 2024 congress (9th MP to leave); SYRIZA 26, independents 24.",
+   "sources": [
+    {
+     "publisher": "Alfavita",
+     "url": "https://www.alfavita.gr/politiki/464276_anexartitopoiithike-apo-tin-ko-toy-syriza-i-rania-thraskia",
+     "published": "2024-12-10"
+    }
+   ]
+  },
+  {
+   "name": "Θρασκιά Ράνια",
+   "date": "2025-02-17",
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "First ex-SYRIZA MP to join PASOK ('32nd MP'); Skai 17 Feb 2025 10:22 only reports the meeting with Androulakis that day and expects the entry; CNN 5 Mar 2025 says she joined before Pappas. Exact entry date not on a page.",
+   "sources": [
+    {
+     "publisher": "Skai",
+     "url": "https://www.skai.gr/news/politics/pasok-symporeysi-me-tin-rania-thraskia",
+     "published": "2025-02-17"
+    },
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/465838/stin-ko-tou-pasok-o-petros-pappas-synantithike-me-ton-niko-androulaki",
+     "published": "2025-03-05"
+    }
+   ]
+  },
+  {
+   "name": "Παππάς Πέτρος",
+   "date": "2024-11-09",
+   "from": "SYRIZA",
+   "to": "independent",
+   "reason": "First to leave after the congress; letter to Speaker the day before 10 Nov (iefimerida: 'previous day'; Protothema/Skai say Saturday).",
+   "sources": [
+    {
+     "publisher": "iefimerida",
+     "url": "https://www.iefimerida.gr/politiki/kai-episimi-anexartitoi-rallia-hristidoy-aylonitis-malama",
+     "published": "2024-11-10"
+    }
+   ]
+  },
+  {
+   "name": "Παππάς Πέτρος",
+   "date": "2025-03-05",
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "Joined the PASOK group at a meeting with Androulakis on 5 Mar 2025; PASOK 33.",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/465838/stin-ko-tou-pasok-o-petros-pappas-synantithike-me-ton-niko-androulaki",
+     "published": "2025-03-05"
+    }
+   ]
+  },
+  {
+   "name": "Αυλωνίτης Αλέξανδρος",
+   "date": "2024-11-10",
+   "from": "SYRIZA",
+   "to": "independent",
+   "reason": "Letter to Speaker Sunday 10 Nov 2024 with Malama and Christidou.",
+   "sources": [
+    {
+     "publisher": "Skai",
+     "url": "https://www.skai.gr/news/politics/syriza-epistoles-ayloniti-malama-kai-xristidou-ston-proedro-tis-voulis",
+     "published": "2024-11-10"
+    }
+   ]
+  },
+  {
+   "name": "Αυλωνίτης Αλέξανδρος",
+   "date": "2026-09-18",
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "Entry scheduled for 18 Sep 2026 (flash.gr 07:33, 'within the day'; PASOK 34); not seen confirmed after the event. Search summary of another page says it was announced ~82 days before 9 Dec.",
+   "sources": [
+    {
+     "publisher": "flash.gr",
+     "url": "https://www.flash.gr/stin-ko-toy-pasok-entassetai-o-aylonitis-poioi-anexartitoi-voyleytes-akoloythoyn-to-idio-dromologio-1081797",
+     "published": "2026-09-18"
+    }
+   ]
+  },
+  {
+   "name": "Αποστολάκης Ευάγγελος (Επικρατείας)",
+   "date": null,
+   "from": "SYRIZA",
+   "to": "independent",
+   "reason": "Date and reason of leaving SYRIZA not found (Parliament bio still says 'Βουλευτής Επικρατείας ΣΥΡΙΖΑ'; skai calls him 'former SYRIZA MP').",
+   "sources": []
+  },
+  {
+   "name": "Αποστολάκης Ευάγγελος (Επικρατείας)",
+   "date": "2026-10-06",
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "Joined the PASOK group (35 MPs) after meeting Androulakis; skai article 06 Oct 2026 07:10 states it without a day; iefimerida 24 Jun 2026 said it was 'a matter of time'.",
+   "sources": [
+    {
+     "publisher": "Skai",
+     "url": "https://www.skai.gr/news/politics/prosxorisi-eyaggelou-apostolaki-sto-pasok-me-mpixtes-ston-tsipra",
+     "published": "2026-10-06"
+    }
+   ]
+  },
+  {
+   "name": "Κασιμάτη Νίνα",
+   "date": null,
+   "from": "SYRIZA",
+   "to": "independent",
+   "reason": "Listed among the independents in a table dated 3 Jun 2026 (aftodioikisi, search summary). Date not found; iefimerida 24 Jun 2026 and flash 18 Sep still say her move to PASOK is planned.",
+   "sources": []
+  },
+  {
+   "name": "Κασιμάτη Νίνα",
+   "date": null,
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "In the PASOK list on hellenicparliament.gr on 2026-12-09, so joined between 2026-10-21 and 2026-12-09. No page with the date was found.",
+   "sources": [
+    {
+     "publisher": "hellenicparliament.gr PASOK group list",
+     "url": "https://www.hellenicparliament.gr/Vouleftes/Ana-Koinovouleftiki-Omada/",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "name": "Κοροβέση Μυρτώ",
+   "date": "2026-10-21",
+   "from": "independent",
+   "to": "PASOK",
+   "reason": "Prior researcher: sworn 2026-07-15 for SYRIZA, independent within days, joined PASOK 2026-10-21 (tovima.com). Not re-read.",
+   "sources": [
+    {
+     "publisher": "To Vima English",
+     "url": "https://www.tovima.com/politics/myrto-korovesi-youngest-independent-mp-joins-pasok/",
+     "published": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "name": "Κωνσταντινόπουλος Οδυσσέας / Γιαννακούρας Βαγγέλης",
+   "date": "2026-03-12",
+   "from": "PASOK",
+   "to": "independent",
+   "reason": "Prior researcher: expelled from PASOK group 2026-03-12, handed seat back 13 Mar; Giannakouras (PASOK) sworn ~23 Mar. Net zero for PASOK.",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/523754/paradidei-tin-edra-sto-pasok-o-odysseas-konstantinopoulos",
+     "published": "2026-03-13"
+    }
+   ]
+  },
+  {
+   "name": "Καραγεωργοπούλου Ελένη",
+   "date": "2026-02-10",
+   "from": "Plefsi",
+   "to": "independent",
+   "reason": "Left the group (disagreed on priorities and on Konstantopoulou's parliamentary scrutiny); Plefsi left with the minimum 5. Then resigned the seat (about 2026-11-25 per a search summary); first runner-up Chatzianastasiadi sworn for Plefsi A' East Attica (newsit/skai: 2 Dec 2026; a FORMedia URL carries 2026-12-06). Dates from search summaries/headlines, pages not opened.",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1771429/anexartitopoiithike-i-eleni-karageorgopoulou-apo-tin-pleusi-eleutherias/",
+     "published": "2026-02-10"
+    },
+    {
+     "publisher": "Skai (headline)",
+     "url": "https://www.skai.gr/news/politics/pleysi-eleytherias-orkistike-vouleytis-i-xatzianastasiadi",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "name": "Κεδίκογλου Συμεών (Σίμος)",
+   "date": "2026-07-20",
+   "from": "SYRIZA",
+   "to": "(resigned the seat)",
+   "reason": "CONFLICT item 1. Elected with SYRIZA (Evia) per Naftemporiki; announced 13 Jul he sides with Tsipras' ELAS, resignation reported 20 Jul 2026 14:04; Akriotou and Karipidis sworn 24 Jul in his and Kokkalis' seats. Parliament page still lists him as an ND MP (bio text: 'elected with ND 2004, 2007, 2009', i.e. history). Same person: yes, Evia, Simos Kedikoglou.",
+   "sources": [
+    {
+     "publisher": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/politics/2140023/syriza-paraitithike-kai-episimos-apo-voyleytis-o-symeon-kedikogloy/",
+     "published": "2026-07-20"
+    },
+    {
+     "publisher": "hellenicparliament.gr ND group list p.7 and bio",
+     "url": "https://www.hellenicparliament.gr/Vouleftes/Viografika-Stoicheia/?MPId=c2206e6b-48c9-412c-a777-23c8af8ce3f6",
+     "published": "2026-12-09"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "id": 1,
+   "item": "Kedikoglou",
+   "resolution": "Same person (Simos Kedikoglou, Evia). In June 2023 he was a SYRIZA MP (in.gr list 2023-06-26; Naftemporiki 2026-07-20 'elected with SYRIZA'). Resigned the seat 2026-07-20; Akriotou sworn 2026-07-24. Parliament's ND listing and bio ('elected with ND 2004-2009') reflect his old record; I could not explain why the group page puts him in ND. Status today: not an MP per news.",
+   "sources": [
+    {
+     "publisher": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/politics/2140023/syriza-paraitithike-kai-episimos-apo-voyleytis-o-symeon-kedikogloy/",
+     "published": "2026-07-20"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "item": "Chourdakis",
+   "resolution": "Expelled from Plefsi group 2023-10-11 (prior researcher); joined PASOK group 2026-07-28 after leaving Kasselakis' Democrats in June 2026.",
+   "sources": [
+    {
+     "publisher": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/politics/2143561/stin-ko-toy-pasok-kai-episimos-o-michalis-choyrdakis/",
+     "published": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "item": "Avgenakis and Kyriazidis",
+   "resolution": "Avgenakis readmitted ~2024-12-20 (Ta Nea 17:12); Kyriazidis readmitted 2025-10-08 (Parapolitika 10:52).",
+   "sources": []
+  },
+  {
+   "id": 4,
+   "item": "PASOK 32->37 and Plefsi 8->6",
+   "resolution": "Joiners: Thraskia (~2025-02-17), P. Pappas (2025-03-05), Chourdakis (2026-07-28), Avlonitis (2026-09-18), E. Apostolakis (~2026-10-06), Korovesi (2026-10-21), Kasimati (date unknown); leavers Baran, Paraskevaidis; Poulou joined 2026-12-08 (38). Plefsi: 9 at start in your reconstruction = the unseated Aridas; seated 8 - Chourdakis - Papaioannou - Karageorgopoulou + Chatzianastasiadi = 6.",
+   "sources": []
+  },
+  {
+   "id": 5,
+   "item": "First-night figures",
+   "resolution": "in.gr 2023-06-26 lists SYRIZA 48, KKE 20; your figures (47, 21) are the final ones. Both recorded.",
+   "sources": [
+    {
+     "publisher": "in.gr (morning-after list of the 300; preliminary: shows SYRIZA 48, KKE 20, Plefsi incl. Aridas)",
+     "url": "https://www.in.gr/2023/06/26/politics/ekloges-2023-aytoi-einai-oi-300-tis-neas-voulis-2/",
+     "published": "2023-06-26"
+    }
+   ]
+  }
+ ],
+ "reconciliation": "BASELINE 2023-06-25: ND 158, SYRIZA 47, PASOK 32, KKE 21, Spartiates 12, EL 12, Niki 10, Plefsi 8 = 300. The in.gr morning-after list (2023-06-26) says SYRIZA 48 and KKE 20 (preliminary; it also lists Aridas for Plefsi in B' Piraeus and several ND names later replaced), so I use your official figures.\nTODAY (hellenicparliament.gr group pages, read 2026-12-09): ND 156, PASOK 37, KKE 21, SYRIZA 13, EL 11, Niki 8, Plefsi 6, independents 45 = 297 (300 minus the 3 Spartiates seats vacant since the 2025-06-10 Special Court ruling).\nND: 158 - Salmas (expelled 2024-09, per prior researcher) - Samaras (2024-11-19) = 156. Avgenakis (out 2024-07-03, back 2024-12-20) and Kyriazidis (out 2025-03-07, back 2025-10-08) net zero; Varvitsiotis, Giatsios, Tasoulas, Vesyropoulos, Tagaras were replaced by ND runners-up. 156 matches ND articles of 20 Dec 2024 and 8 Oct 2025 ('156'). PROBLEM: the Parliament's ND list contains Kedikoglou, who per Naftemporiki resigned 2026-07-20 and was replaced by Akriotou (SYRIZA). If he is a stale entry the true ND is 155 and the arithmetic above (156 without him) is then off by one, i.e. one ND MP I expect is missing from the Parliament ND list or one ND change is not found. The in.gr 2023 list also shows ND names absent today (Pneumatikos Evia, Polyzou state, Poulis W. Attica, Papadopoulos M. Kozani, Fotilas Achaia) that I could not tie to replacements; some are spelling variants or preliminary-list errors.\nPASOK 32 -> 37: -Baran (2024-04-09) 31; +Thraskia (~2025-02-17) 32; +P. Pappas (2025-03-05) 33; -Paraskevaidis (2026-02-16) 32; Konstantinopoulos out 2026-03-12 / Giannakouras in ~2026-03-23 net 0; +Chourdakis (2026-07-28) 33; +Avlonitis (2026-09-18) 34; +E. Apostolakis (~2026-10-06) 35; +Korovesi (2026-10-21) 36; +Kasimati (date not found, before 2026-12-09) 37 = Parliament's 37. Then +Poulou on 2026-12-08 gives 38 (CNN), not yet in the Parliament list. One other PASOK change not explained: Panas (Chalkidiki) is in the 2023 list but not today, Katsarou (Chalkidiki, PASOK) is; likely a replacement (same group), not checked.\nPlefsi 8 -> 6: -Chourdakis (2023-10-11) -Papaioannou (2023-10-31) -Karageorgopoulou (independent 2026-02-10, seat resigned ~2026-11-25) +Chatzianastasiadi (sworn early Dec 2026, joins Plefsi) = 6. Parliament's 8 = Konstantopoulou, Roussou, Papaioannou, Kefala, Bibilas, Karageorgopoulou, Chourdakis, Kazamias; the 'ninth' (Aridas) was never seated.\nNiki 10 -> 8: G. Apostolakis resigned (2024-12), Rakovalis replaced him (0); N. Papadopoulos out 2025-05-05; Vrettos out 2025-09-28 = 8. EL 12 -> 11: Sarakis out 2024-06-18. KKE 21 -> 21 (no change found; Perros in the 2023 list is not in the Parliament list today, not checked).\nSYRIZA 47 -> 13 (rough): -11 (Tsakalotos, Perka expelled 2023-11-13; 9 more to Nea Aristera 2023-11-23); Polakis expelled and later readmitted (not checked); -Linou (2024-08-28); Nov 2024 wave: Pappas, Avlonitis, Malama, Christidou, Tzakri, Poulou, Sarakiotis; Thraskia 2024-12-10; Kasimati, E. Apostolakis (dates unknown); Tsipras resigned 2025-10-06 (Dritsas replaced, went to Nea Aristera); Nea Aristera dissolved 2026-06-02; July 2026 collapse waves (Panagiotopoulos, Gavrilos, Psychogios, Meikopoulos, Mamoulakis, Kontotoli, Barkas, Vetta, Tsapanidou, Zamparas, Gerovasili, Kalamatianos, Famellos, others) plus seat resignations replaced by SYRIZA runners-up (Akriotou, Karipidis, Amanatidis, Anastasopoulou, Vardakis, Kyriakopoulos). I did not rebuild every step. Karpouchtsis (Serres) is in the 2023 list and absent today: not explained.\nINDEPENDENTS 0 -> 45: by origin from the Parliament list: 9 ex-Spartiates (Aspiotis, Valtogiannis, Gavgiotakis, Dimitrokallis, Katsivardas, Kontis, Manousos, Floros, Chalkias; plus Sarakis from EL); ND 2 (Salmas, Samaras); EL 1 (Sarakis); Niki 2 (Vrettos, N. Papadopoulos); PASOK 2 (Baran, Paraskevaidis); Plefsi 1 (Papaioannou); 28 from SYRIZA/Nea Aristera (incl. Famellos, Linou, Christidou, Tzakri, Poulou, Malama, Sarakiotis, Konomodi). 9+2+1+2+2+1+28 = 45 (Sarakis counted once under EL, so the Spartiates figure is 9).\nWHAT DOES NOT ADD UP: (1) Kedikoglou still in the Parliament's ND list although he resigned on 2026-07-20 (and Meikopoulos, who resigned 2026-12-08, is still listed as independent): the Parliament lists lag the news, so '297' includes at least two people who are no longer MPs, while Poulou's move to PASOK on 2026-12-08 is not yet in them; true figures on 2026-12-09 are then roughly PASOK 38, independents 43, ND 155 or 156. (2) ND arithmetic is 156 without Kedikoglou, 156 listed with him: one ND MP unaccounted for. (3) SYRIZA 47 vs 48 and KKE 21 vs 20 on the first morning list. (4) Kasimati's and Apostolakis' exit-from-SYRIZA dates, Kasimati's PASOK entry date, Thraskia's exact entry date. (5) Kefalonia Magazine (2026-12-01) said Konomodi joining would make PASOK 37, which would mean 36 on 30 Nov; with Kasimati inside the Parliament's 37 on 9 Dec this suggests Kasimati joined after 30 Nov, not confirmed."
+}

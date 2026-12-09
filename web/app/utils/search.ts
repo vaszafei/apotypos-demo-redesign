@@ -45,7 +45,7 @@ export const PAGE_TREE: Item[] = [
     ['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
     ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
     ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
-    ['elections', '/elections-overview', [['elections.overview', '/elections-overview'], ['elections.world', '/elections-world']]]
+    ['elections', '/elections-overview', [['elections.overview', '/elections-overview'], ['elections.world', '/elections-world'], ['elections.parliament', '/elections-parliament']]]
   ] }
 ]
 export const FOOTER: [string, string][] = [['methodology', '/methodology'], ['about', '/about']]

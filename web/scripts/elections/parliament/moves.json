@@ -1,0 +1,259 @@
+{
+  "note": "Group changes coded by hand from sources/departures.json (groupEvents). A move with `all` applies to every deputy in that group on that day (a group that is dissolved). Left out on purpose: the expulsion of Katsivardas, Dimitrokallis and Kontis (31 Aug 2023) and the exit of Manousos (2 Sep 2023), which were reversed within weeks on dates no source gives. `outs` and `ins` give the days of a seat when the events do not: Karageorgopoulou resigned and Chatzianastasiadi was sworn in about 2 Dec 2026 (dates from search summaries, not opened).",
+  "moves": [
+    {
+      "date": "2023-09-03",
+      "from": "spartiates",
+      "to": "independent",
+      "who": [
+        "Κωνσταντίνος Φλώρος"
+      ],
+      "ref": "groupEvents 2023-09-03"
+    },
+    {
+      "date": "2023-10-11",
+      "from": "plefsi",
+      "to": "independent",
+      "who": [
+        "Μιχάλης Χουρδάκης"
+      ],
+      "ref": "groupEvents 2023-10-11"
+    },
+    {
+      "date": "2023-10-31",
+      "from": "plefsi",
+      "to": "independent",
+      "who": [
+        "Αρετή Παπαϊωάννου"
+      ],
+      "ref": "groupEvents 2023-10-31"
+    },
+    {
+      "date": "2023-11-13",
+      "from": "syriza",
+      "to": "independent",
+      "who": [
+        "Ευκλείδης Τσακαλώτος",
+        "Πέτη Πέρκα"
+      ],
+      "ref": "groupEvents 2023-11-13"
+    },
+    {
+      "date": "2023-11-23",
+      "from": "syriza",
+      "to": "independent",
+      "who": [
+        "Έφη Αχτσιόγλου",
+        "Αλέξης Χαρίτσης",
+        "Νάσος Ηλιόπουλος",
+        "Δημήτρης Τζανακόπουλος",
+        "Θεανώ Φωτίου",
+        "Μερόπη Τζούφη",
+        "Χουσεΐν Ζεϊμπέκ",
+        "Φερχάτ Οζγκιούρ",
+        "Σία Αναγνωστοπούλου"
+      ],
+      "ref": "groupEvents 2023-11-23"
+    },
+    {
+      "date": "2023-12-05",
+      "from": "independent",
+      "to": "nea_aristera",
+      "who": [
+        "Έφη Αχτσιόγλου",
+        "Αλέξης Χαρίτσης",
+        "Νάσος Ηλιόπουλος",
+        "Δημήτρης Τζανακόπουλος",
+        "Θεανώ Φωτίου",
+        "Μερόπη Τζούφη",
+        "Χουσεΐν Ζεϊμπέκ",
+        "Φερχάτ Οζγκιούρ",
+        "Σία Αναγνωστοπούλου",
+        "Ευκλείδης Τσακαλώτος",
+        "Πέτη Πέρκα"
+      ],
+      "ref": "groupEvents 2023-12-05"
+    },
+    {
+      "date": "2024-01-25",
+      "from": "spartiates",
+      "to": "independent",
+      "who": [
+        "Χαράλαμπος Κατσιβαρδάς"
+      ],
+      "ref": "groupEvents 2024-01-25"
+    },
+    {
+      "date": "2024-04-05",
+      "from": "spartiates",
+      "to": "independent",
+      "who": [
+        "Γιώργος Μανούσος",
+        "Γιάννης Δημητροκάλλης"
+      ],
+      "ref": "groupEvents 2024-04-05"
+    },
+    {
+      "date": "2024-06-18",
+      "from": "el",
+      "to": "independent",
+      "who": [
+        "Παύλος Σαράκης"
+      ],
+      "ref": "groupEvents 2024-06-18"
+    },
+    {
+      "date": "2024-07-03",
+      "from": "nd",
+      "to": "independent",
+      "who": [
+        "Λευτέρης Αυγενάκης"
+      ],
+      "ref": "groupEvents 2024-07-03"
+    },
+    {
+      "date": "2024-09-21",
+      "from": "nd",
+      "to": "independent",
+      "who": [
+        "Μάριος Σαλμάς"
+      ],
+      "ref": "groupEvents 2024-09-21"
+    },
+    {
+      "date": "2025-03-07",
+      "from": "nd",
+      "to": "independent",
+      "who": [
+        "Δημήτρης Κυριαζίδης"
+      ],
+      "ref": "groupEvents 2025-03-07"
+    },
+    {
+      "date": "2025-06-10",
+      "from": "spartiates",
+      "to": "independent",
+      "all": "spartiates",
+      "ref": "groupEvents 2025-06-10 (formal date of the dissolution not confirmed)"
+    },
+    {
+      "date": "2025-09-28",
+      "from": "niki",
+      "to": "independent",
+      "who": [
+        "Νίκος Βρεττός"
+      ],
+      "ref": "groupEvents 2025-09-28"
+    },
+    {
+      "date": "2026-02-10",
+      "from": "plefsi",
+      "to": "independent",
+      "who": [
+        "Ελένη Καραγεωργοπούλου"
+      ],
+      "ref": "groupEvents 2026-02-10"
+    },
+    {
+      "date": "2026-03-12",
+      "from": "pasok",
+      "to": "independent",
+      "who": [
+        "Οδυσσέας Κωνσταντινόπουλος"
+      ],
+      "ref": "groupEvents 2026-03-12"
+    },
+    {
+      "date": "2026-06-02",
+      "from": "nea_aristera",
+      "to": "independent",
+      "all": "nea_aristera",
+      "ref": "groupEvents 2026-06-02"
+    },
+    {
+      "date": "2026-07-14",
+      "from": "syriza",
+      "to": "independent",
+      "who": [
+        "Ανδρέας Παναγιωτόπουλος",
+        "Γιώργος Γαβρήλος",
+        "Γιώργος Ψυχογιός"
+      ],
+      "ref": "groupEvents 2026-07-14"
+    },
+    {
+      "date": "2026-07-15",
+      "from": "syriza",
+      "to": "independent",
+      "who": [
+        "Αλέξανδρος Μεϊκόπουλος",
+        "Χάρης Μαμουλάκης",
+        "Μαρίνα Κοντοτόλη"
+      ],
+      "ref": "groupEvents 2026-07-15"
+    },
+    {
+      "date": "2026-07-16",
+      "from": "syriza",
+      "to": "independent",
+      "who": [
+        "Πόπη Τσαπανίδου",
+        "Κώστας Μπάρκας",
+        "Καλλιόπη Βέττα"
+      ],
+      "ref": "groupEvents 2026-07-16"
+    },
+    {
+      "date": "2026-07-17",
+      "from": "syriza",
+      "to": "independent",
+      "who": [
+        "Μιλτιάδης Ζαμπάρας",
+        "Όλγα Γεροβασίλη",
+        "Διονύσης Καλαματιανός"
+      ],
+      "ref": "groupEvents 2026-07-17"
+    },
+    {
+      "date": "2026-10-21",
+      "from": "independent",
+      "to": "pasok",
+      "who": [
+        "Μυρτώ Κοροβέση"
+      ],
+      "ref": "groupEvents 2026-10-21"
+    }
+  ],
+  "starts": {
+    "Γιάννης Κόντης": "spartiates",
+    "Βασίλης Στίγκας": "spartiates",
+    "Πέτρος Δημητριάδης": "spartiates",
+    "Αλέξανδρος Ζερβέας": "spartiates",
+    "Μιλτιάδης Βαρβιτσιώτης": "nd",
+    "Ιωάννης Γιάτσιος": "nd",
+    "Όθων Ηλιόπουλος": "syriza",
+    "Γιώργος Αποστολάκης": "niki",
+    "Κωνσταντίνος Τασούλας": "nd",
+    "Απόστολος Βεσυρόπουλος": "nd",
+    "Αλέξης Τσίπρας": "syriza",
+    "Νίκος Ταγαράς": "nd",
+    "Γιώργος Καραμέρος": "syriza",
+    "Κατερίνα Νοτοπούλου": "syriza",
+    "Συμεών Κεδίκογλου": "syriza",
+    "Βασίλης Κόκκαλης": "syriza",
+    "Οδυσσέας Κωνσταντινόπουλος": "pasok",
+    "Γιάννης Δραγασάκης": "independent",
+    "Θοδωρής Δρίτσας": "nea_aristera",
+    "Γιώργος Βαρεμένος": "independent",
+    "Ιωάννης Καρυπίδης": "syriza"
+  },
+  "outs": {
+    "Βασίλης Στίγκας": "2025-06-10",
+    "Πέτρος Δημητριάδης": "2025-06-10",
+    "Αλέξανδρος Ζερβέας": "2025-06-10",
+    "Ελένη Καραγεωργοπούλου": "2026-12-02"
+  },
+  "ins": {
+    "Αφροδίτη Χατζηαναστασιάδη": "2026-12-02"
+  }
+}
