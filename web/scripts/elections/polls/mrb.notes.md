@@ -4,9 +4,9 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Result
 
-- 29 records from 27 polls: 24 parliamentary and 5 European Parliament records (January, February, April, May and June 2024).
+- 30 records from 28 polls: 25 parliamentary and 5 European Parliament records (January, February, April, May and June 2024).
 - First and last fieldwork: 2023-09-25 / 2026-11-27.
-- Source tiers: 28 `pollster-document` and 1 `pollster-site` (MRB's own ΤΑΣΕΙΣ December 2025).
+- Source tiers: 29 `pollster-document` and 1 `pollster-site` (MRB's own ΤΑΣΕΙΣ December 2025).
 
 ## How the releases were found
 
@@ -18,16 +18,20 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08, third pass.
 
 ## Count
 
-- 29 records: 24 parliament, 5 european.
-- 27 distinct polls: Sep 2023, Nov 2023 (estimate only), Dec 2023 (estimate only), Jan 2024, Feb 2024, May 2024 (European only), Jun 2024 (European only), Aug 2024, Oct 2024, Mar 2025, Apr 2025, May 2025, Sep 2025, Oct 2025, Nov 2025, Dec 2025 (ΤΑΣΕΙΣ), Mar 2026, Jul 2026 (ΤΑΣΕΙΣ), Sep 2026, Dec 2026 (ΤΑΣΕΙΣ). The Jan and Feb 2024 polls asked both a parliamentary and a European question, so each gives two records.
-- Clients: OPEN TV (all OPEN TV decks); MRB's own ΤΑΣΕΙΣ (December 2025, July 2026, December 2026).
+- 30 records: 25 parliament, 5 european.
+- 28 distinct polls: Sep 2023, Nov 2023 (estimate only), Dec 2023 (estimate only), Jan 2024, Feb 2024, May 2024 (European only), Jun 2024 (European only), Jul 2024 (ΤΑΣΕΙΣ), Aug 2024, Oct 2024, Mar 2025, Apr 2025, May 2025, Sep 2025, Oct 2025, Nov 2025, Dec 2025 (ΤΑΣΕΙΣ), Mar 2026, Jul 2026 (ΤΑΣΕΙΣ), Sep 2026, Dec 2026 (ΤΑΣΕΙΣ). The Jan and Feb 2024 polls asked both a parliamentary and a European question, so each gives two records.
+- Clients: OPEN TV (all OPEN TV decks); MRB's own ΤΑΣΕΙΣ (July 2024, December 2025, July 2026, December 2026).
+
+## Added in the December 2026 pass (2026-12-09)
+
+- **2024-07-04, ΤΑΣΕΙΣ, n=2,000.** MRB's own ΤΑΣΕΙΣ July 2024 report (PDF `1475716-mrb.pdf`, hosted by euro2day as the article's accompanying material). Identity page: 2,000 respondents, 17+, face-to-face and CAWI, fieldwork 27 June-4 July 2024, published 11 July 2024. Intention and estimate (Αναγωγή στο Σύνολο) both on p.22; both 100.0. The vote chart's party order is logos; the June 2024 European election result is the grey row under the bars, not a previous poll.
 
 ## Gaps
 
 - **2023:** added 2026-12-08 from the Iefimerida decks of 2023-09-29, 2023-11-02 and 2023-12-13: Sep 2023 (complete intention and estimate), Nov 2023 (complete estimate; only six intention bars were published, so intention is null) and Dec 2023 (estimate only). The decks print no fieldwork dates or sample: those come from the Wikipedia table 'Opinion polling for the next Greek parliamentary election' (secondary source, row MRB/Open), and each row was matched to its deck by the estimate figures (ND, ΣΥΡΙΖΑ, ΠΑΣΟΚ, ΚΚΕ, Σπαρτιάτες). Before September 2023 no MRB poll in the window was found.
-- **2024:** added 2026-12-08: April (European question only; fieldwork 1-3 April and the 1.000 sample are printed on its slides), May and June (European only; identity slides), October 21-23 (slides print the dates and N=1000) and December 4-13 (see below). Still missing: July (27 Jun-4 Jul, n=2,000 per Wikipedia; the ΤΑΣΕΙΣ deck of July 2024 is found but its slides print no dates or sample, and the previous-measurement boxes of the August deck were not read) The 13-18 Sep 2024 poll is stored from the grey 'Μέτρηση 13-18 Σεπτεμβρίου 2024' boxes of the 30 Sep-2 Oct deck (full intention and estimate; n=1,591 from the Wikipedia table; no publication date found). The August 2024 deck's previous-measurement boxes are the February 2024 poll, so there is no OPEN poll in July 2024; the ΤΑΣΕΙΣ July 2024 deck stays a lead. November is missing. The December 2024 poll (presented 2024-12-18) is stored from the grey 'Μέτρηση Δεκέμβριος 2024' boxes of the June 2025 deck, which print both sets in full; this closes the 'half-published' open decision for that poll.
+- **2024:** added 2026-12-08: April (European question only; fieldwork 1-3 April and the 1.000 sample are printed on its slides), May and June (European only; identity slides), October 21-23 (slides print the dates and N=1000) and December 4-13 (see below). **July 2024 closed 2026-12-09:** the MRB ΤΑΣΕΙΣ July 2024 report PDF (hosted by euro2day as the article's accompanying material) prints the identity (27 June-4 July, n=2,000, face-to-face + CAWI) and both the intention and the Αναγωγή στο Σύνολο chart. The 13-18 Sep 2024 poll is stored from the grey 'Μέτρηση 13-18 Σεπτεμβρίου 2024' boxes of the 30 Sep-2 Oct deck (full intention and estimate; n=1,591 from the Wikipedia table; no publication date found). The August 2024 deck's previous-measurement boxes are the February 2024 poll, so there is no OPEN poll in July 2024; the separate ΤΑΣΕΙΣ July 2024 poll is now a record. November is missing. The December 2024 poll (presented 2024-12-18) is stored from the grey 'Μέτρηση Δεκέμβριος 2024' boxes of the June 2025 deck, which print both sets in full; this closes the 'half-published' open decision for that poll.
 - **2025:** March, April, May and June added 2026-12-08 (March: dates and N=1000 printed; April and May: dates from the previous-measurement lines of the next decks, sample and method not printed; June ΤΑΣΕΙΣ: 11-20 June and n=2,000 from the Wikipedia table). February and July-August have no MRB poll found. The 07/03/2025 deck is the March record: its slides print fieldwork 4-6 March 2025 and N=1000; the 27-29 January line on them is the previous measurement. The 18/09/2025 and 16/10/2025 OPEN TV pages are video-only, but their vote charts are in the client coverage and are recorded from there.
-- **2026:** January added 2026-12-08 (26-28 Jan, n=1,000 from the Wikipedia table; both sets complete on the Iefimerida deck of 2026-01-29). May and October missing: the May 2026 charts are complete for intention but the estimate second half is not published, so no record. No October 2026 vote chart was found.
+- **2026:** January added 2026-12-08 (26-28 Jan, n=1,000 from the Wikipedia table; both sets complete on the Iefimerida deck of 2026-01-29). May 2026 (4-6 May, OPEN TV) remains a gap: the vote charts are in the OPEN TV video/press coverage, and the news reports print the full estimate figures, but no MRB deck or identity slide with the fieldwork dates and sample was found; only the client coverage prints them. October 2026 has no MRB vote chart; the MRB/OPEN series has no October release.
 
 ## Skipped
 
