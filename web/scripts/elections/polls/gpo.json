@@ -434,20 +434,7 @@
         "abstain": 1.6,
         "undecided": 8.1
       },
-      "estimate": {
-        "nd": 32.5,
-        "syriza": 16.2,
-        "pasok": 13.0,
-        "kke": 8.5,
-        "el": 8.8,
-        "niki": 3.7,
-        "plefsi": 3.6,
-        "mera25": 2.5,
-        "nea_aristera": 2.9,
-        "dimokrates": 2.2,
-        "fl": 3.0,
-        "other": 3.1
-      },
+      "estimate": null,
       "labels": {
         "nd": "ΝΔ",
         "syriza": "ΣΥΡΙΖΑ",
@@ -465,7 +452,7 @@
         "abstain": "Δεν θα ψηφίσω",
         "undecided": "Δεν ξέρω/ Δεν έχω αποφασίσει"
       },
-      "notes": "GPO cards hosted by Parapolitika (client). Identity: GPO's own ταυτότητα card (https://s.parapolitika.gr/images/w1130/1/png/files/2024-06-07/gpo_card_3.png): fieldwork 4-7 June 2024, n=1,200, CATI and CAWI, ±2.85%, client ΠΑΡΑΠΟΛΙΤΙΚΑ. European Parliament question. Intention chart: https://s.parapolitika.gr/images/w1130/1/png/files/2024-06-07/ektimisi_psifou.png. Estimate chart: https://s.parapolitika.gr/images/w1130/1/png/files/2024-06-07/ektimisi_psifou_gpo.png. The estimate is printed as a min-max band with a shaded central value; the central value is stored (for example ΝΔ 31.0-34.0, central 32.5; the article calls it the κεντρική τιμή). Both sets sum to 100.0. 'Λευκό/ Άκυρο' and 'Δεν θα ψηφίσω' are separate figures."
+      "notes": "GPO cards hosted by Parapolitika (client). Identity: GPO's own ταυτότητα card (https://s.parapolitika.gr/images/w1130/1/png/files/2024-06-07/gpo_card_3.png): fieldwork 4-7 June 2024, n=1,200, CATI and CAWI, ±2.85%, client ΠΑΡΑΠΟΛΙΤΙΚΑ. European Parliament question. Intention chart: https://s.parapolitika.gr/images/w1130/1/png/files/2024-06-07/ektimisi_psifou.png. Estimate chart: https://s.parapolitika.gr/images/w1130/1/png/files/2024-06-07/ektimisi_psifou_gpo.png. The estimate is printed only as a min-max band (for example ΝΔ 31.0-34.0, ΣΥΡΙΖΑ 14.7-17.7, ΠΑΣΟΚ 11.5-14.5, ΚΚΕ 7.5-9.5, ΕΛ 7.8-9.8, ΝΙΚΗ 2.7-4.7, Πλεύση 2.6-4.6, ΜέΡΑ25 1.9-3.1, Νέα Αριστερά 2.4-3.4, Δημοκράτες 1.7-2.7, Φωνή Λογικής 2.2-3.8, Άλλο 2.1-4.1), so no point estimate is stored. The intention set sums to 100.0. 'Λευκό/ Άκυρο' and 'Δεν θα ψηφίσω' are separate figures."
     },
     {
       "id": "gpo-2024-11-22",

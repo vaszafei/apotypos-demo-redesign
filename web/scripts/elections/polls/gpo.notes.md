@@ -4,7 +4,7 @@ Window: fieldwork 2023-06-26 to 2026-12-08. Built 2026-12-08; extended 2026-12-0
 
 ## Result
 
-- 29 national polls, 2023-11-15 → 2026-10-19. Twenty-four are parliamentary, five are European Parliament questions (January, February, April, May and June 2024). Eleven are intention-only.
+- 29 national polls, 2023-11-15 → 2026-10-19. Twenty-four are parliamentary, five are European Parliament questions (January, February, April, May and June 2024). Twelve are intention-only.
 - Clients: Parapolitika / Παραπολιτικά 90,1 FM, Flash.gr and iefimerida. Source tier: `pollster-document` — GPO's own PDF or GPO-branded chart image, hosted by the client and linked from its article.
 - Every record carries GPO's printed ταυτότητα, either in the PDF, in a `tautotita` image published with the article, or in the identity block printed in the article text. The 2026 PDFs leave the εντολέας field blank on some pages; the article and the second part name iefimerida. The 2025-03 PDF names Flash.gr as client.
 - The June 2025 PDF's p.23 intention chart was read in this pass, so `gpo-2025-06-13` now has both intention and estimate. The earlier pass had stored the estimate only.
@@ -25,7 +25,7 @@ Nine records from Parapolitika/Iefimerida chart images plus a printed ταυτό
 
 ## One-sided records check (2026-12-08)
 
-The eight intention-only records then in the file (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-29, 2025-02-14, 2025-03-10, 2025-04-04 and 2025-04-30) were re-checked in their own images/PDFs. Each release prints the πρόθεση chart without an εκτίμηση table; no paired estimate page was found in the Parapolitika gallery or the client article. No record was completed. The March 2025 PDF and the 2025-04-30 chart print intention only. Three further records are also intention-only: 2023-11-15, 2023-12-07 (both sixth pass) and 2025-03-19 (seventh pass).
+The eight intention-only records then in the file (2024-01-11, 2024-01-11-2, 2024-11-22, 2025-01-29, 2025-02-14, 2025-03-10, 2025-04-04 and 2025-04-30) were re-checked in their own images/PDFs. Each release prints the πρόθεση chart without an εκτίμηση table; no paired estimate page was found in the Parapolitika gallery or the client article. No record was completed. The March 2025 PDF and the 2025-04-30 chart print intention only. Four further records are also intention-only: 2023-11-15, 2023-12-07 (both sixth pass), 2024-06-07 and 2025-03-19 (seventh pass).
 
 ## Added in the fourth pass (2026-12-08)
 
@@ -89,7 +89,7 @@ The Wikipedia table (row GPO/Parapolitika or GPO/Star) lists 47 GPO rows in the 
 
 Two Parapolitika releases from GPO's own cards/charts. One is European, one is intention-only.
 
-- **2024-06-07, European, n=1,200.** GPO card set hosted by Parapolitika (client). Identity: the GPO ταυτότητα card (`gpo_card_3.png`): fieldwork 4-7 June 2024, n=1,200, CATI and CAWI, ±2.85%, client ΠΑΡΑΠΟΛΙΤΙΚΑ. Intention and estimate. The estimate is printed as a min-max band with a shaded central value; the central value is stored and the range is in the record notes. Both sets 100.0.
+- **2024-06-07, European, n=1,200.** GPO card set hosted by Parapolitika (client). Identity: the GPO ταυτότητα card (`gpo_card_3.png`): fieldwork 4-7 June 2024, n=1,200, CATI and CAWI, ±2.85%, client ΠΑΡΑΠΟΛΙΤΙΚΑ. Intention only: the estimate is printed only as a min-max band, so `estimate` is null and the band is in the record notes. Intention 100.0.
 - **2025-03-19, n=1,000.** GPO chart from the 2025-03-22 article; identity from the GPO ταυτότητα image in the 2025-03-24 follow-up (`gpo-dimoskopisi-parapolitika22_3_-_tautotita_.jpg`): 18-19/03/2025, n=1,000, 17+, CATI+CAWI, ±2.95%, client ΟΜΙΛΟΣ «ΠΑΡΑΠΟΛΙΤΙΚΑ». Intention only. The chart's February and January rows match `gpo-2025-02-14` and `gpo-2025-01-29` exactly. Intention 100.0.
 
 The June 2024 cards were found through the Parapolitika article `1405204` (the `gpo_card_1..3` and `ektimisi_psifou*` images). The March 2025 deck was found through the follow-up article `1533446`, which carries the `-1`…`-9` question cards and the `-tautotita_` image; the lead list had only the first article.
