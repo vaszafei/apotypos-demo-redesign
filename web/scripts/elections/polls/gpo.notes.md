@@ -101,3 +101,8 @@ The June 2024 cards were found through the Parapolitika article `1405204` (the `
 - Star-hosted releases were re-sampled: the Star galleries checked (2024-09-11 `667206`, 2025-11-27 `706329`, 2026-09-09 `727489`) contain the GPO|star broadcast charts only. No GPO-made PDF or tautotita image, so no Star record was added.
 
 The Wikipedia table is now only a locator; none of the two added records uses its dates, sample or figures.
+
+## Check of the November 2026 gap (2026-12-09)
+
+- **2026-11, GPO for Παραπολιτικά.** The 25 November 2026 article `1826626` is a secondary analysis of a GPO November survey: it gives vote shares by income group, not the national vote table. A separate press table gives ND 26.0 / ELAS 14.5 / PASOK 11.5 in the estimate and SYRIZA 1.2, but the article carries only a stock photo and no GPO vote chart or ταυτότητα. No `GPO.pdf` for 2026-11 exists on typosthes.gr (the October 2026 PDF does). Left as a gap.
+- **2025-11 and 2024-11 recheck.** GPO's Facebook page (`facebook.com/gpo.gr`) returns a login wall. The Parapolitika print-edition page (`/protoselida/`) carries only front pages, with no inside pages or e-paper. The two client Instagram reels (`DRW4QNoAef6` for 2025-11 and `DCbFCcMPl4b` for 2024-11) expose only a thumbnail and caption through oEmbed, with no ταυτότητα. No new identity was found, so both remain gaps.

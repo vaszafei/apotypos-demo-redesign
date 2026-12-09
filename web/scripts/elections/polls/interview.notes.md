@@ -60,3 +60,7 @@ Every one-sided record was re-checked against its own PDF. The 17 polls from Dec
 - The three 2023 leads are a SYRIZA leadership survey, the Larissa mayoral race and the Thessaly regional race; all are party-primary or local, not national vote-intention records.
 - The 2026-12-08 national release is still not on `interview.com.gr/ereynes-2026`; the newest presentation PDF is November 2026. A direct probe of the December upload paths returned 404. The poll was recovered from the client's Political issue of 8 December 2026, which reproduces the Interview slides and prints the identity block.
 - Count is now 56 records (2023-12-08 → 2026-12-05).
+
+## July recheck (2026-12-09)
+
+- **Jul 2024 and Jul 2025:** rechecked the yearly presentation pages and the client leads. There is no national vote-intention deck for either month; the only July material is regional/thematic. Both remain gaps, not missing records.
