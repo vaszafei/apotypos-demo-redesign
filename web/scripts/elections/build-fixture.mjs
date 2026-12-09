@@ -130,7 +130,10 @@ const parties = Object.entries(count).filter(([k, n]) => n >= MIN_VALUES && k !=
 
 const pollsters = [...new Set(polls.map((p) => p.pollster))].map((name) => ({ name, n: polls.filter((p) => p.pollster === name).length })).sort((a, b) => b.n - a.n)
 
-const body = { elections, parties, pollsters, polls }
+// The affairs of scandals.json (one level above polls/): what the timeline draws as a dashed line with a source to open.
+const scandals = JSON.parse(readFileSync(here('scandals.json'), 'utf8')).scandals.map((s) => ({ id: s.id, date: s.date, affair: s.affair, confirmed: s.confirmed, title: s.title, note: s.note, sources: s.sources, polls: s.polls }))
+
+const body = { elections, parties, pollsters, polls, scandals }
 writeFileSync(out, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsWorld"]=${JSON.stringify(body)};\n`)
 const outMap = here('../../../docs/redesign/prototypes/data/electionsMap.js')
 writeFileSync(outMap, `window.FIXTURES=window.FIXTURES||{};window.FIXTURES["electionsMap"]=${JSON.stringify({ districts, towns })};\n`)
