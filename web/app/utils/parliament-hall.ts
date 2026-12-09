@@ -3,12 +3,12 @@
 
 // A deputy: the group of each stretch of the term (`seq`: from a date, null = from the start of the term), the days of the seat (`in`, `out`: null = from the start / to today)
 // and the posts in the government (`min`: from, to, post; a null date is the start of the term / still in the post).
-export interface ParMp { id: string, name: string, constituency: string, seq: [string | null, string][], in: string | null, out: string | null, min: [string | null, string | null, string][] }
+export interface ParMp { id: string, name: string, constituency: string, seq: [string | null, string, number?][], in: string | null, out: string | null, min: [string | null, string | null, string][] }
 export interface ParEvent { date: string, kind: string, title: { el: string, en: string }, sources: { publisher: string, published: string, url: string }[] }
 export interface ParData { start: string, end: string, seats: number, mps: ParMp[], events: ParEvent[] }
 
 // From the left of the house to the right. The deputies with no group sit after the others; an empty seat is drawn hollow.
-export const PAR_ORDER = ['kke', 'nea_aristera', 'syriza', 'plefsi', 'pasok', 'nd', 'spartiates', 'niki', 'el', 'independent']
+export const PAR_ORDER = ['kke', 'nea_aristera', 'syriza', 'plefsi', 'pasok', 'nd', 'spartiates', 'niki', 'el', 'independent', 'unknown']
 export const PAR_VIEW = { w: 800, h: 430 }
 const CX = PAR_VIEW.w / 2
 const CY = PAR_VIEW.h - 26
@@ -53,6 +53,12 @@ export const parSince = (mp: ParMp, iso: string) => {
   let g = mp.seq[0]![1]
   for (const [from, key] of mp.seq) if (from === null || from <= iso) { if (key !== g) since = from; g = key }
   return since
+}
+// The date of the last change of group is only known to be no later than that day.
+export const parSinceApprox = (mp: ParMp, iso: string) => {
+  let approx = false
+  for (const [from, , a] of mp.seq) if (from === null || from <= iso) approx = !!a
+  return approx
 }
 export const parPostAt = (mp: ParMp, iso: string) => mp.min.find(([from, to]) => (from === null || from <= iso) && (to === null || iso < to))?.[2] ?? null
 export const parSits = (mp: ParMp, iso: string) => (mp.in === null || mp.in <= iso) && (mp.out === null || iso < mp.out)

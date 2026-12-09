@@ -16,7 +16,7 @@ const people = computed(() => props.mps.map((mp) => {
 }))
 const dim = (g: string | undefined) => !!props.focus && g !== props.focus
 const total = computed(() => props.sitting.length)
-const vacant = computed(() => props.seats - props.sitting.length)
+const vacant = computed(() => Math.max(0, props.seats - props.sitting.length))
 const ministers = computed(() => props.sitting.filter(s => s.post).length)
 </script>
 

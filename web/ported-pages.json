@@ -14,6 +14,7 @@
   { "html": "un-israel-v2.html", "route": "/un-israel-palestine" },
   { "html": "elections-overview.html", "route": "/elections-overview" },
   { "html": "elections-world.html", "route": "/elections-world" },
+  { "html": "elections-parliament.html", "route": "/elections-parliament" },
   { "html": "fingerprints-v2.html", "route": "/fingerprints" },
   { "html": "fingerprints-v2.html", "query": "tab=spread", "route": "/fingerprints/spread" }
 ]
