@@ -26,13 +26,13 @@ export interface SimResult {
   majorTotal: number
 }
 
-const words = 3 // 3 x 32 bits = 96 days
+const words = 4 // 4 x 32 bits = 128 days
 const bit = (mask: Uint32Array, day: number) => { mask[day >> 5]! |= 1 << (day & 31) }
 
 export const similarityOf = (detail: StoryDetailData): SimResult => {
   const days = detail.dates.length
   const w = Math.ceil(days / 32)
-  if (w > words) throw new Error('similarityOf: more than 96 days')
+  if (w > words) throw new Error('similarityOf: more than 128 days')
   // Collected days of each outlet.
   const perDay = detail.outlets.map(() => new Uint32Array(days))
   for (const s of detail.stories) for (let i = 0; i < s.t.length; i += 3) perDay[s.t[i]!]![s.t[i + 1]!]! += s.t[i + 2]!

@@ -12,6 +12,16 @@ export type StoryTimes = { outlet: number, time: number, title?: string, core?: 
 export type StoryLinks = { id: number, cosine: number, picks: number[] }[]
 // data/story-copies/<same shard>.json: the articles that are copies of an earlier article of another outlet, with that article ([copy, source], places in this order).
 export type StoryCopies = [number, number][]
+// data/story-claims/<same shard>.json (make-week-fixtures.py, the week test of 17–23 Nov): for each article, in this order, what Qwen 3.7 Flash read in it —
+// [stance toward the government c/n/s/x, the phrase that shows it, the central claim, own/quote, the sentence that states it] — or null when it has no label.
+// A phrase or sentence is "" when it was not found word for word in the article.
+export type StoryClaim = { stance: 'critical' | 'neutral' | 'supportive' | 'none', evidence: string, claim: string, voice: 'own' | 'quote' | '', claimEvidence: string }
+export type StoryClaims = (StoryClaim | null)[]
+const STANCE_OF = { c: 'critical', n: 'neutral', s: 'supportive', x: 'none' } as const
+export const storyClaimsOf = (rows: ([string, string, string, string, string] | null)[] | undefined): StoryClaims | null => {
+  if (!rows) return null
+  return rows.map(r => (r && r[0] in STANCE_OF ? { stance: STANCE_OF[r[0] as keyof typeof STANCE_OF], evidence: r[1], claim: r[2], voice: (r[3] === 'own' || r[3] === 'quote' ? r[3] : ''), claimEvidence: r[4] } : null))
+}
 
 // The day of a minute (since 1970 UTC) in Athens, as the dates of the fixtures (YYYY-MM-DD): a story's day is an Athens day.
 const athens = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens' })
@@ -21,7 +31,7 @@ const clock = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Athens', hour
 export const athensClock = (minute: number) => clock.format(new Date(minute * 60000))
 
 const shards = new Map<string, Promise<Record<string, unknown[]>>>()
-const shardOf = <T>(folder: string, k: number) => {
+export const shardOf = <T>(folder: string, k: number) => {
   const key = `${folder}/${k}`
   if (!shards.has(key)) shards.set(key, $fetch<Record<string, unknown[]>>(`/data/${key}.json`).catch(() => { shards.delete(key); return {} }))
   return shards.get(key)! as Promise<Record<string, T[]>>
@@ -43,24 +53,27 @@ export const useStoryTimes = (id: MaybeRefOrGetter<number>, from: MaybeRefOrGett
   const times = ref<StoryTimes | null>(null)
   const links = ref<StoryLinks | null>(null)
   const copies = ref<StoryCopies | null>(null)
+  const claims = ref<StoryClaims | null>(null)
   const pending = ref(false)
   watch(() => [toValue(id), toValue(from)] as const, async ([sid, first]) => {
     times.value = null
     links.value = null
     copies.value = null
+    claims.value = null
     pending.value = false
     if (!import.meta.client || first === undefined || sid < first) return
     pending.value = true
     const k = sid % STORY_TIME_SHARDS
-    const [shard, titled, linked, copied, cored] = await Promise.all([shardOf<number>('story-times', k), shardOf<string>('story-titles', k), shardOf<[number, number, number[]]>('story-related', k), shardOf<number>('story-copies', k), shardOf<number>('story-core', k)])
+    const [shard, titled, linked, copied, cored, claimed] = await Promise.all([shardOf<number>('story-times', k), shardOf<string>('story-titles', k), shardOf<[number, number, number[]]>('story-related', k), shardOf<number>('story-copies', k), shardOf<number>('story-core', k), shardOf<[string, string, string, string, string] | null>('story-claims', k)])
     if (toValue(id) !== sid) return
     times.value = storyTimesOf(shard[String(sid)], titled[String(sid)], cored[String(sid)])
     links.value = times.value ? (linked[String(sid)] ?? []).map(([other, cosine, picks]) => ({ id: other, cosine: cosine / 1000, picks })) : null
     const flat = copied[String(sid)] ?? []
+    claims.value = times.value ? storyClaimsOf(claimed[String(sid)]) : null
     copies.value = times.value ? Array.from({ length: flat.length / 2 }, (_, i) => [flat[i * 2]!, flat[i * 2 + 1]!] as [number, number]) : null
     pending.value = false
   }, { immediate: true })
-  return { times, links, copies, pending }
+  return { times, links, copies, claims, pending }
 }
 
 // The rows of data/story-times and data/story-copies for a set of stories (a theme), by story id; empty until their shards are loaded. Loads the shards of those stories only, in the browser.

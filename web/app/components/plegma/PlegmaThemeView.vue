@@ -3,6 +3,8 @@ import { PLEGMA_THEME_STORIES } from '~/utils/plegma/plegma-theme'
 import type { ThemeLaneData } from '~/utils/plegma/plegma-lanes'
 import PlegmaThemeViews from './PlegmaThemeViews.vue'
 import PlegmaStoryPick from './PlegmaStoryPick.vue'
+import PlegmaTopicAnalysisCard from './PlegmaTopicAnalysisCard.vue'
+import { TOPIC_ANALYSIS_IDS } from '~/utils/plegma/plegma-story'
 import type { PickPart } from './PlegmaStoryPick.vue'
 
 // The theme view: the theme on the Plegma (its stories as lanes over its days, in the free cell) with, beside the map, the rings of its outlets, groups and copies (as on the story page) and
@@ -135,6 +137,12 @@ usePlegmaRegion(orbit, map, { fill: () => true })
       <div class="orbit-subs">
         <div class="orbit-sub">
           <PlegmaThemeViews :lanes="lanes" :color-of-group="colorOfGroup" :usual="usual" :near="near" :index="index" :topics="model.hd" :daily="daily" />
+          <PlegmaCard :at="0" :order="1" class="card-issues">
+            <PlegmaIssuesCard :index="index" />
+          </PlegmaCard>
+          <PlegmaCard v-if="TOPIC_ANALYSIS_IDS.has(index)" :at="0" :order="1" class="card-analysis">
+            <PlegmaTopicAnalysisCard :index="index" />
+          </PlegmaCard>
           <PlegmaCard :at="0" :order="1" class="card-stories">
             <DashCard :title="t('topic2.stories.title')" :info="t('topic2.stories.info')">
               <StoryRows v-if="listed.length" :rows="listedRows" @hover="plegma.setHoverStory($event)" />

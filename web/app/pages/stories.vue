@@ -15,7 +15,8 @@ const groups = useFixtureLazy<GroupsData>('groups', { required: ['groups'], isEm
 
 // The days the lanes open on (the latest).
 const OPEN_DAYS = 7
-const stories = computed(() => data.value?.stories)
+// Only the October stories, as on the published demo: the stories of the week test (17–23 Nov) have no lanes worth drawing across the three empty weeks before them.
+const stories = computed(() => { const d = data.value; const cut = d?.weekStoryFrom; return cut ? d!.stories.filter(s => s.id < cut) : d?.stories })
 const lanes = useStoryLanes(stories, detail.data, groups.data, { open: OPEN_DAYS })
 // Set once the page is mounted, so the page left (a topic) clearing its lanes as it unmounts does not clear these; cleared on leaving only while they are still these.
 onMounted(() => watch(lanes, l => plegma.setThemeLanes(l), { immediate: true }))

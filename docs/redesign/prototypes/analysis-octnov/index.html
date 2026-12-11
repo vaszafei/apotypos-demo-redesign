@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Topics and stories Oct–Nov</title>
+<meta name="claude:search" content="An explorer of the topics and running stories found in Greek news articles from 12 October to 24 November 2026. Browse topics and their concrete issues per month with daily curves, search the stories of 20+ articles, and read how they were built and checked. Green-and-white research report with tabs, sparklines and expandable rows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research report for the team, dense and exact
+   IDEA a pharmacy label: the corpus as one boxed product, its contents listed
+   PICTURE articles per day across the 44 days, with the biggest stories' spans
+   COLOUR white, black, emerald band, pale pink for problems
+   TYPE Schibsted Grotesk
+   LAYOUT finding + figures + daily chart in the green band; tabs below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eaf5ef);--mut:light-dark(#5b605d,#9db3a8);--em:#00a86b;--emd:light-dark(#007a4e,#3fd69b);--pk:light-dark(#ffd6e0,#5a2834);--gr:light-dark(#d9dedb,#28362f);--line:light-dark(#e3e6e4,#1d2c25);--panel:light-dark(#f4f8f6,#0a1f16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+h2{font-size:22px;margin:24px 0 8px;font-weight:800}
+.top{background:var(--em);color:#fff}
+.top p{margin:0;max-width:72ch;color:#eafff5}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin:18px 0}
+.fig{background:var(--bg);color:var(--ink);border-radius:6px;padding:10px 12px}
+.fig b{display:block;font-size:clamp(22px,3vw,30px);font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.fig span{font-size:13px;color:var(--mut)}
+.chart{background:var(--bg);color:var(--ink);border-radius:6px;padding:12px}
+.chart h3{margin:0 0 6px;font-size:15px}
+.days{display:flex;align-items:flex-end;gap:2px;height:110px}
+.days i{flex:1;background:var(--em);border-radius:2px 2px 0 0;min-height:1px}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:4px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid var(--ink)}
+nav.tabs a{padding:10px 16px;text-decoration:none;color:var(--ink);font-weight:600;border-radius:6px 6px 0 0}
+nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:6px;padding:0 12px}
+button{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input[type=search]{width:min(340px,100%)}
+label.chk{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
+label.chk input{min-height:auto;width:18px;height:18px}
+:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.count{color:var(--mut);font-size:14px}
+details.row{border-bottom:1px solid var(--line)}
+details.row>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 130px 5em;gap:12px;align-items:center;padding:9px 4px;min-height:44px}
+details.row>summary::-webkit-details-marker{display:none}
+.nm::before{content:"+ ";color:var(--mut)}
+details[open]>summary .nm::before{content:"− "}
+.sub{display:block;color:var(--mut);font-size:13px}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+svg.sp{width:130px;height:28px;display:block}
+svg.sp path{fill:none;stroke:var(--emd);stroke-width:1.5}
+svg.sp rect{fill:var(--emd)}
+.inner{padding:4px 4px 14px 20px}
+.hint{color:var(--mut);font-size:14px;margin:0 0 8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{font-size:13px;border-bottom:2px solid var(--ink)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ul.h{margin:4px 0 6px;padding-left:18px;font-size:14px}
+ul.h small{color:var(--mut);white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;background:var(--pk);margin-left:6px;color:var(--ink)}
+.tag.k{background:var(--gr)}
+.more{margin:14px 0}
+.an{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.an section{background:var(--panel);padding:16px 18px;border-radius:6px}
+.an h3{margin:0 0 8px;font-size:17px}
+.an ol,.an ul{margin:0;padding-left:20px}
+.an li{margin:5px 0}
+.grade{display:flex;height:18px;border-radius:3px;overflow:hidden;margin:6px 0}
+.grade i{display:block}
+.empty{color:var(--mut);padding:16px 4px}
+@media(max-width:760px){.an{grid-template-columns:minmax(0,1fr)}details.row>summary{grid-template-columns:minmax(0,1fr) 4.5em}details.row>summary svg{display:none}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <h1>Greek news, 12 Oct – 24 Nov 2026: topics and running stories</h1>
+  <p>Every article with a vector in the DigitalOcean database, grouped into stories by meaning and labelled with a topic and a concrete issue by Qwen. Built with the method that won the 10–23 Nov bake-off.</p>
+  <div class="figs" id="figs"><div class="fig"><b>…</b><span>loading</span></div></div>
+  <div class="chart"><h3>Articles per day</h3><div class="days" id="days"></div><div class="axis" id="axis"></div></div>
+</div></header>
+<main class="band"><div class="wrap">
+  <nav class="tabs" aria-label="Views"><a href="#topics" data-v="topics">Topics</a><a href="#stories" data-v="stories">Stories</a><a href="#analysis" data-v="analysis">Analysis</a></nav>
+  <section id="v-topics"></section>
+  <section id="v-stories" hidden></section>
+  <section id="v-analysis" hidden>
+    <div class="an" style="margin-top:20px">
+      <section><h3>How it was built</h3><ol>
+        <li><b>Daily stories.</b> The bge-m3 vectors of one day's articles are grouped by average linkage, cut at cosine 0.75.</li>
+        <li><b>Running stories.</b> A daily story joins the closest story of the two days before when their centres are ≥ 0.86 alike. The cut was tuned on 480 hand-judged pairs; adding a shared-names rule found fewer real continuations for the same number of wrong joins.</li>
+        <li><b>Topics.</b> For each month Qwen 3.7 Flash builds a list of 26 topics from 1,000 articles drawn by size, then lists about 185 concrete issues under them.</li>
+        <li><b>Labels.</b> Qwen reads one article per running story (the one nearest its centre, title + 300-character opening) and every loose article by its title; all members of a story take its labels.</li>
+      </ol></section>
+      <section><h3>Cost and coverage</h3><ul id="cov"></ul></section>
+      <section><h3>Check: 40 random articles</h3>
+        <p class="hint">Read by Claude, not blind, against the article's title. In the 10–23 Nov bake-off the same method scored 69% right, 23% partly, 7% wrong.</p>
+        <div class="grade"><i style="width:77.5%;background:var(--em)"></i><i style="width:15%;background:var(--gr)"></i><i style="width:7.5%;background:var(--pk)"></i></div>
+        <p style="margin:0">Topic right 31 · partly 6 · wrong 3. Wrong: a minister's spending item in «Άλλο», a Greek frigate under «Πόλεμος Ουκρανίας», a talent-show piece under sports. Basketball sometimes lands in «Άλλες Αθλήσεις» in November.</p></section>
+      <section><h3>Problems found</h3><ul>
+        <li><b>euro2day.gr vectors are near-identical</b>, most likely page boilerplate instead of article text, so unrelated pieces formed one fake 259-article story. Every story with 80%+ of its articles from one outlet was broken up (979 articles, mostly euro2day, gazzetta, sportfmtv) and those articles labelled one by one. This is a crawl problem to fix at the source.</li>
+        <li><b>Recurring beats</b> (weather, heating allowance, market closes) chain into long "stories". They are marked <span class="tag k">recurring</span> and can be hidden in the Stories tab.</li>
+        <li><b>Catch-all buckets:</b> <span id="ca"></span> of articles sit in a «…: άλλα» issue.</li>
+        <li><b>Topic lists were cleaned by rule:</b> repeated buckets dropped, «Δίκη Τεμπών» split from «Επέτειος Πολυτεχνείου», «Άλλο» added. The two months have different lists, so topic names don't match one to one.</li>
+        <li><b>In the app</b> (topics and stories pages) only the 26 outlets the app maps by domain count: 135,820 articles and 9,297 stories of 3+ articles. The two monthly topic lists are merged there into 28 shared topics, and the 19 recurring beats are kept as buckets, not stories.</li>
+        <li><b>The window is short:</b> the database starts on 12 Oct (crawl start) and ends on 24 Nov; 1% of articles have no vector.</li>
+      </ul></section>
+    </div>
+  </section>
+</div></main>
+<script>
+{
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>Number(n).toLocaleString('el-GR');
+let D=null,st={p:'oct',q:'',tf:'',hide:true,sort:'n',show:50};
+try{Object.assign(st,JSON.parse(localStorage.getItem('octnov')||'{}'),{q:'',show:50})}catch(e){}
+const save=()=>{try{localStorage.setItem('octnov',JSON.stringify({p:st.p,hide:st.hide,sort:st.sort,tf:st.tf}))}catch(e){}};
+const spark=(s,bars)=>{const m=Math.max(...s,1),w=130,h=28,dx=w/s.length;
+  if(bars)return `<svg class="sp" viewBox="0 0 ${w} ${h}" aria-hidden="true">${s.map((v,i)=>v?`<rect x="${(i*dx).toFixed(1)}" y="${(h-v/m*h).toFixed(1)}" width="${Math.max(dx-1,1).toFixed(1)}" height="${(v/m*h).toFixed(1)}"/>`:'').join('')}</svg>`;
+  return `<svg class="sp" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${s.map((v,i)=>(i?'L':'M')+(i*dx+dx/2).toFixed(1)+' '+(h-1-v/m*(h-2)).toFixed(1)).join('')}"/></svg>`};
+const heads=h=>`<ul class="h">${h.map(a=>`<li>${E(a[2])} <small>${E(a[0])} · ${E(a[1])}</small></li>`).join('')}</ul>`;
+const catchall=s=>/άλλα$|^Άλλο$|^Άλλα διεθνή$/.test(s);
+
+function top(){
+  const f=[[D.articles,'articles'],[D.stories3,'stories of 3+ articles'],[D.multiday,'run over several days'],[D.stories20,'stories of 20+'],[D.topics.length/2,'topics a month'],['$1.02','Qwen cost']];
+  document.getElementById('figs').innerHTML=f.map(([v,l])=>`<div class="fig"><b>${typeof v==='number'?num(v):E(v)}</b><span>${E(l)}</span></div>`).join('');
+  const m=Math.max(...D.perDay);
+  document.getElementById('days').innerHTML=D.perDay.map((v,i)=>`<i style="height:${v/m*100}%" title="${E(D.days[i])}: ${num(v)}"></i>`).join('');
+  document.getElementById('axis').innerHTML=[0,Math.floor(D.days.length/2),D.days.length-1].map(i=>`<span>${E(D.days[i])}</span>`).join('');
+  document.getElementById('cov').innerHTML=[`<b>${num(D.articles)}</b> articles, all with a topic and an issue`,`Qwen read <b>${num(D.storyUnits)}</b> story representatives and <b>${num(D.loose)}</b> loose titles instead of every article`,`<b>$1.02</b> in Qwen for both months (full reading would be about $7–8)`,`Stories: no LLM, vectors already in the database, a few minutes on a laptop`].map(x=>`<li>${x}</li>`).join('');
+  document.getElementById('ca').textContent=Math.round(D.catchall*100)+'%';
+}
+
+function topics(){
+  const ts=D.topics.filter(t=>t.period===st.p),tot=ts.reduce((a,t)=>a+t.n,0);
+  document.getElementById('v-topics').innerHTML=`<div class="tools"><div role="group" aria-label="Month" style="display:flex;gap:6px"><button data-p="oct" aria-pressed="${st.p==='oct'}">12–31 Oct</button><button data-p="nov" aria-pressed="${st.p==='nov'}">1–24 Nov</button></div><span class="count">${ts.length} topics · ${num(tot)} articles · curve = articles per day over the whole window</span></div>`+
+  ts.map(t=>`<details class="row"><summary><span class="nm">${E(t.name)}${catchall(t.name)?'<span class="tag k">catch-all</span>':''}<span class="sub">${(t.n/tot*100).toFixed(1)}% · ${t.issues.length} issues</span></span>${spark(t.series)}<span class="n">${num(t.n)}</span></summary>
+   <div class="inner"><p class="hint">${E(t.hint)}</p><div style="overflow-x:auto"><table><thead><tr><th>Issue</th><th class="num">Articles</th><th class="num">Stories</th></tr></thead><tbody>
+   ${t.issues.map(i=>`<tr><td><details><summary style="cursor:pointer">${E(i.name)}${catchall(i.name)?'<span class="tag k">catch-all</span>':''}</summary><p class="hint" style="margin-top:4px">${E(i.hint)}</p>${heads(i.heads)}</details></td><td class="num">${num(i.n)}</td><td class="num">${num(i.stories)}</td></tr>`).join('')}
+   </tbody></table></div></div></details>`).join('');
+}
+
+function stories(){
+  const q=st.q.trim().toLowerCase();
+  let s=D.stories.filter(x=>(!st.hide||!x.recurring)&&(!st.tf||x.topic===st.tf)&&(!q||x.title.toLowerCase().includes(q)||x.issue.toLowerCase().includes(q)||x.heads.some(h=>h[2].toLowerCase().includes(q))));
+  const key={n:x=>-x.n,days:x=>-x.days,outlets:x=>-x.outlets,first:x=>x.first}[st.sort];
+  s=s.slice().sort((a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0);
+  const tl=[...new Set(D.stories.map(x=>x.topic))].sort();
+  const box=document.getElementById('v-stories');
+  const had=document.activeElement&&document.activeElement.id==='sq';
+  box.innerHTML=`<div class="tools"><input type="search" id="sq" placeholder="Search titles, issues, headlines" value="${E(st.q)}" aria-label="Search stories">
+   <select id="tf" aria-label="Topic"><option value="">All topics</option>${tl.map(t=>`<option ${t===st.tf?'selected':''}>${E(t)}</option>`).join('')}</select>
+   <select id="so" aria-label="Sort"><option value="n" ${st.sort==='n'?'selected':''}>Most articles</option><option value="days" ${st.sort==='days'?'selected':''}>Longest running</option><option value="outlets" ${st.sort==='outlets'?'selected':''}>Most outlets</option><option value="first" ${st.sort==='first'?'selected':''}>Earliest start</option></select>
+   <label class="chk"><input type="checkbox" id="hr" ${st.hide?'checked':''}> Hide recurring beats</label>
+   <span class="count">${num(s.length)} of ${num(D.stories.length)} stories of 20+ articles</span></div>
+   ${s.slice(0,st.show).map(x=>`<details class="row"><summary><span class="nm">${E(x.title)}${x.recurring?'<span class="tag k">recurring</span>':''}<span class="sub">${E(x.first)}${x.days>1?' → '+E(x.last)+' ('+x.days+' days)':''} · ${x.outlets} outlets · ${E(x.topic)} › ${E(x.issue)}</span></span>${spark(x.series,true)}<span class="n">${num(x.n)}</span></summary><div class="inner">${heads(x.heads)}</div></details>`).join('')||'<p class="empty">No story matches.</p>'}
+   ${s.length>st.show?`<button class="more" id="more">Show 50 more</button>`:''}`;
+  if(had){const el=document.getElementById('sq');el.focus();el.setSelectionRange(el.value.length,el.value.length)}
+}
+
+const V={topics,stories,analysis:()=>{}};
+function show(){const v=(location.hash||'#topics').slice(1),cur=V[v]?v:'topics';
+  for(const k in V)document.getElementById('v-'+k).hidden=k!==cur;
+  document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.v===cur)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(D)V[cur]()}
+window.addEventListener('hashchange',show);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.p){st.p=b.dataset.p;save();topics()}else if(b.id==='more'){st.show+=50;stories()}});
+let tm=null;
+document.addEventListener('input',e=>{const id=e.target.id;
+  if(id==='sq'){st.q=e.target.value;st.show=50;clearTimeout(tm);tm=setTimeout(stories,200)}
+  else if(id==='tf'){st.tf=e.target.value;st.show=50;save();stories()}
+  else if(id==='so'){st.sort=e.target.value;save();stories()}
+  else if(id==='hr'){st.hide=e.target.checked;st.show=50;save();stories()}});
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;top();show()}).catch(()=>{document.getElementById('figs').innerHTML='<div class="fig"><b>–</b><span>The data file could not be loaded.</span></div>'});
+show();
+}
+</script>
+</body>
+</html>

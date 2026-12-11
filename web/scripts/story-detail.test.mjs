@@ -55,7 +55,8 @@ test('the rows of a story add up: outlets, groups and days have the same article
 })
 
 test('a short story at the start or the end of the window still gets a window of 14 days', () => {
-  const det = dd.stories.find(s => s.id === 9858)
+  // a story of the last day of the window (the week test of make-week-fixtures.py ends it on 23 Nov)
+  const det = dd.stories.find(s => s.id === list.stories.find(x => x.days.at(-2) === last).id)
   const r = storyRows(list, dd, det)
   assert.equal(r.end, last)
   assert.equal(r.hi - r.lo + 1, MIN_DAYS)

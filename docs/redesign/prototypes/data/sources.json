@@ -102,16 +102,17 @@
   "campaigns": 2984
  },
  "database": {
-  "dump": "manual-20261028T155347Z.dump",
-  "asOf": "2026-10-28",
+  "dump": "DigitalOcean narratives DB (ta_blepo), bge-m3 vectors",
+  "asOf": "2026-11-25",
   "covered": [
-   "2026-10-14",
-   "2026-10-27"
+   "2026-10-12",
+   "2026-11-24"
   ],
   "dayTimeZone": "Europe/Athens",
   "outlets": "26 of 36",
-  "articles": 48146,
-  "stories": 2453,
-  "topics": "40 from october-topics.json, 48099 of 48146 articles"
+  "articles": 135820,
+  "stories": 9297,
+  "topics": "28 shared topics merged from two monthly Qwen 3.7 Flash lists (26 each), every article labelled",
+  "method": "apotypos-research/topics-stories-octnov: daily average linkage 0.75 + join to the last 2 days at 0.86; two-level Qwen topics"
  }
 }

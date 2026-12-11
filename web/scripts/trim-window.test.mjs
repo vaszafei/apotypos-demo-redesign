@@ -89,14 +89,16 @@ test('fixtures without a database range are left as they are', () => {
   assert.equal(fx.stories.stories.length, 3)
 })
 
-test('on the real fixtures the window is 14 to 27 Oct and every story keeps its articles of those days', () => {
+test('on the real fixtures the window is 14 Oct to 23 Nov and every story keeps its articles of those days', () => {
   const fx = Object.fromEntries(['home', 'media', 'stories', 'storyDetail', 'search'].map(k => [k, fullData(k)]))
   const before = new Map(fx.storyDetail.stories.map(s => [s.id, s.t.filter((_, i) => i % 3 === 2).reduce((a, n) => a + n, 0)]))
   trimWindow(fx)
-  assert.deepEqual([fx.stories.dates[0], fx.stories.dates.at(-1)], ['2026-10-14', '2026-10-27'])
-  assert.equal(fx.stories.stories.length, 2453)
+  assert.deepEqual([fx.stories.dates[0], fx.stories.dates.at(-1)], ['2026-10-14', '2026-11-23'])
+  // 2,453 stories of the database (14–27 Oct) and 242 of the week test (17–23 Nov, make-week-fixtures.py)
+  assert.equal(fx.stories.stories.length, 2695)
   for (const s of fx.storyDetail.stories) assert.equal(s.t.filter((_, i) => i % 3 === 2).reduce((a, n) => a + n, 0), before.get(s.id), `story ${s.id}`)
-  assert.equal(fx.stories.issues.length, 40)
-  assert.ok(fx.stories.stories.every(s => s.issue >= 0 && s.issue < 40))
-  assert.equal(fx.media.issueDaily.flat().reduce((a, n) => a + n, 0), 48099)
+  // 40 topics of October and 26 of the week test; the articles with a topic: 48,099 of October and 2,797 analysed of the week
+  assert.equal(fx.stories.issues.length, 66)
+  assert.ok(fx.stories.stories.every(s => s.issue >= 0 && s.issue < 66))
+  assert.equal(fx.media.issueDaily.flat().reduce((a, n) => a + n, 0), 48099 + 2797)
 })
