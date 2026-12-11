@@ -106,3 +106,54 @@ The Wikipedia table is now only a locator; none of the two added records uses it
 
 - **2026-11, GPO for Παραπολιτικά.** The 25 November 2026 article `1826626` is a secondary analysis of a GPO November survey: it gives vote shares by income group, not the national vote table. A separate press table gives ND 26.0 / ELAS 14.5 / PASOK 11.5 in the estimate and SYRIZA 1.2, but the article carries only a stock photo and no GPO vote chart or ταυτότητα. No `GPO.pdf` for 2026-11 exists on typosthes.gr (the October 2026 PDF does). Left as a gap.
 - **2025-11 and 2024-11 recheck.** GPO's Facebook page (`facebook.com/gpo.gr`) returns a login wall. The Parapolitika print-edition page (`/protoselida/`) carries only front pages, with no inside pages or e-paper. The two client Instagram reels (`DRW4QNoAef6` for 2025-11 and `DCbFCcMPl4b` for 2024-11) expose only a thumbnail and caption through oEmbed, with no ταυτότητα. No new identity was found, so both remain gaps.
+
+## Stage 1 (2023-01 to 2023-06-25)
+
+Window for this stage: fieldwork 2023-01-01 to 2023-06-25 (run-up to the 21 May and 25 June 2023 elections). Added 2026-12-11. Same source rules as above.
+
+### Sources and count
+
+- The Parapolitika tag page `parapolitika.gr/tag/dimoskopisi-gpo/?pg=4` and `?pg=5` lists every GPO article of the period (IDs 1239631 to 1286850). Each article was fetched and its images and identity block checked. Ta Nea, Iefimerida, CNN.gr, Skai, Protothema, Newmoney and Powergame were used to locate and cross-check releases.
+- **2 records, both `pollster-document`**, both for Παραπολιτικά, n=1,000, CATI+CAWI: `gpo-2023-05-19` (18-19 May, intention only) and `gpo-2023-06-23` (22-23 June, intention and estimate). Both are parliament questions; date range 2023-05-19 → 2023-06-23.
+- Source of both: GPO-branded chart images in the parapolitika.gr article, plus the GPO «Ταυτότητα έρευνας» printed in the same article (G.P.O ΕΡΕΥΝΑ ΕΠΙΚΟΙΝΩΝΙΑ ΑΕ, εντολέας ΠΑΡΑΠΟΛΙΤΙΚΑ, dates, sample, CATI and CAWI, ±2.9%). **Doubtful point:** the images carry the GPO logo but also the credit «infographics | PARAPOLITIKA.gr», so they are the client's drawing of GPO's figures, not a GPO-made deck. They were accepted as «GPO-branded chart image hosted by the client». If that is ruled out, drop both records.
+- No polls were absent in the weeks before the elections: GPO released on 18-19 May (two days before 21 May) and 22-23 June (two days before 25 June), so the expected ban window did not apply to these releases.
+
+### Gaps (no record, no figures)
+
+All dates below are as printed in the outlet that located the release; none comes from an aggregator.
+
+- **2023-01-25, GPO for Star.** Seen on Iefimerida (`dimoskopisi-gpo-nd-aytodynamia`) and Parapolitika `1246673`: Star broadcast graphic (GPO|star), no ταυτότητα, no GPO-made document.
+- **2023-02 (fieldwork 7-9 Feb, Παραπολιτικά).** Parapolitika `1250918` (published 11/13 Feb) prints the dates in its text but no sample; the print-page card `dimoskopisi_123123.jpg` has the intention bars and no ταυτότητα.
+- **2023-03-10 (Παραπολιτικά, front page 10 Mar, analysis 13 Mar).** Parapolitika `1257443` and `1257760`. The five cards online show only the Tempi questions and the right half of the vote chart; no ταυτότητα, no fieldwork dates.
+- **2023-03-21, GPO for Star.** Iefimerida `dimoskopisi-gpo-nd-syriza` (images `dimoskopisi-prothesi.jpg`, `dimoskopisi-anagogi.jpg`): Star graphics only.
+- **2023-04-03/05, Παραπολιτικά, n=1,000.** The GPO ταυτότητα image is printed on the card `42342.jpg` of Parapolitika `1268119` (published 24 Apr): 03-05/04/2023, n=1,000, CATI and CAWI, ±2.9%. But no image of the intention chart was found; the party figures exist only in the text of Parapolitika `1264957`, Protothema, CNN.gr and Ta Nea (published 8 Apr). Figures in an article text are not a source, so no record.
+- **2023-04-28 (Παραπολιτικά).** Parapolitika `1269504`: text only, no chart image, no identity.
+- **2023-05-02/03, GPO for Τα Νέα Σαββατοκύριακο (published 6 May).** Parapolitika `1271455` carries it as text only; no chart image, no identity.
+- **2023-05-13 (Παραπολιτικά, analysis 15 May).** Parapolitika `1273316` / `1273649`: five GPO-made cards (intention ND 33.4 / ΣΥΡΙΖΑ 27.3 etc.) with no dates or sample printed anywhere.
+- **2023-05-18, GPO for Star.** Iefimerida `dimoskopisi-gpo-nd` (eight `dimoskopisi-gpo-star-18-5-2023` images) and Newmoney: Star graphics only, estimate as a min-max band.
+- **2023-06-02 (Παραπολιτικά).** Powergame article `456844` (published 2 Jun): a one-page printed infographic (`Untitled-10.pdf`, «infographics — ΠΑΡΑΠΟΛΙΤΙΚΑ») with ND 41.1 / ΣΥΡΙΖΑ 20.7 / ΠΑΣΟΚ 11.4; no fieldwork dates, sample or ταυτότητα.
+- **2023-06-06/08, GPO for Τα Νέα Σαββατοκύριακο (published 10 Jun).** Ta Nea `2023/06/10` prints «6-8 Ιουνίου … 1.000 ατόμων, τηλεφωνικές και online», but its chart `ΠΡΟΘΕΣΗ-ΨΗΦΟΥ-ΓΚΑΛΟΠ-10-IOYN-2023.jpg` is Ta Nea's own newspaper graphic with no GPO branding, so it is not a pollster document.
+- **2023-06-12/14 (Παραπολιτικά, published 17 Jun and 19 Jun).** Parapolitika `1282934` / `1283111`. Five GPO cards (intention ND 41.9, ΣΥΡΙΖΑ 17.8; estimate card ND 44.5, ΣΥΡΙΖΑ 18.9) and the article text prints «από 12 έως 14 Ιουνίου», but no sample or ταυτότητα is printed in the cards or the text. Left as a gap for that reason.
+- **2023-06-22, GPO for Star.** Parapolitika `1284410` reports it as shown on Star on 22 June; Star graphics only.
+
+### Skipped
+
+- Regional GPO polls of the period (Πειραιάς, Αττική, Ανατολική Αττική, January 2023): not national.
+- Questions other than the vote (leaders, government type, debate): not stored.
+
+### Format quirks
+
+- The Parapolitika infographics print `Αναποφάσιστοι` as «;» in a yellow bar; the value is read from the label above the bar.
+- The estimate on the 22-23 June card is on valid votes, with the last row «Εκτός Βουλής» 9.2 stored as `other`. The 18-19 May «Εκτίμηση ψήφου» card is only a min-max band, so that record has no estimate.
+
+### Sum checks
+
+- All stored sets sum to 100.0 (18-19 May intention; 22-23 June intention and estimate). No failures.
+
+### New keys
+
+- `ethniki_dimiourgia` (Εθνική Δημιουργία, Τζήμερος-Κρανιδιώτης; 18-19 May only).
+
+### Effort
+
+- About 90 fetches (tag pages, 25 Parapolitika articles, Ta Nea, Iefimerida, CNN.gr, Skai, Protothema, Newmoney, Powergame, Wayback CDX for `gpo.gr` and one Parapolitika article, about 40 images). Article discovery and identity-block extraction were scripted; every chart was read by eye.
