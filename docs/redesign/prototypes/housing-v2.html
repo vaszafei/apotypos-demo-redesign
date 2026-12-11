@@ -358,7 +358,44 @@
             more('council', cs.length),
             cs.length ? null : h('p', { class: 'dcard-empty' }, 'Κανένα θέμα σε αυτό το θέμα.'))
 
-          content.replaceChildren(bar, kpis, h('div', { class: 'dash-grid' }, lawCard, flowCard, tlCard, moneyCard, parlMatrix, parlList, pressCard, fekCard, councilCard),
+          // 0. What we can say overall. Every number here is counted from the page's own data.
+          const sumCard = (() => {
+            const pc = (a, b) => `${Math.round((100 * a) / b)}%`
+            const cnt = (xs) => xs.reduce((m, x) => ((m[x.k] = (m[x.k] || 0) + 1), m), {})
+            const mb = d.money.by, pb = d.parl.by, rb = d.press.by, fb = cnt(d.fek), cb = cnt(d.council)
+            const T_ = (k, txt) => h('button', { type: 'button', class: 'hs-col', style: `border-bottom:2px solid ${col(k)}`, onClick: () => pick(k) }, txt || lab(k))
+            const Lw = (id, txt) => h('button', { type: 'button', class: 'hs-col', style: 'text-decoration:underline', onClick: () => { law = id; paint(); requestAnimationFrame(() => document.getElementById('hs-panel')?.scrollIntoView({ behavior: 'smooth', block: 'start' })) } }, txt || id)
+            const G = d.parl.groups, gs = (p, k) => (G[p] || {})[k] || 0, gt = (p) => Object.values(G[p] || {}).reduce((a, b) => a + b, 0)
+            const L5354 = ((d.laws || {})['5354/26'] || {}).law || {}, L5331 = ((d.laws || {})['5331/26'] || {}).law || {}
+            const pt = (title, ...body) => h('div', { class: 'hs-col3' }, h('h4', {}, title), ...body)
+            return card('c-12', cardHead('Τι λέμε συνολικά', null, 'Πέντε συμπεράσματα από όλες τις πηγές της σελίδας. Πατήστε ένα θέμα για να φιλτράρετε τη σελίδα ή έναν νόμο για την ανάλυσή του.'),
+              h('div', { class: 'hs-cols' },
+                pt('1. Κάθε πηγή μιλά για άλλη στέγαση',
+                  h('div', {}, h('strong', {}, 'Τα λεφτά'), ` (Διαύγεια, ${App.fmt.int(d.money.n)} αποφάσεις): `, T_('students', 'φοιτητική στέγη'), ` και `, T_('rent', 'ενοίκιο'), `, ${pc(mb.students + mb.rent, d.money.n)} των αποφάσεων.`),
+                  h('div', {}, h('strong', {}, 'Η Βουλή'), ` (${d.parl.n} παρεμβάσεις): κυρίως `, T_('auctions', 'πλειστηριασμοί'), ` (${pc(pb.auctions, d.parl.n)}) και γενικά για την κρίση. `, T_('airbnb', 'Airbnb'), `: ${pb.airbnb || 0}, `, T_('spiti', 'Σπίτι μου'), `: ${pb.spiti || 0}, φοιτητές: ${pb.students || 0}.`),
+                  h('div', {}, h('strong', {}, 'Ο Τύπος'), ` (${App.fmt.int(d.press.n)} τίτλοι): ενοίκιο ${pc(rb.rent, d.press.n)}, πλειστηριασμοί ${pc(rb.auctions, d.press.n)}, Σπίτι μου ${pc(rb.spiti, d.press.n)}, Airbnb ${pc(rb.airbnb, d.press.n)}.`),
+                  h('div', {}, h('strong', {}, 'Οι νέοι νόμοι'), ` (ΦΕΚ): ${fb.disaster || 0} από τα ${d.fek.length} άρθρα αφορούν `, T_('disaster', 'στέγη μετά από καταστροφές'), '.'),
+                  h('div', {}, h('strong', {}, 'Οι δήμοι'), `: `, T_('social', 'κοινωνική κατοικία'), ` (${cb.social || 0} από ${d.council.length}) και `, T_('airbnb', 'βραχυχρόνια μίσθωση'), ` (${cb.airbnb || 0}).`),
+                  h('div', { class: 'muted-text' }, 'Η Βουλή σχεδόν δεν συζητά τα προγράμματα που πληρώνει το κράτος, ούτε το Airbnb που απασχολεί Τύπο και δήμους.')),
+                pt('2. Οι κυβερνήσεις συνεχίζουν, δεν ανατρέπουν',
+                  h('div', {}, h('strong', {}, 'Επίδομα ενοικίου: '), Lw('4320/15'), ' (ΣΥΡΙΖΑ) → ', Lw('4472/17'), ' → ', Lw('5217/25'), ' (ΝΔ, επιστροφή ενοικίου).'),
+                  h('div', {}, h('strong', {}, 'Airbnb: '), Lw('4446/16'), ' (ΣΥΡΙΖΑ, μητρώο) → ', Lw('5073/23'), ' → ', Lw('5162/24'), ' (ΝΔ, απαγόρευση νέων στο κέντρο της Αθήνας).'),
+                  h('div', {}, h('strong', {}, 'Golden visa: '), Lw('4146/13'), ' (συγκυβέρνηση) → ', Lw('4251/14'), ' → ', Lw('5100/24'), ' (ΝΔ, όρια €800 χιλ./€400 χιλ.). Αυστηρότερη, όχι καταργημένη.'),
+                  h('div', {}, h('strong', {}, 'Πρώτη κατοικία: '), Lw('3869/10', 'Κατσέλη 3869/10'), ' → ', Lw('4346/15'), ' → ', Lw('4605/19'), ' → ', Lw('4738/20'), ' (εξωδικαστικός) → ', Lw('5354/26'), ' (servicers).')),
+                pt('3. Βοήθεια να πληρώσεις, λίγο νέο σπίτι',
+                  h('div', {}, 'Τα περισσότερα μέτρα και λεφτά πάνε σε επιδόματα, επιστροφή ενοικίου και επιδοτούμενα δάνεια (', Lw('5006/22', 'Σπίτι μου Ι'), ', ', Lw('Σπίτι μου ΙΙ', 'ΙΙ'), ', σύντομα ', Lw('Σπίτι μου 3', '3'), '). Μόνο η δέσμευση για το επίδομα στέγασης 2026 είναι €300 εκ.'),
+                  h('div', {}, 'Η προσφορά κατοικιών κινείται πιο αργά και με λιγότερα: κοινωνική αντιπαροχή από το 2022, ', Lw('Ανακαίνιση'), ', φοιτητικές εστίες με ΣΔΙΤ.'),
+                  h('div', { class: 'muted-text' }, 'Ο Τύπος γράφει συνέχεια για ενοίκια που ανεβαίνουν· τις ίδιες τις τιμές δεν τις μετρήσαμε.')),
+                pt('4. Οι νόμοι για τη στέγαση κουβαλούν άσχετα άρθρα',
+                  h('div', {}, Lw('5354/26'), `: ${L5354.articles || '–'} άρθρα, ${L5354.strong || '–'} ισχυρά εκτός θέματος, ψηφίστηκε ${L5354.days != null ? L5354.days + ' ημέρες' : ''} μετά την κατάθεση.`),
+                  h('div', {}, Lw('5331/26'), `: ${L5331.strong || '–'} ισχυρά εκτός θέματος από ${L5331.articles || '–'} άρθρα.`)),
+                pt('5. Ποιος μιλά για τι στη Βουλή',
+                  h('div', {}, `Η αντιπολίτευση μιλά κυρίως για πλειστηριασμούς: ΚΚΕ ${gs('ΚΚΕ', 'auctions')} από ${gt('ΚΚΕ')}, ΣΥΡΙΖΑ ${gs('ΣΥΡΙΖΑ', 'auctions')} από ${gt('ΣΥΡΙΖΑ')}.`),
+                  h('div', {}, `Η ΝΔ μιλά κυρίως γενικά για τη στεγαστική κρίση (${gs('ΝΔ', 'general')} από ${gt('ΝΔ')}).`))),
+              h('p', { class: 'hs-note' }, 'Τι δεν μπορούμε να πούμε: ο Τύπος και η Βουλή καλύπτουν μόνο Σεπ–Δεκ 2026, άρα τους παλιότερους νόμους τους βλέπουμε μόνο μέσα από τη σημερινή συζήτηση. Τα θέματα βρίσκονται με λέξεις-κλειδιά. Τα ποσά της Διαύγειας δεν αθροίζονται (δεσμεύσεις μαζί με πληρωμές, ανακλήσεις, λάθη ×100). Οι δήμοι είναι μόνο οι 14 του OpenCouncil. Το συνολικό ποσό της επιστροφής ενοικίου δεν βρέθηκε· το Σπίτι μου 3 δεν έχει ακόμη ΚΥΑ.'))
+          })()
+
+          content.replaceChildren(bar, kpis, h('div', { class: 'dash-grid' }, sumCard, lawCard, flowCard, tlCard, moneyCard, parlMatrix, parlList, pressCard, fekCard, councilCard),
             h('p', { class: 'proto-note' }, `Πηγές: ΦΕΚ, gov.gr, ΑΑΔΕ, ΔΥΠΑ, greece20.gov.gr και νομικές βάσεις (taxheaven, lawspot) για το χρονολόγιο· Διαύγεια (ανοιχτό API)· πρακτικά Ολομέλειας· OpenCouncil.gr· το αρχείο τίτλων του Απότυπου. Ποιο κείμενο αφορά τη στέγαση και σε ποιο θέμα ανήκει: πρώτα λέξεις-κλειδιά, μετά έλεγχος με Qwen 3.7 Flash (κόστος ~$${d.cost_usd}) και, για τους δήμους, με το χέρι.`))
         }
         paint()
