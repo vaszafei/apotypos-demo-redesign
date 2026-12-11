@@ -85,6 +85,18 @@
   .plegma-orbit.is-story.has-ring .card-related li { font-size: var(--text-small); }
   .plegma-orbit.is-story.no-left:not(.has-strip) .orbit-sub:has(> .card-related) { justify-content: flex-end; }
 }
+/* A story of the week test (17–23 Nov) has the claims card under the map (PlegmaClaimsCard.vue): the row under the map comes back, with room above it for the tabs of the branches. */
+.plegma-orbit.is-story.has-claims .orbit-under { margin-top: var(--space-6); }
+@media (min-width: 1280px) {
+  .plegma-orbit.is-story.has-ring.has-claims { grid-template-rows: auto minmax(0, 1fr) auto; }
+  .plegma-orbit.is-story.has-ring.has-claims .orbit-under { display: flex; }
+  /* The card is a strip as wide as the map: the articles side by side, scrolling inside, so the map keeps its room. */
+  .plegma-orbit.is-story.has-claims .card-claims .claims-list { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); max-height: 190px; column-gap: var(--space-5); }
+}
+/* A story with its main narratives coded from the titles (PlegmaNarrativesCard.vue, no claims): the card is only as wide as the map, and the other stories on the right run down beside it to the bottom. */
+@media (min-width: 1280px) {
+  .plegma-orbit.is-story.has-ring.has-narr { grid-template-areas: "title title title" "map map one" "under under one"; }
+}
 /* The ring of the outlets, alone, in the room above the other stories (PlegmaOutletRing.vue): no card, it lies on the Plegma. */
 .plegma-views { opacity: 0; transition: opacity var(--motion-slow, 360ms) var(--ease-out); }
 .plegma-orbit.is-in .plegma-views { opacity: 1; transition-delay: 400ms; }
@@ -327,11 +339,13 @@
 .plegma-card .rows-related li { grid-template-columns: minmax(0, 1fr) auto; }
 .plegma-card .rows-related li > svg { display: none; }
 
-/* Αρχική › «Η επικαιρότητα» (components/HomeToday.vue): under the hero a screen. The calendar floats over the whole width at the top, centered; under it the stage draws the stories of the picked day as lanes
+/* Αρχική › «Η επικαιρότητα» (components/HomeToday.vue): under the hero a screen. The calendar floats over the whole width at the top, centered; under it «Θέματα της ημέρας» (HomeTopicsPie.vue); under that the flow of the day's stories (HomeDayFlow.vue); the stage draws the stories of the picked day as lanes
    over the whole width, with the overview of the days under them. The Plegma stage is behind, as a dim map. */
-.home-today { --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); display: grid; grid-template-columns: calc(480px + clamp(48px, 8vw, 160px)) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: var(--space-4); height: calc(100svh - 64px); min-height: 640px; padding: var(--space-5) 0 var(--space-4); }
-.home-today-days { grid-column: 1 / -1; grid-row: 1; justify-self: center; width: 100%; min-width: 0; }
-.home-today-map { grid-column: 1 / -1; grid-row: 2; position: relative; min-width: 0; min-height: 0; }
+.home-today { --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); max-width: 1360px; margin: 0 auto; min-height: calc(100svh - 64px); padding: var(--space-5) var(--page-pad) var(--space-4); }
+/* The dashboard grid of the prototype (dash.css .dash-grid): the calendar (c-7) beside «Θέματα» (c-5), the flow of the day under them over the whole width (c-12). */
+.home-today-grid { align-items: start; }
+.home-today-days { min-width: 0; }
+.home-today .home-topics.home-topics { max-width: none; margin: 0; padding: 0; }
 .home-today .dcard { background: var(--card-glass); backdrop-filter: blur(10px); }
 .plegma-day { position: absolute; inset: 0; }
 .plegma-day-canvas { display: block; width: 100%; height: 100%; }
@@ -347,8 +361,7 @@
 .home-days-step { align-self: end; margin-bottom: 22px; }
 .home-days-step:disabled { opacity: 0.3; cursor: default; }
 @media (max-width: 1023px) {
-  .home-today { display: flex; flex-direction: column; height: auto; min-height: 0; }
-  .home-today-map { height: 70vw; min-height: 420px; }
+  .home-today { min-height: 0; }
 }
 
 /* The last frame of a theme, kept when a story of it is picked (PlegmaStage.vue diveInto): it dives into the story's node and fades out. */

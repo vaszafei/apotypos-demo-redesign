@@ -10,6 +10,8 @@ test('a story with a profile has no left column, the stance and the other storie
 
 test('a story with no profile (October) has no how, stance, people or days card: the map, the other stories on its right, and its views under the map (the days are drawn in the Plegma)', () => {
   assert.deepEqual(plain(plegmaStoryColumns(false)), { left: [], right: [['related']], under: [] })
+  // a story of the week test with claims has the claims card under the map
+  assert.deepEqual(plain(plegmaStoryColumns(false, true)), { left: [], right: [['related']], under: ['claims'] })
 })
 
 test('the other stories of the theme are in every story, the days card only in a story with a profile, and the groups card is gone', () => {

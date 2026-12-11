@@ -9,7 +9,7 @@ export const ICON_MODES = ['off', 'all', 'sidebar'] as const
 
 export const pickPref = (asked: string | null, saved: string | null, allowed: readonly string[], fallback: string) => [asked, saved].find(v => v && allowed.includes(v)) ?? fallback
 
-export const PREF_DEFAULTS = { font: 'plex', theme: 'paper', icons: 'off' } as const
+export const PREF_DEFAULTS = { font: 'plex', theme: 'paper', icons: 'all' } as const
 export const PREF_CHOICES: Record<keyof typeof PREF_DEFAULTS, readonly string[]> = { font: FONTS.map(([k]) => k), theme: THEMES, icons: ICON_MODES }
 
 const choose = (name: keyof typeof PREF_DEFAULTS, search: string) => {

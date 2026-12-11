@@ -3,7 +3,7 @@ import { ACCOUNTS, USER_KEY } from '../stores/session.ts'
 import { MOVE_KEY } from './move.ts'
 import { arrivalScript, type ArrivalNav } from './arrival.ts'
 
-// The page is prerendered for nobody in particular: Greek, paper theme, default font, icons off, signed out. This script runs in the <head>, before the
+// The page is prerendered for nobody in particular: Greek, paper theme, default font, icons on, signed out. This script runs in the <head>, before the
 // first paint, and puts the visitor's choices on <html> the way the static shell does, so the first frame already has the right theme and font:
 //   data-theme, data-font, data-icons  (?name= first, then localStorage['proto-name'], then the default; as pickPref in stores/prefs.ts)
 //   data-signed-in                     (localStorage['proto-user'] is an account; hides the signed-out parts until the page knows, assets/css/ssr.css)
