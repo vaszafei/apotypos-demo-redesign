@@ -39,6 +39,16 @@
     .hs-map text { font-size: 11.5px; fill: #333 } .hs-map .hs-lane { font-size: 12.5px; fill: #333 } .hs-map .hs-ax { font-size: 11.5px; fill: #888 }
     .hs-map .hs-govl { font-size: 10.5px; fill: #888; text-transform: uppercase; letter-spacing: .05em }
     .hs-pick { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--surface-2, rgba(0,0,0,.03)); font-size: 13.5px }
+    .hs-panel { margin-top: 12px; border-top: 3px solid var(--line, #ddd); padding-top: 12px; display: grid; gap: 14px }
+    .hs-panel h3 { margin: 0; font-size: 17px } .hs-panel h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #666 }
+    .hs-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px }
+    .hs-col3 { background: var(--surface-2, rgba(0,0,0,.03)); border-radius: 8px; padding: 10px 12px; font-size: 13px; display: grid; gap: 6px; align-content: start }
+    .hs-facts { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 13px } .hs-facts dt { color: #777 } .hs-facts dd { margin: 0 }
+    .hs-mini { display: grid; gap: 3px } .hs-mini > div { display: grid; grid-template-columns: 120px 1fr 34px; gap: 6px; align-items: center; font-size: 12.5px }
+    .hs-mini i { display: block; height: 9px; border-radius: 2px; background: #3d5a80 }
+    .hs-ex { font-size: 12.5px; border-left: 2px solid #ccc; padding-left: 8px } .hs-ex .muted-text { display: block; font-size: 11.5px }
+    .hs-close { all: unset; cursor: pointer; float: right; font-size: 13px; text-decoration: underline }
+    .hs-nav { display: flex; gap: 10px; font-size: 13px } .hs-nav button { all: unset; cursor: pointer; text-decoration: underline }
     .hs-note { font-size: 12.5px; color: #666; margin: 6px 0 0 }
   </style>
 </head>
@@ -53,7 +63,7 @@
   <script src="assets/dash.js?v=33"></script>
   <script src="assets/politics.js?v=12"></script>
   <script src="assets/shell.js?v=78"></script>
-  <script src="data/housing.js?v=2"></script>
+  <script src="data/housing.js?v=3"></script>
   <script>
     // Αναλύσεις, Στέγαση: one subject followed in five places: the laws since 2010 (checked by hand), the press,
     // the plenary, the councils on OpenCouncil and the money decisions in Διαύγεια.
@@ -113,6 +123,50 @@
               h('path', { d: `M${ex.toFixed(1)},${ey.toFixed(1)} L${(ex - ux * a - uy * a * 0.55).toFixed(1)},${(ey - uy * a + ux * a * 0.55).toFixed(1)} L${(ex - ux * a + uy * a * 0.55).toFixed(1)},${(ey - uy * a - ux * a * 0.55).toFixed(1)}Z`, fill: color, opacity: 0.85 }))
           }
 
+          // The panel of one law: what it did (and, for the laws of autumn 2026, the bill), then how Parliament and the press talk about it.
+          const LawPanel = (e) => {
+            const x = (d.laws || {})[e.id] || { press: { n: 0, outlets: [], ex: [] }, parl: { n: 0, groups: [], ex: [] } }
+            const L = x.law
+            const mini = (pairs) => { const m = Math.max(...pairs.map((p) => p[1]), 1); return h('div', { class: 'hs-mini' }, pairs.map(([k, v]) => h('div', {}, h('span', {}, k), h('i', { style: `width:${(100 * v / m).toFixed(0)}%` }), h('span', { class: 'muted-text' }, v)))) }
+            const ix = d.timeline.findIndex((t) => t.id === e.id)
+            const go = (i) => { law = d.timeline[i].id; paint(); requestAnimationFrame(() => document.getElementById('hs-panel')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })) }
+            const today = x.shared ? 'το θέμα του νόμου' : 'τον νόμο ή το πρόγραμμά του'
+            const analysis = h('div', { class: 'hs-col3' }, h('h4', {}, 'Ο νόμος'),
+              h('div', {}, e.what),
+              e.money ? h('div', {}, h('span', { class: 'hs-money' }, e.money)) : null,
+              L ? h('dl', { class: 'hs-facts' },
+                h('dt', {}, 'ΦΕΚ'), h('dd', {}, `${L.label} · ${fmt.date(L.date)}`),
+                h('dt', {}, 'Υπουργείο'), h('dd', {}, L.ministry || '–'),
+                h('dt', {}, 'Κατάθεση → ψήφιση'), h('dd', {}, L.filed ? `${fmt.date(L.filed)} → ${fmt.date(L.voted)} (${L.days} ημέρες)` : '–'),
+                h('dt', {}, 'Εισηγητές'), h('dd', {}, L.rapporteurs.join(', ') || '–'),
+                h('dt', {}, 'Άρθρα'), h('dd', {}, `${L.articles}, σε ${L.parts.length} μέρη`),
+                h('dt', {}, 'Εκτός θέματος'), h('dd', {}, L.strong ? `${L.strong} άρθρα ισχυρά εκτός του κύριου θέματος (${L.unrelated} συνολικά)` : 'κανένα ισχυρό σήμα'),
+                h('dt', {}, 'Τροπολογίες'), h('dd', {}, String(L.amendments))) : null,
+              L && L.housing.length ? h('div', {}, h('strong', {}, 'Τα άρθρα για τη στέγαση: '), L.housing.map((a) => `άρθ. ${a.num} ${a.title}`).join(' · ')) : null,
+              L && L.strong_ex.length ? h('details', {}, h('summary', {}, `Παραδείγματα άρθρων εκτός θέματος (${L.strong_ex.length})`), h('ul', { style: 'margin:4px 0;padding-left:18px' }, L.strong_ex.map((a) => h('li', {}, `άρθ. ${a.num}: ${a.title}`)))) : null,
+              L ? h('details', {}, h('summary', {}, 'Τα μέρη του νόμου'), h('ul', { style: 'margin:4px 0;padding-left:18px' }, L.parts.map((p) => h('li', {}, `${p.num}. ${p.title.charAt(0) + p.title.slice(1).toLowerCase()} (${p.articles} άρθ.)`)))) : null,
+              h('div', { class: 'muted-text' }, e.src.startsWith('http') ? h('a', { href: e.src, target: '_blank', rel: 'noopener' }, 'Πηγή') : 'ΦΕΚ, βάση Απότυπου', L && L.url ? [' · ', h('a', { href: L.url, target: '_blank', rel: 'noopener' }, 'Ο φάκελος στη Βουλή')] : null),
+              e.after.length ? h('div', { class: 'hs-nav' }, 'Συνέχεια του: ', e.after.map((a) => h('button', { type: 'button', onClick: () => go(d.timeline.findIndex((t) => t.id === a)) }, a))) : null)
+            const parl = h('div', { class: 'hs-col3' }, h('h4', {}, 'Στη Βουλή'),
+              L && L.speeches ? [h('div', {}, h('strong', {}, `${L.speeches} παρεμβάσεις`), ` στη συζήτηση του νομοσχεδίου (${L.sittings.map(fmt.date).join(', ')}). Ανά κόμμα:`), mini(L.groups.slice(0, 8)),
+                L.ministers.length ? h('div', { class: 'muted-text' }, 'Υπουργοί: ' + L.ministers.join(', ')) : null] : null,
+              h('div', {}, h('strong', {}, `${x.parl.n} ομιλίες`), ` στην Ολομέλεια Σεπ–Δεκ 2026 ανέφεραν ${today}.`),
+              x.parl.groups.length ? mini(x.parl.groups.slice(0, 8)) : null,
+              x.parl.ex.map((q) => h('div', { class: 'hs-ex' }, `«${q.q}»`, h('span', { class: 'muted-text' }, `${q.p} · ${q.g}${q.m ? ' · υπουργός' : ''} · ${fmt.date(q.d)}`))))
+            const press = h('div', { class: 'hs-col3' }, h('h4', {}, 'Στον Τύπο'),
+              h('div', {}, h('strong', {}, `${x.press.n} τίτλοι`), ` ειδήσεων αναφέρουν ${today} (1–30 Σεπ, 14 Οκτ–23 Νοε 2026).`),
+              x.press.outlets.length ? mini(x.press.outlets) : null,
+              x.press.ex.map((r) => h('div', { class: 'hs-ex' }, r.t, h('span', { class: 'muted-text' }, `${r.o} · ${fmt.date(r.d)}`))),
+              x.press.n === 0 ? h('div', { class: 'muted-text' }, 'Καμία αναφορά στο αρχείο μας. Για νόμους πριν το 2026 δεν έχουμε τον Τύπο της εποχής τους.') : null)
+            return h('div', { class: 'hs-panel', id: 'hs-panel' },
+              h('div', {}, h('button', { type: 'button', class: 'hs-close', onClick: () => { law = ''; paint() } }, 'Κλείσιμο ✕'),
+                h('h3', {}, h('span', { class: 'hs-dot', style: `background:${col(e.theme)}` }), e.act),
+                h('div', { class: 'muted-text' }, `${e.gov} · ${ddate(e.date)} · ${lab(e.theme)}`, L && L.title ? ` · «${L.title.slice(0, 160)}${L.title.length > 160 ? '…' : ''}»` : ''),
+                h('div', { class: 'hs-nav' }, ix > 0 ? h('button', { type: 'button', onClick: () => go(ix - 1) }, `← ${d.timeline[ix - 1].id}`) : null, ix < d.timeline.length - 1 ? h('button', { type: 'button', onClick: () => go(ix + 1) }, `${d.timeline[ix + 1].id} →`) : null)),
+              h('div', { class: 'hs-cols' }, analysis, parl, press),
+              h('p', { class: 'hs-note' }, x.shared ? 'Οι αναφορές μετρούν το θέμα (π.χ. «golden visa», «βραχυχρόνια μίσθωση»), όχι μόνο αυτόν τον νόμο· είναι ίδιες για τους νόμους της ίδιας αλυσίδας.' : 'Οι αναφορές βρίσκονται με λέξεις-κλειδιά για τον νόμο ή το πρόγραμμά του (αριθμός νόμου, όνομα προγράμματος). Τα αποσπάσματα από τη Βουλή είναι αυτούσια.'))
+          }
+
           // A. The laws as bubbles on a 2010–2026 line, one lane per theme; an arrow goes from a law to the one that changed or continued it.
           const lawCard = (() => {
             const LANES = ['auctions', 'foreign', 'rent', 'airbnb', 'spiti', 'social', 'empty', 'disaster']
@@ -146,12 +200,9 @@
             })
             const sel = law && d.timeline.find((e) => e.id === law)
             return card('c-12', cardHead('Ο χάρτης των νόμων: ποιος νόμος έφερε ποιον', null,
-              'Κάθε φούσκα είναι ένας νόμος ή μια υπουργική απόφαση για τη στέγαση, στη χρονιά της και στη λωρίδα του θέματός της. Τα βέλη δείχνουν τη συνέχεια: ποιος νόμος τροποποίησε, αντικατέστησε ή συνέχισε ποιον. Στο φόντο, ποιος κυβερνούσε. Μεγαλύτερη φούσκα = υπάρχει ποσό. Πατήστε μια φούσκα.'),
+              'Κάθε φούσκα είναι ένας νόμος ή μια υπουργική απόφαση για τη στέγαση, στη χρονιά της και στη λωρίδα του θέματός της. Τα βέλη δείχνουν τη συνέχεια: ποιος νόμος τροποποίησε, αντικατέστησε ή συνέχισε ποιον. Στο φόντο, ποιος κυβερνούσε. Μεγαλύτερη φούσκα = υπάρχει ποσό. Πατήστε μια φούσκα για την ανάλυση του νόμου και πώς τον καλύπτουν η Βουλή και ο Τύπος.'),
               svg,
-              sel ? h('div', { class: 'hs-pick' }, h('strong', {}, sel.act), h('span', { class: 'muted-text' }, ` · ${sel.gov} · ${ddate(sel.date)}`), h('div', {}, sel.what),
-                sel.money ? h('span', { class: 'hs-money' }, sel.money) : null, ' ',
-                sel.src.startsWith('http') ? h('a', { href: sel.src, target: '_blank', rel: 'noopener' }, 'πηγή') : h('span', { class: 'muted-text' }, 'ΦΕΚ, βάση Απότυπου'),
-                sel.after.length ? h('div', { class: 'muted-text' }, 'Συνέχεια του: ', sel.after.join(', ')) : null)
+              sel ? LawPanel(sel)
                 : h('p', { class: 'hs-note' }, 'Η αλυσίδα της πρώτης κατοικίας: νόμος Κατσέλη (ΠΑΣΟΚ) → αλλαγές του 3ου μνημονίου (ΣΥΡΙΖΑ) → προσωρινή προστασία 2019 → πτωχευτικός κώδικας και Φορέας (ΝΔ) → servicers 2026. Της «χρυσής βίζας»: €250.000 το 2013 → €800.000 το 2024 → υψηλότερος φόρος μεταβίβασης για ξένους το 2026.'))
           })()
 
@@ -217,7 +268,7 @@
               ...es.map((e) => h('div', { class: 'hs-ev' },
                 h('span', { class: 'muted-text' }, ddate(e.date)),
                 h('span', {},
-                  h('strong', {}, h('span', { class: 'hs-dot', style: `background:${col(e.theme)}` }), e.act), ' ',
+                  h('button', { type: 'button', class: 'hs-col', style: 'font-weight:700', onClick: () => { law = e.id; paint(); requestAnimationFrame(() => document.getElementById('hs-panel')?.scrollIntoView({ behavior: 'smooth', block: 'start' })) } }, h('span', { class: 'hs-dot', style: `background:${col(e.theme)}` }), e.act), ' ',
                   h('span', {}, e.what),
                   e.money ? h('div', {}, h('span', { class: 'hs-money' }, e.money)) : null,
                   h('span', { class: 'muted-text' }, lab(e.theme), ' · ', e.src.startsWith('http') ? h('a', { href: e.src, target: '_blank', rel: 'noopener' }, 'πηγή') : 'ΦΕΚ, βάση Απότυπου'))))])),
