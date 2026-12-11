@@ -33,6 +33,9 @@
     '/un-israel-palestine': 'un-israel-v2.html',
     '/elections-world': 'elections-world.html',
     '/elections-overview': 'elections-overview.html',
+    '/parliament': 'parliament-v2.html',
+    '/councils': 'councils-v2.html',
+    '/housing': 'housing-v2.html',
     '/methodology': 'methodology.html'
   }
 
@@ -55,7 +58,7 @@
       ['writing', '/media/writing']], details: [['/outlet', '/media'], ['/group', '/groups'], ['/topic', '/media/topics'], ['/story', '/stories']] },
     { key: 'world', tabs: [['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
       ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
-      ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
+      ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'], ['parliament', '/parliament'], ['councils', '/councils'], ['housing', '/housing'],
       ['elections', '/elections-overview', [['elections.overview', '/elections-overview'], ['elections.world', '/elections-world']]]] }
   ]
   const FOOTER = [['methodology', '/methodology'], ['about', '/about']]
@@ -66,7 +69,7 @@
     '/fingerprints': 'view_list', '/fingerprints/spread': 'tune',
     '/elections': 'how_to_vote', '/elections/outlets': 'newspaper', '/elections/owners': 'account_balance', '/elections/topics': 'sell', '/elections/bylines': 'edit', '/elections-overview': 'how_to_vote', '/elections-world': 'tune',
     '/speeches': 'mic', '/un-israel-palestine': 'flag', '/narrative': 'space_dashboard', '/gaza': 'newspaper', '/israel': 'visibility', '/gaza-language': 'translate',
-    '/war': 'local_fire_department', '/coverage': 'find_in_page', '/france-riots': 'language', '/cases': 'search'
+    '/war': 'local_fire_department', '/coverage': 'find_in_page', '/france-riots': 'language', '/cases': 'search', '/parliament': 'account_balance', '/councils': 'location_city', '/housing': 'home'
   }
   const NavIcon = (name) => {
     const el = h('svg', { class: 'icon nav-icon', viewBox: '0 -960 960 960', fill: 'currentColor', 'aria-hidden': 'true', 'data-icon': name })

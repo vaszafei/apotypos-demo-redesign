@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Απότυπος</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/tokens.css?v=18">
+  <link rel="stylesheet" href="assets/app.css?v=62">
+  <link rel="stylesheet" href="assets/dash.css?v=107">
+  <link rel="stylesheet" href="assets/politics.css?v=12">
+  <script src="assets/page-move.js?v=1"></script>
+  <style>
+    .hs-kpis { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 14px; color: var(--muted, #666); font-size: 13px }
+    .hs-kpis strong { color: var(--text, #111); font-size: 15px }
+    .hs-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: 1px }
+    .hs-pills { flex-wrap: wrap; margin: 0 0 12px }
+    .hs-col { all: unset; cursor: pointer } .hs-col:hover { text-decoration: underline } .hs-on { font-weight: 700; text-decoration: underline }
+    .hs-tl { display: grid; gap: 0 }
+    .hs-gov { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #777; padding: 12px 0 4px; border-bottom: 1px solid var(--line, #ddd) }
+    .hs-ev { display: grid; grid-template-columns: 80px 1fr; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line, #eee); font-size: 13.5px }
+    .hs-ev.hs-dim { opacity: .35 }
+    .hs-ev .muted-text { font-size: 12.5px; display: block }
+    .hs-ev a { color: inherit }
+    .hs-money { display: inline-block; margin-top: 3px; font-size: 12.5px; background: #fff3d6; border-radius: 4px; padding: 1px 6px }
+    .hs-list { display: grid; gap: 0 }
+    .hs-row { display: grid; grid-template-columns: 86px 1fr auto; gap: 4px 12px; padding: 7px 0; border-bottom: 1px solid var(--line, #eee); font-size: 13.5px; align-items: baseline }
+    .hs-row .muted-text { font-size: 12.5px }
+    .hs-row a { color: inherit }
+    .hs-amt { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums }
+    .hs-recall { font-size: 11px; color: #b23; text-transform: uppercase; letter-spacing: .04em }
+    .hs-quote { border-left: 3px solid var(--line, #ddd); padding: 2px 0 2px 10px; margin: 4px 0 0; font-style: italic }
+    .hs-bars { width: 100%; height: auto; display: block }
+    .hs-ax { font-size: 12px; fill: #777 }
+    .hs-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font-size: 12.5px }
+    .hs-more { all: unset; cursor: pointer; font-size: 13px; padding: 6px 0; text-decoration: underline }
+    .hs-map { width: 100%; height: auto; display: block; overflow: visible }
+    .hs-map .hs-b { cursor: pointer } .hs-map .hs-b:hover circle { stroke: #111; stroke-width: 2 }
+    .hs-map text { font-size: 11.5px; fill: #333 } .hs-map .hs-lane { font-size: 12.5px; fill: #333 } .hs-map .hs-ax { font-size: 11.5px; fill: #888 }
+    .hs-map .hs-govl { font-size: 10.5px; fill: #888; text-transform: uppercase; letter-spacing: .05em }
+    .hs-pick { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--surface-2, rgba(0,0,0,.03)); font-size: 13.5px }
+    .hs-note { font-size: 12.5px; color: #666; margin: 6px 0 0 }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="assets/icons.js?v=14"></script>
+  <script src="assets/messages.js?v=53"></script>
+  <script src="assets/messages-v2.js?v=62"></script>
+  <script src="assets/messages-politics.js?v=16"></script>
+  <script src="assets/components.js?v=21"></script>
+  <script src="assets/motion.js?v=4"></script>
+  <script src="assets/dash.js?v=33"></script>
+  <script src="assets/politics.js?v=12"></script>
+  <script src="assets/shell.js?v=78"></script>
+  <script src="data/housing.js?v=2"></script>
+  <script>
+    // Αναλύσεις, Στέγαση: one subject followed in five places: the laws since 2010 (checked by hand), the press,
+    // the plenary, the councils on OpenCouncil and the money decisions in Διαύγεια.
+    const { fmt, h, load } = App
+    const { reset, card, cardHead, TopBar } = Dash
+    const result = load('housing', ['themes'], (b) => b.themes)
+    let theme = ''
+    let law = ''
+    const shown = { fek: 10, tl: 99, parl: 12, money: 15, press: 20, council: 15 }
+    const MONTHS = ['Ιαν', 'Φεβ', 'Μαρ', 'Απρ', 'Μαΐ', 'Ιουν', 'Ιουλ', 'Αυγ', 'Σεπ', 'Οκτ', 'Νοε', 'Δεκ']
+    const eur = (v) => v >= 1e6 ? `€${(v / 1e6).toLocaleString('el-GR', { maximumFractionDigits: 1 })} εκ.` : `€${Math.round(v).toLocaleString('el-GR')}`
+    const ddate = (d) => d.length === 7 ? `${MONTHS[+d.slice(5) - 1]} ${d.slice(0, 4)}` : d.length === 4 ? d : fmt.date(d)
+    const CITY = { athens: 'Αθήνα', chania: 'Χανιά', rhodes: 'Ρόδος', thira: 'Θήρα', xylokastro: 'Ξυλόκαστρο', chalandri: 'Χαλάνδρι', argos: 'Άργος', zografou: 'Ζωγράφου' }
+
+    Shell.start({
+      id: 'housing',
+      route: '/housing',
+      dash: true,
+      title: () => 'Αναλύσεις',
+      breadcrumbs: () => [{ label: 'Αναλύσεις' }, { label: 'Στέγαση: νόμοι, λεφτά, λόγια' }],
+      render (content, { tabs }) {
+        content.classList.add('dash', 'minimal', 'filters-right')
+        const paint = () => {
+          const title = 'Στέγαση: νόμοι, λεφτά, λόγια'
+          const problem = Dash.stateContent([result], { title, tabs, quiet: true })
+          if (problem) { content.replaceChildren(...problem); return }
+          const d = result.data
+          const T = new Map(d.themes.map((t) => [t.k, t]))
+          const col = (k) => (T.get(k) || {}).color || '#999'
+          const lab = (k) => (T.get(k) || {}).label || k
+          const SHORT = { rent: 'Ενοίκια & επίδομα', auctions: 'Πρώτη κατοικία & πλειστηριασμοί', spiti: '«Σπίτι μου» & δάνεια', airbnb: 'Airbnb', social: 'Κοινωνική κατοικία', students: 'Φοιτητική στέγη', empty: 'Κλειστά σπίτια', foreign: 'Golden visa', staff: 'Στέγη γιατρών, δασκάλων', disaster: 'Πληγέντες (αρωγή)', general: 'Γενικά' }
+          const sh = (k) => SHORT[k] || lab(k)
+          const pick = (k) => { theme = theme === k ? '' : k; paint() }
+          const keep = (x) => !theme || x.k === theme || x.theme === theme
+          const more = (key, n) => n > shown[key] ? h('button', { type: 'button', class: 'hs-more', onClick: () => { shown[key] += 30; paint() } }, `Περισσότερα (${n - shown[key]} ακόμη)`) : null
+
+          const pills = h('div', { class: 'region-pills hs-pills', role: 'group', 'aria-label': 'Θέμα' },
+            [['', 'Όλα τα θέματα'], ...d.themes.map((t) => [t.k, sh(t.k)])].map(([v, l]) =>
+              h('button', { type: 'button', 'aria-pressed': String(theme === v), onClick: () => pick(v) }, v ? h('span', { class: 'hs-dot', style: `background:${col(v)}` }) : null, l)))
+          const bar = TopBar({ title, tabs, quiet: true, actions: [pills] })
+          const kpis = h('div', { class: 'hs-kpis' },
+            h('span', {}, h('strong', {}, d.timeline.length), ' νόμοι & αποφάσεις 2010–2026'),
+            h('span', {}, h('strong', {}, fmt.int(d.press.n)), ' τίτλοι ειδήσεων'),
+            h('span', {}, h('strong', {}, fmt.int(d.parl.n)), ' παρεμβάσεις στη Βουλή'),
+            h('span', {}, h('strong', {}, d.fek.length), ' άρθρα ΦΕΚ (Σεπ–Δεκ 2026)'),
+            h('span', {}, h('strong', {}, d.council.length), ' θέματα δημοτικών συμβουλίων'),
+            h('span', {}, h('strong', {}, fmt.int(d.money.n)), ' αποφάσεις στη Διαύγεια'))
+
+          // Arrow from (x1,y1) to (x2,y2) as a gentle curve, stopping at the edge of the target bubble, with a drawn head.
+          const arrow = (x1, y1, x2, y2, r2, bend, color, w) => {
+            const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - bend
+            const dx = x2 - mx, dy = y2 - my, len = Math.hypot(dx, dy) || 1
+            const ex = x2 - dx / len * (r2 + 2), ey = y2 - dy / len * (r2 + 2)
+            const ux = dx / len, uy = dy / len, a = 7
+            return h('g', {},
+              h('path', { d: `M${x1.toFixed(1)},${y1.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`, fill: 'none', stroke: color, 'stroke-width': w, opacity: 0.75 }),
+              h('path', { d: `M${ex.toFixed(1)},${ey.toFixed(1)} L${(ex - ux * a - uy * a * 0.55).toFixed(1)},${(ey - uy * a + ux * a * 0.55).toFixed(1)} L${(ex - ux * a + uy * a * 0.55).toFixed(1)},${(ey - uy * a - ux * a * 0.55).toFixed(1)}Z`, fill: color, opacity: 0.85 }))
+          }
+
+          // A. The laws as bubbles on a 2010–2026 line, one lane per theme; an arrow goes from a law to the one that changed or continued it.
+          const lawCard = (() => {
+            const LANES = ['auctions', 'foreign', 'rent', 'airbnb', 'spiti', 'social', 'empty', 'disaster']
+            const W = 1000, L = 170, R = 24, Tp = 30, RH = 64, H = Tp + RH * LANES.length + 26
+            const x0 = 2009.6, x1 = 2027.3
+            const yr = (s) => { const [y, m] = s.split('-'); return +y + ((+m || 6) - 1) / 12 }
+            const X = (v) => L + (v - x0) / (x1 - x0) * (W - L - R)
+            const Y = (k) => Tp + RH * LANES.indexOf(k) + RH / 2
+            const svg = h('svg', { class: 'hs-map', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Οι νόμοι για τη στέγαση 2010–2026 και πώς συνδέονται' })
+            const GOV = [[2009.6, 2011.9, 'ΠΑΣΟΚ', '#f3ead8'], [2011.9, 2015.07, 'Συγκυβερνήσεις', '#eceae4'], [2015.07, 2019.55, 'ΣΥΡΙΖΑ', '#f6e3e3'], [2019.55, 2027.3, 'ΝΔ', '#e3eaf6']]
+            GOV.forEach(([a, b, l, c]) => svg.append(h('rect', { x: X(a), y: Tp - 18, width: X(b) - X(a), height: H - Tp - 8, fill: c }), h('text', { x: X(a) + 6, y: Tp - 6, class: 'hs-govl' }, l)))
+            for (let y = 2010; y <= 2026; y += 2) svg.append(h('text', { x: X(y), y: H - 4, 'text-anchor': 'middle', class: 'hs-ax' }, y))
+            LANES.forEach((k) => svg.append(h('line', { x1: L - 6, x2: W - R, y1: Y(k), y2: Y(k), stroke: col(k), 'stroke-opacity': 0.25, 'stroke-dasharray': '2 4' }),
+              h('text', { x: L - 12, y: Y(k) + 4, 'text-anchor': 'end', class: 'hs-lane' }, sh(k))))
+            const at = new Map(d.timeline.filter((e) => LANES.includes(e.theme)).map((e) => [e.id, { e, x: X(yr(e.date)), y: Y(e.theme) }]))
+            const rad = (e) => e.money ? 15 : 11
+            // arrows first, so the bubbles sit on top
+            at.forEach(({ e, x, y }) => (e.after || []).forEach((p) => { const a = at.get(p); if (!a) return
+              const on = !theme || theme === e.theme || theme === a.e.theme
+              const g = arrow(a.x, a.y, x, y, rad(e), a.y === y ? 16 : 0, on ? col(e.theme) : '#ccc', 1.8); svg.append(g) }))
+            const up = new Set()
+            LANES.forEach((k) => { let px = -99, flip = false; [...at.values()].filter((v) => v.e.theme === k).sort((p, q) => p.x - q.x).forEach((v) => { flip = v.x - px < 46 ? !flip : false; if (flip) up.add(v.e.id); px = v.x }) })
+            at.forEach(({ e, x, y }) => {
+              const dim = (theme && theme !== e.theme) ? 0.25 : 1
+              const b = h('g', { class: 'hs-b', opacity: dim },
+                h('circle', { cx: x, cy: y, r: rad(e), fill: col(e.theme), stroke: law === e.id ? '#111' : '#fff', 'stroke-width': law === e.id ? 2.5 : 1.5 }),
+                h('text', { x, y: up.has(e.id) ? y - rad(e) - 5 : y + rad(e) + 12, 'text-anchor': 'middle' }, e.short),
+                h('title', {}, `${e.act} (${e.gov})\n${e.what}${e.money ? '\n' + e.money : ''}`))
+              b.addEventListener('click', () => { law = law === e.id ? '' : e.id; paint() })
+              svg.append(b)
+            })
+            const sel = law && d.timeline.find((e) => e.id === law)
+            return card('c-12', cardHead('Ο χάρτης των νόμων: ποιος νόμος έφερε ποιον', null,
+              'Κάθε φούσκα είναι ένας νόμος ή μια υπουργική απόφαση για τη στέγαση, στη χρονιά της και στη λωρίδα του θέματός της. Τα βέλη δείχνουν τη συνέχεια: ποιος νόμος τροποποίησε, αντικατέστησε ή συνέχισε ποιον. Στο φόντο, ποιος κυβερνούσε. Μεγαλύτερη φούσκα = υπάρχει ποσό. Πατήστε μια φούσκα.'),
+              svg,
+              sel ? h('div', { class: 'hs-pick' }, h('strong', {}, sel.act), h('span', { class: 'muted-text' }, ` · ${sel.gov} · ${ddate(sel.date)}`), h('div', {}, sel.what),
+                sel.money ? h('span', { class: 'hs-money' }, sel.money) : null, ' ',
+                sel.src.startsWith('http') ? h('a', { href: sel.src, target: '_blank', rel: 'noopener' }, 'πηγή') : h('span', { class: 'muted-text' }, 'ΦΕΚ, βάση Απότυπου'),
+                sel.after.length ? h('div', { class: 'muted-text' }, 'Συνέχεια του: ', sel.after.join(', ')) : null)
+                : h('p', { class: 'hs-note' }, 'Η αλυσίδα της πρώτης κατοικίας: νόμος Κατσέλη (ΠΑΣΟΚ) → αλλαγές του 3ου μνημονίου (ΣΥΡΙΖΑ) → προσωρινή προστασία 2019 → πτωχευτικός κώδικας και Φορέας (ΝΔ) → servicers 2026. Της «χρυσής βίζας»: €250.000 το 2013 → €800.000 το 2024 → υψηλότερος φόρος μεταβίβασης για ξένους το 2026.'))
+          })()
+
+          // B. How each theme moves through the five places: a bubble per theme and source (its share of that source), arrows along the row.
+          const flowCard = (() => {
+            const COLS = [['Βουλή', 'λόγια', d.parl.by], ['ΦΕΚ', 'νόμοι', Object.fromEntries(d.themes.map((t) => [t.k, d.fek.filter((f) => f.k === t.k).length]))],
+              ['Διαύγεια', 'λεφτά', d.money.by], ['Δήμοι', 'τοπικά', Object.fromEntries(d.themes.map((t) => [t.k, d.council.filter((c) => c.k === t.k).length]))], ['Τύπος', 'ειδήσεις', d.press.by]]
+            const tots = COLS.map(([, , by]) => Object.values(by).reduce((a, b) => a + b, 0) || 1)
+            const rows = d.themes.filter((t) => t.k !== 'general')
+            const W = 1000, L = 190, R = 40, Tp = 44, RH = 44, H = Tp + RH * rows.length + 10
+            const X = (i) => L + 30 + i * (W - L - R - 60) / (COLS.length - 1)
+            const Y = (i) => Tp + RH * i + RH / 2
+            const rOf = (v) => v ? 4 + 18 * Math.sqrt(v / 0.8) : 0
+            const svg = h('svg', { class: 'hs-map', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Πώς περνά κάθε θέμα από τη Βουλή στον νόμο, στα λεφτά, στους δήμους και στον Τύπο' })
+            COLS.forEach(([l, sub], i) => svg.append(h('text', { x: X(i), y: 14, 'text-anchor': 'middle', class: 'hs-lane', 'font-weight': 700 }, l), h('text', { x: X(i), y: 28, 'text-anchor': 'middle', class: 'hs-ax' }, sub)))
+            rows.forEach((t, ri) => {
+              const on = !theme || theme === t.k
+              const lab = h('text', { x: L - 12, y: Y(ri) + 4, 'text-anchor': 'end', class: 'hs-lane', style: 'cursor:pointer', 'font-weight': theme === t.k ? 700 : 400, opacity: on ? 1 : 0.35 }, sh(t.k))
+              lab.addEventListener('click', () => pick(t.k)); svg.append(lab)
+              const v = COLS.map(([, , by], i) => (by[t.k] || 0) / tots[i])
+              const pts = v.map((x, i) => [i, x]).filter(([, x]) => x > 0)
+              pts.slice(1).forEach(([i, x], j) => { const [pi] = pts[j]; svg.append(arrow(X(pi) + rOf(v[pi]), Y(ri), X(i), Y(ri), rOf(x), 0, on ? col(t.k) : '#ddd', 1.4)) })
+              v.forEach((x, i) => {
+                if (!x) { svg.append(h('circle', { cx: X(i), cy: Y(ri), r: 2.5, fill: '#ccc' }, h('title', {}, `${t.label} · ${COLS[i][0]}: τίποτα`))); return }
+                const n = COLS[i][2][t.k]
+                const b = h('g', { class: 'hs-b', opacity: on ? 1 : 0.3 }, h('circle', { cx: X(i), cy: Y(ri), r: rOf(x), fill: col(t.k), 'fill-opacity': 0.85, stroke: '#fff' }),
+                  x >= 0.08 ? h('text', { x: X(i), y: Y(ri) + 4, 'text-anchor': 'middle', fill: '#fff', 'font-weight': 700 }, Dash.pct0(x)) : null,
+                  h('title', {}, `${t.label} · ${COLS[i][0]}: ${n} (${fmt.pct(x)} της πηγής)`))
+                b.addEventListener('click', () => pick(t.k)); svg.append(b)
+              })
+            })
+            return card('c-12', cardHead('Από τα λόγια στα λεφτά: πού φτάνει κάθε θέμα', null,
+              'Κάθε γραμμή είναι ένα θέμα της στέγασης και τα βέλη το ακολουθούν από τη Βουλή στον νόμο, στα λεφτά της Διαύγειας, στους δήμους και στον Τύπο. Η φούσκα δείχνει τι μερίδιο της πηγής πιάνει το θέμα· γκρι τελεία = τίποτα εκεί. Πατήστε ένα θέμα για να φιλτράρετε τη σελίδα.'),
+              svg,
+              h('p', { class: 'hs-note' }, 'Οι πλειστηριασμοί κυριαρχούν στη Βουλή αλλά σχεδόν λείπουν από τα λεφτά· το Airbnb γράφεται στον Τύπο και συζητιέται στον Δήμο Αθηναίων, αλλά σχεδόν καθόλου στη Βουλή του φθινοπώρου. Διαύγεια: μόνο αποφάσεις με όρο προγράμματος στον τίτλο, Ιούλ 2025–Δεκ 2026· η φοιτητική στέγη μοιάζει μεγάλη επειδή κάθε πανεπιστήμιο εκδίδει πολλές μικρές αποφάσεις.'))
+          })()
+
+          // 1. Where each part of the housing question shows up: the share of each source that goes to each theme.
+          const SRC = [['Τύπος', d.press.by], ['Βουλή', d.parl.by], ['ΦΕΚ', Object.fromEntries(d.themes.map((t) => [t.k, d.fek.filter((f) => f.k === t.k).length]))],
+            ['Δήμοι', Object.fromEntries(d.themes.map((t) => [t.k, d.council.filter((c) => c.k === t.k).length]))], ['Διαύγεια', d.money.by]]
+          const tot = SRC.map(([, by]) => Object.values(by).reduce((a, b) => a + b, 0) || 1)
+          const matrix = card('c-12 un-heat', cardHead('Ποιο κομμάτι του στεγαστικού συζητιέται πού', null,
+            'Κάθε στήλη είναι μια πηγή και αθροίζει στο 100%: τι ποσοστό των στεγαστικών κειμένων της πηγής αφορά κάθε θέμα. Πιο σκούρο = μεγαλύτερο μερίδιο στη στήλη. Πατήστε ένα θέμα για να φιλτράρετε όλη τη σελίδα.'),
+            UI.MatrixChart({
+              caption: 'Θέμα × πηγή', rowHeader: 'Θέμα',
+              rows: d.themes.map((t) => ({ label: h('button', { type: 'button', class: 'hs-col' + (t.k === theme ? ' hs-on' : ''), onClick: () => pick(t.k) }, h('span', { class: 'hs-dot', style: `background:${t.color}` }), sh(t.k)), title: t.label })),
+              columns: SRC.map(([l]) => ({ label: l })),
+              cell: (r, ci) => {
+                const n = SRC[ci][1][d.themes[r].k] || 0
+                const v = n / tot[ci]
+                return { ...Dash.seq(Math.min(1, v * 2.5)), text: n ? Dash.pct0(v) : '–', title: `${d.themes[r].label} · ${SRC[ci][0]}: ${n} (${fmt.pct(v)})` }
+              }
+            }),
+            h('p', { class: 'hs-note' }, 'Διαύγεια: Ιούλ 2025–Δεκ 2026, μόνο αποφάσεις με όρο προγράμματος στον τίτλο (π.χ. «επίδομα στέγασης», «φοιτητικών εστιών»)· γι\' αυτό η φοιτητική στέγη μοιάζει μεγάλη: κάθε πανεπιστήμιο εκδίδει δεκάδες μικρές αποφάσεις. Τύπος: 1–30 Σεπ και 14 Οκτ–23 Νοε 2026. Βουλή: Σεπ–Δεκ 2026.'))
+
+          // 2. The law timeline, by government.
+          const tl = d.timeline.filter(keep)
+          const govs = []
+          tl.forEach((e) => { if (!govs.length || govs[govs.length - 1][0] !== e.gov) govs.push([e.gov, []]); govs[govs.length - 1][1].push(e) })
+          const tlCard = card('c-12', cardHead('Το χρονολόγιο αναλυτικά', null,
+            'Οι νόμοι και οι υπουργικές αποφάσεις για τη στέγαση από το 2010, από τον νόμο Κατσέλη και τη «χρυσή βίζα» μέχρι το «Σπίτι μου 3». Κάθε γραμμή έχει την πηγή της. Τα ποσά είναι όσα δίνει η ίδια η πηγή· όπου δεν βρέθηκε ποσό, δεν γράφουμε εκτίμηση.'),
+            h('div', { class: 'hs-tl' }, govs.flatMap(([g, es]) => [h('div', { class: 'hs-gov' }, g),
+              ...es.map((e) => h('div', { class: 'hs-ev' },
+                h('span', { class: 'muted-text' }, ddate(e.date)),
+                h('span', {},
+                  h('strong', {}, h('span', { class: 'hs-dot', style: `background:${col(e.theme)}` }), e.act), ' ',
+                  h('span', {}, e.what),
+                  e.money ? h('div', {}, h('span', { class: 'hs-money' }, e.money)) : null,
+                  h('span', { class: 'muted-text' }, lab(e.theme), ' · ', e.src.startsWith('http') ? h('a', { href: e.src, target: '_blank', rel: 'noopener' }, 'πηγή') : 'ΦΕΚ, βάση Απότυπου'))))])),
+            tl.length ? null : h('p', { class: 'dcard-empty' }, 'Κανένας νόμος σε αυτό το θέμα.'))
+
+          // 3. Press, week by week (stacked by theme).
+          const weeks = Object.keys(d.press.weeks).sort()
+          const pressCard = (() => {
+            const W = 1000, H = 260, L = 40, R = 10, Tp = 10, B = 40
+            const vals = weeks.map((w) => d.press.weeks[w])
+            const sum = (o) => theme ? (o[theme] || 0) : Object.values(o).reduce((a, b) => a + b, 0)
+            const max = Math.max(...vals.map(sum), 1)
+            const bw = (W - L - R) / weeks.length
+            const y = (v) => Tp + (H - Tp - B) * (1 - v / max)
+            const svg = h('svg', { class: 'hs-bars', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Τίτλοι ανά εβδομάδα' })
+            const step = Math.max(1, Math.ceil(max / 4 / 10) * 10)
+            for (let v = 0; v <= max; v += step) svg.append(h('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: 'rgba(0,0,0,.08)' }), h('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', class: 'hs-ax' }, v))
+            weeks.forEach((w, i) => {
+              let base = 0
+              const ks = theme ? [theme] : d.themes.map((t) => t.k)
+              ks.forEach((k) => {
+                const n = vals[i][k] || 0
+                if (!n) return
+                svg.append(h('rect', { x: L + i * bw + 2, width: bw - 4, y: y(base + n), height: y(base) - y(base + n), fill: col(k) }, h('title', {}, `εβδ. ${fmt.date(w)} · ${lab(k)}: ${n}`)))
+                base += n
+              })
+              if (i % 2 === 0) svg.append(h('text', { x: L + i * bw + bw / 2, y: H - B + 16, 'text-anchor': 'middle', class: 'hs-ax' }, `${+w.slice(8)} ${MONTHS[+w.slice(5, 7) - 1]}`))
+            })
+            const ex = (theme ? (d.press.ex[theme] || []) : Object.values(d.press.ex).flat().sort((a, b) => b.d.localeCompare(a.d)))
+            const outlets = d.press.outlets.map((o) => [o.o, theme ? (o.by[theme] || 0) : o.n]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).slice(0, 10)
+            return card('c-12', cardHead(theme ? `Τύπος: ${lab(theme)}` : 'Τι γράφει ο Τύπος, εβδομάδα με εβδομάδα', null,
+              'Τίτλοι ειδήσεων για τη στέγαση στην Ελλάδα από τα ελληνικά μέσα που παρακολουθούμε, ανά εβδομάδα. Το κενό ανάμεσα στις δύο περιόδους (1–13 Οκτ) είναι κενό στο αρχείο μας, όχι σιωπή του Τύπου.'),
+              svg,
+              theme ? null : h('div', { class: 'hs-legend' }, d.themes.map((t) => h('button', { type: 'button', class: 'hs-col', onClick: () => pick(t.k) }, h('span', { class: 'hs-dot', style: `background:${t.color}` }), t.label))),
+              h('p', { class: 'hs-note' }, 'Περισσότεροι τίτλοι: ', outlets.map(([o, n]) => `${o} ${n}`).join(' · ')),
+              h('div', { class: 'hs-list' }, ex.slice(0, shown.press).map((r) => h('div', { class: 'hs-row' }, h('span', { class: 'muted-text' }, fmt.date(r.d)),
+                h('span', {}, h('span', { class: 'hs-dot', style: `background:${col(r.k)}` }), r.t), h('span', { class: 'muted-text' }, r.o)))),
+              more('press', ex.length))
+          })()
+
+          // 4. Parliament: party × theme, then the speeches with one verbatim quote each.
+          const groups = Object.entries(d.parl.groups).filter(([g]) => g !== '—').sort((a, b) => Object.values(b[1]).reduce((x, y) => x + y, 0) - Object.values(a[1]).reduce((x, y) => x + y, 0))
+          const ptheme = d.themes.filter((t) => groups.some(([, by]) => by[t.k]))
+          const parlMatrix = card('c-6 un-heat', cardHead('Βουλή: ποιο κόμμα μιλά για τι', null, 'Παρεμβάσεις στην Ολομέλεια για τη στέγαση (Σεπ–Δεκ 2026), ανά κόμμα και θέμα. Τα «Στεγαστικό γενικά» είναι παρεμβάσεις για τη στεγαστική κρίση χωρίς συγκεκριμένο μέτρο.'),
+            UI.MatrixChart({
+              caption: 'Κόμμα × θέμα', rowHeader: 'Κόμμα',
+              rows: groups.map(([g]) => ({ label: g })),
+              columns: ptheme.map((t) => ({ label: h('button', { type: 'button', class: 'hs-col' + (t.k === theme ? ' hs-on' : ''), onClick: () => pick(t.k), title: t.label }, sh(t.k)) })),
+              cell: (r, ci) => { const by = groups[r][1]; const n = by[ptheme[ci].k] || 0; const t = Object.values(by).reduce((a, b) => a + b, 0); return { ...Dash.seq(Math.min(1, (n / t) * 2)), text: n || '–', title: `${groups[r][0]} · ${ptheme[ci].label}: ${n} από ${t}` } }
+            }))
+          parlMatrix.querySelector('table').classList.add('matrix-turned')
+          const segs = d.parl.segs.filter(keep)
+          const parlList = card('c-6', cardHead(theme ? `Βουλή: ${lab(theme)}` : 'Τι είπαν στη Βουλή', null, 'Η θέση κάθε ομιλητή σε μία πρόταση και ένα αυτούσιο απόσπασμα από την ομιλία του (υπόσχεση, επίθεση ή ισχυρισμός). Πρώτα τα πιο πρόσφατα.'),
+            h('div', { class: 'hs-list' }, segs.slice(0, shown.parl).map((s) => h('div', { class: 'hs-row', style: 'grid-template-columns:86px 1fr' },
+              h('span', { class: 'muted-text' }, fmt.date(s.d)),
+              h('span', {}, h('strong', {}, s.p), h('span', { class: 'muted-text' }, ` · ${s.g}${s.m ? ' · υπουργός' : ''} · ${s.topic}`),
+                h('span', { class: 'muted-text', style: 'display:block' }, s.st),
+                s.q && s.q.q ? h('p', { class: 'hs-quote' }, `«${s.q.q}»`) : null)))),
+            more('parl', segs.length))
+
+          // 5. Money in Διαύγεια: the largest decisions per theme, with their type. A commitment is not a payment.
+          const tops = (theme ? (d.money.top[theme] || []) : Object.values(d.money.top).flat()).slice().sort((a, b) => b.a - a.a)
+          const moneyCard = card('c-12', cardHead(theme ? `Τα λεφτά: ${lab(theme)}` : 'Τα λεφτά: οι μεγαλύτερες αποφάσεις στη Διαύγεια', null,
+            'Οι αποφάσεις με το μεγαλύτερο ποσό στα μεταδεδομένα τους, Ιούλ 2025–Δεκ 2026. Δεν τις αθροίζουμε: μια δέσμευση πίστωσης δεν είναι πληρωμή, πολλές αποφάσεις ανακαλούν ή επαναλαμβάνουν προηγούμενες, και η Διαύγεια έχει γνωστά λάθη ποσών. Πατήστε για το έγγραφο.'),
+            h('div', { class: 'hs-list' }, tops.slice(0, shown.money).map((m) => h('div', { class: 'hs-row' },
+              h('span', { class: 'muted-text' }, fmt.date(m.d)),
+              h('span', {}, h('span', { class: 'hs-dot', style: `background:${col(m.k)}` }), h('a', { href: m.doc, target: '_blank', rel: 'noopener' }, m.s),
+                h('span', { class: 'muted-text', style: 'display:block' }, m.ty, ' · ', lab(m.k), m.recall ? h('span', { class: 'hs-recall' }, ' · ανάκληση') : null)),
+              h('span', { class: 'hs-amt' }, h('strong', {}, eur(m.a)))))),
+            more('money', tops.length),
+            h('p', { class: 'hs-note' }, 'Ενδεικτικά: η δέσμευση €300 εκ. του Υπ. Κοινωνικής Συνοχής για το επίδομα στέγασης 2026 (Ιαν 2026)· €20,4 εκ. για τόκους και έξοδα του «Σπίτι μου»· η Ελληνική Αναπτυξιακή Τράπεζα παίρνει ~€1,65 εκ. αμοιβή διαχείρισης ανά εξάμηνο· €15 εκ. για το «Ανακαινίζω–Νοικιάζω» (δέσμευση, ανάκληση και νέα δέσμευση μέσα σε 3 ημέρες).'))
+
+          // 6. Laws of Sep–Dec 2026 article by article, and 7. the councils.
+          const fek = d.fek.filter(keep)
+          const fekCard = card('c-6', cardHead('Τα άρθρα των νέων νόμων (ΦΕΚ Σεπ–Δεκ 2026)', null, 'Άρθρα νόμων του φθινοπώρου 2026 που αφορούν τη στέγαση. Συχνά βρίσκονται μέσα σε νόμους για άλλο θέμα (π.χ. το «Σπίτι μου ΙΙ» σε νόμο για τη βαθμολογία των δημοσίων υπαλλήλων).'),
+            h('div', { class: 'hs-list' }, fek.slice(0, shown.fek).map((f) => h('div', { class: 'hs-row', style: 'grid-template-columns:86px 1fr' },
+              h('span', { class: 'muted-text' }, fmt.date(f.d)),
+              h('span', {}, h('strong', {}, `ν. ${f.act}/2026, άρθρο ${f.num}: `), f.title,
+                h('span', { class: 'muted-text', style: 'display:block' }, `ΦΕΚ ${f.label} · ${f.act_title.slice(0, 110)}…`))))),
+            more('fek', fek.length), fek.length ? null : h('p', { class: 'dcard-empty' }, 'Κανένα άρθρο σε αυτό το θέμα.'))
+          const cs = d.council.filter(keep)
+          const councilCard = card('c-6', cardHead('Τα δημοτικά συμβούλια', null, 'Θέματα για τη στέγαση στα 14 δημοτικά συμβούλια του OpenCouncil.gr (ελεγμένα με το χέρι). Η Αθήνα συζητά τουριστικοποίηση και κοινωνική κατοικία, τα Χανιά ενοίκια και στέγη εκπαιδευτικών, η Ρόδος στέγη γιατρών.'),
+            h('div', { class: 'hs-list' }, cs.slice(0, shown.council).map((c) => h('div', { class: 'hs-row', style: 'grid-template-columns:86px 1fr' },
+              h('span', { class: 'muted-text' }, fmt.date(c.d)),
+              h('span', {}, h('span', { class: 'hs-dot', style: `background:${col(c.k)}` }), h('a', { href: `https://opencouncil.gr/${c.c}/${c.m}/subjects/${c.id}`, target: '_blank', rel: 'noopener' }, c.n),
+                h('span', { class: 'muted-text', style: 'display:block' }, `${CITY[c.c] || c.c} · ${lab(c.k)}`))))),
+            more('council', cs.length),
+            cs.length ? null : h('p', { class: 'dcard-empty' }, 'Κανένα θέμα σε αυτό το θέμα.'))
+
+          content.replaceChildren(bar, kpis, h('div', { class: 'dash-grid' }, lawCard, flowCard, tlCard, moneyCard, parlMatrix, parlList, pressCard, fekCard, councilCard),
+            h('p', { class: 'proto-note' }, `Πηγές: ΦΕΚ, gov.gr, ΑΑΔΕ, ΔΥΠΑ, greece20.gov.gr και νομικές βάσεις (taxheaven, lawspot) για το χρονολόγιο· Διαύγεια (ανοιχτό API)· πρακτικά Ολομέλειας· OpenCouncil.gr· το αρχείο τίτλων του Απότυπου. Ποιο κείμενο αφορά τη στέγαση και σε ποιο θέμα ανήκει: πρώτα λέξεις-κλειδιά, μετά έλεγχος με Qwen 3.7 Flash (κόστος ~$${d.cost_usd}) και, για τους δήμους, με το χέρι.`))
+        }
+        paint()
+      }
+    })
+    reset()
+  </script>
+</body>
+</html>

@@ -44,7 +44,7 @@ export const PAGE_TREE: Item[] = [
   { key: 'world', tabs: [
     ['speeches', '/speeches', [['speeches.all', '/speeches'], ['speeches.pi', '/un-israel-palestine']]],
     ['pi', '/narrative', [['pi.overview', '/narrative'], ['gaza', '/gaza'], ['israel', '/israel'], ['language', '/gaza-language']]],
-    ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'],
+    ['greekturkish', '/war'], ['coverage', '/coverage'], ['france', '/france-riots'], ['rouvikonas', '/cases'], ['parliament', '/parliament'], ['councils', '/councils'], ['housing', '/housing'],
     ['elections', '/elections-overview', [['elections.overview', '/elections-overview'], ['elections.world', '/elections-world']]]
   ] }
 ]

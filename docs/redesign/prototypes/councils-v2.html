@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Απότυπος</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/tokens.css?v=18">
+  <link rel="stylesheet" href="assets/app.css?v=62">
+  <link rel="stylesheet" href="assets/dash.css?v=107">
+  <link rel="stylesheet" href="assets/politics.css?v=12">
+  <script src="assets/page-move.js?v=1"></script>
+  <style>
+    .oc-kpis { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 14px; color: var(--muted, #666); font-size: 13px }
+    .oc-kpis strong { color: var(--text, #111); font-size: 15px }
+    .oc-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: 1px }
+    .oc-on { font-weight: 700; text-decoration: underline }
+    .oc-col { all: unset; cursor: pointer } .oc-col:hover { text-decoration: underline }
+    .oc-pills { flex-wrap: wrap; margin: 4px 0 10px }
+    .oc-hbars { display: grid; gap: 5px }
+    .oc-hbar { all: unset; cursor: pointer; display: grid; grid-template-columns: minmax(170px, 240px) 1fr; gap: 10px; align-items: center; font-size: 13.5px }
+    .oc-hbar-label { text-align: right }
+    .oc-hbar:hover .oc-hbar-label, .oc-hbar.oc-on .oc-hbar-label { text-decoration: underline; font-weight: 600 }
+    .oc-hbar-track { display: flex; align-items: center; gap: 6px }
+    .oc-hbar-fill { height: 18px; border-radius: 2px; display: block }
+    .oc-hbar-val { font-size: 12.5px; white-space: nowrap }
+    .oc-issue-wrap > summary { list-style: none; cursor: pointer }
+    .oc-issue-wrap > summary::-webkit-details-marker { display: none }
+    .oc-issue { display: grid; grid-template-columns: minmax(180px, 1fr) auto 120px; gap: 4px 14px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--line, #eee) }
+    .oc-issue > span:first-child > strong::before { content: '▸ '; color: var(--muted, #888) }
+    .oc-issue-wrap[open] .oc-issue > span:first-child > strong::before { content: '▾ ' }
+    .oc-issue .muted-text { display: block; font-size: 12px }
+    .oc-val { text-align: right; font-size: 13px }
+    .oc-strip { display: flex; gap: 3px }
+    .oc-strip > span { width: 13px; height: 13px; border-radius: 3px; background: var(--bar-track, #eee) }
+    .oc-detail { padding: 8px 0 16px 14px; border-left: 2px solid var(--line, #ddd); margin: 0 0 8px 4px; display: grid; gap: 10px }
+    .oc-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; font-size: 12px }
+    .oc-exs { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px }
+    .oc-ex { background: var(--surface-2, rgba(0,0,0,.03)); border-radius: 8px; padding: 8px 10px; font-size: 13px; display: grid; gap: 4px; color: inherit; text-decoration: none }
+    .oc-ex:hover { background: rgba(0,0,0,.06) }
+    .oc-ex .muted-text { font-size: 12px }
+    .oc-tag { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted, #777) }
+    .oc-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+    .oc-search { padding: 5px 10px; border: 1px solid var(--line, #ddd); border-radius: 999px; font: inherit; font-size: 13px }
+    .oc-flow { width: 100%; height: auto; display: block }
+    .oc-flow .grid-line { stroke: rgba(0,0,0,.08) }
+    .oc-ax { font-size: 12px; fill: #777 }
+    .oc-layer { cursor: pointer } .oc-layer:hover { opacity: .8 }
+    .oc-dim { opacity: .25 }
+    .oc-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font-size: 12.5px }
+    .oc-leg { all: unset; cursor: pointer } .oc-leg:hover { text-decoration: underline }
+    .oc-cover { display: grid; gap: 4px; font-size: 13px }
+    .oc-cover-row { all: unset; cursor: pointer; display: grid; grid-template-columns: 170px 1fr 150px; gap: 10px; align-items: center }
+    .oc-cover-row:hover > span:first-child, .oc-cover-row.oc-on > span:first-child { text-decoration: underline; font-weight: 600 }
+    .oc-months { display: grid; gap: 2px }
+    .oc-months > span { height: 14px; border-radius: 2px; background: var(--bar-track, #eee) }
+    .oc-axis { display: grid; grid-template-columns: 170px 1fr 150px; gap: 10px; font-size: 11px; color: #777 }
+    .oc-axis > span:nth-child(2) { display: flex; justify-content: space-between }
+    .oc-more { all: unset; cursor: pointer; font-size: 13px; padding: 6px 0; text-decoration: underline }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="assets/icons.js?v=14"></script>
+  <script src="assets/messages.js?v=53"></script>
+  <script src="assets/messages-v2.js?v=62"></script>
+  <script src="assets/messages-politics.js?v=16"></script>
+  <script src="assets/components.js?v=21"></script>
+  <script src="assets/motion.js?v=4"></script>
+  <script src="assets/dash.js?v=33"></script>
+  <script src="assets/politics.js?v=12"></script>
+  <script src="assets/shell.js?v=78"></script>
+  <script src="data/councils.js?v=1"></script>
+  <script>
+    // Αναλύσεις, Δημοτικά συμβούλια: the agenda subjects of the 14 Greek municipalities on OpenCouncil.gr,
+    // each named as one concrete issue (Qwen) and merged across municipalities. Routine acts are left out.
+    // Municipalities are covered for different spans, so the all-municipalities view gives each one the same weight.
+    const { fmt, h, load } = App
+    const { reset, card, cardHead, TopBar } = Dash
+    const result = load('councils', ['issues'], (b) => b.issues)
+    let city = ''
+    let cat = ''
+    let sortBy = 'cities'
+    let query = ''
+    let shown = 30
+    const PALETTE = ['#3b6fd4', '#e07b39', '#3aa676', '#e6a91e', '#d6609a', '#2f7d32', '#6a4fc9', '#d9534f', '#2aa7b8', '#8c6d46', '#9c9c3a', '#b05fc4', '#7f8fb3', '#c4a35a', '#4e9a9a', '#a5675a', '#6d7f3a']
+    const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    const MONTHS = ['Ιαν', 'Φεβ', 'Μαρ', 'Απρ', 'Μαΐ', 'Ιουν', 'Ιουλ', 'Αυγ', 'Σεπ', 'Οκτ', 'Νοε', 'Δεκ']
+    const mlabel = (ym) => `${MONTHS[+ym.slice(5) - 1]} ${ym.slice(2, 4)}`
+
+    Shell.start({
+      id: 'councils',
+      route: '/councils',
+      dash: true,
+      title: () => 'Αναλύσεις',
+      breadcrumbs: () => [{ label: 'Αναλύσεις' }, { label: 'Δημοτικά συμβούλια: τι συζητούν' }],
+      render (content, { tabs }) {
+        content.classList.add('dash', 'minimal', 'filters-right')
+        const paint = () => {
+          const title = 'Δημοτικά συμβούλια: τι συζητούν'
+          const problem = Dash.stateContent([result], { title, tabs, quiet: true })
+          if (problem) { content.replaceChildren(...problem); return }
+          const d = result.data
+          const C = new Map(d.cities.map((c) => [c.id, c]))
+          const cname = (id) => (C.get(id) || {}).name || id
+          const colorOf = new Map(d.categories.map((c, i) => [c.cat, PALETTE[i % PALETTE.length]]))
+          const cc = (k) => colorOf.get(k) || 'var(--bar-muted)'
+          const scrollTo = (id) => requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+          const pickCat = (k) => { cat = cat === k ? '' : k; shown = 30; paint(); scrollTo('oc-issues') }
+          const pickCity = (id) => { city = city === id ? '' : id; shown = 30; paint() }
+
+          const pills = h('div', { class: 'region-pills', role: 'group', 'aria-label': 'Δήμοι' },
+            [['', 'Όλοι οι δήμοι', d.main], ...d.cities.map((c) => [c.id, c.name, c.main])].map(([v, label, n]) =>
+              h('button', { type: 'button', 'aria-pressed': String(city === v), onClick: () => pickCity(v) }, `${label} `, h('span', { class: 'muted-text' }, fmt.int(n)))))
+          const bar = TopBar({ title, tabs, quiet: true, actions: [pills] })
+
+          const here = city ? [C.get(city)] : d.cities
+          const kpis = h('div', { class: 'oc-kpis' },
+            h('span', {}, h('strong', {}, city ? `${fmt.date(here[0].from)} – ${fmt.date(here[0].to)}` : `${fmt.date(d.window[0])} – ${fmt.date(d.window[1])}`)),
+            h('span', {}, h('strong', {}, fmt.int(here.length)), here.length === 1 ? ' δήμος' : ' δήμοι'),
+            h('span', {}, h('strong', {}, fmt.int(here.reduce((a, c) => a + c.meetings, 0))), ' συνεδριάσεις'),
+            h('span', {}, h('strong', {}, fmt.int(here.reduce((a, c) => a + c.subjects, 0))), ' θέματα ημερήσιας διάταξης'),
+            h('span', {}, h('strong', {}, fmt.int(here.reduce((a, c) => a + c.main, 0))), ' ουσιαστικά (χωρίς τα τυπικά)'),
+            h('span', {}, h('strong', {}, fmt.int(here.reduce((a, c) => a + c.debated, 0))), ' με καταγεγραμμένη συζήτηση'))
+
+          // Category shares: one municipality's, or the average of the municipalities' shares (each one weighs the same).
+          const sharesOf = (id) => { const by = d.cat_by_city[id] || {}; const t = Object.values(by).reduce((a, b) => a + b, 0) || 1; return Object.fromEntries(Object.entries(by).map(([k, v]) => [k, v / t])) }
+          const avg = {}
+          d.cities.forEach((c) => Object.entries(sharesOf(c.id)).forEach(([k, v]) => { avg[k] = (avg[k] || 0) + v / d.cities.length }))
+          const sh = city ? sharesOf(city) : avg
+          const catRows = Object.entries(sh).filter(([k]) => k !== 'Άλλο').sort((a, b) => b[1] - a[1])
+          const bmax = Math.max(...catRows.map((x) => x[1]), 0.01)
+          const barCard = card('c-6', cardHead(city ? `Για τι συζητά το συμβούλιο: ${cname(city)}` : 'Για τι συζητούν τα δημοτικά συμβούλια', null,
+            city ? 'Το ποσοστό των ουσιαστικών θεμάτων του δήμου σε κάθε κατηγορία του OpenCouncil. Οι δύο πρώτες με σκούρο χρώμα. Πατήστε μια μπάρα για τα ζητήματά της.'
+              : 'Ο μέσος όρος των 14 δήμων: κάθε δήμος μετράει το ίδιο, για να μη σκεπάσει η Αθήνα (το 39% των θεμάτων) τους μικρούς. Οι δύο πρώτες με σκούρο χρώμα. Πατήστε μια μπάρα για τα ζητήματά της.'),
+            h('div', { class: 'oc-hbars' }, catRows.map(([k, v], i) => h('button', { type: 'button', class: 'oc-hbar' + (k === cat ? ' oc-on' : ''), onClick: () => pickCat(k) },
+              h('span', { class: 'oc-hbar-label' }, k),
+              h('span', { class: 'oc-hbar-track' }, h('span', { class: 'oc-hbar-fill', style: `width:${(100 * v / bmax).toFixed(1)}%; background:${i < 2 ? '#3d5a80' : '#a9bccf'}` }), h('span', { class: 'oc-hbar-val' }, fmt.pct(v)))))))
+
+          // Municipality × category: the share of each municipality's subjects, darker = above the average municipality.
+          const heatCats = Object.entries(avg).filter(([k]) => k !== 'Άλλο').sort((a, b) => b[1] - a[1]).slice(0, 10).map(([k]) => k)
+          const heatCard = card('c-6 un-heat', cardHead('Τι απασχολεί κάθε δήμο', null, 'Το ποσοστό των ουσιαστικών θεμάτων κάθε δήμου σε κάθε κατηγορία. Πιο σκούρο = περισσότερο από τον μέσο δήμο. Πατήστε δήμο ή στήλη.'),
+            UI.MatrixChart({
+              caption: 'Τι απασχολεί κάθε δήμο', rowHeader: 'Δήμος',
+              rows: d.cities.map((c) => ({ label: h('button', { type: 'button', class: 'oc-col' + (c.id === city ? ' oc-on' : ''), onClick: () => pickCity(c.id) }, c.name) })),
+              columns: heatCats.map((k) => ({ label: h('button', { type: 'button', class: 'oc-col' + (k === cat ? ' oc-on' : ''), onClick: () => pickCat(k) }, k) })),
+              cell: (r, ci) => {
+                const c = d.cities[r]
+                const mine = sharesOf(c.id)[heatCats[ci]] || 0
+                const a = avg[heatCats[ci]]
+                return { ...Dash.seq(Math.min(1, mine / a / 3)), text: Dash.pct0(mine), title: `${c.name} · ${heatCats[ci]}: ${fmt.pct(mine)} (μέσος δήμος ${fmt.pct(a)})` }
+              }
+            }))
+          heatCard.querySelector('table').classList.add('matrix-turned')
+
+          // Over time: the mix of categories each month (100% stacked), and how many municipalities the month covers.
+          const allM = Object.keys(d.months).sort()
+          const nCov = allM.map((m) => d.cities.filter((c) => d.cover[c.id].includes(m)).length)
+          const msrc = city ? (d.months_by_city[city] || {}) : d.months
+          const layers = (city ? Object.entries(d.cat_by_city[city] || {}).sort((a, b) => b[1] - a[1]).map(([k]) => k) : d.categories.map((c) => c.cat)).filter((k) => k !== 'Άλλο').slice(0, 10)
+          const months = city ? allM.filter((m) => d.cover[city].includes(m)) : allM
+          const flowCard = (() => {
+            const W = 1000, H = 320, L = 44, R = 12, T = 12, B = 46
+            const n = months.length
+            const tot = months.map((m) => Object.values(msrc[m] || {}).reduce((a, b) => a + b, 0) || 1)
+            // all municipalities: each month is the average of the shares of the municipalities that have it (equal weight)
+            const shareAt = (m, k, i) => {
+              if (city) return ((msrc[m] || {})[k] || 0) / tot[i]
+              const cs = d.cities.filter((c) => (d.months_by_city[c.id] || {})[m])
+              return cs.reduce((a, c) => { const by = d.months_by_city[c.id][m]; const t = Object.values(by).reduce((x, y) => x + y, 0); return a + (by[k] || 0) / t }, 0) / (cs.length || 1)
+            }
+            const x = (i) => L + (n === 1 ? 0 : (i / (n - 1)) * (W - L - R))
+            const y = (v) => T + (H - T - B) * (1 - v)
+            const svg = h('svg', { class: 'oc-flow', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Κατηγορίες ανά μήνα' })
+            for (let v = 0; v <= 1.0001; v += 0.25) svg.append(h('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), class: 'grid-line' }), h('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', class: 'oc-ax' }, `${Math.round(v * 100)}%`))
+            const base = new Array(n).fill(0)
+            const draw = (name, vals, color, click) => {
+              const upper = vals.map((v, i) => base[i] + v)
+              const p = 'M' + upper.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('L') + 'L' + base.map((v, i) => [i, v]).reverse().map(([i, v]) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('L') + 'Z'
+              const path = h('path', { d: p, fill: color, stroke: 'rgba(255,255,255,.7)', 'stroke-width': 0.8, class: 'oc-layer' + (cat && cat !== name ? ' oc-dim' : '') }, h('title', {}, name))
+              if (click) path.addEventListener('click', () => pickCat(name))
+              svg.append(path)
+              upper.forEach((v, i) => { base[i] = v })
+            }
+            layers.forEach((k) => draw(k, months.map((m, i) => shareAt(m, k, i)), cc(k), true))
+            draw('Άλλες κατηγορίες', months.map((_, i) => 1 - base[i]), '#d9d6cf', false)
+            months.forEach((m, i) => {
+              const ai = allM.indexOf(m)
+              if (i % 2 === 0 || i === n - 1) svg.append(h('text', { x: x(i), y: H - B + 16, 'text-anchor': 'middle', class: 'oc-ax' }, mlabel(m)))
+              if (!city && (i % 2 === 0 || i === n - 1)) svg.append(h('text', { x: x(i), y: H - B + 32, 'text-anchor': 'middle', class: 'oc-ax' }, `${nCov[ai]} δ.`))
+              const lines = layers.map((k) => [k, (msrc[m] || {})[k] || 0]).filter(([, v]) => v).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}: ${v}`)
+              const colW = (W - L - R) / Math.max(n - 1, 1)
+              svg.insertBefore(h('rect', { x: x(i) - colW / 2, y: T, width: colW, height: H - T - B, fill: 'transparent' },
+                h('title', {}, `${mlabel(m)}: ${tot[i]} θέματα${city ? '' : `, ${nCov[ai]} δήμοι`}\n` + lines.join('\n'))), svg.firstChild)
+            })
+            return card('c-12', cardHead(city ? `Πώς άλλαξε η ατζέντα: ${cname(city)}` : 'Πώς άλλαξε η ατζέντα, μήνα με τον μήνα', null,
+              (city ? 'Το μείγμα των κατηγοριών κάθε μήνα (ποσοστό των ουσιαστικών θεμάτων του μήνα)' : 'Το μείγμα των κατηγοριών κάθε μήνα: ο μέσος όρος των δήμων που έχουν δεδομένα τον μήνα, κάθε δήμος με το ίδιο βάρος') + ', όπως το διάγραμμα εξέλιξης του CART. Περάστε πάνω από έναν μήνα για τους αριθμούς του, πατήστε μια κατηγορία για τα ζητήματά της.'),
+              svg,
+              h('div', { class: 'oc-legend' }, layers.map((k) => h('button', { type: 'button', class: 'oc-leg' + (k === cat ? ' oc-on' : ''), onClick: () => pickCat(k) }, h('span', { class: 'oc-dot', style: `background:${cc(k)}` }), k))),
+              h('p', { class: 'dcard-sub' }, city ? `Μόνο οι μήνες με δεδομένα για τον δήμο.` : 'Κάτω από κάθε μήνα: πόσοι δήμοι έχουν δεδομένα. Πριν τον Σεπ 2025 είναι κυρίως Χανιά, Άργος και Ξυλόκαστρο, οπότε το μείγμα αλλάζει και επειδή αλλάζουν οι δήμοι.'))
+          })()
+
+          // The concrete issues: in how many municipalities each came up, and the subjects behind it (linked to OpenCouncil).
+          const SORTS = [['cities', 'Σε περισσότερους δήμους'], ['subjects', 'Περισσότερα θέματα'], ['debated', 'Περισσότερη συζήτηση']]
+          const q = fold(query.trim())
+          const val = (x) => sortBy === 'cities' ? Object.keys(x.cities).length : sortBy === 'debated' ? x.debated : x.subjects
+          const list = d.issues.filter((x) => (!city || x.cities[city]) && (!cat || x.cat === cat) && (!q || fold(x.issue + ' ' + x.ex.map((e) => e.n).join(' ')).includes(q)))
+            .sort((a, b) => city ? (b.cities[city] - a.cities[city] || val(b) - val(a)) : (val(b) - val(a) || b.subjects - a.subjects))
+          const Strip = (x) => h('span', { class: 'oc-strip', title: Object.entries(x.cities).map(([c, n]) => `${cname(c)} ${n}`).join(', ') },
+            d.cities.map((c) => h('span', { style: x.cities[c.id] ? `background:${cc(x.cat)};opacity:${Math.min(1, 0.35 + 0.65 * x.cities[c.id] / 10).toFixed(2)}` + (c.id === city ? ';outline:2px solid #111' : '') : '' })))
+          const Detail = (x) => h('div', { class: 'oc-detail' },
+            h('div', { class: 'oc-chips' }, Object.entries(x.cities).map(([c, n]) => h('button', { type: 'button', class: 'pill oc-col', onClick: () => pickCity(c) }, `${cname(c)} ${n}`))),
+            h('p', { class: 'muted-text' }, `Από ${fmt.date(x.first)} έως ${fmt.date(x.last)}. Παραδείγματα (πρώτα όσα συζητήθηκαν, έως 2 ανά δήμο). Πατήστε για το θέμα στο OpenCouncil, με το βίντεο και τα πρακτικά.`),
+            h('div', { class: 'oc-exs' }, [...x.ex].sort((p1, p2) => (p2.c === city) - (p1.c === city)).map((e) => h('a', { class: 'oc-ex', href: `https://opencouncil.gr/${e.c}/${e.m}/subjects/${e.id}`, target: '_blank', rel: 'noopener' },
+              h('span', { class: 'oc-tag' }, `${cname(e.c)} · ${fmt.date(e.d)}${e.deb ? ' · συζήτηση' : ''}`), h('strong', {}, e.n), e.t ? h('span', { class: 'muted-text' }, e.t) : null))))
+          const sortBtns = h('div', { class: 'region-pills', role: 'group', 'aria-label': 'Ταξινόμηση' }, SORTS.map(([k, label]) => h('button', { type: 'button', 'aria-pressed': String(sortBy === k), onClick: () => { sortBy = k; paint(); scrollTo('oc-issues') } }, label)))
+          const search = h('input', { class: 'oc-search', type: 'search', value: query, placeholder: 'Αναζήτηση ζητήματος', 'aria-label': 'Αναζήτηση ζητήματος' })
+          search.addEventListener('change', () => { query = search.value; shown = 30; paint(); scrollTo('oc-issues') })
+          const catChips = h('div', { class: 'region-pills oc-pills', role: 'group', 'aria-label': 'Κατηγορία' },
+            [['', 'Όλες οι κατηγορίες'], ...d.categories.filter((c) => c.cat !== 'Άλλο').map((c) => [c.cat, c.cat])].map(([v, label]) =>
+              h('button', { type: 'button', 'aria-pressed': String(cat === v), onClick: () => pickCat(v) }, v ? h('span', { class: 'oc-dot', style: `background:${cc(v)}` }) : null, label)))
+          const issueCard = card('c-12', cardHead((cat ? `${cat}: ` : '') + (city ? `${cat ? 'τα' : 'Τα'} ζητήματα του δήμου ${cname(city)}` : 'Τα ζητήματα και σε πόσους δήμους εμφανίζονται'), h('div', { class: 'oc-tools' }, sortBtns, search),
+            'Κάθε θέμα ημερήσιας διάταξης πήρε ένα συγκεκριμένο ζήτημα, ίδιο σε όλους τους δήμους (π.χ. «Αφαίρεση/κοπή δέντρων»). Τα τετράγωνα είναι οι 14 δήμοι με τη σειρά του πίνακα: χρωματιστό = το ζήτημα εμφανίστηκε εκεί, πιο έντονο = πιο συχνά. Πατήστε ένα ζήτημα για τα θέματα πίσω από αυτό.'),
+            catChips,
+            h('div', {}, list.length ? list.slice(0, shown).map((x) => {
+              const n = Object.keys(x.cities).length
+              const det = h('details', { class: 'oc-issue-wrap' },
+                h('summary', { class: 'oc-issue' },
+                  h('span', {}, h('strong', {}, x.issue), h('span', { class: 'muted-text' }, h('span', { class: 'oc-dot', style: `background:${cc(x.cat)}` }), x.cat)),
+                  Strip(x),
+                  h('span', { class: 'oc-val' }, city ? h('strong', {}, `${x.cities[city]} θέματα`) : h('strong', {}, `${n} ${n === 1 ? 'δήμος' : 'δήμοι'}`),
+                    h('span', { class: 'muted-text' }, city ? `${n} δήμοι συνολικά` : `${x.subjects} θέματα · ${x.debated} συζ.`))))
+              det.addEventListener('toggle', () => { if (det.open && !det.querySelector('.oc-detail')) det.append(Detail(x)) })
+              return det
+            }) : h('p', { class: 'dcard-empty' }, 'Κανένα ζήτημα εδώ.')),
+            list.length > shown ? h('button', { type: 'button', class: 'oc-more', onClick: () => { shown += 40; paint(); scrollTo('oc-issues') } }, `Περισσότερα (${fmt.int(list.length - shown)} ακόμη)`) : null,
+            h('p', { class: 'dcard-sub' }, `${fmt.int(list.length)} ζητήματα. Στη σελίδα: όσα έχουν τουλάχιστον 3 θέματα ή εμφανίζονται σε 2+ δήμους.`))
+          issueCard.id = 'oc-issues'
+
+          // Coverage: which months each municipality has on OpenCouncil, because the spans differ a lot.
+          const coverCard = card('c-12', cardHead('Ποιοι δήμοι και για ποιο διάστημα', null, 'Κάθε κουτάκι είναι ένας μήνας με τουλάχιστον μία συνεδρίαση στο OpenCouncil. Οι δήμοι μπήκαν στην πλατφόρμα σε διαφορετικές στιγμές: γι\' αυτό συγκρίνουμε ποσοστά, όχι πλήθη. Πατήστε έναν δήμο για να τον δείτε μόνο.'),
+            h('div', { class: 'oc-cover' },
+              d.cities.map((c) => h('button', { type: 'button', class: 'oc-cover-row' + (c.id === city ? ' oc-on' : ''), onClick: () => pickCity(c.id) },
+                h('span', {}, c.municipality),
+                h('span', { class: 'oc-months', style: `grid-template-columns:repeat(${allM.length},1fr)` }, allM.map((m) => h('span', { title: mlabel(m), style: d.cover[c.id].includes(m) ? 'background:#3d5a80' : '' }))),
+                h('span', { class: 'muted-text' }, `${fmt.int(c.meetings)} συνεδρ. · ${fmt.int(c.main)} θέματα`))),
+              h('div', { class: 'oc-axis' }, h('span', {}), h('span', {}, h('span', {}, mlabel(allM[0])), h('span', {}, mlabel(allM[allM.length - 1]))), h('span', {}))))
+
+          content.replaceChildren(bar, kpis, h('div', { class: 'dash-grid' }, barCard, heatCard, flowCard, issueCard, coverCard),
+            h('p', { class: 'proto-note' }, `Πηγή: OpenCouncil.gr (Schema Labs), ανοιχτό API: τα θέματα ημερήσιας διάταξης με τις περιγραφές και τις κατηγορίες τους. Κάθε θέμα πήρε ένα συγκεκριμένο ζήτημα με Qwen 3.7 Flash, και τα ονόματα ενώθηκαν ανάμεσα στους δήμους (κόστος $${d.cost_usd}). Τα τυπικά θέματα (έγκριση πρακτικών, ορισμοί, απλές πληρωμές) δεν μετράνε. «Συζήτηση» = η περιγραφή του OpenCouncil καταγράφει κύρια ζητήματα από τη συζήτηση.`))
+        }
+        paint()
+      }
+    })
+    reset()
+  </script>
+</body>
+</html>

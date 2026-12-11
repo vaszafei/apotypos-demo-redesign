@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Απότυπος</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/tokens.css?v=18">
+  <link rel="stylesheet" href="assets/app.css?v=62">
+  <link rel="stylesheet" href="assets/dash.css?v=107">
+  <link rel="stylesheet" href="assets/politics.css?v=12">
+  <script src="assets/page-move.js?v=1"></script>
+  <style>
+    .parl-kpis { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 14px; color: var(--muted, #666); font-size: 13px }
+    .parl-kpis strong { color: var(--text, #111); font-size: 15px }
+    .parl-issue { display: grid; grid-template-columns: minmax(150px, 230px) 1fr 70px; gap: 4px 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line, #eee) }
+    .parl-issue .muted-text { font-size: 12px; display: block }
+    .parl-promise { padding: 8px 0; border-bottom: 1px solid var(--line, #eee) }
+    .parl-promise q { display: block; margin: 3px 0 0; font-style: italic }
+    .parl-scroll { max-height: 520px; overflow: auto }
+    .parl-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: 1px }
+    .un-name .muted-text { display: block; font-size: 12px }
+.parl-issue-wrap > summary { list-style: none; cursor: pointer }
+    .parl-issue-wrap > summary::-webkit-details-marker { display: none }
+    .parl-issue-wrap > summary > span:first-child > strong::before { content: '▸ '; color: var(--muted, #888) }
+    .parl-issue-wrap[open] > summary > span:first-child > strong::before { content: '▾ ' }
+    .parl-detail { padding: 8px 0 16px 14px; border-left: 2px solid var(--line, #ddd); margin: 0 0 8px 4px }
+    .parl-detail > p { font-size: 12px; margin: 0 0 8px }
+    .parl-stances { display: grid; gap: 6px; margin-bottom: 10px }
+    .parl-stance { display: grid; grid-template-columns: minmax(160px, 260px) 1fr; gap: 10px; font-size: 13.5px }
+    .parl-stance-who .muted-text { font-size: 12px }
+    .parl-quotes { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px }
+    .parl-quote { background: var(--surface-2, rgba(0,0,0,.03)); border-radius: 8px; padding: 8px 10px; font-size: 13px; display: grid; gap: 4px }
+    .parl-quote q { font-style: italic }
+    .parl-kind { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted, #777) }
+    .parl-kind.k-attack { color: var(--stance-critical, #b33) }
+    .parl-click { cursor: pointer } .parl-click:hover { text-decoration: underline }
+    .parl-on { font-weight: 700; text-decoration: underline }
+    .parl-col { all: unset; cursor: pointer } .parl-col:hover { text-decoration: underline }
+    .parl-area-pills { flex-wrap: wrap; margin: 4px 0 10px }
+.parl-person-link { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(0,0,0,.25); text-underline-offset: 2px }
+    .parl-person-link:hover { text-decoration-color: currentColor }
+    .parl-close { all: unset; cursor: pointer; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line, #ddd); border-radius: 999px }
+    .parl-person-card { border: 2px solid var(--accent, #3b6fd4) }
+    .parl-ph { display: grid; gap: 6px; margin-bottom: 14px }
+    .parl-pgrid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; margin-bottom: 18px }
+    @media (max-width: 800px) { .parl-pgrid { grid-template-columns: 1fr } }
+    .parl-h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin: 10px 0 8px; color: var(--muted, #666) }
+    .parl-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 8px; font-size: 12px }
+    .parl-weeks { display: flex; align-items: flex-end; gap: 3px; height: 60px }
+    .parl-wk { flex: 1; height: 100%; display: flex; align-items: flex-end; background: var(--bar-track, #eee); border-radius: 2px }
+    .parl-wk > span { width: 100%; border-radius: 2px; min-height: 0 }
+    .parl-wk-axis { display: flex; justify-content: space-between; font-size: 11px; margin-top: 3px }
+    .parl-pstance { font-size: 13.5px; margin: 0 0 10px }
+.parl-hbars { display: grid; gap: 5px }
+    .parl-hbar { all: unset; cursor: pointer; display: grid; grid-template-columns: minmax(170px, 260px) 1fr; gap: 10px; align-items: center; font-size: 13.5px }
+    .parl-hbar-label { text-align: right }
+    .parl-hbar:hover .parl-hbar-label, .parl-hbar.parl-on .parl-hbar-label { text-decoration: underline; font-weight: 600 }
+    .parl-hbar-track { display: flex; align-items: center; gap: 6px }
+    .parl-hbar-fill { height: 18px; border-radius: 2px; display: block }
+    .parl-hbar-val { font-size: 12.5px; white-space: nowrap }
+    .parl-flow { width: 100%; height: auto; display: block }
+    .parl-flow .grid-line { stroke: rgba(0,0,0,.08) }
+    .parl-ax { font-size: 12px; fill: #777 }
+    .parl-layer { cursor: pointer; transition: opacity .15s }
+    .parl-layer:hover { opacity: .8 }
+    .parl-dim { opacity: .25 }
+    .parl-flow-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font-size: 12.5px }
+    .parl-leg { all: unset; cursor: pointer } .parl-leg:hover { text-decoration: underline } .parl-leg[disabled] { cursor: default; text-decoration: none }
+    .parl-smooth { font-size: 12.5px; display: inline-flex; align-items: center; gap: 4px; cursor: pointer }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="assets/icons.js?v=14"></script>
+  <script src="assets/messages.js?v=53"></script>
+  <script src="assets/messages-v2.js?v=62"></script>
+  <script src="assets/messages-politics.js?v=16"></script>
+  <script src="assets/components.js?v=21"></script>
+  <script src="assets/motion.js?v=4"></script>
+  <script src="assets/dash.js?v=33"></script>
+  <script src="assets/politics.js?v=12"></script>
+  <script src="assets/shell.js?v=78"></script>
+  <script src="data/parliament.js?v=1"></script>
+  <script>
+    // Αναλύσεις, Βουλή: the plenary speeches of 1 Sep – 4 Dec 2026, read the way the ΟΗΕ speeches were read
+    // (per passage: one concrete issue, claims, attacks, promises, every quote verbatim). Same cards as speeches-v2.html,
+    // with parties in the place of regions. Time is estimated from the text (800 characters a minute).
+    const { fmt, h, load } = App
+    const { reset, card, cardHead, TopBar, SLOTS } = Dash
+    const result = load('parliament', ['rows'], (b) => b.rows)
+    const PARTIES = ['ΝΔ', 'ΠΑΣΟΚ', 'ΚΚΕ', 'Πλεύση Ελευθερίας', 'Ελληνική Λύση', 'ΣΥΡΙΖΑ', 'Νίκη', 'Ανεξάρτητοι', 'Κυβέρνηση (μη βουλευτής)']
+    const SHORTNAME = { 'Πλεύση Ελευθερίας': 'Πλεύση', 'Κυβέρνηση (μη βουλευτής)': 'Κυβέρνηση (εξωκοιν.)' }
+    const PARTY_COLOR = { 'ΝΔ': '#2a5db0', 'ΠΑΣΟΚ': '#2e8b57', 'ΚΚΕ': '#c0262d', 'Πλεύση Ελευθερίας': '#7b3fa0', 'Ελληνική Λύση': '#0f8a92',
+      'ΣΥΡΙΖΑ': '#d0457a', 'Νίκη': '#9a7b4f', 'Ανεξάρτητοι': '#9aa0a6', 'Κυβέρνηση (μη βουλευτής)': '#5c6f91' }
+    const pc = (g) => PARTY_COLOR[g] || 'var(--bar-muted)'
+    const sn = (g) => SHORTNAME[g] || g
+    const CPM = 800 // characters a minute of speech (estimate)
+    const mins = (c) => c / CPM
+    let party = ''
+    let area = ''
+    let smoothOn = true
+    let pid = (location.hash.match(/p=(p\d+)/) || [])[1] || ''
+    const profiles = {}
+    let measure = 'chars'
+    let query = ''
+    const MEASURES = [['chars', 'Λεπτά (εκτ.)', (r) => mins(r.chars), undefined], ['claims', 'Ισχυρισμοί', (r) => r.counts.claims, undefined],
+      ['promises', 'Δεσμεύσεις', (r) => r.counts.promises, undefined], ['attacks', 'Επιθέσεις', (r) => r.counts.attacks, 'var(--stance-critical)']]
+
+    // The area time of some rows: [{ area, chars, top (3 names) }], largest first, and the total.
+    function areaChars (rows) {
+      const by = new Map()
+      let total = 0
+      rows.forEach((r) => {
+        total += r.chars
+        r.shares.forEach(([k, s]) => { const e = by.get(k) || { area: k, chars: 0, list: [] }; e.chars += s * r.chars; e.list.push([s * r.chars, r.speaker]); by.set(k, e) })
+      })
+      const areas = [...by.values()].sort((a, b) => b.chars - a.chars).map((e) => ({ ...e, top: e.list.sort((a, b) => b[0] - a[0]).slice(0, 3).map((x) => x[1]) }))
+      return { areas, total }
+    }
+
+    Shell.start({
+      id: 'parliament',
+      route: '/parliament',
+      dash: true,
+      title: () => 'Αναλύσεις',
+      breadcrumbs: () => [{ label: 'Αναλύσεις' }, { label: 'Βουλή: τι λέει κάθε κόμμα' }],
+      render (content, { tabs }) {
+        content.classList.add('dash', 'minimal', 'filters-right')
+        const paint = () => {
+          const title = 'Βουλή: τι λέει κάθε κόμμα'
+          const problem = Dash.stateContent([result], { title, tabs, quiet: true })
+          if (problem) { content.replaceChildren(...problem); return }
+          const d = result.data
+          const idOf = new Map(d.rows.map((r) => [`${r.speaker}|${r.group}`, r.id]))
+          const pickPerson = (id) => { pid = id; history.replaceState(null, '', id ? `#p=${id}` : location.pathname); paint(); requestAnimationFrame(() => document.getElementById('parl-person')?.scrollIntoView({ behavior: 'smooth', block: 'start' })) }
+          // A name that opens the speaker's profile (when the speaker has one).
+          const PersonLink = (name, group, extra) => {
+            const id = idOf.get(`${name}|${group}`)
+            return id ? h('button', { type: 'button', class: 'parl-person-link', title: 'Δείτε τι είπε', onClick: (e) => { e.preventDefault(); e.stopPropagation(); pickPerson(id) } }, name, extra || null) : h('span', {}, name, extra || null)
+          }
+          const pickArea = (a) => { area = area === a ? '' : a; paint(); requestAnimationFrame(() => document.getElementById('parl-issues')?.scrollIntoView({ behavior: 'smooth', block: 'start' })) }
+          const rows = d.rows.filter((r) => !party || r.group === party)
+          const groupOf = new Map(d.rows.map((r) => [r.speaker, r.group]))
+          const pills = h('div', { class: 'region-pills', role: 'group', 'aria-label': 'Κόμματα' },
+            [['', 'Όλα τα κόμματα', d.rows.length], ...PARTIES.map((g) => [g, sn(g), d.rows.filter((x) => x.group === g).length])].filter(([, , n]) => n).map(([value, label, n]) =>
+              h('button', { type: 'button', 'aria-pressed': String(party === value), onClick: () => { party = value; paint() } },
+                value ? h('span', { class: 'parl-dot', style: `background:${pc(value)}` }) : null, `${label} `, h('span', { class: 'muted-text' }, fmt.int(n)))))
+          const bar = TopBar({ title, tabs, quiet: true, actions: [pills] })
+
+          // Area totals from the full per-party sums (a speaker row keeps only its 6 largest areas).
+          const fromGroups = (groups) => {
+            const by = new Map()
+            let total = 0
+            groups.forEach((g) => Object.entries(d.areas_by_group[g] || {}).forEach(([a, c]) => { by.set(a, (by.get(a) || 0) + c); total += c }))
+            const top = (a) => d.rows.filter((r) => groups.includes(r.group)).map((r) => [((r.shares.find(([k]) => k === a) || [0, 0])[1]) * r.chars, r.speaker]).filter((x) => x[0]).sort((x, y) => y[0] - x[0]).slice(0, 3).map((x) => x[1])
+            return { areas: [...by.entries()].map(([area, chars]) => ({ area, chars, top: top(area) })).sort((a, b) => b.chars - a.chars), total }
+          }
+          const all = fromGroups(Object.keys(d.areas_by_group))
+          const PALETTE = ['#3b6fd4', '#e07b39', '#3aa676', '#e6a91e', '#d6609a', '#2f7d32', '#6a4fc9', '#d9534f', '#2aa7b8', '#8c6d46', '#9c9c3a', '#b05fc4', '#c97c9a', '#5b8c5a', '#7f8fb3', '#c4a35a', '#4e9a9a', '#a5675a', '#6d7f3a', '#8a6fb0', '#b38b6d', '#3f7f6f', '#9b5d8c', '#6b8faf', '#a39a5c', '#7a6a5a', '#5f7f9f', '#8f4f5f']
+          const colorOf = new Map(all.areas.slice(0, PALETTE.length).map((a, i) => [a.area, PALETTE[i]]))
+          const segColor = (k) => colorOf.get(k) || 'var(--bar-muted)'
+
+          const kpis = h('div', { class: 'parl-kpis' },
+            h('span', {}, h('strong', {}, `${fmt.date(d.window[0])} – ${fmt.date(d.window[1])}`)),
+            h('span', {}, h('strong', {}, fmt.int(d.sittings)), ' πρακτικά Ολομέλειας'),
+            h('span', {}, h('strong', {}, fmt.int(d.rows.length)), ' ομιλητές'),
+            h('span', {}, h('strong', {}, fmt.int(Math.round(mins(all.total) / 60))), ' ώρες λόγου (εκτ.)'),
+            h('span', {}, h('strong', {}, fmt.int(d.segments)), ' αποσπάσματα αναλύθηκαν'))
+
+          // The agenda: parties inside, areas outside (9 largest areas of the picked speakers, and the rest).
+          const m = fromGroups(party ? [party] : Object.keys(d.areas_by_group))
+          const big = m.areas.slice(0, 12)
+          const rest = Math.max(0, m.total - big.reduce((a, x) => a + x.chars, 0))
+          const partyStats = PARTIES.filter((g) => (!party || g === party) && d.areas_by_group[g]).map((g) => ({ g, rows: rows.filter((r) => r.group === g), m: fromGroups([g]) })).sort((a, b) => b.m.total - a.m.total)
+          const rings = partyStats.map((x) => {
+            const by = new Map(x.m.areas.map((e) => [e.area, e.chars]))
+            const kids = big.map((e) => ({ key: e.area, label: e.area, value: (by.get(e.area) || 0) / x.m.total >= 0.02 ? by.get(e.area) : 0, color: segColor(e.area) }))
+            kids.push({ key: '', label: 'Άλλα', value: Math.max(0, x.m.total - kids.reduce((a, k) => a + k.value, 0)), color: 'var(--bar-track)' })
+            kids.forEach((k) => { k.tip = `${sn(x.g)} · ${k.label}: ${fmt.int(Math.round(mins(k.value)))} λεπ. (${fmt.pct(k.value / x.m.total)})` })
+            return { label: sn(x.g), value: x.m.total, color: pc(x.g), tip: `${sn(x.g)}: ${fmt.dec(mins(x.m.total) / 60)} ώρες, ${fmt.int(x.rows.length)} ομιλητές`, children: kids }
+          })
+          const agendaCard = card('', cardHead('Η ατζέντα της Βουλής', null, 'Μέσα: ο χρόνος κάθε κόμματος (εκτίμηση από το κείμενο, 800 χαρακτήρες το λεπτό). Έξω: οι 12 μεγαλύτερες θεματικές περιοχές. Κάθε απόσπασμα ομιλίας έχει ένα συγκεκριμένο ζήτημα, και κάθε ζήτημα ανήκει σε μία περιοχή. Οι διαδικαστικές συζητήσεις δεν μετράνε.'),
+            Dash.Sunburst({
+              size: 250,
+              center: { num: fmt.int(Math.round(mins(m.total) / 60)), cap: 'ώρες' },
+              rings,
+              legend: [...big.map((x) => ({ key: x.area, label: x.area, color: segColor(x.area), text: `${fmt.int(Math.round(mins(x.chars)))} λεπ. · ${fmt.pct(x.chars / m.total)}`, tip: `Περισσότερο: ${x.top.join(', ')}` })),
+                { key: '', label: 'Άλλα', color: 'var(--bar-track)', text: `${fmt.int(Math.round(mins(rest)))} λεπ. · ${fmt.pct(rest / m.total)}` }]
+            }),
+            UI.Legend(partyStats.map((x) => ({ label: `${sn(x.g)} ${fmt.dec(mins(x.m.total) / 60)}`, color: pc(x.g) }))))
+
+          const legendKeys = [...big.map((x) => x.area), '']
+          agendaCard.querySelectorAll('.dn-legend li').forEach((li, i) => {
+            if (!legendKeys[i]) return
+            li.classList.add('parl-click'); li.title = 'Δείτε τα ζητήματα'
+            if (legendKeys[i] === area) li.classList.add('parl-on')
+            li.addEventListener('click', () => pickArea(legendKeys[i]))
+          })
+
+          // What each party talks about: share of the party's time on each of the 9 largest areas, darker = above the whole House.
+          const heatAreas = all.areas.slice(0, 12)
+          const share = PARTIES.filter((g) => d.areas_by_group[g]).map((g) => {
+            const by = d.areas_by_group[g]
+            const total = Object.values(by).reduce((a, b) => a + b, 0)
+            return { g, by, total }
+          })
+          const heatCard = card('un-heat', cardHead('Τι απασχολεί κάθε κόμμα', null, 'Το ποσοστό του χρόνου κάθε κόμματος σε κάθε περιοχή. Πιο σκούρο = περισσότερο από τον μέσο όρο της Βουλής.'),
+            UI.MatrixChart({
+              caption: 'Τι απασχολεί κάθε κόμμα', rowHeader: 'Κόμμα', rows: share.map((x) => ({ label: h('span', { class: x.g === party ? 'un-picked' : null }, sn(x.g)) })), columns: heatAreas.map((x) => ({ label: h('button', { type: 'button', class: 'parl-col' + (x.area === area ? ' parl-on' : ''), title: 'Δείτε τα ζητήματα', onClick: () => pickArea(x.area) }, x.area) })),
+              cell: (r, c) => {
+                const x = share[r]
+                const mine = (x.by[heatAreas[c].area] || 0) / x.total
+                const avg = heatAreas[c].chars / all.total
+                return { ...Dash.seq(Math.min(1, mine / avg / 4)), text: Dash.pct0(mine), title: `${sn(x.g)} · ${heatAreas[c].area}: ${fmt.pct(mine)} του χρόνου του (Βουλή: ${fmt.pct(avg)})` }
+              }
+            }))
+          heatCard.querySelector('table').classList.add('matrix-turned')
+
+          // Attack targets of the picked speakers.
+          const targets = {}
+          rows.forEach((r) => r.targets.forEach(([k, n]) => { const e = targets[k] || (targets[k] = { n: 0, people: 0 }); e.n += n; e.people++ }))
+          const targetRows = Object.entries(targets).sort((a, b) => b[1].n - a[1].n).slice(0, 10)
+          const targetCard = card('', cardHead('Ποιον έβαλαν στο στόχαστρο', null, 'Επιθέσεις: φράσεις που κατηγορούν ή απαξιώνουν πρόσωπο, κόμμα ή θεσμό, αυτολεξεί από τα πρακτικά. Αριθμός επιθέσεων · πόσοι ομιλητές.'),
+            UI.BarList(targetRows.map(([k, e]) => ({ label: k, value: e.n, text: `${fmt.int(e.n)} · ${fmt.int(e.people)} ομιλ.`, color: 'var(--stance-critical)' }))))
+
+          // Ministers' promises, newest first, verbatim.
+          const proms = d.promises.filter((p) => !party || groupOf.get(p.person) === party)
+          const promiseCard = card('', cardHead('Τι δεσμεύτηκαν οι υπουργοί', null, 'Δεσμεύσεις μελών της κυβέρνησης στην Ολομέλεια, αυτολεξεί. Χρήσιμο για να ελεγχθούν αργότερα.'),
+            proms.length
+              ? h('div', { class: 'parl-scroll' }, proms.slice(0, 60).map((p) => h('div', { class: 'parl-promise' },
+                h('span', {}, h('strong', {}, PersonLink(p.person, groupOf.get(p.person))), ' ', h('span', { class: 'muted-text' }, `${fmt.date(p.date)} · ${p.issue}`)),
+                h('q', {}, p.quote))))
+              : h('p', { class: 'dcard-empty' }, 'Κανένας υπουργός σε αυτό το κόμμα.'),
+            h('p', { class: 'dcard-sub' }, `${fmt.int(proms.length)} δεσμεύσεις`))
+
+          // The concrete issues: which party carried each one. An area (picked in the agenda legend, a heatmap column
+          // or the chips here) narrows the list to its issues; each issue opens to what each party said about it.
+          const KIND = { claim: 'Ισχυρισμός', attack: 'Επίθεση', promise: 'Δέσμευση' }
+          const iss = d.issues.filter((x) => (!party || (x.by_group[party] || 0) > 0) && (!area || x.area === area))
+            .sort((a, b) => (party ? (b.by_group[party] || 0) - (a.by_group[party] || 0) : b.chars - a.chars)).slice(0, area ? 40 : 25)
+          const areaChips = h('div', { class: 'region-pills parl-area-pills', role: 'group', 'aria-label': 'Περιοχή' },
+            [['', 'Όλες οι περιοχές'], ...all.areas.filter((a) => d.issues.some((x) => x.area === a.area)).map((a) => [a.area, a.area])].map(([v, label]) =>
+              h('button', { type: 'button', 'aria-pressed': String(area === v), onClick: () => pickArea(v) },
+                v ? h('span', { class: 'parl-dot', style: `background:${segColor(v)}` }) : null, label)))
+          const Detail = (x) => {
+            const parties = PARTIES.filter((g) => x.stance[g] && (!party || g === party))
+            const quotes = x.quotes.filter((q) => !party || q.g === party)
+            return h('div', { class: 'parl-detail' },
+              h('p', { class: 'muted-text' }, `Συζητήθηκε ${x.first ? fmt.date(x.first) : ''}${x.last && x.last !== x.first ? ' – ' + fmt.date(x.last) : ''}. Θέσεις: σύνοψη του μοντέλου από το μεγαλύτερο απόσπασμα κάθε κόμματος. Παραθέματα: αυτολεξεί από τα πρακτικά.`),
+              h('div', { class: 'parl-stances' }, parties.map((g) => h('div', { class: 'parl-stance' },
+                h('span', { class: 'parl-stance-who' }, h('span', { class: 'parl-dot', style: `background:${pc(g)}` }), h('strong', {}, sn(g)), ' ', h('span', { class: 'muted-text' }, PersonLink(x.stance[g].p, g), `, ${fmt.date(x.stance[g].d)}`)),
+                h('span', {}, x.stance[g].s)))),
+              quotes.length ? h('div', { class: 'parl-quotes' }, quotes.map((q) => h('div', { class: 'parl-quote' },
+                h('span', { class: `parl-kind k-${q.k}` }, KIND[q.k] + (q.t ? ` → ${q.t}` : '')),
+                h('q', {}, q.q),
+                h('span', { class: 'muted-text' }, h('span', { class: 'parl-dot', style: `background:${pc(q.g)}` }), PersonLink(q.p, q.g), ` (${sn(q.g)}), ${fmt.date(q.d)}`)))) : null)
+          }
+          const issueCard = card('c-12', cardHead(area ? `${area}: τα συγκεκριμένα ζητήματα` : 'Τα συγκεκριμένα ζητήματα και ποιος τα σήκωσε', null, 'Πατήστε μια περιοχή (εδώ, στο υπόμνημα της ατζέντας ή σε στήλη του πίνακα) για να δείτε τα ζητήματά της. Πατήστε ένα ζήτημα για να δείτε τι είπε κάθε κόμμα. Η μπάρα δείχνει πόσο από τη συζήτηση ανήκει σε κάθε κόμμα.'),
+            areaChips,
+            h('div', {}, iss.length ? iss.map((x) => {
+              const parts = PARTIES.filter((g) => x.by_group[g]).map((g) => ({ label: sn(g), value: x.by_group[g] / x.chars, color: pc(g) }))
+              const det = h('details', { class: 'parl-issue-wrap' },
+                h('summary', { class: 'parl-issue' },
+                  h('span', {}, h('strong', {}, x.issue), h('span', { class: 'muted-text' }, area ? '' : x.area + ' · ', ...x.top.flatMap((t, i) => { const m = t.match(/^(.*) \((.*)\)$/); return [i ? ', ' : '', m ? PersonLink(m[1], m[2], ` (${sn(m[2])})`) : t] }))),
+                  UI.StackedBar(parts, { legend: false, label: parts.map((p) => `${p.label} ${fmt.pct(p.value)}`).join(', ') }),
+                  h('strong', { class: 'un-val' }, `${fmt.int(Math.round(mins(party ? x.by_group[party] : x.chars)))}′`)))
+              det.addEventListener('toggle', () => { if (det.open && !det.querySelector('.parl-detail')) det.append(Detail(x)) }, { once: false })
+              return det
+            }) : h('p', { class: 'dcard-empty' }, 'Κανένα ζήτημα εδώ.')),
+            UI.Legend(PARTIES.map((g) => ({ label: sn(g), color: pc(g) }))))
+          issueCard.id = 'parl-issues'
+
+          // CART-style chart 1: each area's share of the time (of the picked party), top two dark. A bar opens the area's issues.
+          const shareTot = m.total || 1
+          const barRows = m.areas.slice(0, 15)
+          const bmax = Math.max(...barRows.map((x) => x.chars), 1)
+          const barCard = card('c-12', cardHead(party ? `Για τι μίλησε ${party === 'Κυβέρνηση (μη βουλευτής)' ? 'η κυβέρνηση (εξωκοιν.)' : 'το κόμμα ' + sn(party)}` : 'Για τι μίλησε η Βουλή', null,
+            'Το ποσοστό του χρόνου ομιλίας σε κάθε θεματική περιοχή (οι 15 μεγαλύτερες), όπως το διάγραμμα των αφηγηματικών οικογενειών του CART για τα Τέμπη. Οι δύο πρώτες με σκούρο χρώμα. Πατήστε μια μπάρα για να δείτε τα ζητήματά της.'),
+            h('div', { class: 'parl-hbars' }, barRows.map((x, i) => h('button', { type: 'button', class: 'parl-hbar' + (x.area === area ? ' parl-on' : ''), onClick: () => pickArea(x.area), title: `${x.area}: ${fmt.int(Math.round(mins(x.chars)))} λεπ.` },
+              h('span', { class: 'parl-hbar-label' }, x.area),
+              h('span', { class: 'parl-hbar-track' }, h('span', { class: 'parl-hbar-fill', style: `width:${(100 * x.chars / bmax).toFixed(1)}%; background:${i < 2 ? '#3d5a80' : '#a9bccf'}` }),
+                h('span', { class: 'parl-hbar-val' }, fmt.pct(x.chars / shareTot)))))),
+            h('p', { class: 'dcard-sub' }, `Ποσοστό επί ${fmt.int(Math.round(mins(m.total) / 60))} ωρών λόγου (εκτίμηση)${party ? ' του κόμματος' : ''}. Χωρίς τις διαδικαστικές συζητήσεις.`))
+
+          // CART-style chart 2: the areas over time, stacked, minutes a week, 3-week centered rolling mean (switchable).
+          const wsrc = party ? (d.weeks_by_group[party] || {}) : d.weeks
+          const allW = Object.keys(d.weeks).sort()
+          const wkList = []
+          {
+            const [y0, w0] = allW[0].split('-W').map(Number)
+            const last = allW[allW.length - 1]
+            let dt = new Date(d.week_start[allW[0]])
+            for (let k = 0; k < 60; k++) {
+              const t = new Date(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth(), dt.getUTCDate()))
+              const iso = (() => { const x = new Date(t); x.setUTCDate(x.getUTCDate() + 4 - (x.getUTCDay() || 7)); const ys = new Date(Date.UTC(x.getUTCFullYear(), 0, 1)); return `${x.getUTCFullYear()}-W${String(Math.ceil(((x - ys) / 864e5 + 1) / 7)).padStart(2, '0')}` })()
+              wkList.push([iso, t.toISOString().slice(0, 10)])
+              if (iso === last) break
+              dt = new Date(t.getTime() + 7 * 864e5)
+            }
+          }
+          const layersA = m.areas.slice(0, 10).map((x) => x.area)
+          const covered = m.areas.slice(0, 10).reduce((a2, x) => a2 + x.chars, 0) / (m.total || 1)
+          const raw = layersA.map((a) => wkList.map(([w]) => {
+            const by = wsrc[w] || {}
+            return mins(a === 'Άλλα' ? Object.entries(by).filter(([k]) => !layersA.includes(k)).reduce((s2, [, c]) => s2 + c, 0) : (by[a] || 0))
+          }))
+          const smooth = (vals) => vals.map((_, i) => { const win = vals.slice(Math.max(0, i - 1), i + 2); return win.reduce((a2, b2) => a2 + b2, 0) / win.length })
+          const flowBody = h('div', {})
+          const drawFlow = () => {
+            const series = raw.map((v) => (smoothOn ? smooth(v) : v))
+            const W = 1000, H = 330, L = 48, R = 12, T = 12, B = 34
+            const n = wkList.length
+            const totals = wkList.map((_, i) => series.reduce((a2, sv) => a2 + sv[i], 0))
+            const ymax = Math.max(...totals, 1)
+            const step = Dash.niceStep(ymax / 4)
+            const top = Math.ceil(ymax / step) * step
+            const x = (i) => L + (n === 1 ? 0 : (i / (n - 1)) * (W - L - R))
+            const y = (v) => T + (H - T - B) * (1 - v / top)
+            const svg = h('svg', { class: 'parl-flow', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Θεματικές περιοχές ανά εβδομάδα' })
+            for (let v = 0; v <= top + 1e-9; v += step) {
+              svg.append(h('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), class: 'grid-line' }), h('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', class: 'parl-ax' }, fmt.int(v)))
+            }
+            const base = new Array(n).fill(0)
+            const names = layersA
+            series.forEach((sv, li) => {
+              const upper = sv.map((v, i) => base[i] + v)
+              const d2 = 'M' + upper.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('L') + 'L' + base.map((v, i) => [i, v]).reverse().map(([i, v]) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('L') + 'Z'
+              const a2 = names[li]
+              const path = h('path', { d: d2, fill: a2 === 'Άλλα' ? '#d9d6cf' : segColor(a2), stroke: 'rgba(255,255,255,.7)', 'stroke-width': 0.8, class: 'parl-layer' + (area && area !== a2 ? ' parl-dim' : '') }, h('title', {}, a2))
+              if (a2 !== 'Άλλα') path.addEventListener('click', () => pickArea(a2))
+              svg.append(path)
+              upper.forEach((v, i) => { base[i] = v })
+            })
+            svg.append(h('path', { d: 'M' + base.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('L'), fill: 'none', stroke: '#333', 'stroke-width': 1.4 }))
+            // x labels every other week, and one hover column per week with the week's numbers
+            wkList.forEach(([w, ds], i) => {
+              if (i % 2 === 0 || i === n - 1) svg.append(h('text', { x: x(i), y: H - B + 18, 'text-anchor': 'middle', class: 'parl-ax' }, fmt.date(ds).replace(/ \d{4}$/, '')))
+              const lines = names.map((a2, li) => [a2, series[li][i]]).filter(([, v]) => v >= 1).sort((p1, p2) => p2[1] - p1[1]).map(([a2, v]) => `${a2}: ${fmt.int(Math.round(v))}′`)
+              const colW = (W - L - R) / Math.max(n - 1, 1)
+              svg.append(h('rect', { x: x(i) - colW / 2, y: T, width: colW, height: H - T - B, fill: 'transparent', class: 'parl-col-hover' },
+                h('title', {}, `Εβδομάδα ${fmt.date(ds)}${smoothOn ? ' (μέσος 3 εβδομάδων)' : ''}\nΣύνολο ${fmt.int(Math.round(totals[i]))}′\n` + lines.join('\n'))))
+            })
+            svg.querySelectorAll('.parl-col-hover').forEach((r2) => svg.insertBefore(r2, svg.firstChild.nextSibling))
+            flowBody.replaceChildren(svg,
+              h('div', { class: 'parl-flow-legend' }, names.map((a2) => h('button', { type: 'button', class: 'parl-leg' + (a2 === area ? ' parl-on' : ''), onClick: () => pickArea(a2) },
+                h('span', { class: 'parl-dot', style: `background:${a2 === 'Άλλα' ? '#d9d6cf' : segColor(a2)}` }), a2))))
+          }
+          const smoothBtn = h('label', { class: 'parl-smooth' }, h('input', { type: 'checkbox', checked: smoothOn, onChange: (e) => { smoothOn = e.target.checked; drawFlow() } }), ' μέσος όρος 3 εβδομάδων')
+          const flowCard = card('c-12', cardHead('Πώς άλλαξε η ατζέντα, εβδομάδα με εβδομάδα', smoothBtn,
+            'Λεπτά ομιλίας την εβδομάδα στις 10 μεγαλύτερες περιοχές, στοιβαγμένα, όπως το διάγραμμα εξέλιξης του CART. Με τον μέσο όρο 3 εβδομάδων (κεντραρισμένο) οι κορυφές εξομαλύνονται. Οι κορυφές είναι συνήθως το νομοσχέδιο της εβδομάδας. Περάστε πάνω από μια εβδομάδα για τους αριθμούς της, πατήστε μια περιοχή για τα ζητήματά της.'),
+            flowBody, h('p', { class: 'dcard-sub' }, `Οι 10 περιοχές καλύπτουν το ${fmt.pct(covered)} του χρόνου${party ? ' του κόμματος' : ''}. Η πρώτη εβδομάδα (από 31 Αυγ) έχει μόνο λίγες συνεδριάσεις.`))
+          drawFlow()
+
+          // All speakers, by the measure the visitor picks, with the fingerprint of the areas of each.
+          const Print = (r) => {
+            const left = Math.max(0, 1 - r.shares.reduce((a, [, s]) => a + s, 0))
+            const label = r.shares.map(([k, s]) => `${k} ${fmt.pct(s)}`).join(', ')
+            return UI.StackedBar([...r.shares.map(([k, s]) => ({ label: k, value: s, color: segColor(k) })), { label: 'Άλλα', value: left > 0.01 ? left : 0, color: 'var(--bar-track)' }], { legend: false, label })
+          }
+          const holder = h('ul', { class: 'un-list' })
+          const count = h('p', { class: 'dcard-sub' })
+          const buttons = MEASURES.map(([key, label]) => h('button', { type: 'button', 'aria-pressed': String(measure === key), onClick: () => { measure = key; buttons.forEach((x, i) => x.setAttribute('aria-pressed', String(MEASURES[i][0] === key))); fill() } }, label))
+          const search = h('input', { class: 'un-search', type: 'search', value: query, placeholder: 'Αναζήτηση ονόματος', 'aria-label': 'Αναζήτηση ονόματος' })
+          search.addEventListener('input', () => { query = search.value; fill() })
+          const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+          function fill () {
+            const [, , value, color] = MEASURES.find((x) => x[0] === measure)
+            const q = fold(query.trim())
+            const list = rows.filter((r) => !q || fold(`${r.speaker} ${r.group} ${r.role}`).includes(q)).sort((a, b) => value(b) - value(a) || b.chars - a.chars)
+            const max = Math.max(...list.map(value), 1)
+            holder.replaceChildren(...(list.length ? list.map((r, i) => h('li', { class: 'un-row' },
+              h('span', { class: 'un-rank' }, String(i + 1)),
+              h('span', { class: 'un-name' }, h('span', {}, h('span', { class: 'parl-dot', style: `background:${pc(r.group)}` }), h('strong', {}, PersonLink(r.speaker, r.group))),
+                h('span', { class: 'muted-text', title: r.issues.map(([k, s]) => `${k} ${fmt.pct(s)}`).join(', ') }, `${sn(r.group)}${r.role ? ' · ' + r.role : ''} · ${r.issues.slice(0, 2).map(([k]) => k).join(', ')}`)),
+              UI.HBar(value(r), max, { color }),
+              h('strong', { class: 'un-val' }, fmt.int(Math.round(value(r)))),
+              h('span', { class: 'un-print' }, Print(r)))) : [h('li', { class: 'dcard-empty' }, 'Κανένας ομιλητής.')]))
+            count.textContent = `${fmt.int(list.length)} ομιλητές`
+          }
+          fill()
+          const tableCard = card('c-12', cardHead('Όλοι οι ομιλητές', h('div', { class: 'un-tools' }, h('div', { class: 'region-pills', role: 'group', 'aria-label': 'Μέτρο' }, ...buttons), search), 'Κάθε ομιλητής με το αποτύπωμα των θεμάτων του (χρώματα όπως στην ατζέντα). Κάτω από το όνομα: τα δύο ζητήματα που μίλησε περισσότερο. Η ομάδα είναι η σημερινή κοινοβουλευτική ομάδα, όχι αυτή της ημέρας.'), holder, count)
+
+          // The profile of one speaker: what they talked about, how often, whom they attacked, and in their own words.
+          const KINDP = { claim: 'Ισχυρισμός', attack: 'Επίθεση', promise: 'Δέσμευση' }
+          let personCard = null
+          if (pid) {
+            const row = d.rows.find((r) => r.id === pid)
+            const body = h('div', {}, h('p', { class: 'dcard-empty' }, 'Φόρτωση…'))
+            const close = h('button', { type: 'button', class: 'parl-close', onClick: () => pickPerson('') }, '✕ Κλείσιμο')
+            personCard = card('c-12 parl-person-card', cardHead(row ? row.speaker : 'Ομιλητής', close, 'Όλα όσα είπε ο ομιλητής στην Ολομέλεια, 1 Σεπ – 4 Δεκ 2026, ανά ζήτημα. Θέση: σύνοψη του μοντέλου από το μεγαλύτερο απόσπασμά του. Παραθέματα: αυτολεξεί από τα πρακτικά.'), body)
+            personCard.id = 'parl-person'
+            const draw = (P) => {
+              const tot = P.areas.reduce((a, [, c]) => a + c, 0)
+              const wk = Object.keys(d.weeks)
+              const wmax = Math.max(...wk.map((w) => P.weeks[w] || 0), 1)
+              const stat = (n, label) => h('span', {}, h('strong', {}, fmt.int(n)), ' ', label)
+              const head = h('div', { class: 'parl-ph' },
+                h('div', {}, h('span', { class: 'parl-dot', style: `background:${pc(P.group)}` }), h('strong', {}, sn(P.group)),
+                  P.roles.length ? h('span', { class: 'muted-text' }, ' · ' + P.roles.join(' · ')) : null),
+                row ? h('div', { class: 'parl-kpis' }, stat(Math.round(mins(row.chars)), 'λεπτά (εκτ.)'), stat(row.days, 'ημέρες'), stat(row.turns, 'παρεμβάσεις'),
+                  stat(row.counts.claims, 'ισχυρισμοί'), stat(row.counts.promises, 'δεσμεύσεις'), stat(row.counts.attacks, 'επιθέσεις')) : null)
+              const areasBar = h('div', {}, h('h4', { class: 'parl-h4' }, 'Πού αφιέρωσε τον χρόνο του'),
+                UI.StackedBar(P.areas.slice(0, 10).map(([a, c]) => ({ label: a, value: c / tot, color: segColor(a) })), { legend: false, label: P.areas.slice(0, 10).map(([a, c]) => `${a} ${fmt.pct(c / tot)}`).join(', ') }),
+                h('div', { class: 'parl-chips' }, P.areas.slice(0, 10).map(([a, c]) => h('span', { class: 'pill' }, h('span', { class: 'parl-dot', style: `background:${segColor(a)}` }), `${a} ${fmt.pct(c / tot)}`))))
+              const weeks = h('div', {}, h('h4', { class: 'parl-h4' }, 'Πότε μίλησε (ανά εβδομάδα)'),
+                h('div', { class: 'parl-weeks' }, wk.map((w) => h('span', { class: 'parl-wk', title: `${w}: ${fmt.int(Math.round(mins(P.weeks[w] || 0)))} λεπ.` },
+                  h('span', { style: `height:${Math.round(100 * (P.weeks[w] || 0) / wmax)}%; background:${pc(P.group)}` })))),
+                h('div', { class: 'parl-wk-axis muted-text' }, h('span', {}, wk[0].replace(/^\d+-W/, 'Εβδ. ')), h('span', {}, wk[wk.length - 1].replace(/^\d+-W/, 'Εβδ. '))))
+              const targets = h('div', {}, h('h4', { class: 'parl-h4' }, 'Ποιον έβαλε στο στόχαστρο'),
+                P.targets.length ? UI.BarList(P.targets.slice(0, 8).map(([k, n]) => ({ label: k, value: n, text: fmt.int(n), color: 'var(--stance-critical)' }))) : h('p', { class: 'dcard-empty' }, 'Καμία επίθεση με όνομα.'))
+              const imax = Math.max(...P.issues.map((x) => x.chars), 1)
+              const issues = h('div', {}, h('h4', { class: 'parl-h4' }, `Τι είπε, ανά ζήτημα (${fmt.int(P.issues.length)} μεγαλύτερα)`),
+                P.issues.map((x, i) => {
+                  const det = h('details', { class: 'parl-issue-wrap', open: i === 0 },
+                    h('summary', { class: 'parl-issue' },
+                      h('span', {}, h('strong', {}, x.issue), h('span', { class: 'muted-text' }, `${x.area} · ${x.days.length === 1 ? fmt.date(x.days[0]) : `${fmt.int(x.days.length)} ημέρες, ${fmt.date(x.days[0])} – ${fmt.date(x.days[x.days.length - 1])}`}`)),
+                      UI.HBar(x.chars, imax, { color: segColor(x.area) }),
+                      h('strong', { class: 'un-val' }, `${fmt.int(Math.max(1, Math.round(mins(x.chars))))}′`)),
+                    h('div', { class: 'parl-detail' },
+                      x.stance ? h('p', { class: 'parl-pstance' }, h('span', { class: 'parl-kind' }, 'Θέση (σύνοψη)'), ' ', x.stance) : null,
+                      x.quotes.length ? h('div', { class: 'parl-quotes' }, x.quotes.map((q) => h('div', { class: 'parl-quote' },
+                        h('span', { class: `parl-kind k-${q.k}` }, KINDP[q.k] + (q.t ? ` → ${q.t}` : '')), h('q', {}, q.q), h('span', { class: 'muted-text' }, fmt.date(q.d))))) : null))
+                  return det
+                }))
+              body.replaceChildren(head, h('div', { class: 'parl-pgrid' }, h('div', {}, areasBar, weeks), targets), issues)
+            }
+            if (profiles[pid]) draw(profiles[pid])
+            else fetch(`data/parliament-people/${pid}.json`).then((r) => r.json()).then((P) => { profiles[P.id] = P; if (pid === P.id) draw(P) }).catch(() => body.replaceChildren(h('p', { class: 'dcard-empty' }, 'Το προφίλ δεν φόρτωσε.')))
+          }
+
+          content.replaceChildren(bar, kpis, h('div', { class: 'dash-grid' }, ...(personCard ? [personCard] : []), h('div', { class: 'c-7 card-col' }, agendaCard, heatCard), h('div', { class: 'c-5 card-col' }, targetCard, promiseCard), barCard, flowCard, issueCard, tableCard),
+            h('p', { class: 'proto-note' }, `Πηγή: πρακτικά Ολομέλειας, hellenicparliament.gr. Ανάλυση ανά απόσπασμα με Qwen 3.7 Flash (κόστος $${d.cost_usd}): ένα συγκεκριμένο ζήτημα, ισχυρισμοί, επιθέσεις, δεσμεύσεις. Κάθε παράθεμα ελέγχθηκε ότι υπάρχει αυτολεξεί στο κείμενο. Ο χρόνος είναι εκτίμηση από το μήκος του κειμένου.`))
+        }
+        paint()
+      }
+    })
+    reset()
+  </script>
+</body>
+</html>

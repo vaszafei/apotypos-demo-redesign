@@ -24,6 +24,7 @@ export const NAV: NavSection[] = [
     { key: 'rouvikonas', to: '/cases', icon: 'folder' },
     { key: 'parliament', to: '/parliament', icon: 'chat-bubble-bottom-center-text' },
     { key: 'councils', to: '/councils', icon: 'users' },
+    { key: 'housing', to: '/housing', icon: 'home' },
     { key: 'elections', to: '/elections-overview', icon: 'chart-pie', children: [{ key: 'elections.overview', to: '/elections-overview', icon: 'chart-pie' }, { key: 'elections.world', to: '/elections-world', icon: 'globe-europe-africa' }] }
   ] }
 ]
