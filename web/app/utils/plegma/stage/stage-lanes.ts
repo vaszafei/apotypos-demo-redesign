@@ -198,14 +198,33 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const X0 = left + LEAD
     const X1 = right - TAIL
     const x = (m: number) => X0 + ((m - t0) / (t1 - t0)) * (X1 - X0)
-    g.font = `11px ${st.fontText}`
-    const titles = list.map(s => titleOf(g, s.name))
-    const widths = titles.map(lines => Math.max(...lines.map(l => measure(g, l))))
+    const font = `11px ${st.fontText}`
+    g.font = font
+    // A title is cut and measured the first time its lane is drawn: with a row for each story (bySize) the rows do not need the widths, and the 2,453 titles of Ιστορίες
+    // took 0.4 s of the first frame. Rows shared by stories need them all.
+    const titles: string[][] = []
+    const widths: number[] = []
+    const cut = (i: number) => {
+      if (titles[i]) return
+      const was = g.font
+      g.font = font
+      titles[i] = titleOf(g, list[i]!.name)
+      widths[i] = Math.max(...titles[i]!.map(l => measure(g, l)))
+      g.font = was
+    }
+    const bySize = !!plegma.themeLanes?.bySize
+    if (!bySize) list.forEach((_, i) => cut(i))
     const counts = list.map(s => measure(g, fmtInt(s.n)) + 8 + 18)
-    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!, !!plegma.themeLanes?.bySize)
-    const ranks = [...res.lanes].sort((a, b) => list[b.story]!.n - list[a.story]!.n)
+    const res = layoutLanes(list, x, i => widths[i]!, i => counts[i]!, bySize)
+    const ranks = new Map([...res.lanes].sort((a, b) => list[b.story]!.n - list[a.story]!.n).map((lane, k) => [lane, k]))
     const step = clamp((bottom - top) / Math.max(1, res.rows), ROW_MIN, ROW_SPREAD)
-    const lanes = res.lanes.map(lane => ({ story: lane.story, row: lane.row, title: titles[lane.story]!, titleW: widths[lane.story]!, rank: ranks.indexOf(lane) }))
+    const lanes = res.lanes.map(lane => ({
+      story: lane.story,
+      row: lane.row,
+      rank: ranks.get(lane)!,
+      get title () { cut(lane.story); return titles[lane.story]! },
+      get titleW () { cut(lane.story); return widths[lane.story]! },
+    }))
     const wave = lanes.map(lane => Float32Array.from(list[lane.story]!.t, (m, j) => j === 0 ? 0 : (1 - WAVE_NOISE) * Math.sin(x(m) / WAVE + list[lane.story]!.id * 1.7) + WAVE_NOISE * (noise(list[lane.story]!.id * 997 + j) * 2 - 1)))
     const days: number[] = []
     for (let d = t0; d < t1; d = athensMidnight(d + 1440 + 720)) days.push(d)
@@ -401,14 +420,16 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const grow = () => Math.min(ZOOM_CAP, Math.pow(Math.max(1, look()), ZOOM_GROW))
 
   // Each node of a lane near its place on the wave of the branch, at the nearest spot (up or down) where it keeps apart from the nodes placed before it, inside the room of the lane.
+  // A lane is placed the first time it is drawn at a zoom: placing all 2,453 lanes of Ιστορίες took 50 ms of the first frame and of each step of a zoom.
   const place = (B: Base, list: LaneStory[], r: number, rFirst: number, room: number) => {
     const key = `${B.key}|${zs.z.toFixed(3)}|${room.toFixed(1)}`
-    if (placed?.key === key) return placed.lanes
+    if (placed?.key !== key) placed = { key, lanes: [] }
+    const done = placed.lanes
     const k = (B.X1 - B.X0) / (B.t1 - B.t0) * zs.z
     const gap = NODE_GAP * r / DOT
     const apart = r * 2 + gap
-    const lanes = B.lanes.map((lane, li) => {
-      const s = list[lane.story]!
+    const one = (li: number) => {
+      const s = list[B.lanes[li]!.story]!
       const wave = B.wave[li]!
       const out = new Float32Array(s.t.length)
       const grid = new Map<number, number[]>()
@@ -438,9 +459,8 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
         grid.set(cell, list2)
       }
       return out
-    })
-    placed = { key, lanes }
-    return lanes
+    }
+    return (li: number) => (done[li] ??= one(li))
   }
   // The articles of each row on the day in view (one day: a row is one story), for their order.
   const ofDayCache = { day: Number.NaN, list: null as LaneStory[] | null, counts: [] as number[] }
@@ -750,7 +770,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       const strong = (on || near.has(lane.story) ? 1 : back) * (h && !hits ? 1 - 0.75 * hl : 1) * (pick && !mine ? 1 - 0.8 * pk : 1)
       const fade = Math.min(1, span * 3)
       const xs = Float32Array.from(s.t, m => X(m))
-      const ys = Float32Array.from(offs[li]!, o => ly + o)
+      const ys = Float32Array.from(offs(li), o => ly + o)
       g.save()
       g.beginPath()
       g.rect(B.X0 - 6, ly - laneH / 2, B.X1 - B.X0 + 12, laneH)
