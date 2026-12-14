@@ -210,7 +210,7 @@ watch(behind, (on, was) => {
 // The view measured the free area again (its title grew, the window changed): the camera frames the new area, inside a flight from where it is.
 watch(() => plegma.region, () => {
   const to = targetCamera()
-  if (!to || plegma.focus === null) return
+  if (!to || plegma.focus === null) { kick(); return }
   // The view measures its free area a moment after the flight began: before the web has started (EARLY of the flight) the flight keeps its start and length and only its end moves, so the web is not
   // held back by a flight that began again; later it flies on from where it is.
   const now = performance.now()
@@ -225,7 +225,7 @@ watch(() => plegma.active, (active) => {
   if (to && !st.flight && (Math.abs(to.x - st.cam.x) > 0.5 || Math.abs(to.y - st.cam.y) > 0.5 || Math.abs(to.z - st.cam.z) > 0.001)) fly()
   else kick()
 })
-watch(() => [plegma.articles, plegma.ring, plegma.highlight, plegma.hoverStory, plegma.related, plegma.articleLinks, plegma.themeStories], () => kick())
+watch(() => [plegma.articles, plegma.ring, plegma.highlight, plegma.hoverStory, plegma.related, plegma.articleLinks, plegma.themeStories, plegma.themeLanes, plegma.laneDay], () => kick())
 watch(() => prefs.theme, async () => { await nextTick(); readTokens(); kick() })
 watch(reduced, (still) => { if (still) { st.flight = null; const to = targetCamera(); if (to) Object.assign(st.cam, to); plegma.setLanded(true) } kick() })
 onBeforeUnmount(halt)
