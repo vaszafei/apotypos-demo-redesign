@@ -1,5 +1,5 @@
 import type { MaybeRefOrGetter } from 'vue'
-import { STORY_TIME_SHARDS, shardOf } from '~/composables/useStoryTimes'
+import { allOf } from '~/composables/useStoryTimes'
 
 // What the stories of the database say about each outlet: its articles in them, the stories it published first and its articles that copy an earlier article of another outlet
 // (data/story-times and data/story-copies, all the shards, read in the browser). The outlets are those of data/storyDetail, by place. `stories`: the stories with times.
@@ -15,28 +15,25 @@ export const useGroupStories = (outlets: MaybeRefOrGetter<number>, focus?: Maybe
     by.value = null
     mine.value = null
     if (!import.meta.client || !count) return
-    const keys = Array.from({ length: STORY_TIME_SHARDS }, (_, k) => k)
-    const [times, copies] = await Promise.all([Promise.all(keys.map(k => shardOf<number>('story-times', k))), Promise.all(keys.map(k => shardOf<number>('story-copies', k)))])
+    const [times, copies] = await Promise.all([allOf<number>('story-times'), allOf<number>('story-copies')])
     const out = Array.from({ length: count }, (): OutletStories => ({ articles: 0, first: 0, copies: 0, from: new Map() }))
     let n = 0
     const own = new Map<number, FocusStory>()
-    times.forEach((shard, k) => {
-      for (const [id, row] of Object.entries(shard)) {
-        n++
-        const placed = (i: number) => out[row[1 + i * 2]!]
-        for (let i = 0; i < (row.length - 1) / 2; i++) placed(i)!.articles++
-        placed(0)!.first++
-        if (at !== undefined && row.some((v, i) => i % 2 === 1 && v === at)) own.set(Number(id), { led: row[1] === at, from: new Set() })
-        const flat = copies[k]![id] ?? []
-        for (let j = 0; j < flat.length; j += 2) {
-          const of = placed(flat[j]!)!
-          of.copies++
-          const src = row[1 + flat[j + 1]! * 2]!
-          if (row[1 + flat[j]! * 2] === at) own.get(Number(id))?.from.add(src)
-          of.from!.set(src, (of.from!.get(src) ?? 0) + 1)
-        }
+    for (const [id, row] of Object.entries(times)) {
+      n++
+      const placed = (i: number) => out[row[1 + i * 2]!]
+      for (let i = 0; i < (row.length - 1) / 2; i++) placed(i)!.articles++
+      placed(0)!.first++
+      if (at !== undefined && row.some((v, i) => i % 2 === 1 && v === at)) own.set(Number(id), { led: row[1] === at, from: new Set() })
+      const flat = copies[id] ?? []
+      for (let j = 0; j < flat.length; j += 2) {
+        const of = placed(flat[j]!)!
+        of.copies++
+        const src = row[1 + flat[j + 1]! * 2]!
+        if (row[1 + flat[j]! * 2] === at) own.get(Number(id))?.from.add(src)
+        of.from!.set(src, (of.from!.get(src) ?? 0) + 1)
       }
-    })
+    }
     stories.value = n
     mine.value = own
     by.value = out

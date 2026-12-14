@@ -27,6 +27,20 @@ export const shardOf = <T>(folder: string, k: number) => {
   return shards.get(key)! as Promise<Record<string, T[]>>
 }
 
+// data/story-all/<kind>.json: every shard of a kind in one file (scripts/build-story-all.mjs), once. For the pages that read most of the 50 shards.
+const wholes = new Map<string, Promise<Record<string, unknown[]>>>()
+export const allOf = <T>(kind: string) => {
+  if (!wholes.has(kind)) wholes.set(kind, $fetch<Record<string, unknown[]>>(`/data/story-all/${kind}.json`).catch(() => { wholes.delete(kind); return {} }))
+  return wholes.get(kind)! as Promise<Record<string, T[]>>
+}
+// More shards than this are read as the one file of their kind: the files of 50 shards are 150 requests, the files of a kind are 3.
+const SHARDS_AS_ONE = 8
+const tablesOf = (keys: number[]) => {
+  if (keys.length > SHARDS_AS_ONE) return Promise.all([allOf<number>('story-times'), allOf<number>('story-copies'), allOf<[number, number, number[]]>('story-related')])
+  const few = <T>(kind: string) => Promise.all(keys.map(k => shardOf<T>(kind, k))).then(parts => Object.assign({}, ...parts) as Record<string, T[]>)
+  return Promise.all([few<number>('story-times'), few<number>('story-copies'), few<[number, number, number[]]>('story-related')])
+}
+
 export const storyTimesOf = (row: number[] | undefined, titles?: string[], cores?: number[]): StoryTimes | null => {
   if (!row) return null
   const out: StoryTimes = []
@@ -78,9 +92,8 @@ export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
     away.value = new Map()
     if (!import.meta.client || !list.length) return
     const keys = [...new Set(list.map(id => id % STORY_TIME_SHARDS))]
-    const loaded = await Promise.all(keys.map(k => Promise.all([shardOf<number>('story-times', k), shardOf<number>('story-copies', k), shardOf<[number, number, number[]]>('story-related', k)])))
+    const [times, copy, near] = await tablesOf(keys)
     if (toValue(ids) !== list) return
-    const shard = new Map(keys.map((k, i) => [k, loaded[i]!]))
     const out = new Map<number, number[]>()
     const copied = new Map<number, number[]>()
     const inTheme = new Set(list)
@@ -88,7 +101,6 @@ export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
     const outside = new Map<number, number[]>()
     const link = (a: number, b: number) => { const set = linked.get(a) ?? new Set<number>(); set.add(b); linked.set(a, set) }
     for (const id of list) {
-      const [times, copy, near] = shard.get(id % STORY_TIME_SHARDS)!
       for (const [other] of near[String(id)] ?? []) {
         if (other !== id && inTheme.has(other)) { link(id, other); link(other, id) }
         else if (!inTheme.has(other)) outside.set(id, [...(outside.get(id) ?? []), other])
@@ -109,18 +121,16 @@ export const useThemeTimes = (ids: MaybeRefOrGetter<number[]>) => {
 // The titles of the articles of a story (data/story-titles, in the order of data/story-times), loaded once for each shard.
 export const storyTitles = async (id: number) => (await shardOf<string>('story-titles', id % STORY_TIME_SHARDS))[String(id)] ?? null
 
-// The rows of data/story-times and the related stories (data/story-related) of every story, from all the shards (about 0.4 MB), for the lanes of Θέματα (TopicLanes.vue).
+// The rows of data/story-times and the related stories (data/story-related) of every story, from the two files of data/story-all (about 0.4 MB), for the lanes of Θέματα (TopicLanes.vue).
 export const useAllStoryTimes = () => {
   const times = shallowRef(new Map<number, number[]>())
   const related = shallowRef(new Map<number, number[]>())
   if (import.meta.client) {
-    Promise.all(Array.from({ length: STORY_TIME_SHARDS }, (_, k) => Promise.all([shardOf<number>('story-times', k), shardOf<[number, number, number[]]>('story-related', k)]))).then((all) => {
+    Promise.all([allOf<number>('story-times'), allOf<[number, number, number[]]>('story-related')]).then(([rows, near]) => {
       const t = new Map<number, number[]>()
       const r = new Map<number, number[]>()
-      for (const [rows, near] of all) {
-        for (const id in rows) t.set(Number(id), rows[id]!)
-        for (const id in near) r.set(Number(id), near[id]!.map(x => x[0]))
-      }
+      for (const id in rows) t.set(Number(id), rows[id]!)
+      for (const id in near) r.set(Number(id), near[id]!.map(x => x[0]))
       related.value = r
       times.value = t
     })

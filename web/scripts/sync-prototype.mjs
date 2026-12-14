@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { runInNewContext } from 'node:vm'
 import { buildFixtures } from './build-fixtures.mjs'
 import { trimDataDir } from './trim-window.mjs'
+import { writeStoryAll } from './build-story-all.mjs'
 import { buildMessages } from './build-messages.mjs'
 import { writePlegmaLayout } from './build-plegma-layout.mjs'
 
@@ -33,6 +34,9 @@ const fixtureCount = buildFixtures(`${from}data/`, `${to}data/`).length
 
 // The app shows only the days the database covers, the days whose articles have times.
 const trimmed = trimDataDir(`${to}data/`)
+
+// The shards of story-times, story-copies and story-related also as one file each (data/story-all/), for the pages that read most stories.
+writeStoryAll(`${to}data/`)
 
 // The permanent place of every story on the Plegma, as data/plegma.json.
 const placeCount = writePlegmaLayout(`${to}data/stories.json`, `${to}data/plegma.json`)
