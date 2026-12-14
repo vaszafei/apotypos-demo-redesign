@@ -160,7 +160,8 @@ const resize = () => {
 
 // ---- the pointer ----
 useEventListener(window, 'pointermove', pointer.onMove)
-useEventListener(document, 'pointerleave', leave)
+useEventListener(document, 'pointerleave', () => { pointer.forget(); leave() })
+useEventListener(window, 'scroll', pointer.onScroll, { passive: true })
 useEventListener(window, 'click', pointer.onClick)
 // ---- the zoom of the story web ----
 useEventListener(window, 'wheel', zoom.onWheel, { passive: false })

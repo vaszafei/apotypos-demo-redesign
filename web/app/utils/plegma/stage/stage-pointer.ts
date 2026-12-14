@@ -173,7 +173,18 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       if (tipKey === key) show(tip(), e, at())
     }).catch(() => titles.delete(s.id))
   }
+  let last: { clientX: number, clientY: number, pointerType: string } | null = null
+  let scrollFrame = 0
+  const onScroll = () => {
+    if (!last || scrollFrame) return
+    scrollFrame = requestAnimationFrame(() => requestAnimationFrame(() => {
+      scrollFrame = 0
+      if (last) onMove({ ...last, buttons: 0, target: document.elementFromPoint(last.clientX, last.clientY) } as unknown as PointerEvent)
+    }))
+  }
+  const forget = () => { last = null }
   const onMove = (e: PointerEvent) => {
+    last = { clientX: e.clientX, clientY: e.clientY, pointerType: e.pointerType }
     if (!plegma.active || !st.world || e.pointerType === 'touch' || !pointerFine.value || phone.value) return
     // The pointer in a held tooltip: what it tells about stays lit.
     if (tooltip.over) return
@@ -427,5 +438,5 @@ export const createStagePointer = (st: StageState, deps: PointerDeps, core: Stag
       return
     }
   }
-  return { onMove, onClick, leave }
+  return { onMove, onScroll, forget, onClick, leave }
 }
