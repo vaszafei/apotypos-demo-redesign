@@ -13,14 +13,16 @@ const fixtureOf = <T extends object>(route: ReturnType<typeof useRoute>, rules: 
   return { data, status, refresh }
 }
 
+const loaded = (key: string, nuxtApp: ReturnType<typeof useNuxtApp>, ctx: { cause: string }) => (nuxtApp.isHydrating || ctx.cause === 'initial' ? nuxtApp.payload.data[key] : undefined)
+
 // The page waits for the fixture (it is prerendered with it).
 // `pick` keeps only what the page reads: the page payload carries the picked part, not the whole file. It has its own key (`as`), so a page that needs the whole file does not get the picked one from the cache.
 export const useFixture = async <T extends object, P extends object = T>(key: string, rules: FixtureRules<P> = {}, pick?: { as: string, transform: (body: T) => P }) => {
   const route = useRoute()
-  return fixtureOf<P>(route, rules, await useFetch(`/data/${key}.json`, { key: `fixture:${pick?.as ?? key}`, transform: pick?.transform as ((body: any) => any) | undefined }))
+  return fixtureOf<P>(route, rules, await useFetch(`/data/${key}.json`, { key: `fixture:${pick?.as ?? key}`, dedupe: 'defer', getCachedData: loaded, transform: pick?.transform as ((body: any) => any) | undefined }))
 }
 
 // A page that is drawn in the browser only (ClientOnly) does not wait: the status is 'loading' until the fixture is there.
 // `immediate: false` waits for refresh(): a fixture that a page needs only after the first ones are in does not share the connection with them.
 export const useFixtureLazy = <T extends object>(key: string, rules: FixtureRules<T> = {}, options: { immediate?: boolean } = {}) =>
-  fixtureOf(useRoute(), rules, useLazyFetch<T>(`/data/${key}.json`, { key: `fixture:${key}`, ...options }))
+  fixtureOf(useRoute(), rules, useLazyFetch<T>(`/data/${key}.json`, { key: `fixture:${key}`, dedupe: 'defer', getCachedData: loaded, ...options }))

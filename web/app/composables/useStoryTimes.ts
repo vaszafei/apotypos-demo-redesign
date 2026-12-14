@@ -21,7 +21,7 @@ const clock = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Athens', hour
 export const athensClock = (minute: number) => clock.format(new Date(minute * 60000))
 
 const shards = new Map<string, Promise<Record<string, unknown[]>>>()
-const shardOf = <T>(folder: string, k: number) => {
+export const shardOf = <T>(folder: string, k: number) => {
   const key = `${folder}/${k}`
   if (!shards.has(key)) shards.set(key, $fetch<Record<string, unknown[]>>(`/data/${key}.json`).catch(() => { shards.delete(key); return {} }))
   return shards.get(key)! as Promise<Record<string, T[]>>

@@ -1,5 +1,5 @@
 import type { MaybeRefOrGetter } from 'vue'
-import { STORY_TIME_SHARDS } from '~/composables/useStoryTimes'
+import { STORY_TIME_SHARDS, shardOf } from '~/composables/useStoryTimes'
 
 // What the stories of the database say about each outlet: its articles in them, the stories it published first and its articles that copy an earlier article of another outlet
 // (data/story-times and data/story-copies, all the shards, read in the browser). The outlets are those of data/storyDetail, by place. `stories`: the stories with times.
@@ -15,9 +15,8 @@ export const useGroupStories = (outlets: MaybeRefOrGetter<number>, focus?: Maybe
     by.value = null
     mine.value = null
     if (!import.meta.client || !count) return
-    const get = (folder: string, k: number) => $fetch<Record<string, number[]>>(`/data/${folder}/${k}.json`).catch(() => ({} as Record<string, number[]>))
     const keys = Array.from({ length: STORY_TIME_SHARDS }, (_, k) => k)
-    const [times, copies] = await Promise.all([Promise.all(keys.map(k => get('story-times', k))), Promise.all(keys.map(k => get('story-copies', k)))])
+    const [times, copies] = await Promise.all([Promise.all(keys.map(k => shardOf<number>('story-times', k))), Promise.all(keys.map(k => shardOf<number>('story-copies', k)))])
     const out = Array.from({ length: count }, (): OutletStories => ({ articles: 0, first: 0, copies: 0, from: new Map() }))
     let n = 0
     const own = new Map<number, FocusStory>()
