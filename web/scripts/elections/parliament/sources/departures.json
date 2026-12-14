@@ -1,0 +1,1137 @@
+{
+ "events": [
+  {
+   "date": "2024-01-25",
+   "kind": "resigned",
+   "person": "Μιλτιάδης Βαρβιτσιώτης (Miltiadis Varvitsiotis)",
+   "group": "ND",
+   "constituency": "Western Athens (Δυτικός Τομέας Αθηνών)",
+   "replacedBy": "Δημήτρης Καλογερόπουλος (Dimitris Kalogeropoulos)",
+   "reason": "Resigned to move to the private sector; date derived from 'last Thursday' in a 29 Jan 2024 article",
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/590832/orkistike-o-dimitris-kalogeropoulos-sti-thesi-tou-varvitsioti/",
+     "published": "2024-01-29"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-29",
+   "kind": "sworn-in",
+   "person": "Δημήτρης Καλογερόπουλος (Dimitris Kalogeropoulos)",
+   "group": "ND",
+   "constituency": "Western Athens",
+   "replacedBy": null,
+   "reason": "First runner-up; replaces Varvitsiotis; religious oath in plenary",
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/590832/orkistike-o-dimitris-kalogeropoulos-sti-thesi-tou-varvitsioti/",
+     "published": "2024-01-29"
+    }
+   ]
+  },
+  {
+   "date": "2024-05-20",
+   "kind": "other",
+   "person": "Ιωάννης Γιάτσιος (Ioannis Giatsios)",
+   "group": "ND",
+   "constituency": "Grevena",
+   "replacedBy": "Αθανάσιος Σταυρόπουλος (Athanasios Stavropoulos)",
+   "reason": "Lost seat: Electoral Court (Εκλογοδικείο) upheld objection by fellow ND candidate Stavropoulos (incompatibility, ANKO board membership not resigned in time). Stavropoulos oath date NOT found",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/420145/xanei-tin-edra-tou-o-vouleftis-grevenon-tis-nd-ioannis-giatsos",
+     "published": "2024-05-20"
+    }
+   ]
+  },
+  {
+   "date": null,
+   "kind": "sworn-in",
+   "person": "Αθανάσιος Σταυρόπουλος (Athanasios Stavropoulos)",
+   "group": "ND",
+   "constituency": "Grevena",
+   "replacedBy": null,
+   "reason": "Takes the Grevena seat after Giatsios was unseated by the Electoral Court on 2024-05-20; oath date not found (not confirmed by any page I opened)",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/420145/xanei-tin-edra-tou-o-vouleftis-grevenon-tis-nd-ioannis-giatsos",
+     "published": "2024-05-20"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-10",
+   "kind": "resigned",
+   "person": "Όθων Ηλιόπουλος (Othon Iliopoulos)",
+   "group": "SYRIZA",
+   "constituency": "Epikrateias (state list)",
+   "replacedBy": "Πόπη Τσαπανίδου (Popi Tsapanidou)",
+   "reason": "Resigned citing research work abroad and asked that the seat go to leader Kasselakis; Kasselakis could not take it (5 runners-up ahead of him would have had to resign); resignation announced in plenary Wed 2024-08-28",
+   "sources": [
+    {
+     "publisher": "SKAI",
+     "url": "https://www.skai.gr/news/politics/syriza-paraitithike-o-othon-iliopoulos",
+     "published": "2024-08-10"
+    },
+    {
+     "publisher": "ProtoThema English",
+     "url": "https://en.protothema.gr/2024/08/26/parliament-iliopoulos-resignation-to-be-discussed-in-the-plenary-on-wednesday-tsapanidou-and-those-next-in-line/",
+     "published": "2024-08-26"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-30",
+   "kind": "sworn-in",
+   "person": "Πόπη Τσαπανίδου (Popi Tsapanidou)",
+   "group": "SYRIZA",
+   "constituency": "Epikrateias",
+   "replacedBy": null,
+   "reason": "First runner-up on SYRIZA state list; replaces Iliopoulos. Date DERIVED: a 27 Aug 2024 article says she will be sworn in 'on Friday' (=30 Aug); not confirmed by an oath report",
+   "sources": [
+    {
+     "publisher": "alfavita.gr",
+     "url": "https://www.alfavita.gr/politiki/455392_tsapanidoy-apodehtike-tin-edra-toy-syriza-sti-boyli",
+     "published": "2024-08-27"
+    },
+    {
+     "publisher": "iefimerida.gr (English)",
+     "url": "https://www.iefimerida.gr/english/tsapanidou-be-sworn-syriza-state-deputy",
+     "published": "2024-08-27"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "resigned",
+   "person": "Γιώργος Αποστολάκης (Giorgos Apostolakis)",
+   "group": "Niki",
+   "constituency": "Epikrateias (state list)",
+   "replacedBy": "Αθανάσιος Ρακοβαλής (Athanasios Rakovalis, first runner-up)",
+   "reason": "Resignation letter to Speaker Tasoulas announced in plenary Mon 2024-12-02 (letter date itself unknown). Rakovalis oath/date NOT confirmed",
+   "sources": [
+    {
+     "publisher": "thetoc.gr",
+     "url": "https://www.thetoc.gr/politiki/article/niki-paraitithike-o-bouleutis-tou-kommatos-giorgos-apostolakis/",
+     "published": "2024-12-02"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-16",
+   "kind": "resigned",
+   "person": "Κωνσταντίνος Τασούλας (Konstantinos Tasoulas)",
+   "group": "ND",
+   "constituency": "Ioannina",
+   "replacedBy": "Γιώργος Αμυράς (Giorgos Amyras)",
+   "reason": "Resigned as MP and Speaker after being nominated for President of the Republic; announced in plenary 2025-01-16. Amyras oath date NOT confirmed",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1588866/vouli-anakoinothike-stin-olomeleia-i-paraitisi-tasoula-apo-to-vouleutiko-axioma/",
+     "published": "2025-01-16"
+    },
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1588049/giorgos-amuras-epistrefei-sti-vouli-tha-lavei-ti-vouleutiki-edra-tou-konstadinou-tasoula",
+     "published": "2025-01-15"
+    }
+   ]
+  },
+  {
+   "date": null,
+   "kind": "sworn-in",
+   "person": "Γιώργος Αμυράς (Giorgos Amyras)",
+   "group": "ND",
+   "constituency": "Ioannina",
+   "replacedBy": null,
+   "reason": "First runner-up; takes Tasoulas's seat; oath date not found",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1588049/giorgos-amuras-epistrefei-sti-vouli-tha-lavei-ti-vouleutiki-edra-tou-konstadinou-tasoula",
+     "published": "2025-01-15"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "other",
+   "person": "Βασίλης Στίγκας (Vasilis Stigkas)",
+   "group": "Spartiates (group status at that date not confirmed)",
+   "constituency": "not recorded",
+   "replacedBy": null,
+   "reason": "Election annulled by Special Highest Court (hidden party leader Kasidiaris, deceiving voters); seat stays VACANT, no replacement (Parliament runs with 297)",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1652608/to-eklogodikeio-apofasise-gia-tous-spartiates-treis-vouleutes-hanoun-tis-edres-tous-anamesa-tous-kai-o-stigas",
+     "published": "2025-06-10"
+    },
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/ellada/story/480946/ektos-voulis-treis-vouleftes-ton-spartiaton-me-297-tha-leitourgei-to-soma",
+     "published": "2025-06-10"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "other",
+   "person": "Πέτρος Δημητριάδης (Petros Dimitriadis)",
+   "group": "Spartiates (group status not confirmed)",
+   "constituency": "not recorded",
+   "replacedBy": null,
+   "reason": "Same Special Court ruling; seat vacant",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1652608/to-eklogodikeio-apofasise-gia-tous-spartiates-treis-vouleutes-hanoun-tis-edres-tous-anamesa-tous-kai-o-stigas",
+     "published": "2025-06-10"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "other",
+   "person": "Αλέξανδρος Ζερβέας (Alexandros Zerveas)",
+   "group": "Spartiates (group status not confirmed)",
+   "constituency": "not recorded",
+   "replacedBy": null,
+   "reason": "Same Special Court ruling; seat vacant",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1652608/to-eklogodikeio-apofasise-gia-tous-spartiates-treis-vouleutes-hanoun-tis-edres-tous-anamesa-tous-kai-o-stigas",
+     "published": "2025-06-10"
+    }
+   ]
+  },
+  {
+   "date": "2025-08-21",
+   "kind": "died",
+   "person": "Απόστολος Βεσυρόπουλος (Apostolos Vesyropoulos)",
+   "group": "ND",
+   "constituency": "Imathia",
+   "replacedBy": "Στεργιανή (Στέλλα) Αραμπατζή (Stergiani 'Stella' Arampatzi)",
+   "reason": "Cardiac arrest at Kalogria beach, Sithonia, aged 59; was ND parliamentary group secretary",
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/1063863/pethane-o-apostolos-vesyropoulos-meta-tin-anakopi-pou-ypesti/",
+     "published": "2025-08-21"
+    }
+   ]
+  },
+  {
+   "date": "2025-08-28",
+   "kind": "sworn-in",
+   "person": "Στεργιανή (Στέλλα) Αραμπατζή (Stergiani 'Stella' Arampatzi)",
+   "group": "ND",
+   "constituency": "Imathia",
+   "replacedBy": null,
+   "reason": "First runner-up on ND Imathia list; replaces Vesyropoulos; oath right after a minute of silence (SKAI 2025-08-28)",
+   "sources": [
+    {
+     "publisher": "SKAI",
+     "url": "https://www.skai.gr/news/politics/vouli-enos-leptou-sigi-gia-ton-apostolo-vesyropoulo-orkisthike-i-stella-arampatzi",
+     "published": "2025-08-28"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "resigned",
+   "person": "Αλέξης Τσίπρας (Alexis Tsipras)",
+   "group": "SYRIZA",
+   "constituency": "Piraeus A (Α΄ Πειραιώς, per ProtoThema)",
+   "replacedBy": "Θοδωρής Δρίτσας (Thodoris Dritsas)",
+   "reason": "Resigned by letter to Speaker Kaklamanis just before the new session; first ex-PM to resign seat since 1974; later founded ELAS",
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1621835/paraitithike-o-tsipras-apo-vouleutis/",
+     "published": "2025-10-06"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-08",
+   "kind": "sworn-in",
+   "person": "Θοδωρής Δρίτσας (Thodoris Dritsas)",
+   "group": "SYRIZA (sworn as first SYRIZA runner-up); expected same day to join Nea Aristera group",
+   "constituency": "Piraeus A",
+   "replacedBy": null,
+   "reason": "Replaces Tsipras; ProtoThema 2025-10-08 11:10 says he is expected to declare membership of the Nea Aristera group",
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1707376/o-dritsas-orkistike-vouleutis-pire-tin-edra-tsipra/",
+     "published": "2025-10-08"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-13",
+   "kind": "resigned",
+   "person": "Οδυσσέας Κωνσταντινόπουλος (Odysseas Konstantinopoulos)",
+   "group": "independent (expelled from PASOK group 2026-03-12)",
+   "constituency": "Arcadia",
+   "replacedBy": "Βαγγέλης Γιαννακούρας (Vangelis Giannakouras)",
+   "reason": "Handed the seat back to PASOK hours after expulsion from the PASOK group; CNN article dated 2026-03-13 08:04",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/523754/paradidei-tin-edra-sto-pasok-o-odysseas-konstantinopoulos",
+     "published": "2026-03-13"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-23",
+   "kind": "sworn-in",
+   "person": "Βαγγέλης Γιαννακούρας (Vangelis Giannakouras)",
+   "group": "PASOK",
+   "constituency": "Arcadia",
+   "replacedBy": null,
+   "reason": "Replaces Konstantinopoulos; PASOK back to 32 MPs. Date = article date (powergame 2026-03-23 09:17 UTC); oath day itself not separately confirmed",
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/1324218/pasok-vouleftis-arkadias-orkistike-o-vangelis-giannakouras/",
+     "published": "2026-03-23"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-29",
+   "kind": "died",
+   "person": "Νίκος Ταγαράς (Nikos Tagaras)",
+   "group": "ND",
+   "constituency": "Corinthia",
+   "replacedBy": "Κωνσταντίνος Κόλλιας (Konstantinos Kollias)",
+   "reason": "Died aged 70 after cancer; deputy minister of Environment and Energy",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/536217/to-antio-tou-politikoy-kosmou-sto-niko-tagara-pethane-se-ilikia-70-eton",
+     "published": "2026-05-30"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-05",
+   "kind": "sworn-in",
+   "person": "Κωνσταντίνος Κόλλιας (Konstantinos Kollias)",
+   "group": "ND",
+   "constituency": "Corinthia",
+   "replacedBy": null,
+   "reason": "Replaces Tagaras; oath in plenary Fri 5 June 2026",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/537194/orkistike-vouleftis-o-konstantinos-kollias-sti-thesi-tou-nikou-tagara",
+     "published": "2026-06-05"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "kind": "resigned",
+   "person": "Έφη Αχτσιόγλου (Efi Achtsioglou)",
+   "group": "Nea Aristera (group dissolved the same day; she was in the group until then)",
+   "constituency": "West Athens",
+   "replacedBy": "Γιάννης Δραγασάκης (Giannis Dragasakis)",
+   "reason": "Announced resignation of seat with the Nea Aristera exodus on 2 June; the resignation letter to Kaklamanis was reported on 5 June. Later joined ELAS",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/536595/paraitithike-apo-vouleftis-i-efi-axtsioglou-ti-anaferei-stin-epistoli-tis",
+     "published": "2026-06-02"
+    },
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/537206/epistoli-paraitisis-tis-efis-axtsioglou-ston-proedro-tis-voulis-tin-diadexetai-o-g-dragasakis",
+     "published": "2026-06-05"
+    },
+    {
+     "publisher": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/politics/2118203/nea-aristera-apochoroyn-epta-voyleytes-kai-synolika-150-stelechi-dialyetai-i-k-o/",
+     "published": "2026-06-02"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "sworn-in",
+   "person": "Γιάννης Δραγασάκης (Giannis Dragasakis)",
+   "group": "SYRIZA at oath, independent within hours (40th independent)",
+   "constituency": "West Athens",
+   "replacedBy": null,
+   "reason": "Replaces Achtsioglou; civil oath Monday 2026-06-08",
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1742151/giannis-dragasakis-orkistike-vouleutis-me-ton-suriza-anamenetai-i-anexartitopoiisi-tou-eikones/",
+     "published": "2026-06-08"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-04",
+   "kind": "resigned",
+   "person": "Γιώργος Καραμέρος (Giorgos Karameros)",
+   "group": "SYRIZA",
+   "constituency": "East Attica",
+   "replacedBy": "Μυρτώ Κοροβέση (Myrto Korovesi) after first runner-up Christos Spirtzis declined",
+   "reason": "Announced resignation of seat and party 2026-07-04 (formal letter to Speaker expected end of that week); backs Tsipras/ELAS; on ELAS first list 2026-11-29",
+   "sources": [
+    {
+     "publisher": "aftodioikisi.gr",
+     "url": "https://www.aftodioikisi.gr/politiki/paraiteitai-apo-voyleytis-o-giorgos-karameros-epistrefei-tin-edra-ston-syriza/",
+     "published": "2026-07-04"
+    },
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1756356/suriza-karaboles-meta-tin-paraitisi-karamerou-o-spirtzis-anamenetai-na-pei-ohi-stin-edra-erhetai-i-korovesi/",
+     "published": "2026-07-04"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "kind": "sworn-in",
+   "person": "Μυρτώ Κοροβέση (Myrto Korovesi)",
+   "group": "SYRIZA at oath, independent shortly after (she had left SYRIZA with Kasselakis to the Democrats); joined PASOK group 2026-10-21",
+   "constituency": "East Attica",
+   "replacedBy": null,
+   "reason": "Second runner-up (Spirtzis declined); replaces Karameros; religious oath Wed 2026-07-15 (athens-times.com; second source SKAI 2026-07-28 says 'sworn a few days earlier')",
+   "sources": [
+    {
+     "publisher": "Athens Times",
+     "url": "https://athens-times.com/myrto-korovesi-sworn-in-as-syriza-mp-to-become-independent/",
+     "published": "2026-07-15"
+    },
+    {
+     "publisher": "SKAI",
+     "url": "https://www.skai.gr/news/politics/myrto-korovesi-apoxorei-apo-tous-dimokrates-tou-stefanou-kasselaki",
+     "published": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "kind": "resigned",
+   "person": "Κατερίνα Νοτοπούλου (Katerina Notopoulou)",
+   "group": "SYRIZA",
+   "constituency": "Thessaloniki A",
+   "replacedBy": "Γιάννης Αμανατίδης (Giannis Amanatidis)",
+   "reason": "Resigned seat and SYRIZA membership 2026-07-08, support for Tsipras; later joined ELAS",
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1758796/katerina-notopoulou-paradidei-tin-edra-ston-syriza-stirizei-tsipra/",
+     "published": "2026-07-08"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "kind": "sworn-in",
+   "person": "Γιάννης Αμανατίδης (Giannis Amanatidis)",
+   "group": "SYRIZA",
+   "constituency": "Thessaloniki A",
+   "replacedBy": null,
+   "reason": "Replaces Notopoulou. Date DERIVED: iefimerida 2026-07-15 says he was sworn 'last Friday' (=10 July); elected SYRIZA group secretary 15 July",
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/1387929/syriza-exelegi-grammateas-ko-o-amanatidis-poies-einai-oi-epomenes-esokommatikes-maches/",
+     "published": "2026-07-15"
+    },
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/giannis-amanatidis-neos-grammateas-ko-syriza",
+     "published": "2026-07-15"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "kind": "resigned",
+   "person": "Συμεών Κεδίκογλου (Symeon Kedikoglou)",
+   "group": "SYRIZA",
+   "constituency": "Evia",
+   "replacedBy": "Θεοδώρα Ακριώτου (Theodora Akriotou)",
+   "reason": "Announced intention 2026-07-13 (joining ELAS); ProtoThema English reports the resignation of the seat on 2026-07-20 (formal letter date not separately confirmed)",
+   "sources": [
+    {
+     "publisher": "Naftemporiki",
+     "url": "https://www.naftemporiki.gr/politics/2136846/syriza-paraiteitai-apo-voyleytis-o-symeon-kedikogloy-syntassetai-me-tin-elas-toy-alexi-tsipra/",
+     "published": "2026-07-13"
+    },
+    {
+     "publisher": "ProtoThema English",
+     "url": "https://en.protothema.gr/2026/07/20/syriza-symeon-kedikoglou-resigns-his-parliamentary-seat/",
+     "published": "2026-07-20"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "kind": "resigned",
+   "person": "Βασίλης Κόκκαλης (Vasilis Kokkalis)",
+   "group": "SYRIZA",
+   "constituency": "Larissa",
+   "replacedBy": "Ιωάννης Καρυπίδης (Ioannis Karipidis; also spelled Καριπίδης)",
+   "reason": "Resigned and handed seat back to SYRIZA; later on ELAS first list 2026-11-29",
+   "sources": [
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/paraitithike-apo-tin-ko-toy-syriza-o-basilis-kokkalis-paradidei-tin-edra-toy",
+     "published": "2026-07-17"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "kind": "sworn-in",
+   "person": "Θεοδώρα Ακριώτου (Theodora Akriotou)",
+   "group": "SYRIZA",
+   "constituency": "Evia",
+   "replacedBy": null,
+   "reason": "Replaces Kedikoglou; political oath; SYRIZA group 11 after oath (iefimerida/dnews 2026-07-24 09:35)",
+   "sources": [
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/syriza-boyli-orkistikan-akriotoy-karipidis",
+     "published": "2026-07-24"
+    },
+    {
+     "publisher": "aftodioikisi.gr",
+     "url": "https://www.aftodioikisi.gr/politiki/orkistikan-voyleytes-akriotoy-kai-karipidis-sti-thesi-ton-kedikogloy-kai-kokkali/",
+     "published": "2026-07-24"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "kind": "sworn-in",
+   "person": "Ιωάννης Καρυπίδης (Ioannis Karipidis)",
+   "group": "SYRIZA",
+   "constituency": "Larissa",
+   "replacedBy": null,
+   "reason": "Replaces Kokkalis; chairman of Elassona municipal council; sworn same plenary as Akriotou",
+   "sources": [
+    {
+     "publisher": "aftodioikisi.gr",
+     "url": "https://www.aftodioikisi.gr/politiki/orkistikan-voyleytes-akriotoy-kai-karipidis-sti-thesi-ton-kedikogloy-kai-kokkali/",
+     "published": "2026-07-24"
+    },
+    {
+     "publisher": "dnews.gr",
+     "url": "https://www.dnews.gr/eidhseis/politikes-eidhseis/601532/syriza-orkistikan-oi-antikatastates-ton-kedikolgou-kokkali",
+     "published": "2026-07-24"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "kind": "resigned",
+   "person": "Χάρης Μαμουλάκης (Charis Mamoulakis)",
+   "group": "independent (left SYRIZA group 2026-07-15)",
+   "constituency": "Heraklion",
+   "replacedBy": "Σωκράτης Βαρδάκης (Sokratis Vardakis, first runner-up)",
+   "reason": "Resigned seat Monday 2026-10-19 to join ELAS; SYRIZA had asked 14 ex-members to hand back seats",
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1808175/paraitithike-apo-vouleutis-o-haris-mamoulakis/",
+     "published": "2026-10-19"
+    },
+    {
+     "publisher": "lykavitos.gr",
+     "url": "https://www.lykavitos.gr/news/politics/paraitithike-apo-vouleytis-o-xaris-mamoulakis",
+     "published": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "date": null,
+   "kind": "sworn-in",
+   "person": "Σωκράτης Βαρδάκης (Sokratis Vardakis)",
+   "group": "SYRIZA (expected to keep the seat in the SYRIZA group)",
+   "constituency": "Heraklion",
+   "replacedBy": null,
+   "reason": "Replaces Mamoulakis; oath date NOT found. A 2026-10-29 parapolitika article already says Vardakis 'succeeded' Mamoulakis, so sworn between 19 and 29 Oct 2026 (inferred)",
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1813454/karaboles-sta-edrana-tis-voulis-paraitiseis-anexartiton-vouleuton-gia-na-pane-stin-elas-tou-tsipra-pos-vgainei-kerdismenos-o-suriza",
+     "published": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "kind": "resigned",
+   "person": "Διονύσης Καλαματιανός (Dionysis Kalamatianos)",
+   "group": "independent (left SYRIZA group 2026-07-17)",
+   "constituency": "Ilia",
+   "replacedBy": "Ζωή Αναστασοπούλου (Zoi Anastasopoulou)",
+   "reason": "Announced 2026-10-23 (CNN 09:48) that he files resignation to join ELAS; ERT: letter formally filed four days after the announcement, i.e. ~27 Oct 2026",
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/558350/paraiteitai-o-dionysis-kalamatianos-apo-vouleftis",
+     "published": "2026-10-23"
+    },
+    {
+     "publisher": "ERTnews",
+     "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/vouli-paraitithike-apo-vouleytis-o-dionysis-kalamatianos/",
+     "published": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "resigned",
+   "person": "Μιλτιάδης (Μίλτος) Ζαμπάρας (Miltiadis Zamparas)",
+   "group": "independent (left SYRIZA group 2026-07-17)",
+   "constituency": "Aitoloakarnania",
+   "replacedBy": "Γιώργος Βαρεμένος (Giorgos Varemenos)",
+   "reason": "Resigned Thursday 2026-10-29 to join ELAS",
+   "sources": [
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1813454/karaboles-sta-edrana-tis-voulis-paraitiseis-anexartiton-vouleuton-gia-na-pane-stin-elas-tou-tsipra-pos-vgainei-kerdismenos-o-suriza",
+     "published": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "sworn-in",
+   "person": "Ζωή Αναστασοπούλου (Zoi Anastasopoulou)",
+   "group": "SYRIZA (group rises to 12)",
+   "constituency": "Ilia",
+   "replacedBy": null,
+   "reason": "Replaces Kalamatianos; political oath 2 Nov 2026",
+   "sources": [
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/orkomosia-dyo-neon-boyleyton",
+     "published": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "sworn-in",
+   "person": "Γιώργος Βαρεμένος (Giorgos Varemenos)",
+   "group": "independent (sent letter of independence immediately; Nea Aristera-affiliated)",
+   "constituency": "Aitoloakarnania",
+   "replacedBy": null,
+   "reason": "Replaces Zamparas (per parapolitika 2026-10-29; iefimerida does not say which seat went to whom)",
+   "sources": [
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/orkomosia-dyo-neon-boyleyton",
+     "published": "2026-11-02"
+    },
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1813454/karaboles-sta-edrana-tis-voulis-paraitiseis-anexartiton-vouleuton-gia-na-pane-stin-elas-tou-tsipra-pos-vgainei-kerdismenos-o-suriza",
+     "published": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "resigned",
+   "person": "Ανδρέας Παναγιωτόπουλος (Andreas Panagiotopoulos)",
+   "group": "independent (left SYRIZA group 2026-07-14)",
+   "constituency": "Achaia",
+   "replacedBy": "Γιώργος Κυριακόπουλος (Giorgos Kyriakopoulos, first SYRIZA runner-up)",
+   "reason": "Resignation letter to Speaker under Rules art. 5 par. 1, reported 2026-11-10; joins ELAS",
+   "sources": [
+    {
+     "publisher": "SKAI",
+     "url": "https://www.skai.gr/news/politics/andreas-panagiotopoulos-epistoli-paraitisis-ston-nikita-kaklamani",
+     "published": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "date": null,
+   "kind": "sworn-in",
+   "person": "Γιώργος Κυριακόπουλος (Giorgos Kyriakopoulos)",
+   "group": "SYRIZA expected",
+   "constituency": "Achaia",
+   "replacedBy": null,
+   "reason": "Expected replacement of Panagiotopoulos; oath NOT confirmed (may still be pending on 2026-12-09)",
+   "sources": [
+    {
+     "publisher": "SKAI",
+     "url": "https://www.skai.gr/news/politics/andreas-panagiotopoulos-epistoli-paraitisis-ston-nikita-kaklamani",
+     "published": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "resigned",
+   "person": "Γιώργος Ψυχογιός (Giorgos Psychogios)",
+   "group": "independent (left SYRIZA group 2026-07-14)",
+   "constituency": "Corinthia",
+   "replacedBy": "Έλενα Κονομόδη (Elena Konomodi, second in line; already joined PASOK) if first runner-up declines",
+   "reason": "Submitted resignation Friday 2026-11-20 (newsit 2026-11-21); on ELAS first list; replacement not confirmed",
+   "sources": [
+    {
+     "publisher": "newsit.gr",
+     "url": "https://www.newsit.gr/politikh/kinoumeni-ammos-i-vouli-meta-tis-diadoxikes-paraitiseis-o-syriza-xanei-edres-to-pasok-kerdizei-kai-o-tsipras-anakateyei-tin-trapoula/4827572/",
+     "published": "2026-11-21"
+    },
+    {
+     "publisher": "Magnesia News",
+     "url": "https://magnesianews.gr/ellada/poioi-paredosan-tis-edres-toys-gia-ton-tsipra-kai-poioi-kratoyn-akomi-anoichta-ta-chartia-toys.html",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "resigned",
+   "person": "Αλέξανδρος Μεϊκόπουλος (Alexandros Meikopoulos)",
+   "group": "independent (left SYRIZA group 2026-07-15)",
+   "constituency": "Magnesia",
+   "replacedBy": "Μαρίνα Χρυσοβελώνη (Marina Chrysovelloni) if first runner-up Katerina Papanatsiou declines",
+   "reason": "Resignation letter to Speaker 2026-12-08; replacement not yet sworn as far as found; heading to ELAS",
+   "sources": [
+    {
+     "publisher": "thetoc.gr",
+     "url": "https://www.thetoc.gr/politiki/article/paraitithike-apo-bouleutis-o-alexandros-meikopoulos---poia-anamenetai-na-parei-tin-edra-tou",
+     "published": "2026-12-08"
+    },
+    {
+     "publisher": "parapolitika.gr",
+     "url": "https://www.parapolitika.gr/politiki/article/1813454/karaboles-sta-edrana-tis-voulis-paraitiseis-anexartiton-vouleuton-gia-na-pane-stin-elas-tou-tsipra-pos-vgainei-kerdismenos-o-suriza",
+     "published": "2026-10-29"
+    }
+   ]
+  }
+ ],
+ "groupEvents": [
+  {
+   "date": "2023-08-31",
+   "kind": "expelled",
+   "title": "Spartiates leader Stigkas expels MPs Katsivardas, Dimitrokallis, Kontis from the group (later reversed)",
+   "people": [
+    "Χαράλαμπος Κατσιβαρδάς",
+    "Ιωάννης Δημητροκάλλης",
+    "Γιάννης Κόντης"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/379941/treis-vouleftes-diegrapse-o-stigkas-ton-spartiaton",
+     "published": "2023-08-31"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-03",
+   "kind": "mass-exit",
+   "title": "Spartiates: Floros leaves the group (after Manousos left 2023-09-02); group down to 7 for a time",
+   "people": [
+    "Κωνσταντίνος Φλώρος (Larissa)",
+    "Γιώργος Μανούσος"
+   ],
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1408419/spartiates-anexartitopoiithike-o-vouleutis-floros-i-epistoli-ston-proedro-tis-voulis/",
+     "published": "2023-09-03"
+    }
+   ]
+  },
+  {
+   "date": "2023-10-11",
+   "kind": "expelled",
+   "title": "Plefsi Eleftherias expels Michalis Chourdakis (Thessaloniki A) from its group",
+   "people": [
+    "Μιχάλης Χουρδάκης"
+   ],
+   "sources": [
+    {
+     "publisher": "in.gr",
+     "url": "https://www.in.gr/2023/11/13/politics/epikairotita/oi-pente-vouleytes-pou-exoun-aneksartitopoiithei/",
+     "published": "2023-11-13"
+    }
+   ]
+  },
+  {
+   "date": "2023-10-31",
+   "kind": "expelled",
+   "title": "Plefsi Eleftherias: Areti Papaioannou (Thessaloniki B) leaves group (letter 31 Oct, read in plenary 1 Nov 2023); group down to 6",
+   "people": [
+    "Αρετή Παπαϊωάννου"
+   ],
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1430625/mulos-to-komma-tis-konstadopoulou-anakoinothike-sti-vouli-i-anexartitopoiisi-tis-papaioannou/",
+     "published": "2023-11-01"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-13",
+   "kind": "expelled",
+   "title": "SYRIZA expels Euclid Tsakalotos and Peti Perka from its group (SYRIZA 45 MPs)",
+   "people": [
+    "Ευκλείδης Τσακαλώτος",
+    "Πέτη Πέρκα"
+   ],
+   "sources": [
+    {
+     "publisher": "in.gr",
+     "url": "https://www.in.gr/2023/11/13/politics/epikairotita/oi-pente-vouleytes-pou-exoun-aneksartitopoiithei/",
+     "published": "2023-11-13"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-23",
+   "kind": "mass-exit",
+   "title": "9 MPs leave the SYRIZA group (Achtsioglou, Charitsis, Iliopoulos, Tzanakopoulos, Fotiou, Tzoufi, Zeybek, Ozgur, Anagnostopoulou); SYRIZA drops to 36",
+   "people": [
+    "Έφη Αχτσιόγλου",
+    "Αλέξης Χαρίτσης",
+    "Νάσος Ηλιόπουλος",
+    "Δημήτρης Τζανακόπουλος",
+    "Θεανώ Φωτίου",
+    "Μερόπη Τζούφη",
+    "Χουσεΐν Ζεϊμπέκ",
+    "Φερχάτ Οζγκιούρ",
+    "Σία Αναγνωστοπούλου"
+   ],
+   "sources": [
+    {
+     "publisher": "tanea.gr",
+     "url": "https://www.tanea.gr/2023/11/23/politics/ragdaies-ekselikseis-ston-syriza-apoxorise-i-omada-axtsioglou-to-keimeno-tis-eksodou/",
+     "published": "2023-11-23"
+    },
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/allaxe-i-boyli-pos-diamorfonetai-meta-tis-apohoriseis-apo-syriza-spartiates-kai-pleysi",
+     "published": "2023-11-23"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "group-formed",
+   "title": "Nea Aristera parliamentary group formed (11 MPs: the 9 plus Tsakalotos and Perka); letter to Speaker 4-5 Dec, name presented 4 Dec at Serafeio, chair Alexis Charitsis",
+   "people": [
+    "the 11 above"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/394926/vouli-epistoli-ton-11-gia-sygkrotisi-neas-koinovouleftikis-omadas",
+     "published": "2023-12-05"
+    },
+    {
+     "publisher": "tanea.gr",
+     "url": "https://www.tanea.gr/2023/12/04/politics/nea-aristera-nar-to-onoma-ton-11/amp/",
+     "published": "2023-12-04"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-25",
+   "kind": "mass-exit",
+   "title": "Spartiates: Katsivardas leaves the group (10 MPs left)",
+   "people": [
+    "Χαράλαμπος Κατσιβαρδάς"
+   ],
+   "sources": [
+    {
+     "publisher": "tanea.gr",
+     "url": "https://www.tanea.gr/2024/01/25/politics/parliament/aneksartitopoiithike-apo-tous-spartiates-o-katsivardas/",
+     "published": "2024-01-25"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-05",
+   "kind": "mass-exit",
+   "title": "Spartiates: Manousos and Dimitrokallis leave the group after prosecution of the 11 MPs (announced in Parliament 5 Apr 2024)",
+   "people": [
+    "Γιώργος Μανούσος",
+    "Γιάννης Δημητροκάλλης"
+   ],
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/632523/spartiates-anexartitopoiithikan-oi-manousos-kai-dimitrokallis/",
+     "published": "2024-04-05"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "expelled",
+   "title": "Elliniki Lysi: Epikrateias MP Pavlos Sarakis put outside the group (party left with 11)",
+   "people": [
+    "Παύλος Σαράκης"
+   ],
+   "sources": [
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/sarakis-elliniki-lysi-ektos",
+     "published": "2024-06-18"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-03",
+   "kind": "expelled",
+   "title": "ND: Heraklion MP Lefteris Avgenakis expelled from the group (ND 157, independents 12)",
+   "people": [
+    "Λευτέρης Αυγενάκης"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/427439/i-epistoli-mitsotaki-sti-vouli-gia-ti-diagrafi-avgenaki-apo-tin-ko-tis-nd-12-pleon-oi-aneksartitoi",
+     "published": "2024-07-03"
+    }
+   ]
+  },
+  {
+   "date": "2024-09-21",
+   "kind": "expelled",
+   "title": "ND: Mitsotakis moves to expel Aitoloakarnania MP Marios Salmas from the group (ethics committee set for Monday 23 Sep); Salmas keeps seat as independent",
+   "people": [
+    "Μάριος Σαλμάς"
+   ],
+   "sources": [
+    {
+     "publisher": "news247.gr",
+     "url": "https://www.news247.gr/politiki/o-mitsotakis-diegrapse-ton-salma-apo-voulefti-tis-nd/",
+     "published": "2024-09-21"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "expelled",
+   "title": "ND: Drama MP Dimitris Kyriazidis expelled from the group after remark against Zoe Konstantopoulou (later status not checked)",
+   "people": [
+    "Δημήτρης Κυριαζίδης"
+   ],
+   "sources": [
+    {
+     "publisher": "Liberal.gr",
+     "url": "https://www.liberal.gr/politiki/sfodri-entasi-sti-boyli-meta-hydaio-sholio-boyleyti-tis-nd-enantion-tis-konstantopoyloy",
+     "published": "2025-03-07"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "group-dissolved",
+   "title": "Spartiates group reported 'under dissolution' as three of its MPs lose their seats (Special Court); exact formal date of the group's dissolution not confirmed",
+   "people": [
+    "Βασίλης Στίγκας",
+    "Πέτρος Δημητριάδης",
+    "Αλέξανδρος Ζερβέας"
+   ],
+   "sources": [
+    {
+     "publisher": "powergame.gr",
+     "url": "https://www.powergame.gr/politiki/953966/spartiates-ypo-dialysi-i-ko-chanoun-to-vouleftiko-axioma-stigkas-dimitriadis-zerveas/",
+     "published": "2025-06-10"
+    },
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1652608/to-eklogodikeio-apofasise-gia-tous-spartiates-treis-vouleutes-hanoun-tis-edres-tous-anamesa-tous-kai-o-stigas",
+     "published": "2025-06-10"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-28",
+   "kind": "expelled",
+   "title": "Niki: Athens South B3 MP Nikos Vrettos expelled (voted for ND's OPEKEPE inquiry chair); group down to 8",
+   "people": [
+    "Νίκος Βρεττός"
+   ],
+   "sources": [
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/diegrafi-apo-tin-niki-stoys-okto-boyleytes",
+     "published": "2025-09-28"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-10",
+   "kind": "mass-exit",
+   "title": "Plefsi Eleftherias: East Attica MP Eleni Karageorgopoulou becomes independent (letter reported 10 Feb, announced in plenary the Wednesday); group left with 5, the minimum",
+   "people": [
+    "Ελένη Καραγεωργοπούλου"
+   ],
+   "sources": [
+    {
+     "publisher": "ProtoThema",
+     "url": "https://www.protothema.gr/politics/article/1771429/anexartitopoiithike-i-eleni-karageorgopoulou-apo-tin-pleusi-eleutherias/",
+     "published": "2026-02-10"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "kind": "expelled",
+   "title": "PASOK expels Arcadia MP Odysseas Konstantinopoulos from its group; he returns the seat next day",
+   "people": [
+    "Οδυσσέας Κωνσταντινόπουλος"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/523754/paradidei-tin-edra-sto-pasok-o-odysseas-konstantinopoulos",
+     "published": "2026-03-13"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "kind": "group-dissolved",
+   "title": "Nea Aristera parliamentary group dissolved (6 MPs go independent, Achtsioglou resigns seat; only Perka, Tsakalotos, Dritsas, Anagnostopoulou remain); independents rise to 39, groups 8 to 7",
+   "people": [
+    "Αλέξης Χαρίτσης",
+    "Νάσος Ηλιόπουλος",
+    "Δημήτρης Τζανακόπουλος",
+    "Θεανώ Φωτίου",
+    "Μερόπη Τζούφη",
+    "Χουσεΐν Ζεϊμπέκ",
+    "Έφη Αχτσιόγλου"
+   ],
+   "sources": [
+    {
+     "publisher": "tanea.gr",
+     "url": "https://www.tanea.gr/2026/06/02/politics/anakatatakseis-sti-voyli-39-aneksartitoi-meta-ti-dialysi-tis-ko-neas-aristeras-seira-toy-s/amp/",
+     "published": "2026-06-02"
+    },
+    {
+     "publisher": "Newpost.gr",
+     "url": "https://newpost.gr/eidiseis/voyli-nea-koinovoyleytiki-arithmitiki-meta-ti-dialysi-tis-neas-aristeras-oi-anexartitoi-ginontai-deyteri-dynami-me-39-voyleytes/",
+     "published": "2026-06-02"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "kind": "mass-exit",
+   "title": "SYRIZA collapse, wave 1: Panagiotopoulos, Gavrilos, Psychogios leave the group (Notopoulou and Karameros had resigned the previous days)",
+   "people": [
+    "Ανδρέας Παναγιωτόπουλος",
+    "Γιώργος Γαβρήλος",
+    "Γιώργος Ψυχογιός"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/543725/kyma-aneksartitopoiiseon-ston-syriza-epistoles-apo-meikopoulo-mamoulaki-kontotoli",
+     "published": "2026-07-15"
+    },
+    {
+     "publisher": "aftodioikisi.gr",
+     "url": "https://www.aftodioikisi.gr/politiki/syriza-anexartitopoiithike-o-voyleytis-korinthias-g-psychogios/",
+     "published": "2026-07-14"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "kind": "mass-exit",
+   "title": "SYRIZA wave 2: Meikopoulos, Mamoulakis, Kontotoli become independent (SYRIZA 17, independents 47); Amanatidis elected group secretary",
+   "people": [
+    "Αλέξανδρος Μεϊκόπουλος",
+    "Χάρης Μαμουλάκης",
+    "Μαρίνα Κοντοτόλη"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/543725/kyma-aneksartitopoiiseon-ston-syriza-epistoles-apo-meikopoulo-mamoulaki-kontotoli",
+     "published": "2026-07-15"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "kind": "mass-exit",
+   "title": "SYRIZA wave 3: Tsapanidou, Barkas, Vetta leave the group",
+   "people": [
+    "Πόπη Τσαπανίδου",
+    "Κώστας Μπάρκας",
+    "Καλλιόπη Βέττα"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/544064/neo-kyma-apoxoriseon-apo-to-syriza-aneksartitopoiithikan-dyo-akomi-vouleftes-ayrio-i-megali-maxi",
+     "published": "2026-07-17"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "kind": "mass-exit",
+   "title": "SYRIZA wave 4: Zamparas, Gerovasili, Kalamatianos leave; Kokkalis resigns seat; group at 11-12 MPs (Famellos had resigned as leader; others also left that week: Ragousis not an MP)",
+   "people": [
+    "Μιλτιάδης Ζαμπάρας",
+    "Όλγα Γεροβασίλη",
+    "Διονύσης Καλαματιανός",
+    "Βασίλης Κόκκαλης"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Greece",
+     "url": "https://www.cnn.gr/politiki/story/544064/neo-kyma-apoxoriseon-apo-to-syriza-aneksartitopoiithikan-dyo-akomi-vouleftes-ayrio-i-megali-maxi",
+     "published": "2026-07-17"
+    },
+    {
+     "publisher": "iefimerida.gr",
+     "url": "https://www.iefimerida.gr/politiki/o-syriza-se-katastasi-dialysis-mparaz-apohoriseon-kai-anexartitopoiiseon-boyleyton",
+     "published": "2026-07-17"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "kind": "joined",
+   "title": "Independent MP Myrto Korovesi joins the PASOK parliamentary group",
+   "people": [
+    "Μυρτώ Κοροβέση"
+   ],
+   "sources": [
+    {
+     "publisher": "tovima.com",
+     "url": "https://www.tovima.com/politics/myrto-korovesi-youngest-independent-mp-joins-pasok/",
+     "published": "2026-10-21"
+    }
+   ]
+  }
+ ],
+ "notes": "COVERAGE: seat departures/replacements found 2024-01 to 2026-12-08; plus group-level events 2023-08 to 2026-10. Search summaries in this task were repeatedly wrong on dates, so every dated entry rests on a page whose metadata/dateline I read (publisher, published date in sources). Entries flagged 'DERIVED' or null dates are inferred or missing.\nSEATS STILL VACANT/UNFILLED (not confirmed sworn as of 2026-12-09): Panagiotopoulos (Achaia, letter 10 Nov; Kyriakopoulos expected), Psychogios (Corinthia, 20 Nov; Konomodi expected if first runner-up declines), Meikopoulos (Magnesia, 8 Dec; Papanatsiou likely to decline, Chrysovelloni next), possibly Vardakis (Heraklion, found only as 'succeeded' in a 29 Oct article). A Libre article of 2 Nov 2026 said the plenary then had 295 MPs because replacements were unsworn. The 3 Spartiates seats (Stigkas, Dimitriadis, Zerveas, court ruling 10 Jun 2025) are permanently vacant (297 base).\nUNCONFIRMED OATH DATES: Stavropoulos (Grevena, 2024), Rakovalis (Niki, Dec 2024), Amyras (Ioannina, Jan-Feb 2025), Vardakis, Kyriakopoulos, Konomodi/Chrysovelloni, Tsapanidou exact day (derived 30 Aug 2024 from a 27 Aug article that says 'on Friday'), Amanatidis (derived 10 Jul 2026 from 'last Friday'), Giannakouras (article date 23 Mar 2026), Korovesi (15 Jul 2026 from athens-times.com only; SKAI 28 Jul says 'a few days earlier'). hellenicparliament.gr oath announcements could not be reached through search (only plenary-record PDFs/docx turned up), so no official-site source is cited; the MP bio pages you are crawling should give the exact oath dates.\nDATE DISAGREEMENTS: Achtsioglou resignation: announced 2026-06-02 (CNN, Naftemporiki), formal letter article 2026-06-05 (CNN). Kedikoglou: intention 2026-07-13 (Naftemporiki), seat-resignation story 2026-07-20 (ProtoThema English). Kalamatianos: announced 2026-10-23, letter ~2026-10-27 (ERT). Iliopoulos: SKAI dates letter 2024-08-10; plenary announcement 2024-08-28. Karameros: announced 2026-07-04; formal letter was expected later that week (date not seen). Manousos: left Spartiates 2023-09-02, apparently returned, left again 2024-04-05.\nNOT FOUND: (1) No MP elected MEP in June 2024 found: the 21 elected MEPs (iefimerida 2024-06-10) appear not to include sitting MPs, but I did not cross-check every name against the MP list, so treat as 'none found', not 'none'. (2) No sitting MP found joining Karystianou's party. (3) No death of a sitting MP other than Vesyropoulos (2025-08-21) and Tagaras (2026-05-29) found; Voloudakis (ND Chania) and Santorinios (SYRIZA) died in Feb 2023, before this term. (4) Tsipras resigned from the SYRIZA group (he was not in Nea Aristera); Dritsas, though sworn on the SYRIZA list, was expected to join Nea Aristera the same day. (5) Famellos, Sarakiotis, Gerovasili, Barkas, Vetta, Gavrilos, Kontotoli, Tsapanidou (still MPs, independent, as of the 9 Dec Magnesia News article) have not resigned; Famellos resigned as SYRIZA leader, date of his own exit from the group not checked. Rumoured, unconfirmed: Nasos Iliopoulos replaced by Nikos Voutsis (parapolitika 29 Oct, conditional), Kasimati/Tzakri/Poulou moving to PASOK group (Libre 2 Nov). ELAS first candidate list 2026-11-29 includes 8 ex-SYRIZA MPs who resigned seats (Karameros, Zamparas, Panagiotopoulos, Kalamatianos, Kedikoglou, Mamoulakis, Psychogios, Kokkalis).\n(6) Not checked: whether Kyriazidis, Avgenakis, Salmas, Vrettos, Sarakis or Konstantinopoulos were later readmitted; ND/PASOK/EL/KKE individual independence declarations beyond those listed; Polakis expulsion/readmission dates (readmission to SYRIZA group was announced as planned on 2026-07-15, not confirmed); Skai 2026-10-05 counted 52 independents; CNN 2026-07-15 counted 47; Newpost 2026-06-02 counted 39.\n(7) Hidden-party court ruling: Spartiates MPs lost seats 2025-06-10 per ProtoThema; neoskosmos dated it 2025-06-11."
+}

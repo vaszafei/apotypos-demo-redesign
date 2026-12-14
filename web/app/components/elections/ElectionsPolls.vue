@@ -9,7 +9,7 @@ import type { Tip } from '~/stores/tooltip'
 const props = defineProps<{ data: ElwData, picked: string[] }>()
 const { t } = useI18n()
 const tooltip = useTooltipStore()
-const { pollTip } = useElectionsTip()
+const { pollTip, scandalTip } = useElectionsTip()
 const M = { l: 46, r: 176, t: 40, b: 84 }
 const IN = { t: 12, b: 8 }
 interface Spot { id: string, px: number, py: number, key: string, poll: ElwPoll }
@@ -145,6 +145,20 @@ const names = computed(() => {
 })
 
 const inWin = computed(() => props.data.elections.filter(e => inside(x(elwDay(e.date)), 2)))
+// The affairs of the window: a dashed line each, and a small square at its top that tells about it and opens its source.
+// Squares closer than 14 px to the one before go one row down.
+const affairs = computed(() => {
+  const ends: number[] = []
+  return (props.data.scandals ?? []).filter(s => inside(x(elwDay(s.date)), 2)).map((s) => {
+    const px = x(elwDay(s.date))
+    const row = ends.findIndex(e => px - e >= 14)
+    const r = row < 0 ? ends.length : row
+    ends[r] = px
+    return { s, px, row: r }
+  })
+})
+const affairOn = (s: ElwScandal, e: PointerEvent) => tooltip.show(scandalTip(s), e)
+const affairPin = (s: ElwScandal, e: MouseEvent) => tooltip.pin(scandalTip(s), e)
 // The result of each picked party on the line of an election, with its percentage next to the bar.
 const marks = computed(() => inWin.value.flatMap(e => spread(props.picked.flatMap(k => e.results[k] === undefined ? [] : [{ id: `${e.id}:${k}`, px: x(elwDay(e.date)), py: y(e.results[k]!), ty: y(e.results[k]!), key: k, v: e.results[k]! }]).sort((a, b) => a.py - b.py), 11.5)))
 function sideOf(e: ElwElection) {
@@ -166,17 +180,19 @@ const near = (e: PointerEvent) => {
     const dd = (s.px - mxp) ** 2 + (s.py - myp) ** 2
     if (dd < d) { d = dd; best = s }
   }
-  return { dot: best, election: best ? null : inWin.value.find(e2 => Math.abs(x(elwDay(e2.date)) - mxp) < 6) ?? null }
+  const election = best ? null : inWin.value.find(e2 => Math.abs(x(elwDay(e2.date)) - mxp) < 6) ?? null
+  return { dot: best, election, affair: best || election ? null : affairs.value.find(a => Math.abs(a.px - mxp) < 5)?.s ?? null }
 }
 const move = (e: PointerEvent) => {
   if (win.dragMove(e)) return
-  const { dot, election } = near(e)
+  const { dot, election, affair } = near(e)
   hover.value = dot
   focus.value = dot?.poll.pollster ?? null
   focusPair.value = null
   focusGroup.value = null
   if (dot) tooltip.show(pollTip(dot.poll, dot.key), e)
   else if (election) tooltip.show(electionTip(election), e)
+  else if (affair) tooltip.show(scandalTip(affair), e)
   else tooltip.hide()
 }
 const leave = () => { if (dragging.value) return; hover.value = null; focus.value = null; focusPair.value = null; focusGroup.value = null; tooltip.hide() }
@@ -186,7 +202,11 @@ const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
 <template>
   <div class="elw-time">
     <div class="elw-canvas is-stack" :class="{ 'is-dragging': dragging }">
-      <svg :width="W" :height="M.t" class="elw-head" aria-hidden="true">
+      <svg :width="W" :height="M.t" class="elw-head">
+        <g v-for="a in affairs" :key="a.s.id" class="elw-affair-mark" tabindex="0" role="button" :aria-label="a.s.title.el" @pointerenter="affairOn(a.s, $event)" @pointerleave="tooltip.hide()" @click="affairPin(a.s, $event)" @keydown.enter="affairPin(a.s, $event as unknown as MouseEvent)">
+          <rect :x="a.px - 6" :y="3 + a.row * 14" width="12" height="12" rx="3" :class="{ 'is-unconfirmed': !a.s.confirmed }" />
+          <path :d="`M${a.px} ${6.5 + a.row * 14}v3.5M${a.px} ${11.6 + a.row * 14}v.6`" />
+        </g>
         <g v-for="e in inWin" :key="e.id" class="elw-election">
           <text class="elw-election-label" :x="x(elwDay(e.date)) + (sideOf(e) === 'end' ? -6 : 6)" :y="M.t - 14" :text-anchor="sideOf(e)">{{ electionLabel(e) }}</text>
         </g>
@@ -203,6 +223,9 @@ const fade = (p: ElwPoll) => (anyFocus.value && !isLit(p) ? 0.1 : 0.9)
           </g>
           <g v-for="e in inWin" :key="e.id" class="elw-election">
             <line :x1="x(elwDay(e.date))" :x2="x(elwDay(e.date))" :y1="0" :y2="H" />
+          </g>
+          <g class="elw-affairs">
+            <line v-for="a in affairs" :key="a.s.id" :class="{ 'is-unconfirmed': !a.s.confirmed }" :x1="a.px" :x2="a.px" :y1="0" :y2="H" />
           </g>
           <g class="elw-poll-names">
             <g v-for="l in labels" :key="l.id" :opacity="anyFocus && !isLit(l.poll) ? 0.15 : 1">
