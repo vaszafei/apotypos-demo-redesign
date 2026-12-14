@@ -543,14 +543,15 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     return lane && j < lane.xs.length ? { x: lane.xs[j]!, y: lane.ys[j]!, r: lane.r } : null
   }
 
-  const drawLanes = (g: CanvasRenderingContext2D, dt: number) => {
+  const paintLanes = (g: CanvasRenderingContext2D, dt: number) => {
     const data = plegma.themeLanes
     const list = data?.stories
     if (!list?.length) return
     const B = layout(g, list)
     if (!B) return
-    if (opening) openOn(B, opening)
+    if (opening) { openOn(B, opening); moved = true }
     since = st.introP <= 0 ? 0 : since + dt
+    if (since < LANE_LAST + LANE_GROW || dayOut > 0 || (data!.oneDay && plegma.laneDay !== null && plegma.laneDay !== shownDay)) moved = true
     if (data!.oneDay && plegma.laneDay !== null && plegma.laneDay !== shownDay) {
       if (Number.isNaN(shownDay) || seeking || reduced.value) { showDay(B, plegma.laneDay); dayOut = 0 }
       else {
@@ -566,7 +567,10 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const card = plegma.hoverStory !== null ? list.findIndex(s => s.id === plegma.hoverStory) : -1
     const now = st.hoverLane >= 0 ? st.hoverLane : card
     if (now >= 0) lit = now
+    const litWas = litMix
     litMix += ((now >= 0 ? 1 : 0) - litMix) * Math.min(1, dt * 10)
+    if (Math.abs((now >= 0 ? 1 : 0) - litMix) < 1e-3) litMix = now >= 0 ? 1 : 0
+    if (litMix !== litWas) moved = true
     const mix = reduced.value ? (now >= 0 ? 1 : 0) : litMix
     const back = 1 - 0.65 * mix
     // The stories related to it (their places in the list) stay lit with it; `starts` gets the first article of each lane drawn, for the links between them.
@@ -688,7 +692,9 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const height = B.bottom - B.top
     const deep = clamp((look() - 1) / 5, 0, 1)
     const tall = zoomed ? Math.max(clamp(height / Math.max(1, shown.length), B.step, ROW_CLOSE), B.step + (ROW_DEEP - B.step) * deep) : B.step
-    laneH = reduced.value || !laneH ? tall : laneH + (tall - laneH) * Math.min(1, dt * 7)
+    const hWas = laneH
+    laneH = reduced.value || !laneH || Math.abs(tall - laneH) < 1e-3 ? tall : laneH + (tall - laneH) * Math.min(1, dt * 7)
+    if (laneH !== hWas) moved = true
     pan.max = Math.max(0, shown.length * laneH - height)
     pan.y = clamp(pan.y, 0, pan.max)
     // A node stays whole inside its lane's clip, at its largest (pointed at, or lit by a ring).
@@ -713,12 +719,14 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const y0s = B.lanes.map((lane, li) => {
       const want = B.top + (at.get(lane.row) ?? lane.row) * laneH + laneH / 2
       const was = laneY.get(li) ?? want
-      const y0 = reduced.value ? want : was + (want - was) * Math.min(1, dt * 7)
+      const y0 = reduced.value || Math.abs(want - was) < 1e-3 ? want : was + (want - was) * Math.min(1, dt * 7)
+      if (y0 !== was) moved = true
       laneY.set(li, y0)
       return y0
     })
     // The row the zoom turned at stays under the pointer (or the nearest row still shown, when it has no article in view).
     if (hold.row >= 0 && performance.now() < hold.until && !zs.drag && shown.length) {
+      moved = true
       const row = at.has(hold.row) ? hold.row : shown.reduce((a, r) => (Math.abs(r - hold.row) < Math.abs(a - hold.row) ? r : a), shown[0]!)
       const li = B.lanes.findIndex(l => l.row === row)
       if (li >= 0) pan.y = clamp(y0s[li]! - hold.y, 0, pan.max)
@@ -906,6 +914,61 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       g.stroke()
     }
     g.restore()
+  }
+  // Lanes that stay still are a picture: a frame that changed nothing in them (`moved` false, the same `stillKey`) is followed by one drawn into `still.layer`, and the frames
+  // after it only put that picture back while the key stays. The world behind keeps moving; drawing the 2,453 lanes of Ιστορίες again took 6 ms of each frame.
+  let moved = true
+  const still = { key: '', ready: false, layer: null as HTMLCanvasElement | null }
+  const ids = new WeakMap<object, number>()
+  let nextId = 1
+  const idOf = (o: object | null | undefined) => {
+    if (!o) return 0
+    let n = ids.get(o)
+    if (n === undefined) { n = nextId++; ids.set(o, n) }
+    return n
+  }
+  const stillKey = (data: ThemeLaneData) => {
+    if (moved || !plegma.region) return ''
+    const box = regionBox(st.width, st.height, plegma.region)
+    return [idOf(data), st.width, st.height, st.dpr, box.cx, box.cy, box.w, box.h, plegma.laneDay, plegma.hoverStory, st.hoverLane, st.introP > 0, st.ringOut.toFixed(3),
+      idOf(st.hlLast), st.hlMix.toFixed(3), idOf(st.pickLast), st.pickMix.toFixed(3), st.ink, st.paper, st.mute, st.fontText, st.groupInk.join(), zs.z, zs.cam.x, zs.levels[0], pan.y, shownDay, reduced.value].join('|')
+  }
+  const CARRY = ['globalAlpha', 'globalCompositeOperation', 'fillStyle', 'strokeStyle', 'lineWidth', 'lineCap', 'lineJoin', 'miterLimit', 'lineDashOffset', 'font', 'textAlign', 'textBaseline', 'direction', 'filter', 'shadowBlur', 'shadowColor', 'shadowOffsetX', 'shadowOffsetY'] as const
+  const layerFor = (g: CanvasRenderingContext2D) => {
+    const c = (still.layer ??= document.createElement('canvas'))
+    if (c.width !== g.canvas.width || c.height !== g.canvas.height) { c.width = g.canvas.width; c.height = g.canvas.height }
+    const lg = c.getContext('2d')!
+    lg.setTransform(1, 0, 0, 1, 0, 0)
+    lg.clearRect(0, 0, c.width, c.height)
+    lg.setTransform(g.getTransform())
+    for (const k of CARRY) (lg as unknown as Record<string, unknown>)[k] = g[k]
+    lg.setLineDash(g.getLineDash())
+    return lg
+  }
+  const putBack = (g: CanvasRenderingContext2D) => {
+    g.save()
+    g.setTransform(1, 0, 0, 1, 0, 0)
+    g.globalAlpha = 1
+    g.globalCompositeOperation = 'source-over'
+    g.filter = 'none'
+    g.shadowBlur = 0
+    g.drawImage(still.layer!, 0, 0)
+    g.restore()
+  }
+  const drawLanes = (g: CanvasRenderingContext2D, dt: number) => {
+    const data = plegma.themeLanes
+    if (!data?.stories.length) return
+    const key = stillKey(data)
+    if (key && key === still.key && still.ready) { st.wasTheme = true; putBack(g); return }
+    const into = key && key === still.key ? layerFor(g) : g
+    still.key = key
+    still.ready = false
+    moved = false
+    paintLanes(into, dt)
+    if (into === g) return
+    putBack(g)
+    if (moved) still.key = ''
+    else still.ready = true
   }
   // Home lays its lanes out before they are in view (a long task: the titles of all the stories are measured), so the scroll into «Η επικαιρότητα» does not stop on it.
   const warm = (g: CanvasRenderingContext2D) => {
