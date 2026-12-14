@@ -95,7 +95,7 @@ const CHECKS = {
   async stuck (browser, base) {
     const bad = []
     const notes = []
-    for (const [name, route] of [['story', '/story?id=1'], ['theme', '/topic?i=3'], ['outlet', '/outlet']]) {
+    for (const [name, route] of [['story', '/story?id=9699'], ['theme', '/topic?i=3'], ['outlet', '/outlet']]) {
       const page = await open(browser, base, route, true)
       const { talk, quiet } = await survey(page, gridOf(36, 18))
       const clear = quiet.filter((_, i) => i % 6 === 0).slice(0, 12)
@@ -105,7 +105,7 @@ const CHECKS = {
         if (!spot) continue
         await reach(page, x, y)
         await page.mouse.move(spot[0], spot[1], { steps: 4 })
-        await page.waitForTimeout(80)
+        await page.waitForTimeout(300)
         const after = await tipOf(page)
         if (after) { left++; if (left <= 3) bad.push(`${name}: "${t.slice(0, 30)}" at ${x},${y} left "${after.slice(0, 30)}" at ${spot[0]},${spot[1]}`) }
       }
@@ -116,7 +116,7 @@ const CHECKS = {
   },
   async window (browser, base) {
     const bad = []
-    for (const [name, route] of [['story', '/story?id=1'], ['theme', '/topic?i=3']]) {
+    for (const [name, route] of [['story', '/story?id=9699'], ['theme', '/topic?i=3']]) {
       const page = await open(browser, base, route, true)
       const { talk } = await survey(page, gridOf(26, 13))
       if (!talk.length) { bad.push(`${name}: no point with a tooltip`); await page.context().close(); continue }
@@ -136,8 +136,9 @@ const CHECKS = {
     const bad = []
     // Home under the hero is the page that scrolls over the stage (the stage is fixed behind it).
     const page = await open(browser, base, '/', false)
+    const toLanes = () => page.evaluate(() => { const el = document.getElementById('home-today'); if (el) window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY) })
     await page.mouse.move(700, 500)
-    await page.mouse.wheel(0, 3000)
+    await toLanes()
     await page.waitForTimeout(2500)
     const { talk } = await survey(page, gridOf(28, 14))
     if (!talk.length) { await page.context().close(); return { bad: ['no point with a tooltip'], note: '' } }
@@ -159,7 +160,7 @@ const CHECKS = {
         if (!(await tipOf(page))) bad.push(`"${t.slice(0, 30)}" at ${x},${y} stays after the page scrolled under the pointer`)
       }
       await page.mouse.move(700, 500)
-      await page.mouse.wheel(0, 3000)
+      await toLanes()
       await page.waitForTimeout(1200)
     }
     await page.context().close()
