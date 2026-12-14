@@ -65,7 +65,7 @@
 .elw-map-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
 .elw-map-top .plegma-view-title { margin: 0; }
 .elw-map-controls { display: flex; align-items: center; gap: 8px; }
-.elw-map-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+.elw-map-body { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: var(--space-4); align-items: start; }
 .elw-map-land { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
 .elw-map-land > svg { width: 100%; height: auto; display: block; margin: 0 auto; user-select: none; -webkit-user-select: none; touch-action: none; }
 .elw-map-land > svg.is-zoomed { cursor: grab; }
@@ -92,9 +92,9 @@
 .elw-map-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--bar-track); overflow: hidden; }
 .elw-map-track u { display: block; height: 100%; border-radius: 2px; text-decoration: none; }
 .elw-map-elections { display: flex; justify-content: flex-start; }
-.elw-map-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); align-items: start; }
+.elw-map-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); align-items: start; }
 .elw-map-pair .elw-card { padding: var(--space-2); gap: 4px; min-width: 0; }
-.elw-map-pair .elw-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
+.elw-map-pair .elw-facts { grid-template-columns: repeat(3, auto); justify-content: start; gap: 4px 14px; }
 .elw-map-pair .elw-table th, .elw-map-pair .elw-table td { padding: 2px 3px; }
 .elw-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; margin: 0; }
 .elw-facts div { display: flex; flex-direction: column; gap: 1px; }
@@ -114,7 +114,7 @@ b.elw-dot { margin-left: 2px; }
 .elw-link { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-decoration-style: dotted; cursor: pointer; text-transform: inherit; letter-spacing: inherit; }
 .elw-map-rows.is-scroll { max-height: 260px; overflow-y: auto; padding-right: 4px; }
 .elw-map-rows li i { display: inline-flex; align-items: center; }
-.elw-map-pair .elw-table th:not(:first-child), .elw-map-pair .elw-table td:not(:first-child) { padding-left: 10px; }
+.elw-map-pair .elw-table th:not(:first-child), .elw-map-pair .elw-table td:not(:first-child) { padding-left: 5px; }
 
 .elw-ends text { font-size: 12px; font-weight: 600; paint-order: stroke; stroke: var(--surface-page); stroke-width: 3px; font-variant-numeric: tabular-nums; pointer-events: none; }
 .elw-mini { cursor: pointer; }
