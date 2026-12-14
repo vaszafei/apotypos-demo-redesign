@@ -50,7 +50,9 @@ const chips = computed(() => {
     .sort((a, b) => b.n - a.n).slice(0, 4)
 })
 const collected = computed(() => home.value?.outlets.reduce((sum, o) => sum + o.daily.reduce<number>((s, v) => s + (v ?? 0), 0), 0) ?? 0)
-const tail = computed(() => t('home.hero.eyebrow').toLocaleUpperCase(useNuxtApp().$i18n.locale.value))
+// Capitals have no tonos, whatever the browser does with toLocaleUpperCase.
+const upper = (s: string, locale: string) => s.normalize('NFD').replace(/\u0301/g, '').normalize('NFC').toLocaleUpperCase(locale)
+const tail = computed(() => upper(t('home.hero.eyebrow'), useNuxtApp().$i18n.locale.value))
 </script>
 
 <template>
