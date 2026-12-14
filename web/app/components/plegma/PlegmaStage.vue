@@ -38,7 +38,7 @@ const core = createStageCore(st, deps)
 const { readTokens, behind, targetCamera } = core
 const articles = createStageArticles(st, deps, core)
 const theme = createStageTheme(st, deps, core)
-const lanes = createStageLanes(st, deps)
+const lanes = createStageLanes(st, { ...deps, kick: () => kick() })
 const hero = createStageHero(st, { reduced, tooltip, fogged, kick: () => kick() }, core)
 const draw = createStageDraw(st, { ...deps, canvas, canvasFocus }, core, articles, theme, hero, lanes).draw
 const pointer = createStagePointer(st, { ...deps, pointerFine, phone, canvas, tooltip, t, kick: () => kick() }, core, articles, theme, hero, lanes)

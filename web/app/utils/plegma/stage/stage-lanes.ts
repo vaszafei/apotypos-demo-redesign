@@ -99,7 +99,7 @@ type Base = {
   wave: Float32Array[]
   days: number[]
 }
-export const createStageLanes = (st: StageState, deps: StageDeps) => {
+export const createStageLanes = (st: StageState, deps: StageDeps & { kick: () => void }) => {
   const { plegma, reduced } = deps
   // The pages whose lanes the zoom and the rings follow: a theme, a page of Μέσα, Home's «Η επικαιρότητα» while it is in view.
   const lanesHere = () => plegma.focus?.kind === 'theme' || plegma.focus?.kind === 'outlet' || plegma.backdrop || plegma.homeDay !== null
@@ -144,7 +144,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   }
   // A title in lines of up to TITLE_W, word by word; what does not fit in two ends the second with ….
   // The cut is found by halving: dropping one letter at a time measured a long title a hundred times, and the 2,453 titles took half a second when the lanes first drew.
-  const titleOf = (g: CanvasRenderingContext2D, name: string) => {
+  const cutTitle = (g: CanvasRenderingContext2D, name: string) => {
     const lines: string[] = []
     let line = ''
     const words = name.split(/\s+/)
@@ -169,6 +169,44 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     return keep
   }
 
+  const titled = { font: '', by: new Map<string, string[]>() }
+  const titleOf = (g: CanvasRenderingContext2D, name: string) => {
+    if (titled.font !== g.font) { titled.font = g.font; titled.by.clear() }
+    let lines = titled.by.get(name)
+    if (!lines) { lines = cutTitle(g, name); titled.by.set(name, lines) }
+    return lines
+  }
+  // Rows shared by stories (a theme) need the widths of all the titles before the lanes are laid out: they are cut TITLE_MS at a time between frames, from the frame the
+  // stories come in, and the lanes are laid out once all are (221 titles had stopped the first frame of the lanes for 50 ms).
+  const TITLE_MS = 12
+  let titlesOf: LaneStory[] | null = null
+  let titling: LaneStory[] | null = null
+  const titlesReady = (list: LaneStory[]) => {
+    if (titlesOf === list || plegma.themeLanes?.bySize) return true
+    if (titling === list) return false
+    titling = list
+    const step = () => {
+      const g = st.ctxFocus
+      if (titling !== list) return
+      if (!g) { titling = null; return }
+      const end = performance.now() + TITLE_MS
+      g.save()
+      g.font = `11px ${st.fontText}`
+      let all = true
+      for (const s of list) {
+        if (titled.font === g.font && titled.by.has(s.name)) continue
+        if (performance.now() > end) { all = false; break }
+        titleOf(g, s.name)
+      }
+      g.restore()
+      if (!all) { window.setTimeout(step, 0); return }
+      titlesOf = list
+      titling = null
+      deps.kick()
+    }
+    window.setTimeout(step, 0)
+    return false
+  }
   const layout = (g: CanvasRenderingContext2D, list: LaneStory[]): Base | null => {
     if (!plegma.region) return null
     const box = regionBox(st.width, st.height, plegma.region)
@@ -567,6 +605,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const data = plegma.themeLanes
     const list = data?.stories
     if (!list?.length) return
+    if (!titlesReady(list)) { moved = true; drawn = []; return }
     const B = layout(g, list)
     if (!B) return
     if (opening) { openOn(B, opening); moved = true }
