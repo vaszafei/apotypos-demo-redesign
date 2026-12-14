@@ -12,6 +12,14 @@ const { data: storyCount } = useAsyncData('fixture:stories-count', () => $fetch<
 const search = ref<{ open: (query?: string) => void }>()
 // The entrance of the hero (home.css) waits until the main thread is quiet (no long task for 250 ms, at most 2.5 s): the logo animates on the main thread, and the hydration stalled it in the first second.
 const ready = ref(false)
+// The entrance of the hero takes 3.9 s once it starts (home.css); «Η επικαιρότητα» (HomeToday.vue) waits for the end of it before it loads its lanes.
+const done = useState('home-hero-done', () => false)
+done.value = false
+const ENTRANCE_MS = 3900
+let doneTimer: ReturnType<typeof setTimeout> | undefined
+watch(ready, (now) => {
+  if (now) doneTimer = setTimeout(() => { done.value = true }, window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : ENTRANCE_MS)
+})
 onMounted(() => {
   let quietSince = performance.now()
   let observer: PerformanceObserver | undefined
@@ -28,7 +36,7 @@ onMounted(() => {
     frame = requestAnimationFrame(check)
   }
   frame = requestAnimationFrame(check)
-  onBeforeUnmount(() => { cancelAnimationFrame(frame); observer?.disconnect() })
+  onBeforeUnmount(() => { cancelAnimationFrame(frame); observer?.disconnect(); clearTimeout(doneTimer) })
 })
 
 // The topics have no count after the coded days, so the last day is the last one that has a count (as Θέματα does).

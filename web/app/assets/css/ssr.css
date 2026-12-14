@@ -3,6 +3,8 @@
 html[data-signed-in] .auth-login,
 html[data-signed-in] .auth-register,
 html[data-signed-in] .gate { visibility: hidden; }
+/* The banner of Αρχική takes room, so it goes away whole: a signed-in visitor would otherwise see the page move when it leaves. */
+html[data-signed-in] .home-gate { display: none; }
 /* A visitor who wants English does not see the Greek text while the page switches the language. */
 html[data-lang-pending] .shell { visibility: hidden; }
 /* The page head keeps an empty target for the controls a page teleports into it (#page-actions). The static page leaves the element out, so the rules of app.css

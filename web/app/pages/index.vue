@@ -5,11 +5,14 @@ definePageMeta({ plegma: true, hero: true })
 const { t } = useI18n()
 // Under it «Μεθοδολογία»: the three steps from the collection to the check, as cards beside animations of the dots (components/home/HomeMethod.vue).
 // The stage reads these as soon as the page is hydrated: they start now, beside the scripts, so the web does not wait for the scripts to ask for them.
-useHead({ title: () => t('home.title'), link: ['stories', 'plegma', 'home'].map(key => ({ rel: 'preload', as: 'fetch', crossorigin: 'anonymous', href: `/data/${key}.json` })) })
+// home.json is not in the list: the prerendered page carries it, and a preload nobody reads is a console warning.
+// Between the hero and «Η επικαιρότητα»: the banner that asks a visitor who is not signed in to create an account (components/home/HomeGate.vue).
+useHead({ title: () => t('home.title'), link: ['stories', 'plegma'].map(key => ({ rel: 'preload', as: 'fetch', crossorigin: 'anonymous', href: `/data/${key}.json` })) })
 </script>
 
 <template>
   <HomeHero />
+  <HomeGate />
   <ClientOnly>
     <HomeToday />
     <div class="home-today-more"><a class="home-hero-more" href="#home-method">{{ t('home.method.title') }}<AppIcon name="chevron-down" class="icon icon-sm" /></a></div>

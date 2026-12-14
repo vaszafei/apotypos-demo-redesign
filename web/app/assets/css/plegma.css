@@ -332,6 +332,7 @@
 .home-today { --card-glass: color-mix(in srgb, var(--surface-page) 82%, transparent); display: grid; grid-template-columns: calc(480px + clamp(48px, 8vw, 160px)) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: var(--space-4); height: calc(100svh - 64px); min-height: 640px; padding: var(--space-5) 0 var(--space-4); }
 .home-today-days { grid-column: 1 / -1; grid-row: 1; justify-self: center; width: 100%; min-width: 0; }
 .home-today-map { grid-column: 1 / -1; grid-row: 2; position: relative; min-width: 0; min-height: 0; }
+.home-today-state { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; font-size: var(--text-small); color: var(--text-secondary); pointer-events: none; animation: hero-in 400ms var(--ease-out) 600ms both; }
 .home-today .dcard { background: var(--card-glass); backdrop-filter: blur(10px); }
 .plegma-day { position: absolute; inset: 0; }
 .plegma-day-canvas { display: block; width: 100%; height: 100%; }
@@ -706,6 +707,23 @@
 }
 @media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
   :root:root .shell .header-nav .nav-link.is-leaving:not([aria-current]) .nav-label::after, :root:root .shell .section-nav .section-nav-link.is-leaving:not([aria-current], .is-parent) .nav-label::after { visibility: hidden; }
+}
+
+/* Home banner under the hero (components/home/HomeGate.vue): the black of the register button (--ink), edge to edge, over the world behind. */
+.home-gate { position: relative; isolation: isolate; color: var(--on-ink); }
+.home-gate::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background: var(--ink); }
+.home-gate-in { display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); padding: var(--space-5) clamp(48px, 8vw, 160px); }
+.home-gate-title { margin: 0; font-size: var(--text-title); font-weight: 600; line-height: 1.3; color: var(--on-ink); }
+.home-gate-text { margin: var(--space-1) 0 0; max-width: 64ch; font-size: var(--text-small); line-height: 1.5; color: color-mix(in srgb, var(--on-ink) 72%, transparent); }
+.home-gate-actions { display: flex; flex: none; flex-direction: column; align-items: center; gap: var(--space-2); }
+.home-gate .home-gate-register { min-width: 160px; justify-content: center; border-radius: 6px; border-color: var(--on-ink); background: var(--on-ink); color: var(--ink); font-weight: 600; transition: background-color var(--motion-base) var(--ease-out), border-color var(--motion-base) var(--ease-out); }
+.home-gate .home-gate-register:hover { border-color: transparent; background: color-mix(in srgb, var(--on-ink) 86%, var(--ink)); }
+.home-gate-register:focus-visible, .home-gate-link:focus-visible { outline: 2px solid var(--on-ink); outline-offset: 2px; }
+.home-gate-login { margin: 0; font-size: var(--text-caption); color: color-mix(in srgb, var(--on-ink) 72%, transparent); }
+.home-gate-link { padding: 0; border: 0; background: none; color: var(--on-ink); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+@media (max-width: 1023px) {
+  .home-gate-in { flex-direction: column; align-items: stretch; gap: var(--space-4); padding-inline: 0; }
+  .home-gate-actions { align-items: stretch; }
 }
 
 /* Home «Μεθοδολογία» (components/home/HomeMethod.vue): a glass card of text beside an animation of dots that sits on the world with no card; the second row is turned round. */

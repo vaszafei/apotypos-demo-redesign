@@ -70,6 +70,8 @@ const LANE_LAST = 1
 // How long (ms) after a turn of the wheel the row under the pointer is held there, while the rows move.
 const HOLD_MS = 1200
 const LANE_GROW = 0.7
+// The lanes of one day draw back in this long (s) before the day they show changes.
+const DAY_OUT = 0.16
 // A day as wide as this (px) has its own label; wider than HOURS_AT, the hours 06, 12 and 18 have a tick and a label.
 const DAY_LABEL_AT = 64
 const HOURS_AT = 320
@@ -103,6 +105,9 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const lanesHere = () => plegma.focus?.kind === 'theme' || plegma.focus?.kind === 'outlet' || plegma.backdrop || plegma.homeDay !== null
   // The day in view (ThemeLaneData.oneDay), as last framed: the minute of its Athens midnight.
   let shownDay = Number.NaN
+  // A new day from the calendar: the lanes draw back for DAY_OUT s (`dayOut`, 0 to 1), the day changes, and they grow in again. A drag on the overview moves the day at once (`seeking`): it would blink all the way.
+  let dayOut = 0
+  let seeking = false
   let base: Base | null = null
   const bands = new Map<number, Float32Array>()
   let lit = -1
@@ -129,8 +134,16 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
   const hold = { row: -1, y: 0, until: 0 }
   // What the last frame drew, for the pointer: each lane's row, the reach of its title and line, and the x and y of its nodes.
   let drawn: { story: number, y: number, half: number, x0: number, x1: number, xs: Float32Array, ys: Float32Array, r: number }[] = []
-  const measure = (g: CanvasRenderingContext2D, text: string) => g.measureText(text).width
+  // A text measured twice (the lines of a title are measured as it is cut and again for the width of its row) is measured once while the font stays.
+  const widthOf = { font: '', by: new Map<string, number>() }
+  const measure = (g: CanvasRenderingContext2D, text: string) => {
+    if (widthOf.font !== g.font || widthOf.by.size > 30000) { widthOf.font = g.font; widthOf.by.clear() }
+    let w = widthOf.by.get(text)
+    if (w === undefined) { w = g.measureText(text).width; widthOf.by.set(text, w) }
+    return w
+  }
   // A title in lines of up to TITLE_W, word by word; what does not fit in two ends the second with ….
+  // The cut is found by halving: dropping one letter at a time measured a long title a hundred times, and the 2,453 titles took half a second when the lanes first drew.
   const titleOf = (g: CanvasRenderingContext2D, name: string) => {
     const lines: string[] = []
     let line = ''
@@ -144,16 +157,23 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     lines.push(line)
     if (lines.length <= 2 && lines.every(l => measure(g, l) <= TITLE_W)) return lines
     const keep = lines.slice(0, 2)
-    let last = lines.length > 2 ? `${keep[1]} ${lines.slice(2).join(' ')}` : keep[1] ?? keep[0]!
-    while (last.length > 1 && measure(g, `${last}…`) > TITLE_W) last = last.slice(0, -1)
-    keep[keep.length > 1 ? 1 : 0] = `${last.trim()}…`
+    const last = lines.length > 2 ? `${keep[1]} ${lines.slice(2).join(' ')}` : keep[1] ?? keep[0]!
+    let lo = 1
+    let hi = last.length
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1
+      if (measure(g, `${last.slice(0, mid)}…`) <= TITLE_W) lo = mid
+      else hi = mid - 1
+    }
+    keep[keep.length > 1 ? 1 : 0] = `${last.slice(0, lo).trim()}…`
     return keep
   }
 
   const layout = (g: CanvasRenderingContext2D, list: LaneStory[]): Base | null => {
     if (!plegma.region) return null
     const box = regionBox(st.width, st.height, plegma.region)
-    const key = `${st.width}|${box.cx}|${box.w}|${box.h}|${list.length}|${list[0]?.id}`
+    // Whole pixels: the region is measured again as the page scrolls, and a difference of 1e-13 px laid every title out again.
+    const key = `${st.width}|${Math.round(box.cx)}|${Math.round(box.w)}|${Math.round(box.h)}|${list.length}|${list[0]?.id}`
     // The page scrolled under the stage (Home): the same layout, moved up or down with the region.
     if (base?.key === key) {
       const dy = box.cy - box.h / 2 - base.top
@@ -366,7 +386,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     if (plegma.themeLanes?.oneDay) {
       const now = windowOf(B)
       const day = athensMidnight(Math.round(clamp(from + (now.to - now.from) / 2, B.t0, B.t1 - 1)))
-      if (day !== plegma.laneDay) plegma.setLaneDay(day)
+      if (day !== plegma.laneDay) { seeking = true; plegma.setLaneDay(day) }
       return
     }
     const u = B.X0 + ((from - B.t0) / (B.t1 - B.t0)) * (B.X1 - B.X0)
@@ -530,8 +550,16 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     const B = layout(g, list)
     if (!B) return
     if (opening) openOn(B, opening)
-    if (data!.oneDay && plegma.laneDay !== null && plegma.laneDay !== shownDay) showDay(B, plegma.laneDay)
     since = st.introP <= 0 ? 0 : since + dt
+    if (data!.oneDay && plegma.laneDay !== null && plegma.laneDay !== shownDay) {
+      if (Number.isNaN(shownDay) || seeking || reduced.value) { showDay(B, plegma.laneDay); dayOut = 0 }
+      else {
+        dayOut = Math.min(1, dayOut + dt / DAY_OUT)
+        if (dayOut >= 1) { showDay(B, plegma.laneDay); since = 0; dayOut = 0 }
+      }
+      seeking = false
+    }
+    else dayOut = Math.max(0, dayOut - dt / DAY_OUT)
     const leave = 1 - st.ringOut
     const ease = (v: number) => 1 - Math.pow(1 - clamp(v, 0, 1), 3)
     // The story pointed at, on its lane or in the card of the stories.
@@ -704,7 +732,7 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
       st.diveSpot.set(s.id, { x: sx, y: ly, r: rFirst })
       if (!seen[li] && (zoomed || ex < B.X0 - 6 || sx > B.X1 + 6)) return
       if (ly + laneH / 2 < B.top || ly - laneH / 2 > B.bottom) return
-      const span = Math.min(reduced.value ? 1 : ease((since - Math.min(LANE_LAST, lane.rank * LANE_LAG)) / LANE_GROW), leave)
+      const span = Math.min(reduced.value ? 1 : ease((since - Math.min(LANE_LAST, lane.rank * LANE_LAG)) / LANE_GROW), leave * (1 - dayOut))
       if (span <= 0.001) return
       const reach = sx + (ex - sx) * span
       let hits = 0
@@ -879,7 +907,12 @@ export const createStageLanes = (st: StageState, deps: StageDeps) => {
     }
     g.restore()
   }
-  return { drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow, overviewAt, overviewMinute, viewNow, seekTo }
+  // Home lays its lanes out before they are in view (a long task: the titles of all the stories are measured), so the scroll into «Η επικαιρότητα» does not stop on it.
+  const warm = (g: CanvasRenderingContext2D) => {
+    const list = plegma.themeLanes?.stories
+    if (list?.length) layout(g, list)
+  }
+  return { warm, drawLanes, laneAt, laneStory, articlePoint, zoomTarget, stepLanesZoom, publishLanesWindow, overviewAt, overviewMinute, viewNow, seekTo }
 }
 
 export type StageLanes = ReturnType<typeof createStageLanes>

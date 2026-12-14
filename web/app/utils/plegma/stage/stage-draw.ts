@@ -21,7 +21,7 @@ export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore,
   const { placed, drift, colourOf, focusStory, focusIssue, lanesOn, focusOutlet, behind, coreOf, spokeSet, targetCamera, CLEAR_PAD, visible, arcOf, ease, BACK_Z, backFrame, backPoint } = core
   const { drawArticles, clearRadius, linkFrom, isBranch } = articles
   const { drawTheme } = theme
-  const { drawLanes } = lanes
+  const { drawLanes, warm: warmLanes } = lanes
   const { drawHero } = hero
   const EMPTY = new Set<PlegmaStory>()
   // The most lines from a picked story to other stories.
@@ -139,6 +139,8 @@ export const createStageDraw = (st: StageState, deps: DrawDeps, core: StageCore,
     if (!st.ctx || !st.ctxFocus || !st.world) return
     const c = st.ctx
     const f = st.ctxFocus
+    // The lanes of Home are laid out while the hero is in view, once their data is in, so the scroll into «Η επικαιρότητα» does not stop on it (a no-op once it is done).
+    if (plegma.themeLanes?.oneDay && !lanesOn()) { f.save(); warmLanes(f); f.restore() }
     const homeNow = !focusStory() && focusIssue() === null && focusOutlet() === null && !behind()
     if (wasHome && !homeNow && plegma.active) keepHeroFrame()
     wasHome = homeNow

@@ -62,10 +62,19 @@ const HUB = 64
 const MIX = 0.55
 
 const athensParts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Athens', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
-// The minutes Athens is ahead of UTC at a minute.
+// The minutes Athens is ahead of UTC at a minute. The clock of Athens changes on the hour, so the offset is the same for the whole UTC hour and is asked of Intl once for it
+// (the lanes of Home ask it for each of the 48,000 articles, which took half a second).
+const offsets = new Map<number, number>()
 const athensOffset = (minute: number) => {
-  const p = Object.fromEntries(athensParts.formatToParts(new Date(minute * 60000)).map(q => [q.type, q.value]))
-  return (Date.UTC(+p.year!, +p.month! - 1, +p.day!, +p.hour!, +p.minute!) / 60000) - minute
+  const hour = Math.floor(minute / 60)
+  let offset = offsets.get(hour)
+  if (offset === undefined) {
+    const start = hour * 60
+    const p = Object.fromEntries(athensParts.formatToParts(new Date(start * 60000)).map(q => [q.type, q.value]))
+    offset = (Date.UTC(+p.year!, +p.month! - 1, +p.day!, +p.hour!, +p.minute!) / 60000) - start
+    offsets.set(hour, offset)
+  }
+  return offset
 }
 // The minute (UTC) of the Athens midnight that begins the day of a minute.
 export const athensMidnight = (minute: number) => {
